@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Portuguese. Native strings only (widget, launcher shortcuts,
+     Assistant synonyms for "open app feature"); the app's own texts are in
+     lib/l10n/. Keep the three files in step. -->
+<resources>
+    <string name="widget_description">Rádio atual, com play/pause e trocar de estação</string>
+    <string name="shortcut_play_short">Tocar rádio</string>
+    <string name="shortcut_play_long">Tocar a rádio</string>
+    <string name="shortcut_pause_short">Pausar rádio</string>
+    <string name="shortcut_pause_long">Pausar a rádio</string>
+    <string name="shortcut_next_short">Próxima estação</string>
+    <string name="shortcut_next_long">Ir para a próxima estação</string>
+    <string name="widget_logo">Logo da estação</string>
+    <string name="widget_previous">Estação anterior</string>
+    <string name="widget_next">Próxima estação</string>
+    <string name="widget_play_pause">Tocar ou pausar</string>
+    <string name="widget_play">Tocar</string>
+    <string name="widget_pause">Pausar</string>
+    <string name="widget_sample_station">98,5 FM — Rádio Exemplo</string>
+    <string name="widget_sample_song">Nome da música tocando</string>
+    <string-array name="feature_play">
+        <item>tocar</item>
+        <item>tocar rádio</item>
+        <item>ligar</item>
+        <item>ligar rádio</item>
+        <item>play</item>
+    </string-array>
+    <string-array name="feature_pause">
+        <item>pausar</item>
+        <item>pausar rádio</item>
+        <item>parar</item>
+        <item>desligar</item>
+        <item>pause</item>
+    </string-array>
+    <string-array name="feature_next">
+        <item>próxima</item>
+        <item>próxima estação</item>
+        <item>trocar de estação</item>
+        <item>próxima rádio</item>
+    </string-array>
+</resources>

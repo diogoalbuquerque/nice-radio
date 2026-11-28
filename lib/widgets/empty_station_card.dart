@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../l10n/l10n.dart';
 import '../models/radio_station.dart';
 import '../providers/stations_provider.dart';
 import 'section_card.dart';
@@ -25,7 +26,7 @@ class EmptyStationCard extends StatelessWidget {
       child: visibleStations.when(
         data: (list) {
           if (list.isNotEmpty) {
-            return const Text('Toque em uma rádio para começar a ouvir.', textAlign: TextAlign.center);
+            return Text(context.l10n.tapStationToStart, textAlign: TextAlign.center);
           }
           // WHY this checks `viewMode` instead of always showing the same
           // "nenhuma estação favoritada" text: reported directly — an
@@ -34,9 +35,8 @@ class EmptyStationCard extends StatelessWidget {
           // favorites-only message, which makes no sense on "Todas" since
           // favoriting was never the issue there.
           if (viewMode == StationViewMode.favorites) {
-            return const Text(
-              'Você ainda não adicionou nenhuma estação favorita. Navegue entre '
-              'todas as estações e escolha as suas preferidas.',
+            return Text(
+              context.l10n.noFavoritesYet,
               textAlign: TextAlign.center,
             );
           }
@@ -46,9 +46,8 @@ class EmptyStationCard extends StatelessWidget {
           // play/pause button itself — see `PlaybackControls`' own
           // `isRefreshMode` doc and `_HomeContent`'s `stationsUnavailable`
           // for where it now lives. This card just points at it.
-          return const Text(
-            'Nenhuma estação foi encontrada para o seu estado no momento. '
-            'Toque no ícone de atualizar abaixo para tentar novamente.',
+          return Text(
+            context.l10n.noStationsForState,
             textAlign: TextAlign.center,
           );
         },
@@ -56,9 +55,8 @@ class EmptyStationCard extends StatelessWidget {
           padding: EdgeInsets.symmetric(vertical: 12),
           child: Center(child: CircularProgressIndicator()),
         ),
-        error: (_, _) => const Text(
-          'Não foi possível buscar as rádios agora. Toque no ícone de '
-          'atualizar abaixo para tentar novamente.',
+        error: (_, _) => Text(
+          context.l10n.fetchFailedRetry,
           textAlign: TextAlign.center,
         ),
       ),

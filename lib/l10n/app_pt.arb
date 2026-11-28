@@ -1,0 +1,149 @@
+{
+  "@@locale": "pt",
+  "back": "Voltar",
+  "settingsTitle": "Configurações",
+  "stateLabel": "Estado",
+  "noStateChosen": "Nenhum escolhido",
+  "close": "Fechar",
+  "change": "Trocar",
+  "settingsLoadError": "Não foi possível carregar as configurações.",
+  "dataUsedLabel": "Dados usados",
+  "since": "Desde {date}",
+  "@since": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "resetCounter": "Zerar contador",
+  "aboutLabel": "Sobre",
+  "aboutSemantics": "Sobre o Nice Radio. Abrir detalhes do aplicativo",
+  "appVersion": "Versão do aplicativo",
+  "rateApp": "Avaliar o app",
+  "onboardingMessage": "Que tal ouvir as rádios locais em poucos toques? Ative sua localização para encontrarmos as estações do seu estado e comece a favoritar suas preferidas.",
+  "allowLocation": "Permitir localização",
+  "chooseLater": "Agora não, escolher depois",
+  "lightModeOn": "Ativar modo claro",
+  "darkModeOn": "Ativar modo noturno",
+  "favoritesTab": "Favoritas",
+  "allTab": "Todas",
+  "foundFavorites": "{count, plural, =1{Foi encontrada 1 rádio favorita} other{Foram encontradas {count} Rádios favoritas}}",
+  "@foundFavorites": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "foundForState": "{count, plural, =1{Foi encontrada 1 rádio para {state}} other{Foram encontradas {count} Rádios para {state}}}",
+  "@foundForState": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "foundStations": "{count, plural, =1{Foi encontrada 1 rádio} other{Foram encontradas {count} Rádios}}",
+  "@foundStations": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchingStations": "Buscando rádios...",
+  "fetchFailed": "Não foi possível buscar as rádios. Verifique sua internet.",
+  "stationUnavailable": "Rádio não disponível no momento. Tente outra estação.",
+  "sleepTitle": "Dormir",
+  "sleepRemainingTooltip": "{count, plural, =1{Dormir: falta 1 minuto} other{Dormir: faltam {count} minutos}}",
+  "@sleepRemainingTooltip": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sleepHeading": "Desligar a rádio sozinha em:",
+  "sleepRemaining": "{count, plural, =1{Falta 1 min} other{Faltam {count} min}}",
+  "@sleepRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sleepOff": "Não desligar",
+  "sleepMinutes": "{count, plural, =1{1 minuto} other{{count} minutos}}",
+  "@sleepMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "stationsTitle": "Estações",
+  "searchStation": "Buscar estação",
+  "clearSearch": "Limpar busca",
+  "noStationsHere": "Nenhuma estação aqui ainda.",
+  "noStationFound": "Nenhuma estação encontrada.",
+  "removeFavorite": "Remover dos favoritos",
+  "addFavorite": "Favoritar",
+  "aboutIconLabel": "Ícone do Nice Radio",
+  "version": "Versão {version}",
+  "@version": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "featureState": "As principais estações do seu estado",
+  "featureEasy": "Funcionalidades pensadas para facilitar",
+  "featureFavorites": "Escolha suas estações favoritas",
+  "featureSleep": "Temporizador para dormir ouvindo rádio",
+  "featureNight": "Modo noturno",
+  "featureVoice": "Atalhos e comandos de voz para tocar sem mexer na tela",
+  "aboutWhatTitle": "O que é",
+  "aboutWhat": "Um rádio de internet feito para ser fácil de usar. Em uma única tela você escolhe a estação, toca e pausa, ajusta o volume e guarda suas favoritas.",
+  "aboutFeaturesTitle": "Principais funções",
+  "aboutWhyTitle": "Por que foi criado",
+  "aboutWhy": "O Nice Radio nasceu para que idosos e pessoas com deficiência consigam ouvir rádio com autonomia: botões grandes, letras fáceis de ler, cores pensadas para quem tem baixa visão ou daltonismo, e compatibilidade com leitores de tela e comandos de voz.",
+  "aboutSafeTitle": "Seguro e sem propagandas",
+  "aboutSafe": "Sem anúncios, sem cadastro e sem senha. Sua localização é usada uma única vez, só para descobrir o seu estado, e não é guardada nem enviada.",
+  "tapStationToStart": "Toque em uma rádio para começar a ouvir.",
+  "noFavoritesYet": "Você ainda não adicionou nenhuma estação favorita. Navegue entre todas as estações e escolha as suas preferidas.",
+  "noStationsForState": "Nenhuma estação foi encontrada para o seu estado no momento. Toque no ícone de atualizar abaixo para tentar novamente.",
+  "fetchFailedRetry": "Não foi possível buscar as rádios agora. Toque no ícone de atualizar abaixo para tentar novamente.",
+  "unknownStateTitle": "Ainda não sabemos o seu estado",
+  "unknownStateMessage": "Escolha o seu estado para vermos as rádios da sua região.",
+  "chooseMyState": "Escolher meu estado",
+  "copySongName": "Copiar nome da música",
+  "previousStation": "Estação anterior",
+  "nextStation": "Próxima estação",
+  "retry": "Tentar novamente",
+  "pause": "Pausar",
+  "play": "Tocar",
+  "volumeTitle": "VOLUME",
+  "volumeDown": "Diminuir volume",
+  "volumeUp": "Aumentar volume",
+  "chooseStation": "Escolher estação",
+  "nowPlaying": "TOCANDO AGORA",
+  "genericGenre": "Rádio",
+  "offlineTitle": "Ah, não!",
+  "offlineMessage": "Algumas estações estão fora do ar agora. Não se preocupe, tente novamente mais tarde ou explore as outras opções disponíveis.",
+  "dontShowAgain": "Não mostrar novamente",
+  "gotIt": "Entendi",
+  "playCurrentStation": "Tocar rádio atual",
+  "yourStateFolder": "{state} (seu estado)",
+  "@yourStateFolder": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      }
+    }
+  }
+}

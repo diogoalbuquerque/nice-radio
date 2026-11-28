@@ -8,6 +8,8 @@
 // a two-path design. The manual state picker in Settings is the other
 // half and is always available. A `null` here is a normal, expected outcome, not an error to
 // surface to the user.
+import 'dart:ui' show Locale;
+
 import 'package:geocoding/geocoding.dart';
 import 'package:geolocator/geolocator.dart';
 
@@ -34,6 +36,9 @@ class LocationService {
       final placemarks = await Geocoding().placemarkFromCoordinates(
         position.latitude,
         position.longitude,
+        // The result is matched against Portuguese state names; without this
+        // an English phone gets "Federal District" and detection fails.
+        locale: const Locale('pt', 'BR'),
       );
       if (placemarks.isEmpty) return null;
 

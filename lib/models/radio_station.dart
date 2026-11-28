@@ -141,6 +141,10 @@ class RadioStation {
     return first[0].toUpperCase() + first.substring(1);
   }
 
+  /// [genre] for display: the "no tags" fallback ('Rádio', also in cached
+  /// data) is swapped for [generic] in the person's language.
+  String genreLabel(String generic) => genre == 'Rádio' ? generic : genre;
+
   /// Up to two letters shown on the fallback avatar when there is no
   /// (usable) [faviconUrl] — e.g. "Antena 1 SP" -> "AS".
   ///

@@ -129,7 +129,7 @@ class NiceRadioWidgetProvider : AppWidgetProvider() {
             )
             views.setContentDescription(
                 R.id.widget_play_pause,
-                if (isPlaying) "Pausar" else "Tocar",
+                context.getString(if (isPlaying) R.string.widget_pause else R.string.widget_play),
             )
 
             views.setOnClickPendingIntent(

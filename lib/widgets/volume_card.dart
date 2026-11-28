@@ -6,6 +6,7 @@ import '../services/analytics_service.dart';
 import '../theme/app_theme.dart';
 import 'round_button.dart';
 import 'section_card.dart';
+import '../l10n/l10n.dart';
 
 /// The volume percentage plus its +/- buttons. Reads [playerProvider]
 /// directly (via [Consumer], instead of taking a notifier as a
@@ -31,7 +32,7 @@ class VolumeCard extends StatelessWidget {
                 children: [
                   Icon(Icons.volume_down, size: 18, color: AppColors.textSecondary),
                   const SizedBox(width: 8),
-                  Text('VOLUME', style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold, color: AppColors.textSecondary, letterSpacing: 0.4)),
+                  Text(context.l10n.volumeTitle, style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold, color: AppColors.textSecondary, letterSpacing: 0.4)),
                 ],
               ),
               const SizedBox(height: 10),
@@ -39,7 +40,7 @@ class VolumeCard extends StatelessWidget {
                 children: [
                   RoundButton(
                     icon: Icons.remove,
-                    tooltip: 'Diminuir volume',
+                    tooltip: context.l10n.volumeDown,
                     size: 56,
                     onTap: volumePercent <= 0
                         ? null
@@ -57,7 +58,7 @@ class VolumeCard extends StatelessWidget {
                   ),
                   RoundButton(
                     icon: Icons.add,
-                    tooltip: 'Aumentar volume',
+                    tooltip: context.l10n.volumeUp,
                     size: 56,
                     onTap: volumePercent >= 100
                         ? null

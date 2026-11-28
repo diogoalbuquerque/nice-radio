@@ -1,5 +1,6 @@
 // App entry point: Firebase setup, the root `MaterialApp`, and the
 // onboarding-vs-home gate. Platform wrappers live in `app/platform_sync.dart`.
+import 'l10n/l10n.dart';
 import 'dart:ui' show PlatformDispatcher;
 
 import 'package:firebase_analytics/firebase_analytics.dart';
@@ -49,6 +50,9 @@ class NiceRadioApp extends ConsumerWidget {
 
     return MaterialApp(
       title: 'Nice Radio',
+      // The app follows the phone (or per-app) language; English otherwise.
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      supportedLocales: AppLocalizations.supportedLocales,
       debugShowCheckedModeBanner: false,
       theme: buildAppTheme(darkModeEnabled ? Brightness.dark : Brightness.light),
       // Auto-logs `screen_view` for pushed routes — **only for routes that

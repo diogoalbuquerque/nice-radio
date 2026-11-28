@@ -22,6 +22,7 @@ import '../providers/voice_commands_provider.dart';
 import '../services/home_widget_service.dart';
 import '../utils/brazilian_states.dart';
 import '../utils/station_lists.dart';
+import '../l10n/l10n.dart';
 
 /// Tells the player every time the app returns to the foreground (iOS
 /// lock-screen controls fix; see `PlayerNotifier.handleAppResumed`), and
@@ -162,16 +163,30 @@ class QuickActionsSync extends ConsumerStatefulWidget {
 
 class _QuickActionsSyncState extends ConsumerState<QuickActionsSync> {
   String? _lastShortcutStationId;
+  String _shortcutTitle = '';
 
   @override
   void initState() {
     super.initState();
-    ref.read(quickActionsServiceProvider).initialize(
-          () => ref.read(playerProvider.notifier).playFromQuickAction(),
-        );
-    ref.read(voiceCommandServiceProvider).initialize(
-          (command) => ref.read(voiceCommandHandlerProvider).handle(command),
-        );
+    ref.read(quickActionsServiceProvider).initialize(() {
+      ref.read(reviewServiceProvider).suppressForSession();
+      return ref.read(playerProvider.notifier).playFromQuickAction();
+    });
+    ref.read(voiceCommandServiceProvider).initialize((command) {
+      ref.read(reviewServiceProvider).suppressForSession();
+      return ref.read(voiceCommandHandlerProvider).handle(command);
+    });
+  }
+
+  // Also runs when the phone's language changes, which renames the shortcut.
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final title = context.l10n.playCurrentStation;
+    if (title == _shortcutTitle) return;
+    _shortcutTitle = title;
+    final station = ref.read(playerProvider).currentStation;
+    if (station != null) ref.read(quickActionsServiceProvider).updateShortcut(station, title: title);
   }
 
   @override
@@ -193,7 +208,7 @@ class _QuickActionsSyncState extends ConsumerState<QuickActionsSync> {
       final stationId = next.currentStation?.id;
       if (stationId == _lastShortcutStationId) return;
       _lastShortcutStationId = stationId;
-      ref.read(quickActionsServiceProvider).updateShortcut(next.currentStation);
+      ref.read(quickActionsServiceProvider).updateShortcut(next.currentStation, title: _shortcutTitle);
     });
 
     return widget.child;

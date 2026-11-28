@@ -14,6 +14,26 @@ RadioStation _station({required String id, required String name, String? url}) =
     );
 
 void main() {
+  group('searchStations (Android Auto typed search)', () {
+    final home = [_station(id: 'a', name: 'Antena 1'), _station(id: 'b', name: 'Rádio Globo')];
+    final other = [_station(id: 'c', name: 'Antena Minas'), _station(id: 'a2', name: 'Antena 1', url: 'https://example.com/a')];
+
+    List<String> ids(String query) => [for (final s in searchStations([home, other], query)) s.id];
+
+    test('matches across lists, home first, without repeating a stream', () {
+      expect(ids('anten'), ['a', 'c']);
+    });
+
+    test('ignores accents', () {
+      expect(ids('radio glo'), ['b']);
+    });
+
+    test('a blank or unknown query finds nothing', () {
+      expect(ids('  '), isEmpty);
+      expect(ids('zzz'), isEmpty);
+    });
+  });
+
   group('pickInitialStation', () {
     final stations = [
       _station(id: 'a', name: 'Rádio A'),

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../l10n/l10n.dart';
 import '../models/radio_station.dart';
 import '../theme/app_theme.dart';
 import 'copy_icon_button.dart';
@@ -61,7 +62,7 @@ class StationCard extends StatelessWidget {
                                 borderRadius: BorderRadius.circular(999),
                               ),
                               child: Text(
-                                station.genre,
+                                station.genreLabel(context.l10n.genericGenre),
                                 overflow: TextOverflow.ellipsis,
                                 style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold, color: AppColors.primary),
                               ),
@@ -74,7 +75,7 @@ class StationCard extends StatelessWidget {
                         RoundButton(
                           icon: isFavorite ? Icons.star : Icons.star_border,
                           color: isFavorite ? AppColors.favorite : AppColors.textSecondary,
-                          tooltip: isFavorite ? 'Remover dos favoritos' : 'Favoritar',
+                          tooltip: isFavorite ? context.l10n.removeFavorite : context.l10n.addFavorite,
                           iconSize: 30,
                           padding: const EdgeInsets.all(4),
                           constraints: const BoxConstraints(),
@@ -105,7 +106,7 @@ class StationCard extends StatelessWidget {
                 Icon(Icons.music_note, size: 18, color: AppColors.textSecondary),
                 const SizedBox(width: 8),
                 Text(
-                  'TOCANDO AGORA',
+                  context.l10n.nowPlaying,
                   style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold, color: AppColors.textSecondary, letterSpacing: 0.4),
                 ),
                 const Spacer(),

@@ -5,8 +5,12 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../services/home_widget_service.dart';
 import '../services/quick_actions_service.dart';
+import '../services/review_service.dart';
 import '../services/station_artwork_service.dart';
 import '../services/voice_command_service.dart';
+import 'settings_provider.dart';
+
+final reviewServiceProvider = Provider<ReviewService>((ref) => ReviewService(ref.read(storageServiceProvider)));
 
 final quickActionsServiceProvider = Provider<QuickActionsService>((ref) => QuickActionsService());
 

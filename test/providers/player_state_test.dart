@@ -5,14 +5,14 @@ void main() {
   const initial = PlayerState.initial();
 
   test('copyWith keeps nullable fields when omitted and clears them with null', () {
-    final withTexts = initial.copyWith(nowPlayingTitle: 'Música', errorMessage: 'Erro');
+    final withTexts = initial.copyWith(nowPlayingTitle: 'Música', hasError: true);
 
     expect(withTexts.copyWith(volumePercent: 20).nowPlayingTitle, 'Música');
-    expect(withTexts.copyWith(volumePercent: 20).errorMessage, 'Erro');
+    expect(withTexts.copyWith(volumePercent: 20).hasError, isTrue);
 
-    final cleared = withTexts.copyWith(nowPlayingTitle: null, errorMessage: null);
+    final cleared = withTexts.copyWith(nowPlayingTitle: null, hasError: false);
     expect(cleared.nowPlayingTitle, isNull);
-    expect(cleared.errorMessage, isNull);
+    expect(cleared.hasError, isFalse);
   });
 
   test('speaker starts off so Bluetooth/car audio is never hijacked at launch', () {

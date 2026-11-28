@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'round_button.dart';
+import '../l10n/l10n.dart';
 
 /// The header's "Dormir" button: a moon icon, with the minutes left as a
 /// red pill with the number centered on it while a timer runs.
@@ -44,7 +45,7 @@ class SleepButton extends StatelessWidget {
           ],
         ),
       ),
-      tooltip: minutes > 0 ? 'Dormir: faltam $minutes minutos' : 'Dormir',
+      tooltip: minutes > 0 ? context.l10n.sleepRemainingTooltip(minutes) : context.l10n.sleepTitle,
       iconSize: 22,
       padding: const EdgeInsets.all(12),
       onTap: onTap,

@@ -27,7 +27,7 @@ private func postWidgetAction(_ name: String) {
 }
 
 struct PlayPauseIntent: AppIntent {
-  static var title: LocalizedStringResource = "Tocar ou pausar"
+  static var title: LocalizedStringResource = "Play or pause"
 
   func perform() async throws -> some IntentResult {
     postWidgetAction(WidgetDarwinNotification.playPause)
@@ -36,7 +36,7 @@ struct PlayPauseIntent: AppIntent {
 }
 
 struct NextStationIntent: AppIntent {
-  static var title: LocalizedStringResource = "Próxima estação"
+  static var title: LocalizedStringResource = "Next station"
 
   func perform() async throws -> some IntentResult {
     postWidgetAction(WidgetDarwinNotification.next)
@@ -45,7 +45,7 @@ struct NextStationIntent: AppIntent {
 }
 
 struct PreviousStationIntent: AppIntent {
-  static var title: LocalizedStringResource = "Estação anterior"
+  static var title: LocalizedStringResource = "Previous station"
 
   func perform() async throws -> some IntentResult {
     postWidgetAction(WidgetDarwinNotification.previous)

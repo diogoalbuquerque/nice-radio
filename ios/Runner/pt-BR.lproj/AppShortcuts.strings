@@ -1,0 +1,13 @@
+/* Siri phrases. Keys are the English phrases in NiceRadioAppIntents.swift.
+   Not a String Catalog: that needs iOS 17 and Runner targets 15. */
+"Play ${applicationName}" = "Tocar ${applicationName}";
+"Turn on ${applicationName}" = "Ligar ${applicationName}";
+"Play the radio on ${applicationName}" = "Tocar a rádio no ${applicationName}";
+"Pause ${applicationName}" = "Pausar ${applicationName}";
+"Stop ${applicationName}" = "Parar ${applicationName}";
+"Turn off ${applicationName}" = "Desligar ${applicationName}";
+"Pause the radio on ${applicationName}" = "Pausar a rádio no ${applicationName}";
+"Next station on ${applicationName}" = "Próxima estação no ${applicationName}";
+"Change station on ${applicationName}" = "Trocar de estação no ${applicationName}";
+"Previous station on ${applicationName}" = "Estação anterior no ${applicationName}";
+"Play ${station} on ${applicationName}" = "Tocar ${station} no ${applicationName}";

@@ -74,6 +74,19 @@ List<RadioStation> filterStationsByQuery(List<RadioStation> stations, String que
   }).toList();
 }
 
+/// Text search typed in Android Auto: [filterStationsByQuery] over every list
+/// in order, one entry per stream. A blank query finds nothing.
+List<RadioStation> searchStations(Iterable<List<RadioStation>> lists, String query) {
+  if (query.trim().isEmpty) return const [];
+  final byStream = <String, RadioStation>{};
+  for (final list in lists) {
+    for (final station in filterStationsByQuery(list, query)) {
+      byStream.putIfAbsent(station.streamUrl, () => station);
+    }
+  }
+  return byStream.values.toList();
+}
+
 List<String> _searchWords(String text) {
   const from = 'àáâãäçèéêëìíîïñòóôõöùúûü';
   const to = 'aaaaaceeeeiiiinooooouuuu';

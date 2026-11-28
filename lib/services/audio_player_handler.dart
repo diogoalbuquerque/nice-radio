@@ -12,6 +12,7 @@ import 'package:just_audio/just_audio.dart';
 import '../models/radio_station.dart';
 import '../utils/station_lists.dart';
 import 'station_artwork_service.dart';
+import '../l10n/l10n.dart';
 
 class RadioAudioHandler extends BaseAudioHandler {
   final AudioPlayer _player;
@@ -160,7 +161,7 @@ class RadioAudioHandler extends BaseAudioHandler {
         for (final name in browseStateOrder(_homeState))
           MediaItem(
             id: '$_stateFolderPrefix$name',
-            title: name == _homeState ? '$name (seu estado)' : name,
+            title: name == _homeState ? deviceL10n().yourStateFolder(name) : name,
             playable: false,
           ),
       ];
@@ -219,6 +220,13 @@ class RadioAudioHandler extends BaseAudioHandler {
       if (station != null) return _playFrom(list, station);
     }
   }
+
+  /// The typed search on the car's screen (the plugin's default finds nothing).
+  /// Same lists as [playFromSearch]; a tapped result plays through
+  /// [playFromMediaId].
+  @override
+  Future<List<MediaItem>> search(String query, [Map<String, dynamic>? extras]) async =>
+      searchStations(_knownLists, query).map(_stationToMediaItem).toList();
 
   @override
   Future<void> skipToNext() => _skipStation(1);

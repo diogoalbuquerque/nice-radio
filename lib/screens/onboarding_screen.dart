@@ -12,6 +12,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../l10n/l10n.dart';
 import '../providers/settings_provider.dart';
 import '../services/analytics_service.dart';
 import '../services/location_service.dart';
@@ -86,9 +87,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
               ),
               const SizedBox(height: 16),
               Text(
-                'Que tal ouvir as rádios locais em poucos toques? Ative '
-                'sua localização para encontrarmos as estações do seu '
-                'estado e comece a favoritar suas preferidas.',
+                context.l10n.onboardingMessage,
                 textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 17, height: 1.5, color: AppColors.textSecondary),
               ),
@@ -107,14 +106,14 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                           height: 22,
                           child: CircularProgressIndicator(color: Colors.white, strokeWidth: 2.5),
                         )
-                      : const Text('Permitir localização', style: TextStyle(fontSize: 17)),
+                      : Text(context.l10n.allowLocation, style: const TextStyle(fontSize: 17)),
                 ),
               ),
               const SizedBox(height: 12),
               TextButton(
                 onPressed: _isResolvingLocation ? null : _skip,
                 child: Text(
-                  'Agora não, escolher depois',
+                  context.l10n.chooseLater,
                   style: TextStyle(fontSize: 15, color: AppColors.textSecondary),
                 ),
               ),

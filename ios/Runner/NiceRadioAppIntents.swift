@@ -15,7 +15,9 @@
 //
 // Choosing a state by voice was deliberately dropped (not needed); the
 // state still comes from the app's own settings.
-// Phrases are Portuguese because Info.plist's development region is pt-BR.
+// Source strings are English (the project's development region, so also the
+// fallback). Portuguese and Spanish live in Localizable.xcstrings and, for the
+// Siri phrases, <lang>.lproj/AppShortcuts.strings (one key per English phrase).
 import AppIntents
 import Foundation
 
@@ -50,71 +52,71 @@ let niceRadioStationsDefaultsKey = "nice_radio_station_list"
 
 @available(iOS 16.0, *)
 struct PlayRadioIntent: AppIntent {
-  static var title: LocalizedStringResource = "Tocar rádio"
-  static var description = IntentDescription("Toca a última rádio que você ouviu.")
+  static var title: LocalizedStringResource = "Play radio"
+  static var description = IntentDescription("Plays the last station you listened to.")
   static var openAppWhenRun: Bool = true
 
   func perform() async throws -> some IntentResult & ProvidesDialog {
     NiceRadioCommandBridge.shared.enqueue(["action": "play"])
-    return .result(dialog: "Tocando a rádio")
+    return .result(dialog: "Playing the radio")
   }
 }
 
 @available(iOS 16.0, *)
 struct PauseRadioIntent: AppIntent {
-  static var title: LocalizedStringResource = "Pausar rádio"
-  static var description = IntentDescription("Pausa a rádio que está tocando.")
+  static var title: LocalizedStringResource = "Pause radio"
+  static var description = IntentDescription("Pauses the radio that is playing.")
 
   func perform() async throws -> some IntentResult & ProvidesDialog {
     NiceRadioCommandBridge.shared.enqueue(["action": "pause"])
-    return .result(dialog: "Rádio pausada")
+    return .result(dialog: "Radio paused")
   }
 }
 
 @available(iOS 16.0, *)
 struct NextStationIntent: AppIntent {
-  static var title: LocalizedStringResource = "Próxima estação"
-  static var description = IntentDescription("Passa para a próxima estação da lista.")
+  static var title: LocalizedStringResource = "Next station"
+  static var description = IntentDescription("Skips to the next station in the list.")
 
   func perform() async throws -> some IntentResult & ProvidesDialog {
     NiceRadioCommandBridge.shared.enqueue(["action": "next"])
-    return .result(dialog: "Próxima estação")
+    return .result(dialog: "Next station")
   }
 }
 
 @available(iOS 16.0, *)
 struct PreviousStationIntent: AppIntent {
-  static var title: LocalizedStringResource = "Estação anterior"
-  static var description = IntentDescription("Volta para a estação anterior da lista.")
+  static var title: LocalizedStringResource = "Previous station"
+  static var description = IntentDescription("Goes back to the previous station in the list.")
 
   func perform() async throws -> some IntentResult & ProvidesDialog {
     NiceRadioCommandBridge.shared.enqueue(["action": "previous"])
-    return .result(dialog: "Estação anterior")
+    return .result(dialog: "Previous station")
   }
 }
 
 @available(iOS 16.0, *)
 struct PlayStationIntent: AppIntent {
-  static var title: LocalizedStringResource = "Tocar uma estação"
-  static var description = IntentDescription("Toca uma estação do seu estado, pelo nome.")
+  static var title: LocalizedStringResource = "Play a station"
+  static var description = IntentDescription("Plays a station from your state, by name.")
   static var openAppWhenRun: Bool = true
 
-  @Parameter(title: "Estação", requestValueDialog: "Qual estação?")
+  @Parameter(title: "Station", requestValueDialog: "Which station?")
   var station: StationEntity
 
   static var parameterSummary: some ParameterSummary {
-    Summary("Tocar \(\.$station)")
+    Summary("Play \(\.$station)")
   }
 
   func perform() async throws -> some IntentResult & ProvidesDialog {
     NiceRadioCommandBridge.shared.enqueue(["action": "playStation", "stationId": station.id])
-    return .result(dialog: "Tocando \(station.name)")
+    return .result(dialog: "Playing \(station.name)")
   }
 }
 
 @available(iOS 16.0, *)
 struct StationEntity: AppEntity {
-  static var typeDisplayRepresentation: TypeDisplayRepresentation = "Estação"
+  static var typeDisplayRepresentation: TypeDisplayRepresentation = "Station"
   static var defaultQuery = StationQuery()
 
   var id: String
@@ -155,43 +157,47 @@ struct NiceRadioShortcuts: AppShortcutsProvider {
     AppShortcut(
       intent: PlayRadioIntent(),
       phrases: [
-        "Tocar \(.applicationName)",
-        "Ligar \(.applicationName)",
-        "Tocar a rádio no \(.applicationName)",
+        "Play \(.applicationName)",
+        "Turn on \(.applicationName)",
+        "Play the radio on \(.applicationName)",
       ],
-      shortTitle: "Tocar rádio",
+      shortTitle: "Play radio",
       systemImageName: "play.circle.fill"
     )
     AppShortcut(
       intent: PauseRadioIntent(),
       phrases: [
-        "Pausar \(.applicationName)",
-        "Parar \(.applicationName)",
-        "Desligar \(.applicationName)",
-        "Pausar a rádio no \(.applicationName)",
+        "Pause \(.applicationName)",
+        "Stop \(.applicationName)",
+        "Turn off \(.applicationName)",
+        "Pause the radio on \(.applicationName)",
       ],
-      shortTitle: "Pausar rádio",
+      shortTitle: "Pause radio",
       systemImageName: "pause.circle.fill"
     )
     AppShortcut(
       intent: NextStationIntent(),
       phrases: [
-        "Próxima estação no \(.applicationName)",
-        "Trocar de estação no \(.applicationName)",
+        "Next station on \(.applicationName)",
+        "Change station on \(.applicationName)",
       ],
-      shortTitle: "Próxima estação",
+      shortTitle: "Next station",
       systemImageName: "forward.circle.fill"
     )
     AppShortcut(
       intent: PreviousStationIntent(),
-      phrases: ["Estação anterior no \(.applicationName)"],
-      shortTitle: "Estação anterior",
+      phrases: [
+        "Previous station on \(.applicationName)",
+      ],
+      shortTitle: "Previous station",
       systemImageName: "backward.circle.fill"
     )
     AppShortcut(
       intent: PlayStationIntent(),
-      phrases: ["Tocar \(\.$station) no \(.applicationName)"],
-      shortTitle: "Tocar uma estação",
+      phrases: [
+        "Play \(\.$station) on \(.applicationName)",
+      ],
+      shortTitle: "Play a station",
       systemImageName: "dot.radiowaves.left.and.right"
     )
   }

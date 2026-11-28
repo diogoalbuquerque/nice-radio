@@ -32,10 +32,10 @@ void main() {
       bitrateKbps: 128,
     );
 
-    await expectLater(service.updateShortcut(station), completes);
+    await expectLater(service.updateShortcut(station, title: 'Tocar'), completes);
   });
 
   test('updateShortcut does not throw when clearing (station is null)', () async {
-    await expectLater(service.updateShortcut(null), completes);
+    await expectLater(service.updateShortcut(null, title: 'Tocar'), completes);
   });
 }

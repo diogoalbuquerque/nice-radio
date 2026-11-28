@@ -3,11 +3,15 @@
 // with its reset button.
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:intl/intl.dart' show DateFormat;
 import 'package:package_info_plus/package_info_plus.dart';
 
+import '../l10n/l10n.dart';
+import '../providers/platform_services_provider.dart';
 import '../providers/player_provider.dart';
 import '../providers/settings_provider.dart';
 import '../services/analytics_service.dart';
+import '../services/review_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/brazilian_states.dart';
 import '../widgets/about_sheet.dart';
@@ -39,13 +43,13 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                 children: [
                   IconButton(
                     icon: const Icon(Icons.arrow_back),
-                    tooltip: 'Voltar',
+                    tooltip: context.l10n.back,
                     onPressed: () {
                       ref.trackTap('settings_back');
                       Navigator.of(context).pop();
                     },
                   ),
-                  const Text('Configurações', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+                  Text(context.l10n.settingsTitle, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
                 ],
               ),
             ),
@@ -55,15 +59,18 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                   padding: const EdgeInsets.fromLTRB(22, 18, 22, 28),
                   children: [
                     _SettingsCard(
-                      label: 'Estado',
+                      label: context.l10n.stateLabel,
                       children: [
                         Row(
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
-                            Text(
-                              settings.selectedState ?? 'Nenhum escolhido',
-                              style: const TextStyle(fontSize: 19, fontWeight: FontWeight.bold),
+                            Expanded(
+                              child: Text(
+                                settings.selectedState ?? context.l10n.noStateChosen,
+                                style: const TextStyle(fontSize: 19, fontWeight: FontWeight.bold),
+                              ),
                             ),
+                            const SizedBox(width: 8),
                             TextButton(
                               onPressed: () {
                                 ref.trackTap('state_picker_toggle');
@@ -74,7 +81,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                                 foregroundColor: AppColors.primary,
                                 padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
                               ),
-                              child: Text(_statePickerOpen ? 'Fechar' : 'Trocar', style: const TextStyle(fontWeight: FontWeight.bold)),
+                              child: Text(_statePickerOpen ? context.l10n.close : context.l10n.change, style: const TextStyle(fontWeight: FontWeight.bold)),
                             ),
                           ],
                         ),
@@ -127,7 +134,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                   ],
                 ),
                 loading: () => const Center(child: CircularProgressIndicator()),
-                error: (_, _) => const Center(child: Text('Não foi possível carregar as configurações.')),
+                error: (_, _) => Center(child: Text(context.l10n.settingsLoadError)),
               ),
             ),
           ],
@@ -173,11 +180,11 @@ class _DataUsageCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return _SettingsCard(
-      label: 'Dados usados',
+      label: context.l10n.dataUsedLabel,
       children: [
         Text(_formatBytes(dataUsedBytes), style: const TextStyle(fontSize: 30, fontWeight: FontWeight.bold)),
         const SizedBox(height: 4),
-        Text('Desde ${_formatDate(dataUsedSince)}', style: TextStyle(fontSize: 14, color: AppColors.textSecondary)),
+        Text(context.l10n.since(DateFormat.yMMMMd(context.l10n.localeName).format(dataUsedSince)), style: TextStyle(fontSize: 14, color: AppColors.textSecondary)),
         const SizedBox(height: 12),
         OutlinedButton(
           onPressed: onReset,
@@ -186,7 +193,7 @@ class _DataUsageCard extends StatelessWidget {
             side: BorderSide(color: AppColors.border, width: 1.5),
             padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
           ),
-          child: const Text('Zerar contador', style: TextStyle(fontWeight: FontWeight.bold)),
+          child: Text(context.l10n.resetCounter, style: const TextStyle(fontWeight: FontWeight.bold)),
         ),
       ],
     );
@@ -201,14 +208,6 @@ class _DataUsageCard extends StatelessWidget {
     if (bytes < oneGb) return '${(bytes / oneMb).toStringAsFixed(0)} MB';
     return '${(bytes / oneGb).toStringAsFixed(2)} GB';
   }
-
-  static String _formatDate(DateTime date) {
-    const months = [
-      'janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho',
-      'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro',
-    ];
-    return '${date.day} de ${months[date.month - 1]} de ${date.year}';
-  }
 }
 
 class _AboutCard extends StatelessWidget {
@@ -217,13 +216,13 @@ class _AboutCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return _SettingsCard(
-      label: 'Sobre',
+      label: context.l10n.aboutLabel,
       children: [
         // The whole row is the tap target (big, easy to hit) and opens the
         // About sheet; the chevron signals that it is tappable.
         Semantics(
           button: true,
-          label: 'Sobre o Nice Radio. Abrir detalhes do aplicativo',
+          label: context.l10n.aboutSemantics,
           excludeSemantics: true,
           child: InkWell(
             borderRadius: BorderRadius.circular(12),
@@ -237,7 +236,7 @@ class _AboutCard extends StatelessWidget {
               padding: const EdgeInsets.symmetric(vertical: 10),
               child: Row(
                 children: [
-                  const Expanded(child: Text('Versão do aplicativo', style: TextStyle(fontSize: 16))),
+                  Expanded(child: Text(context.l10n.appVersion, style: const TextStyle(fontSize: 16))),
                   FutureBuilder<PackageInfo>(
                     future: PackageInfo.fromPlatform(),
                     builder: (context, snapshot) {
@@ -252,6 +251,28 @@ class _AboutCard extends StatelessWidget {
             ),
           ),
         ),
+        // Opens the store page: the stores forbid wiring the in-app review
+        // dialog to a button (it may silently show nothing).
+        if (ReviewService.canOpenStore) ...[
+          const SizedBox(height: 8),
+          SizedBox(
+            width: double.infinity,
+            child: OutlinedButton.icon(
+              onPressed: () {
+                final container = ProviderScope.containerOf(context);
+                container.read(analyticsServiceProvider).logButtonTap('rate_app');
+                container.read(reviewServiceProvider).openStoreListing();
+              },
+              icon: const Icon(Icons.star_outline),
+              label: Text(context.l10n.rateApp, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
+              style: OutlinedButton.styleFrom(
+                foregroundColor: AppColors.textPrimary,
+                side: BorderSide(color: AppColors.border, width: 1.5),
+                padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
+              ),
+            ),
+          ),
+        ],
       ],
     );
   }

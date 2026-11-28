@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../l10n/l10n.dart';
 import '../theme/app_theme.dart';
 import 'choice_pill.dart';
 
@@ -22,15 +23,15 @@ class SleepOptions extends StatelessWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(22, 16, 22, 18),
       children: [
-        const Text('Desligar a rádio sozinha em:', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+        Text(context.l10n.sleepHeading, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
         if (remainingMinutes > 0) ...[
           const SizedBox(height: 4),
-          Text('Faltam $remainingMinutes min', style: TextStyle(fontSize: 14, color: AppColors.textSecondary)),
+          Text(context.l10n.sleepRemaining(remainingMinutes), style: TextStyle(fontSize: 14, color: AppColors.textSecondary)),
         ],
         const SizedBox(height: 14),
         for (final minutes in sleepOptions) ...[
           ChoicePill(
-            label: minutes == 0 ? 'Não desligar' : '$minutes minutos',
+            label: minutes == 0 ? context.l10n.sleepOff : context.l10n.sleepMinutes(minutes),
             selected: selectedMinutes == minutes,
             onTap: () => onSelect(minutes),
           ),

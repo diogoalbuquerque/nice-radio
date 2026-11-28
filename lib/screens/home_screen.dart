@@ -24,8 +24,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../l10n/l10n.dart';
 import '../models/radio_station.dart';
 import '../providers/favorites_provider.dart';
+import '../providers/platform_services_provider.dart';
 import '../providers/player_provider.dart';
 import '../providers/settings_provider.dart';
 import '../providers/stations_provider.dart';
@@ -54,9 +56,10 @@ class HomeScreen extends ConsumerStatefulWidget {
   ConsumerState<HomeScreen> createState() => _HomeScreenState();
 }
 
-class _HomeScreenState extends ConsumerState<HomeScreen> {
+class _HomeScreenState extends ConsumerState<HomeScreen> with WidgetsBindingObserver {
   bool _justCopied = false;
   Timer? _copyFeedbackTimer;
+  Timer? _reviewTimer;
 
   @override
   void initState() {
@@ -67,11 +70,38 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     // the way it sees StationListScreen/SettingsScreen. Logged by hand
     // here instead, once, the moment this screen actually becomes visible.
     ref.read(analyticsServiceProvider).logScreenView('home');
+    WidgetsBinding.instance.addObserver(this);
+    _scheduleReviewRequest();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.resumed) {
+      _scheduleReviewRequest();
+    } else {
+      _reviewTimer?.cancel();
+    }
+  }
+
+  /// The store review is asked only from here: someone is looking at the home
+  /// screen. The delay lets a voice command or the icon shortcut that opened
+  /// the app arrive first (they suppress the request).
+  void _scheduleReviewRequest() {
+    _reviewTimer?.cancel();
+    _reviewTimer = Timer(const Duration(seconds: 3), () {
+      // `isCurrent` is false under another screen or any dialog.
+      if (!mounted || !(ModalRoute.of(context)?.isCurrent ?? false)) return;
+      final player = ref.read(playerProvider);
+      if (player.hasError || player.isLoading) return;
+      ref.read(reviewServiceProvider).maybeRequestReview();
+    });
   }
 
   @override
   void dispose() {
     _copyFeedbackTimer?.cancel();
+    _reviewTimer?.cancel();
+    WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }
 
@@ -226,7 +256,7 @@ class _HomeContent extends ConsumerWidget {
                 // different Material icons.
                 RoundButton(
                   iconWidget: LampIcon(lit: !darkModeEnabled, color: headerIconColor),
-                  tooltip: darkModeEnabled ? 'Ativar modo claro' : 'Ativar modo noturno',
+                  tooltip: darkModeEnabled ? context.l10n.lightModeOn : context.l10n.darkModeOn,
                   iconSize: 22,
                   padding: const EdgeInsets.all(12),
                   onTap: () {
@@ -247,7 +277,7 @@ class _HomeContent extends ConsumerWidget {
                 RoundButton(
                   icon: Icons.settings,
                   color: headerIconColor,
-                  tooltip: 'Configurações',
+                  tooltip: context.l10n.settingsTitle,
                   iconSize: 22,
                   padding: const EdgeInsets.all(12),
                   onTap: () {
@@ -261,8 +291,8 @@ class _HomeContent extends ConsumerWidget {
         ),
         const SizedBox(height: 12),
         SegmentedToggle(
-          leftLabel: 'Favoritas',
-          rightLabel: 'Todas',
+          leftLabel: context.l10n.favoritesTab,
+          rightLabel: context.l10n.allTab,
           leftIcon: Icons.star,
           rightIcon: Icons.radio,
           isLeftSelected: viewMode == StationViewMode.favorites,
@@ -316,14 +346,14 @@ class _HomeContent extends ConsumerWidget {
             ref.invalidate(stationsProvider);
           },
         ),
-        // `player.errorMessage` is set whenever a stream fails to connect
+        // `player.hasError` is set whenever a stream fails to connect
         // (including the connection timing out — see PlayerNotifier's
         // `_connectTimeout`). Showing it here, right under the controls
         // that just failed, is more useful than a toast that can be
         // missed and disappears on its own.
-        if (player.errorMessage != null) ...[
+        if (player.hasError) ...[
           const SizedBox(height: 12),
-          ErrorBanner(message: player.errorMessage!),
+          ErrorBanner(message: context.l10n.stationUnavailable),
         ],
         const SizedBox(height: 12),
         // Samsung's volume pop-up covers the volume buttons when they sit
@@ -341,16 +371,16 @@ class _HomeContent extends ConsumerWidget {
           child: visibleStations.when(
             data: (list) => Text(
               viewMode == StationViewMode.favorites
-                  ? 'Foram encontradas ${list.length} Rádios favoritas'
+                  ? context.l10n.foundFavorites(list.length)
                   : (selectedState != null && selectedState.isNotEmpty)
-                      ? 'Foram encontradas ${list.length} Rádios para $selectedState'
-                      : 'Foram encontradas ${list.length} Rádios',
+                      ? context.l10n.foundForState(list.length, selectedState)
+                      : context.l10n.foundStations(list.length),
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 14, color: AppColors.textSecondary),
             ),
-            loading: () => Text('Buscando rádios...', style: TextStyle(fontSize: 14, color: AppColors.textSecondary)),
+            loading: () => Text(context.l10n.searchingStations, style: TextStyle(fontSize: 14, color: AppColors.textSecondary)),
             error: (_, _) => Text(
-              'Não foi possível buscar as rádios. Verifique sua internet.',
+              context.l10n.fetchFailed,
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 14, color: AppColors.textSecondary),
             ),

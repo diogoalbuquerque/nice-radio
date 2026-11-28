@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../l10n/l10n.dart';
 import '../theme/app_theme.dart';
 import 'round_button.dart';
 
@@ -52,7 +53,7 @@ class PlaybackControls extends StatelessWidget {
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
-        RoundButton(icon: Icons.skip_previous, tooltip: 'Estação anterior', size: 76, onTap: hasStation ? onPrevious : null),
+        RoundButton(icon: Icons.skip_previous, tooltip: context.l10n.previousStation, size: 76, onTap: hasStation ? onPrevious : null),
         const SizedBox(width: 26),
         Material(
           color: AppColors.primary,
@@ -77,14 +78,14 @@ class PlaybackControls extends StatelessWidget {
                         size: 40,
                         // Names the action the tap will do *now*, so a person using Voice
                         // Control / Voice Access can say "Pausar" or "Tocar".
-                        semanticLabel: isRefreshMode ? 'Tentar novamente' : (isPlaying ? 'Pausar' : 'Tocar'),
+                        semanticLabel: isRefreshMode ? context.l10n.retry : (isPlaying ? context.l10n.pause : context.l10n.play),
                       ),
               ),
             ),
           ),
         ),
         const SizedBox(width: 26),
-        RoundButton(icon: Icons.skip_next, tooltip: 'Próxima estação', size: 76, onTap: hasStation ? onNext : null),
+        RoundButton(icon: Icons.skip_next, tooltip: context.l10n.nextStation, size: 76, onTap: hasStation ? onNext : null),
       ],
     );
   }

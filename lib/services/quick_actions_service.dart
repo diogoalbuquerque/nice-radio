@@ -49,7 +49,7 @@ class QuickActionsService {
   /// [station] is `null` (nothing to resume yet — e.g. before the user
   /// has ever picked a station). Call this whenever the current/last
   /// station changes; see `main.dart`'s listener on `playerProvider`.
-  Future<void> updateShortcut(RadioStation? station) async {
+  Future<void> updateShortcut(RadioStation? station, {required String title}) async {
     if (kIsWeb) return;
     try {
       if (station == null) {
@@ -60,7 +60,7 @@ class QuickActionsService {
       await _quickActions.setShortcutItems([
         ShortcutItem(
           type: playCurrentStationType,
-          localizedTitle: 'Tocar rádio atual',
+          localizedTitle: title,
           localizedSubtitle: station.name,
           // Android looks this up by name in res/drawable (and R8 would
           // strip it unless res/raw/keep.xml keeps it). Unset, the

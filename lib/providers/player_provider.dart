@@ -28,6 +28,7 @@ import 'settings_provider.dart';
 import '../utils/icy_title.dart';
 import '../utils/station_lists.dart';
 import 'stations_provider.dart';
+import 'platform_services_provider.dart';
 
 export 'player_state.dart';
 
@@ -195,6 +196,8 @@ class PlayerNotifier extends Notifier<PlayerState> {
           // Keeps the foreground service across a pause; restarting one from
           // the background is restricted on Android 12+.
           androidStopForegroundOnPause: false,
+          // Tells Android Auto that `RadioAudioHandler.search` exists.
+          androidBrowsableRootExtras: {'android.media.browse.SEARCH_SUPPORTED': true},
         ),
       );
       final station = state.currentStation;
@@ -264,14 +267,14 @@ class PlayerNotifier extends Notifier<PlayerState> {
 
       final readyToPlay = playing && playerState.processingState == ProcessingState.ready;
       final needsUpdate =
-          playing != state.isPlaying || (readyToPlay && (state.isLoading || state.errorMessage != null));
+          playing != state.isPlaying || (readyToPlay && (state.isLoading || state.hasError));
       if (!needsUpdate) return;
 
       if (readyToPlay) _consecutiveFailures = 0;
       state = state.copyWith(
         isPlaying: playing,
         isLoading: readyToPlay ? false : state.isLoading,
-        errorMessage: readyToPlay ? null : state.errorMessage,
+        hasError: readyToPlay ? false : state.hasError,
       );
     });
   }
@@ -297,7 +300,7 @@ class PlayerNotifier extends Notifier<PlayerState> {
         isPlaying: hasTitle ? true : state.isPlaying,
         isLoading: hasTitle ? false : state.isLoading,
         nowPlayingTitle: hasTitle ? title : null,
-        errorMessage: hasTitle ? null : state.errorMessage,
+        hasError: hasTitle ? false : state.hasError,
       );
       _audioHandler?.updateNowPlayingTitle(title);
     });
@@ -351,13 +354,15 @@ class PlayerNotifier extends Notifier<PlayerState> {
       currentStation: station,
       isLoading: true,
       nowPlayingTitle: null, // the old song title no longer applies
-      errorMessage: null,
+      hasError: false,
     );
     _persistLastStation(station);
     _audioHandler?.setMediaItemForStation(station);
     ref.read(analyticsServiceProvider).logStationPlayed(station);
     await _updateSpeakerForConnectedDevices();
     await _connectWithRetry(station, token: token);
+    // Only a play that worked counts towards asking for a store review.
+    if (token == _loadToken && !state.hasError) unawaited(ref.read(reviewServiceProvider).recordPlay());
   }
 
   /// The last station the person had in each tab, so Favoritas -> Todas ->
@@ -441,7 +446,7 @@ class PlayerNotifier extends Notifier<PlayerState> {
         isPlaying: true,
         isLoading: _player.processingState != ProcessingState.ready,
         nowPlayingTitle: null,
-        errorMessage: null,
+        hasError: false,
       );
       _audioHandler?.updateNowPlayingTitle(null);
     } catch (_) {
@@ -479,12 +484,12 @@ class PlayerNotifier extends Notifier<PlayerState> {
       if (token != _loadToken) return _ConnectOutcome.superseded;
       // `play()` resolves when playback is *requested*, not when audio flows,
       // so the spinner stays until `processingState` is ready (or the state
-      // listener confirms it). `errorMessage: null` clears a banner left by an
+      // listener confirms it). `hasError: false` clears a banner left by an
       // earlier failed attempt at this station.
       state = state.copyWith(
         isPlaying: true,
         isLoading: _player.processingState != ProcessingState.ready,
-        errorMessage: null,
+        hasError: false,
       );
       return _ConnectOutcome.success;
     } catch (_) {
@@ -514,7 +519,7 @@ class PlayerNotifier extends Notifier<PlayerState> {
     if (station == null) return;
 
     final token = ++_loadToken;
-    state = state.copyWith(isPlaying: false, isLoading: true, nowPlayingTitle: null, errorMessage: null);
+    state = state.copyWith(isPlaying: false, isLoading: true, nowPlayingTitle: null, hasError: false);
     _audioHandler?.updateNowPlayingTitle(null);
     await _connectWithRetry(station, token: token);
   }
@@ -536,7 +541,7 @@ class PlayerNotifier extends Notifier<PlayerState> {
       isPlaying: false,
       isLoading: false,
       nowPlayingTitle: null,
-      errorMessage: 'Rádio não disponível no momento. Tente outra estação.',
+      hasError: true,
       stationsOfflineTrigger: reachedLimit ? state.stationsOfflineTrigger + 1 : state.stationsOfflineTrigger,
     );
   }
@@ -584,8 +589,8 @@ class PlayerNotifier extends Notifier<PlayerState> {
   /// Clears a stale "Rádio não disponível" banner when the person picks another
   /// state. Only the text: it must never interrupt playback.
   void clearError() {
-    if (state.errorMessage == null) return;
-    state = state.copyWith(errorMessage: null);
+    if (!state.hasError) return;
+    state = state.copyWith(hasError: false);
   }
 
   /// Sets (or clears, with 0) the sleep timer, replacing any previous one.

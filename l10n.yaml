@@ -1,0 +1,6 @@
+arb-dir: lib/l10n
+template-arb-file: app_pt.arb
+output-localization-file: app_localizations.dart
+nullable-getter: false
+# English first: Flutter falls back to the first supported locale.
+preferred-supported-locales: [en]

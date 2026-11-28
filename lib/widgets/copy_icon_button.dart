@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../l10n/l10n.dart';
 import '../theme/app_theme.dart';
 
 /// The small "copy song title" button next to "TOCANDO AGORA" on
@@ -25,7 +26,7 @@ class CopyIconButton extends StatelessWidget {
             justCopied ? Icons.check : Icons.copy,
             size: 18,
             color: AppColors.primary,
-            semanticLabel: 'Copiar nome da música',
+            semanticLabel: context.l10n.copySongName,
           ),
         ),
       ),

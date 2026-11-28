@@ -34,6 +34,10 @@ class StorageService {
   static const _keySuppressOfflineWarning = 'suppress_offline_warning';
   static const _keyViewModeFavorites = 'view_mode_favorites';
   static const _keyBrowsableStations = 'browsable_stations_json';
+  static const _keyReviewPlays = 'review_plays';
+  static const _keyReviewDays = 'review_usage_days';
+  static const _keyReviewLastDay = 'review_last_usage_day';
+  static const _keyReviewAsked = 'review_asked_iso8601';
 
   // Every method below starts by awaiting this. Pulled into one getter
   // instead of repeating `SharedPreferences.getInstance()` at the top of
@@ -182,6 +186,31 @@ class StorageService {
   Future<void> setSuppressOfflineWarning(bool suppress) async {
     final prefs = await _prefs;
     await prefs.setBool(_keySuppressOfflineWarning, suppress);
+  }
+
+  /// Usage behind the store-review request (see `ReviewService`).
+  Future<({int days, int plays, DateTime? lastAsked})> getReviewUsage() async {
+    final prefs = await _prefs;
+    return (
+      days: prefs.getInt(_keyReviewDays) ?? 0,
+      plays: prefs.getInt(_keyReviewPlays) ?? 0,
+      lastAsked: DateTime.tryParse(prefs.getString(_keyReviewAsked) ?? ''),
+    );
+  }
+
+  /// Counts one play at [when], and a new usage day if the date changed.
+  Future<void> addReviewPlay(DateTime when) async {
+    final prefs = await _prefs;
+    await prefs.setInt(_keyReviewPlays, (prefs.getInt(_keyReviewPlays) ?? 0) + 1);
+    final day = '${when.year}-${when.month}-${when.day}';
+    if (prefs.getString(_keyReviewLastDay) == day) return;
+    await prefs.setString(_keyReviewLastDay, day);
+    await prefs.setInt(_keyReviewDays, (prefs.getInt(_keyReviewDays) ?? 0) + 1);
+  }
+
+  Future<void> setReviewAsked(DateTime when) async {
+    final prefs = await _prefs;
+    await prefs.setString(_keyReviewAsked, when.toIso8601String());
   }
 
   /// Whether the Favoritas/Todas toggle on the home screen (see

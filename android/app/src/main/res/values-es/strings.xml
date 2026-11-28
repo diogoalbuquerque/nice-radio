@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spanish. Native strings only (widget, launcher shortcuts,
+     Assistant synonyms for "open app feature"); the app's own texts are in
+     lib/l10n/. Keep the three files in step. -->
+<resources>
+    <string name="widget_description">Radio actual, con play/pausa y cambio de emisora</string>
+    <string name="shortcut_play_short">Poner radio</string>
+    <string name="shortcut_play_long">Reproducir la radio</string>
+    <string name="shortcut_pause_short">Pausar radio</string>
+    <string name="shortcut_pause_long">Pausar la radio</string>
+    <string name="shortcut_next_short">Siguiente</string>
+    <string name="shortcut_next_long">Ir a la siguiente emisora</string>
+    <string name="widget_logo">Logotipo de la emisora</string>
+    <string name="widget_previous">Emisora anterior</string>
+    <string name="widget_next">Emisora siguiente</string>
+    <string name="widget_play_pause">Reproducir o pausar</string>
+    <string name="widget_play">Reproducir</string>
+    <string name="widget_pause">Pausar</string>
+    <string name="widget_sample_station">98,5 FM — Radio Ejemplo</string>
+    <string name="widget_sample_song">Nombre de la canción que suena</string>
+    <string-array name="feature_play">
+        <item>reproducir</item>
+        <item>poner la radio</item>
+        <item>encender</item>
+        <item>encender la radio</item>
+        <item>play</item>
+    </string-array>
+    <string-array name="feature_pause">
+        <item>pausar</item>
+        <item>pausar la radio</item>
+        <item>parar</item>
+        <item>apagar</item>
+        <item>pause</item>
+    </string-array>
+    <string-array name="feature_next">
+        <item>siguiente</item>
+        <item>siguiente emisora</item>
+        <item>cambiar de emisora</item>
+        <item>siguiente radio</item>
+    </string-array>
+</resources>

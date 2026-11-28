@@ -6,6 +6,7 @@
 import 'package:flutter/material.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
+import '../l10n/l10n.dart';
 import '../theme/app_theme.dart';
 
 /// Slides up from the bottom and can be dragged to full height, because at
@@ -32,17 +33,17 @@ class _AboutContent extends StatelessWidget {
 
   const _AboutContent({required this.controller});
 
-  static const _features = [
-    (Icons.my_location, 'As principais estações do seu estado'),
-    (Icons.play_circle_fill, 'Funcionalidades pensadas para facilitar'),
-    (Icons.star, 'Escolha suas estações favoritas'),
-    (Icons.snooze, 'Temporizador para dormir ouvindo rádio'),
-    (Icons.lightbulb, 'Modo noturno'),
-    (Icons.mic, 'Atalhos e comandos de voz para tocar sem mexer na tela'),
-  ];
-
   @override
   Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final features = [
+      (Icons.my_location, l10n.featureState),
+      (Icons.play_circle_fill, l10n.featureEasy),
+      (Icons.star, l10n.featureFavorites),
+      (Icons.snooze, l10n.featureSleep),
+      (Icons.lightbulb, l10n.featureNight),
+      (Icons.mic, l10n.featureVoice),
+    ];
     return ListView(
       controller: controller,
       // `useSafeArea` only covers the top; without the bottom inset the last
@@ -64,7 +65,7 @@ class _AboutContent extends StatelessWidget {
               'assets/icon/icon.png',
               width: 96,
               height: 96,
-              semanticLabel: 'Ícone do Nice Radio',
+              semanticLabel: l10n.aboutIconLabel,
             ),
           ),
         ),
@@ -75,21 +76,20 @@ class _AboutContent extends StatelessWidget {
           child: FutureBuilder<PackageInfo>(
             future: PackageInfo.fromPlatform(),
             builder: (context, snapshot) => Text(
-              'Versão ${snapshot.data?.version ?? ''}'.trim(),
+              l10n.version(snapshot.data?.version ?? '').trim(),
               style: TextStyle(fontSize: 15, color: AppColors.textSecondary),
             ),
           ),
         ),
         const SizedBox(height: 22),
-        const _Heading('O que é'),
-        const Text(
-          'Um rádio de internet feito para ser fácil de usar. Em uma única tela você escolhe a estação, '
-          'toca e pausa, ajusta o volume e guarda suas favoritas.',
-          style: TextStyle(fontSize: 17, height: 1.4),
+        _Heading(l10n.aboutWhatTitle),
+        Text(
+          l10n.aboutWhat,
+          style: const TextStyle(fontSize: 17, height: 1.4),
         ),
         const SizedBox(height: 22),
-        const _Heading('Principais funções'),
-        for (final (icon, text) in _features)
+        _Heading(l10n.aboutFeaturesTitle),
+        for (final (icon, text) in features)
           Padding(
             padding: const EdgeInsets.only(bottom: 10),
             child: Row(
@@ -102,19 +102,16 @@ class _AboutContent extends StatelessWidget {
             ),
           ),
         const SizedBox(height: 12),
-        const _Heading('Por que foi criado'),
-        const Text(
-          'O Nice Radio nasceu para que idosos e pessoas com deficiência consigam ouvir rádio com '
-          'autonomia: botões grandes, letras fáceis de ler, cores pensadas para quem tem baixa visão '
-          'ou daltonismo, e compatibilidade com leitores de tela e comandos de voz.',
-          style: TextStyle(fontSize: 17, height: 1.4),
+        _Heading(l10n.aboutWhyTitle),
+        Text(
+          l10n.aboutWhy,
+          style: const TextStyle(fontSize: 17, height: 1.4),
         ),
         const SizedBox(height: 22),
-        const _Heading('Seguro e sem propagandas'),
-        const Text(
-          'Sem anúncios, sem cadastro e sem senha. Sua localização é usada uma única vez, só para '
-          'descobrir o seu estado, e não é guardada nem enviada.',
-          style: TextStyle(fontSize: 17, height: 1.4),
+        _Heading(l10n.aboutSafeTitle),
+        Text(
+          l10n.aboutSafe,
+          style: const TextStyle(fontSize: 17, height: 1.4),
         ),
       ],
     );

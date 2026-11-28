@@ -22,7 +22,8 @@ class PlayerState {
   /// of every play attempt from what is connected; never a user setting.
   final bool speakerOn;
   final String? nowPlayingTitle;
-  final String? errorMessage;
+  /// The current station could not be played; the screen words the message.
+  final bool hasError;
 
   /// A counter, not a bool: bumped on every 3rd consecutive connection
   /// failure so `ref.listen` sees each occurrence as a new event.
@@ -37,7 +38,7 @@ class PlayerState {
     required this.sleepRemainingMinutes,
     required this.speakerOn,
     required this.nowPlayingTitle,
-    required this.errorMessage,
+    required this.hasError,
     required this.stationsOfflineTrigger,
   });
 
@@ -50,10 +51,10 @@ class PlayerState {
         sleepRemainingMinutes = 0,
         speakerOn = false,
         nowPlayingTitle = null,
-        errorMessage = null,
+        hasError = false,
         stationsOfflineTrigger = 0;
 
-  /// Default for the two nullable fields of [copyWith], so an explicit `null`
+  /// Default for the nullable field of [copyWith], so an explicit `null`
   /// (clear the field) differs from omitting it (keep it). Compared with
   /// `identical`. Never rebuild the whole state by hand to clear a field.
   static const Object _unset = Object();
@@ -67,7 +68,7 @@ class PlayerState {
     int? sleepRemainingMinutes,
     bool? speakerOn,
     Object? nowPlayingTitle = _unset,
-    Object? errorMessage = _unset,
+    bool? hasError,
     int? stationsOfflineTrigger,
   }) {
     return PlayerState(
@@ -80,7 +81,7 @@ class PlayerState {
       speakerOn: speakerOn ?? this.speakerOn,
       nowPlayingTitle:
           identical(nowPlayingTitle, _unset) ? this.nowPlayingTitle : nowPlayingTitle as String?,
-      errorMessage: identical(errorMessage, _unset) ? this.errorMessage : errorMessage as String?,
+      hasError: hasError ?? this.hasError,
       stationsOfflineTrigger: stationsOfflineTrigger ?? this.stationsOfflineTrigger,
     );
   }

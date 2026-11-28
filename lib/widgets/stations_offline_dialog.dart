@@ -14,6 +14,7 @@
 import 'package:flutter/material.dart';
 
 import '../theme/app_theme.dart';
+import '../l10n/l10n.dart';
 
 /// A dialog telling the person that several stations failed to connect
 /// in a row. Its "Não mostrar novamente" checkbox comes pre-checked —
@@ -61,15 +62,13 @@ class _StationsOfflineDialogState extends State<StationsOfflineDialog> {
             const _OfflineTowerIcon(),
             const SizedBox(height: 20),
             Text(
-              'Ah, não!',
+              context.l10n.offlineTitle,
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: AppColors.textPrimary),
             ),
             const SizedBox(height: 8),
             Text(
-              'Algumas estações estão fora do ar agora. Não se preocupe, '
-              'tente novamente mais tarde ou explore as outras opções '
-              'disponíveis.',
+              context.l10n.offlineMessage,
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 15, height: 1.4, color: AppColors.textSecondary),
             ),
@@ -89,7 +88,7 @@ class _StationsOfflineDialogState extends State<StationsOfflineDialog> {
                     ),
                     Flexible(
                       child: Text(
-                        'Não mostrar novamente',
+                        context.l10n.dontShowAgain,
                         style: TextStyle(fontSize: 15, color: AppColors.textPrimary),
                       ),
                     ),
@@ -108,7 +107,7 @@ class _StationsOfflineDialogState extends State<StationsOfflineDialog> {
                   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
                 ),
                 onPressed: () => Navigator.of(context).pop(_dontShowAgain),
-                child: const Text('Entendi', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700)),
+                child: Text(context.l10n.gotIt, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700)),
               ),
             ),
           ],

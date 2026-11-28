@@ -171,7 +171,7 @@ struct NiceRadioWidget: Widget {
       NiceRadioWidgetView(entry: entry)
     }
     .configurationDisplayName("Nice Radio")
-    .description("Rádio atual, com play/pause e trocar de estação.")
+    .description("Current station, with play/pause and station switching.")
     .supportedFamilies([.systemMedium])
   }
 }

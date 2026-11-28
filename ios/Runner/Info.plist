@@ -14,6 +14,14 @@
 	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
+	<!-- Without this list iOS offers only the development language, and
+	     the per-app language setting does not appear. -->
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>es</string>
+		<string>pt-BR</string>
+	</array>
 	<key>CFBundleName</key>
 	<string>nice_radio</string>
 	<key>CFBundlePackageType</key>
@@ -30,7 +38,7 @@
 	     figure out the user's state (see LocationService) — never stored
 	     or sent anywhere beyond that one lookup. -->
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>Usamos sua localização para mostrar as rádios do seu estado.</string>
+	<string>We use your location to show the radio stations of your state.</string>
 	<!-- Required by iOS the moment an AVAudioSession is set to the
 	     playAndRecord category — which "Viva-voz" now does on iOS, to
 	     force audio to the speaker even with a Bluetooth/wired device
@@ -43,7 +51,7 @@
 	     entirely would crash the app the instant that category is set,
 	     regardless of whether recording ever happens. -->
 	<key>NSMicrophoneUsageDescription</key>
-	<string>O microfone não é usado para gravar nada — essa permissão só é exigida pelo sistema para permitir que o som saia no alto-falante.</string>
+	<string>The microphone is never used to record anything. The system only requires this permission to let sound play through the speaker.</string>
 	<!-- Lets audio keep playing when the app is backgrounded or the
 	     screen locks — expected behavior for a radio app, and without
 	     this iOS suspends playback the moment Nice Radio leaves the

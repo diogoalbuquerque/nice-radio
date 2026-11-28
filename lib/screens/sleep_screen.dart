@@ -3,6 +3,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../l10n/l10n.dart';
 import '../providers/player_provider.dart';
 import '../services/analytics_service.dart';
 import '../widgets/sleep_options.dart';
@@ -25,14 +26,14 @@ class SleepScreen extends ConsumerWidget {
                 children: [
                   IconButton(
                     icon: const Icon(Icons.arrow_back),
-                    tooltip: 'Voltar',
+                    tooltip: context.l10n.back,
                     onPressed: () {
                       ref.trackTap('sleep_back');
                       Navigator.of(context).pop();
                     },
                   ),
                   const SizedBox(width: 6),
-                  const Text('Dormir', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+                  Text(context.l10n.sleepTitle, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
                 ],
               ),
             ),

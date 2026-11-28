@@ -1,37 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- English, also the fallback for any other language. Native strings only (widget, launcher shortcuts,
+     Assistant synonyms for "open app feature"); the app's own texts are in
+     lib/l10n/. Keep the three files in step. -->
 <resources>
-    <!-- Shown in the system's "add a widget" picker, under the widget's
-         preview thumbnail. -->
-    <string name="widget_description">Rádio atual, com play/pause e trocar de estação</string>
-
-    <!-- Launcher shortcuts (xml/shortcuts.xml). -->
-    <string name="shortcut_play_short">Tocar rádio</string>
-    <string name="shortcut_play_long">Tocar a rádio</string>
-    <string name="shortcut_pause_short">Pausar rádio</string>
-    <string name="shortcut_pause_long">Pausar a rádio</string>
-    <string name="shortcut_next_short">Próxima estação</string>
-    <string name="shortcut_next_long">Ir para a próxima estação</string>
-
-    <!-- What a person can say to Google Assistant after "no Nice Radio"
-         (App Actions "open app feature" synonyms, xml/shortcuts.xml). -->
+    <string name="widget_description">Current station, with play/pause and station switching</string>
+    <string name="shortcut_play_short">Play radio</string>
+    <string name="shortcut_play_long">Play the radio</string>
+    <string name="shortcut_pause_short">Pause radio</string>
+    <string name="shortcut_pause_long">Pause the radio</string>
+    <string name="shortcut_next_short">Next station</string>
+    <string name="shortcut_next_long">Go to the next station</string>
+    <string name="widget_logo">Station logo</string>
+    <string name="widget_previous">Previous station</string>
+    <string name="widget_next">Next station</string>
+    <string name="widget_play_pause">Play or pause</string>
+    <string name="widget_play">Play</string>
+    <string name="widget_pause">Pause</string>
+    <string name="widget_sample_station">98.5 FM — Sample Radio</string>
+    <string name="widget_sample_song">Name of the song playing</string>
     <string-array name="feature_play">
-        <item>tocar</item>
-        <item>tocar rádio</item>
-        <item>ligar</item>
-        <item>ligar rádio</item>
         <item>play</item>
+        <item>play radio</item>
+        <item>turn on</item>
+        <item>start the radio</item>
     </string-array>
     <string-array name="feature_pause">
-        <item>pausar</item>
-        <item>pausar rádio</item>
-        <item>parar</item>
-        <item>desligar</item>
         <item>pause</item>
+        <item>pause radio</item>
+        <item>stop</item>
+        <item>turn off</item>
     </string-array>
     <string-array name="feature_next">
-        <item>próxima</item>
-        <item>próxima estação</item>
-        <item>trocar de estação</item>
-        <item>próxima rádio</item>
+        <item>next</item>
+        <item>next station</item>
+        <item>change station</item>
+        <item>next radio</item>
     </string-array>
 </resources>

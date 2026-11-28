@@ -5,6 +5,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../l10n/l10n.dart';
 import '../models/radio_station.dart';
 import '../providers/favorites_provider.dart';
 import '../providers/player_provider.dart';
@@ -51,7 +52,7 @@ class _StationListScreenState extends ConsumerState<StationListScreen> {
                 children: [
                   IconButton(
                     icon: const Icon(Icons.arrow_back),
-                    tooltip: 'Voltar',
+                    tooltip: context.l10n.back,
                     onPressed: () {
                       ref.trackTap('station_list_back');
                       Navigator.of(context).pop();
@@ -61,7 +62,7 @@ class _StationListScreenState extends ConsumerState<StationListScreen> {
                   Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      const Text('Estações', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+                      Text(context.l10n.stationsTitle, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
                       Text(stateName, style: TextStyle(fontSize: 14, color: AppColors.textSecondary)),
                     ],
                   ),
@@ -71,8 +72,8 @@ class _StationListScreenState extends ConsumerState<StationListScreen> {
             Padding(
               padding: const EdgeInsets.fromLTRB(22, 16, 22, 0),
               child: SegmentedToggle(
-                leftLabel: 'Favoritas',
-                rightLabel: 'Todas',
+                leftLabel: context.l10n.favoritesTab,
+                rightLabel: context.l10n.allTab,
                 leftIcon: Icons.star,
                 rightIcon: Icons.radio,
                 isLeftSelected: viewMode == StationViewMode.favorites,
@@ -94,7 +95,7 @@ class _StationListScreenState extends ConsumerState<StationListScreen> {
                 textInputAction: TextInputAction.search,
                 style: const TextStyle(fontSize: 17),
                 decoration: InputDecoration(
-                  hintText: 'Buscar estação',
+                  hintText: context.l10n.searchStation,
                   hintStyle: TextStyle(color: AppColors.textSecondary),
                   filled: true,
                   fillColor: AppColors.card,
@@ -103,7 +104,7 @@ class _StationListScreenState extends ConsumerState<StationListScreen> {
                       ? Icon(Icons.search, color: AppColors.textSecondary)
                       : IconButton(
                           icon: Icon(Icons.close, color: AppColors.textSecondary),
-                          tooltip: 'Limpar busca',
+                          tooltip: context.l10n.clearSearch,
                           onPressed: () {
                             ref.trackTap('station_search_clear');
                             _searchController.clear();
@@ -134,7 +135,7 @@ class _StationListScreenState extends ConsumerState<StationListScreen> {
                       child: Padding(
                         padding: const EdgeInsets.all(32),
                         child: Text(
-                          _query.trim().isEmpty ? 'Nenhuma estação aqui ainda.' : 'Nenhuma estação encontrada.',
+                          _query.trim().isEmpty ? context.l10n.noStationsHere : context.l10n.noStationFound,
                           textAlign: TextAlign.center,
                           style: TextStyle(fontSize: 16, color: AppColors.textSecondary),
                         ),
@@ -169,7 +170,7 @@ class _StationListScreenState extends ConsumerState<StationListScreen> {
                   child: Padding(
                     padding: const EdgeInsets.all(32),
                     child: Text(
-                      'Não foi possível buscar as rádios. Verifique sua internet.',
+                      context.l10n.fetchFailed,
                       textAlign: TextAlign.center,
                       style: TextStyle(fontSize: 16, color: AppColors.textSecondary),
                     ),
@@ -228,7 +229,7 @@ class _StationRow extends StatelessWidget {
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      station.genre,
+                      station.genreLabel(context.l10n.genericGenre),
                       style: TextStyle(fontSize: 13, color: AppColors.textSecondary),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
@@ -247,7 +248,7 @@ class _StationRow extends StatelessWidget {
               isFavorite ? Icons.star : Icons.star_border,
               color: isFavorite ? AppColors.favorite : AppColors.textSecondary,
             ),
-            tooltip: isFavorite ? 'Remover dos favoritos' : 'Favoritar',
+            tooltip: isFavorite ? context.l10n.removeFavorite : context.l10n.addFavorite,
             onPressed: onToggleFavorite,
           ),
         ],

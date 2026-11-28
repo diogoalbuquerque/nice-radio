@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../l10n/l10n.dart';
 import '../theme/app_theme.dart';
 
 /// Shown when the app has no state to search yet — either onboarding was
@@ -28,14 +29,14 @@ class NoStateSelected extends StatelessWidget {
           children: [
             Icon(Icons.location_off, size: 48, color: AppColors.textSecondary),
             const SizedBox(height: 16),
-            const Text(
-              'Ainda não sabemos o seu estado',
+            Text(
+              context.l10n.unknownStateTitle,
               textAlign: TextAlign.center,
-              style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+              style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 8),
             Text(
-              'Escolha o seu estado para vermos as rádios da sua região.',
+              context.l10n.unknownStateMessage,
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 15, color: AppColors.textSecondary),
             ),
@@ -48,7 +49,7 @@ class NoStateSelected extends StatelessWidget {
                   padding: const EdgeInsets.symmetric(vertical: 16),
                 ),
                 onPressed: onChooseState,
-                child: const Text('Escolher meu estado', style: TextStyle(fontSize: 16)),
+                child: Text(context.l10n.chooseMyState, style: const TextStyle(fontSize: 16)),
               ),
             ),
           ],

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:nice_radio/l10n/l10n.dart';
 import 'package:nice_radio/models/radio_station.dart';
 import 'package:nice_radio/widgets/segmented_toggle.dart';
 import 'package:nice_radio/widgets/sleep_button.dart';
@@ -17,7 +18,14 @@ const _station = RadioStation(
   bitrateKbps: 64,
 );
 
-Widget _wrap(Widget child) => ProviderScope(child: MaterialApp(home: Scaffold(body: child)));
+Widget _wrap(Widget child, {Locale locale = const Locale('pt')}) => ProviderScope(
+      child: MaterialApp(
+        locale: locale,
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        home: Scaffold(body: child),
+      ),
+    );
 
 void main() {
   testWidgets('SleepOptions lists every option and reports the tapped one', (tester) async {
@@ -32,6 +40,16 @@ void main() {
 
     await tester.tap(find.text('60 minutos'));
     expect(picked, 60);
+  });
+
+  testWidgets('SleepOptions is translated to English and Spanish', (tester) async {
+    await tester.pumpWidget(_wrap(SleepOptions(selectedMinutes: 0, remainingMinutes: 1, onSelect: (_) {}), locale: const Locale('en')));
+    expect(find.text('Keep playing'), findsOneWidget);
+    expect(find.text('1 min left'), findsOneWidget);
+    await tester.pumpWidget(_wrap(SleepOptions(selectedMinutes: 0, remainingMinutes: 2, onSelect: (_) {}), locale: const Locale('es')));
+    await tester.pumpAndSettle();
+    expect(find.text('No apagar'), findsOneWidget);
+    expect(find.text('Faltan 2 min'), findsOneWidget);
   });
 
   testWidgets('SleepButton shows the badge only while a timer runs', (tester) async {
@@ -89,6 +107,9 @@ void main() {
   testWidgets('SleepButton centers the minutes on the button at 2x font size', (tester) async {
     await tester.pumpWidget(ProviderScope(
       child: MaterialApp(
+        locale: const Locale('pt'),
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
         builder: (context, child) =>
             MediaQuery(data: MediaQuery.of(context).copyWith(textScaler: const TextScaler.linear(2)), child: child!),
         home: Scaffold(body: Center(child: SleepButton(minutes: 120, color: Colors.blue, onTap: () {}))),

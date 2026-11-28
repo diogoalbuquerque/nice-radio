@@ -48,6 +48,7 @@
          reason, mirroring the original iOS ATS bug. -->
     <application
         android:label="Nice Radio"
+        android:localeConfig="@xml/locales_config"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
         android:usesCleartextTraffic="true">
