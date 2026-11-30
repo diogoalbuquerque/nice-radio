@@ -246,7 +246,7 @@ class _HomeContent extends ConsumerWidget {
                   ),
                   tooltip: darkModeEnabled ? context.l10n.lightModeOn : context.l10n.darkModeOn,
                   iconSize: HomeHeader.iconSize,
-                  padding: const EdgeInsets.all(13),
+                  padding: HomeHeader.buttonPadding,
                   onTap: () {
                     ref.trackTap('night_mode_toggle');
                     ref.read(settingsProvider.notifier).toggleDarkMode();
@@ -265,7 +265,7 @@ class _HomeContent extends ConsumerWidget {
                   color: headerIconColor,
                   tooltip: context.l10n.settingsTitle,
                   iconSize: HomeHeader.iconSize,
-                  padding: const EdgeInsets.all(13),
+                  padding: HomeHeader.buttonPadding,
                   onTap: () {
                     ref.trackTap('settings_open');
                     Navigator.of(context).push(MaterialPageRoute(settings: const RouteSettings(name: 'settings'), builder: (_) => const SettingsScreen()));
