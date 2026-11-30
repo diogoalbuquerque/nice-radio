@@ -60,16 +60,6 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "4317dca3-9e67-4226-82a8-8f650ba50219",
-  "name": "Rádio FM O Dia 99.7 FM",
-  "url": "https://wz7.servidoresbrasil.com:8274/stream",
-  "url_resolved": "https://wz7.servidoresbrasil.com:8274/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4317dca3-9e67-4226-82a8-8f650ba50219-9a395cf7f4.png",
-  "tags": "popular,samba pagode",
-  "state": "Rio de Janeiro",
-  "bitrate": 128
- },
- {
   "stationuuid": "9d4cc69b-bb83-41c3-b76c-9da2eacee424",
   "name": "Rádio Globo - Rio de Janeiro",
   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_GLOBO_RJAAC.aac?dist=site",
@@ -160,16 +150,6 @@
   "bitrate": 48
  },
  {
-  "stationuuid": "aa953a81-6daf-4b14-af2e-51adad60cbfb",
-  "name": "Progsky",
-  "url": "https://cc4.streammaximum.com:20017/stream",
-  "url_resolved": "https://cc4.streammaximum.com:20017/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/aa953a81-6daf-4b14-af2e-51adad60cbfb-977a76510f.png",
-  "tags": "progressive rock",
-  "state": "Rio de Janeiro",
-  "bitrate": 128
- },
- {
   "stationuuid": "9c16f0b1-7764-4264-8d33-68f3566c68ef",
   "name": "Rádio BandNews RJ 90.3 FM",
   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_RJAAC.aac?",
@@ -178,6 +158,16 @@
   "tags": "notícias",
   "state": "Rio de Janeiro",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "aa953a81-6daf-4b14-af2e-51adad60cbfb",
+  "name": "Progsky",
+  "url": "https://cc4.streammaximum.com:20017/stream",
+  "url_resolved": "https://cc4.streammaximum.com:20017/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/aa953a81-6daf-4b14-af2e-51adad60cbfb-977a76510f.png",
+  "tags": "progressive rock",
+  "state": "Rio de Janeiro",
+  "bitrate": 128
  },
  {
   "stationuuid": "d35c9122-e7e6-4d2a-94d0-966fb14a28b5",
@@ -290,16 +280,6 @@
   "bitrate": 96
  },
  {
-  "stationuuid": "5e859c82-1767-4517-9c74-18ebb656740b",
-  "name": "Conselheiro 87.7 FM",
-  "url": "http://stm1.streamproarte.com.br:7204/stream?1685285676227",
-  "url_resolved": "http://stm1.streamproarte.com.br:7204/stream?1685285676227",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5e859c82-1767-4517-9c74-18ebb656740b-ac49cee8a9.png",
-  "tags": "comunitária,eclética,regional",
-  "state": "Rio de Janeiro",
-  "bitrate": 64
- },
- {
   "stationuuid": "55c4c15a-9885-446c-94b0-3ac4e71123f6",
   "name": "Rádio Nova Paradiso 89.5 FM",
   "url": "https://27583.live.streamtheworld.com/NOVABRASIL_RIOAAC.aac?1771933348412",
@@ -308,6 +288,16 @@
   "tags": "adulta,flashback,mpb",
   "state": "Rio de Janeiro",
   "bitrate": 48
+ },
+ {
+  "stationuuid": "5e859c82-1767-4517-9c74-18ebb656740b",
+  "name": "Conselheiro 87.7 FM",
+  "url": "http://stm1.streamproarte.com.br:7204/stream?1685285676227",
+  "url_resolved": "http://stm1.streamproarte.com.br:7204/stream?1685285676227",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5e859c82-1767-4517-9c74-18ebb656740b-ac49cee8a9.png",
+  "tags": "comunitária,eclética,regional",
+  "state": "Rio de Janeiro",
+  "bitrate": 64
  },
  {
   "stationuuid": "274bab6a-72af-42bf-b503-01a9fd64dcdb",
