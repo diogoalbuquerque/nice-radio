@@ -47,9 +47,13 @@ Quando a pessoa abre o Nice Radio pela primeira vez:
    Elas vêm já ordenadas pela frequência — como um dial de rádio de verdade —
    e mostrando a frequência primeiro no nome de cada estação (ex.:
    "94,7 FM — Antena 1").
-3. A pessoa vê uma tela só com: a rádio atual, um botão grande de
-   tocar/pausar, botões de **+** e **−** para o volume (de 10% em
-   10%), uma estrela para favoritar e um "timer de dormir". Não existe
+3. A pessoa vê uma tela só com: no topo, o ícone e o nome do app (sempre
+   em uma linha) e três botões redondos, do mesmo tamanho do ícone
+   (modo noturno, "Dormir" e Configurações); a rádio atual, com uma
+   estrela para favoritar; um botão grande de tocar/pausar; o botão
+   **Escolher estação**, com um desenho de régua de sintonia; e os botões
+   de **+** e **−** do volume (cada toque equivale a um toque no botão
+   físico do celular). Não existe
    botão de viva-voz: o app decide sozinho, toda vez que a rádio começa
    a tocar, se deve forçar o som pelo alto-falante do aparelho — só
    quando não há nenhum fone/caixa Bluetooth ou com fio conectado
@@ -71,8 +75,8 @@ Quando a pessoa abre o Nice Radio pela primeira vez:
    noturno** — é uma escolha manual, nunca automática (letras claras em
    fundo escuro podem ser mais difíceis de ler para quem tem catarata,
    então quem decide é a pessoa, não o celular).
-9. No Android, a rádio também aparece no **Android Auto** do carro (lista
-   de estações + play/pause/parar), e os controles básicos de "tocando
+9. No Android, a rádio também aparece no **Android Auto** do carro (pastas
+   por estado, busca e play/pause/parar), e os controles básicos de "tocando
    agora" chegam ao **CarPlay** do mesmo jeito que chegam à tela
    bloqueada do iPhone.
 10. Se 3 rádios seguidas falharem ao conectar, aparece um aviso
@@ -95,6 +99,23 @@ Quando a pessoa abre o Nice Radio pela primeira vez:
     iOS) com o nome da rádio/música atual, uma caixinha com o logo da
     rádio, e botões de voltar/tocar-pausar/avançar — sem precisar abrir
     o app.
+14. O app fala **português, inglês e espanhol**, seguindo o idioma do
+    celular (ou o escolhido para o app nos ajustes do sistema). Em outros
+    idiomas, ele aparece em inglês. Nomes de estados e de rádios não são
+    traduzidos.
+15. Depois de alguns dias de uso, o app pode pedir uma **avaliação** na
+    loja (no máximo uma vez a cada 120 dias). Em Configurações há o botão
+    **Avaliar o app**; no iPhone ele só aparece depois que o ID da App
+    Store for preenchido em `lib/services/review_service.dart`.
+16. **Voz e atalhos:** no iPhone, a Siri e o app Atalhos podem tocar,
+    pausar, trocar de estação e tocar uma estação pelo nome; no Android,
+    há atalhos de tocar, pausar e próxima, e a integração com o Google
+    Assistente (que ainda depende de configuração na Play Store). No
+    Android Auto dá para pedir uma rádio por voz ou **buscar pelo nome**
+    nas rádios do seu estado e dos estados já abertos no carro.
+17. Com **letra muito grande** nas configurações do celular, a tela
+    principal passa a ser **centralizada**: os botões do topo descem para
+    baixo do nome e o cartão da rádio mostra o logo em cima.
 
 ---
 
@@ -778,12 +799,15 @@ nice-radio/
 │   ├── utils/
 │   │   ├── brazilian_states.dart # os 27 estados + reconhecimento de nomes
 │   │   ├── review_policy.dart    # quando pedir avaliação na loja
+│   │   ├── icy_title.dart        # evita mostrar a música da rádio anterior
 │   │   ├── large_text.dart       # letra muito grande: tela principal centralizada
 │   │   └── station_lists.dart    # ordenar, unir duplicadas e buscar rádios (funções puras)
 │   ├── models/
-│   │   └── radio_station.dart    # o que é uma "rádio" dentro do app
+│   │   ├── radio_station.dart    # o que é uma "rádio" dentro do app
+│   │   └── voice_command.dart    # um pedido feito por voz ou atalho
 │   ├── services/                 # falam com a internet e o celular
 │   │   ├── station_list_service.dart   # baixa a lista de rádios
+│   │   ├── voice_command_service.dart  # recebe pedidos da Siri, atalhos e Assistente
 │   │   ├── review_service.dart         # avaliação na loja
 │   │   ├── location_service.dart       # GPS → estado do Brasil
 │   │   ├── storage_service.dart        # tudo que é salvo no celular
@@ -813,6 +837,7 @@ nice-radio/
 │   │   ├── segmented_toggle.dart       # alternador Favoritas/Todas
 │   │   ├── scrolling_text.dart         # texto que "anda" quando não cabe
 │   │   ├── choice_pill.dart            # botão redondo selecionável
+│   │   ├── about_sheet.dart            # tela "Sobre"
 │   │   ├── stations_offline_dialog.dart # aviso de "estações fora do ar"
 │   │   ├── round_button.dart           # botão circular reaproveitado (header, volume, avançar/voltar)
 │   │   ├── section_card.dart           # o "cartão" arredondado por trás da maioria dos blocos
@@ -833,6 +858,7 @@ nice-radio/
 │       ├── onboarding_screen.dart      # pede localização (1ª vez)
 │       ├── home_screen.dart            # tela principal
 │       ├── station_list_screen.dart    # lista completa de rádios
+│       ├── sleep_screen.dart           # timer de dormir
 │       └── settings_screen.dart        # configurações
 ├── assets/
 │   └── icon/                     # imagens de origem do ícone do app
@@ -867,7 +893,7 @@ importantes, e para que cada uma serve:
 | [`geolocator`](https://pub.dev/packages/geolocator) | Lê a localização do GPS do celular |
 | [`geocoding`](https://pub.dev/packages/geocoding) | Transforma coordenadas de GPS em "nome de lugar" (o estado) |
 | [`shared_preferences`](https://pub.dev/packages/shared_preferences) | Guarda dados simples no celular (favoritas, estado escolhido, etc.) |
-| [`http`](https://pub.dev/packages/http) | Faz as chamadas para a Radio Browser API e busca o favicon de cada estação |
+| [`http`](https://pub.dev/packages/http) | Baixa a lista de rádios e os logos do servidor do Nice Radio |
 | [`path_provider`](https://pub.dev/packages/path_provider) | Acha a pasta certa no celular para salvar o logo gerado das rádios (tela de bloqueio/widget) |
 | [`google_fonts`](https://pub.dev/packages/google_fonts) | Baixa e usa a fonte Atkinson Hyperlegible, feita para ser fácil de ler |
 | [`quick_actions`](https://pub.dev/packages/quick_actions) | Cria o atalho "Tocar rádio atual" ao segurar o ícone do app |
@@ -896,17 +922,18 @@ Diferente de muitos projetos, o build **não** roda a cada envio para a
 gerar um build a cada commit do dia a dia. Para lançar uma versão nova:
 
 ```bash
-# 1. Atualize a versão em pubspec.yaml (linha "version: 1.0.1+1")
+# 1. Atualize a versão em pubspec.yaml (linha "version: 1.1.1+12"); o número
+#    depois do "+" precisa mudar a cada envio para as lojas
 # 2. Envie o código normalmente
 git push origin main
 # 3. Crie e envie a tag com o mesmo número da versão
-git tag 1.0.1
-git push origin 1.0.1
+git tag 1.1.1
+git push origin 1.1.1
 ```
 
 Isso dispara o workflow, que builda Android e iOS e nomeia os arquivos
-com a própria tag — a tag `1.0.1` gera `nice-radio-1.0.1.apk` e
-`nice-radio-1.0.1-ios-unsigned.zip`, não importa o que `pubspec.yaml`
+com a própria tag — a tag `1.1.1` gera `nice-radio-1.1.1.apk` e
+`nice-radio-1.1.1-ios-unsigned.zip`, não importa o que `pubspec.yaml`
 diga (por isso o passo 1 acima é manual: a tag é que manda no nome do
 arquivo, então vale a pena manter os dois números iguais).
 
