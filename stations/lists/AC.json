@@ -7,6 +7,16 @@
   "favicon": "",
   "tags": "",
   "state": "Acre",
-  "bitrate": 112
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "9e23e6b8-588b-4392-a45d-9d1fed4f0be7",
+  "name": "P8 The Anthemz Rio Branco",
+  "url": "https://mais-tuner-replay-production.up.railway.app/live/p8riobranco",
+  "url_resolved": "https://mais-tuner-replay-production.up.railway.app/live/p8riobranco",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9e23e6b8-588b-4392-a45d-9d1fed4f0be7-50b40a003d.png",
+  "tags": "anos 2000,anos 2010,dance,hits,hits brasileiros,pop,throwbacks,top 40",
+  "state": "Acre",
+  "bitrate": 135
  }
 ]

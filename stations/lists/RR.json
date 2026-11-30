@@ -1,15 +1,5 @@
 [
  {
-  "stationuuid": "67dbed89-c876-478f-80dc-eb4d34e46ece",
-  "name": "Radio Folha",
-  "url": "https://cc6.streammaximum.com/proxy/radiofolha/stream",
-  "url_resolved": "https://cc6.streammaximum.com/proxy/radiofolha/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/67dbed89-c876-478f-80dc-eb4d34e46ece-be81f4a643.png",
-  "tags": "",
-  "state": "Roraima",
-  "bitrate": 96
- },
- {
   "stationuuid": "ba25ccd7-e1fd-48a6-bafc-3ad57c8f6836",
   "name": "Rádio Roraima",
   "url": "https://stm1.srvif.com:7704/",
@@ -38,5 +28,15 @@
   "tags": "",
   "state": "Roraima",
   "bitrate": 0
+ },
+ {
+  "stationuuid": "67dbed89-c876-478f-80dc-eb4d34e46ece",
+  "name": "Radio Folha",
+  "url": "https://cc6.streammaximum.com/proxy/radiofolha/stream",
+  "url_resolved": "https://cc6.streammaximum.com/proxy/radiofolha/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/67dbed89-c876-478f-80dc-eb4d34e46ece-be81f4a643.png",
+  "tags": "",
+  "state": "Roraima",
+  "bitrate": 96
  }
 ]

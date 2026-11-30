@@ -60,6 +60,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "f98b7623-b31d-452d-a496-4b35e7e88ca2",
+  "name": "Radio Espinharas",
+  "url": "https://radio.saopaulo01.com.br:10843/stream",
+  "url_resolved": "https://radio.saopaulo01.com.br:10843/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f98b7623-b31d-452d-a496-4b35e7e88ca2-e3c127ef57.png",
+  "tags": "popular",
+  "state": "Paraiba",
+  "bitrate": 64
+ },
+ {
   "stationuuid": "36bb19dc-67ca-45dc-b4eb-b7ef4771bd23",
   "name": "Rádio Click Guarabira",
   "url": "https://stm15.voxhd.com.br:12428/",
@@ -78,16 +88,6 @@
   "tags": "adult",
   "state": "Paraiba",
   "bitrate": 128
- },
- {
-  "stationuuid": "f98b7623-b31d-452d-a496-4b35e7e88ca2",
-  "name": "Radio Espinharas",
-  "url": "https://radio.saopaulo01.com.br:10843/stream",
-  "url_resolved": "https://radio.saopaulo01.com.br:10843/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f98b7623-b31d-452d-a496-4b35e7e88ca2-e3c127ef57.png",
-  "tags": "popular",
-  "state": "Paraiba",
-  "bitrate": 64
  },
  {
   "stationuuid": "cecfa9de-c3ae-44a5-b111-bad4c1d68425",

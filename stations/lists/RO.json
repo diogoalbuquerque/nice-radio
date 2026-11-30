@@ -1,1 +1,12 @@
-[]
+[
+ {
+  "stationuuid": "b417ab8a-323b-46de-8660-37767244644c",
+  "name": "Floresta Virtual",
+  "url": "https://cp-1.owh.radio.br/listen/owh_s35588/radio-mp3",
+  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35588/radio-mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b417ab8a-323b-46de-8660-37767244644c-493be7f046.png",
+  "tags": "sertanejo",
+  "state": "Rondônia",
+  "bitrate": 96
+ }
+]

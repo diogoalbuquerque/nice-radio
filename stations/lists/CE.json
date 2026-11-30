@@ -113,7 +113,7 @@
   "stationuuid": "98568cdf-2ef1-45ac-8db7-992cd781050c",
   "name": "RÁDIO WEB LUNA ",
   "url": "https://stream.zeno.fm/1qxe7gsah0hvv",
-  "url_resolved": "https://stream-178.surfernetwork.com/1qxe7gsah0hvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIxcXhlN2dzYWgwaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik54UGNQb0stUnZ5cUtpU1RPbFFSUHciLCJpYXQiOjE3OTUzMzY1MTMsImV4cCI6MTc5NTMzNjU3M30.QmrdSQDyCq8RgAZC1DwQHMxAROcxxa5e5NZ2By4EZ_o",
+  "url_resolved": "https://stream-178.surfernetwork.com/1qxe7gsah0hvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIxcXhlN2dzYWgwaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Il9rc3B3eHJLVHZ1WWh1M05aLU0tRVEiLCJpYXQiOjE3OTU3Njg3NTksImV4cCI6MTc5NTc2ODgxOX0.H3LCOf1Dok1FXVjrkDAqndBYznCtSsb5w2yK6qtExnw",
   "favicon": "",
   "tags": "eclectic programming,popular music",
   "state": "Ceará ",
@@ -153,10 +153,20 @@
   "stationuuid": "f028b48f-8b12-4b19-99b5-2f8e7000964b",
   "name": "Rádio 100 FM",
   "url": "https://stream-012.zeno.fm/3x2dtz84qzzuv?zs=3I6xOdjNTymq-ntfNuxrdg?dist=mix-web-player-radio-ao-vivo&803368.5984383549",
-  "url_resolved": "https://stream-282.surfernetwork.com/3x2dtz84qzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzeDJkdHo4NHF6enV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlM3WWRsX29FUXRTTWw5a2hIcGg2M1EiLCJpYXQiOjE3OTUzMzM1MDMsImV4cCI6MTc5NTMzMzU2M30.02Cyn0v4ONIubt8C2Keldq_qLtNjoWFhBW2KaBaNznM&803368.5984383549",
+  "url_resolved": "https://stream-282.surfernetwork.com/3x2dtz84qzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzeDJkdHo4NHF6enV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImFtV21GaXpfUk5TZ09hclk3YzVOZGciLCJpYXQiOjE3OTU3NjU2MjcsImV4cCI6MTc5NTc2NTY4N30.tw3LBpW3ysdF6zxzNi8CZ3373UWkuTAnQTtIZEzLJXw&803368.5984383549",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f028b48f-8b12-4b19-99b5-2f8e7000964b-7471591d80.png",
   "tags": "mix",
   "state": "Fortaleza, Ceará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "d8c71837-e70f-476e-97b9-e213009d5b3a",
+  "name": "Rádio Forró Brega",
+  "url": "https://stream.zeno.fm/38zc8xggntzuv",
+  "url_resolved": "https://stream-280.surfernetwork.com/38zc8xggntzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzOHpjOHhnZ250enV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjBrVk8xTlBUVGc2VVd6N3ljeWhwQmciLCJpYXQiOjE3OTU3Njg1MzksImV4cCI6MTc5NTc2ODU5OX0.VN_FZRImCzGjG0nwQI86i0VwO5CryMTtKwKCGt5dSJA",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d8c71837-e70f-476e-97b9-e213009d5b3a-e7bfd470c4.png",
+  "tags": "folclore,regional",
+  "state": "Ceará",
   "bitrate": 128
  },
  {
@@ -166,16 +176,6 @@
   "url_resolved": "https://s03.transmissaodigital.com:6772/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/52bc3543-ea10-4149-9e22-65831d92c4be-f5dcf18860.png",
   "tags": "reggea",
-  "state": "Ceará",
-  "bitrate": 128
- },
- {
-  "stationuuid": "d8c71837-e70f-476e-97b9-e213009d5b3a",
-  "name": "Rádio Forró Brega",
-  "url": "https://stream.zeno.fm/38zc8xggntzuv",
-  "url_resolved": "https://stream-280.surfernetwork.com/38zc8xggntzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzOHpjOHhnZ250enV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Il9kT2Vkc0Z4UjBXeFpnbmFpU19wd1EiLCJpYXQiOjE3OTUzMzYxNzMsImV4cCI6MTc5NTMzNjIzM30.fVlSs6WkSvHv7dVERwrPab4nRwEtyeurhrVnBDQn95A",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d8c71837-e70f-476e-97b9-e213009d5b3a-e7bfd470c4.png",
-  "tags": "folclore,regional",
   "state": "Ceará",
   "bitrate": 128
  },
@@ -218,6 +218,16 @@
   "tags": "",
   "state": "Ceará",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "fccab674-11ac-4669-8a9e-95c31407a8a5",
+  "name": "ESPAÇO ÊXTASE",
+  "url": "https://cp-1.owh.radio.br/listen/owh_s35409/radio-mp3",
+  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35409/radio-mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fccab674-11ac-4669-8a9e-95c31407a8a5-a14e9347c7.png",
+  "tags": "popular",
+  "state": "Ceará",
+  "bitrate": 96
  },
  {
   "stationuuid": "affd2c1d-9f26-40e0-a380-f18293585a9d",
@@ -278,16 +288,6 @@
   "tags": "",
   "state": "Quixadá, Ceará",
   "bitrate": 64
- },
- {
-  "stationuuid": "fccab674-11ac-4669-8a9e-95c31407a8a5",
-  "name": "ESPAÇO ÊXTASE",
-  "url": "https://cp-1.owh.radio.br/listen/owh_s35409/radio-mp3",
-  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35409/radio-mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fccab674-11ac-4669-8a9e-95c31407a8a5-a14e9347c7.png",
-  "tags": "popular",
-  "state": "Ceará",
-  "bitrate": 96
  },
  {
   "stationuuid": "13ddf741-6332-4b11-bed8-07e34774cb2f",

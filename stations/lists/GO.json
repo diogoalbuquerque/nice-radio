@@ -33,7 +33,7 @@
   "stationuuid": "5dc7a91f-c5b9-49aa-9c49-dd6fe31fb776",
   "name": "Rádio The Beatles (MP3)",
   "url": "http://stream.zeno.fm/6gnr5yq68nhvv",
-  "url_resolved": "http://stream-284.surfernetwork.com/6gnr5yq68nhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2Z25yNXlxNjhuaHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InMzcVhfcVpOUXRlRmo3NXNGSlZ2T0EiLCJpYXQiOjE3OTUzNDA3NzYsImV4cCI6MTc5NTM0MDgzNn0.aZVlxwLRso57cpvXNDvaDXOTOtq3q1IeXavcxzKzVyo",
+  "url_resolved": "http://stream-284.surfernetwork.com/6gnr5yq68nhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2Z25yNXlxNjhuaHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkhheEVPMElVUmVTZkc5YTAtcno5OFEiLCJpYXQiOjE3OTU3NzI5ODksImV4cCI6MTc5NTc3MzA0OX0.3atAN1LmucyxDCd4ugwUMpdN0FKjGWsNvx3ifPxVdy0",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5dc7a91f-c5b9-49aa-9c49-dd6fe31fb776-6158940e8a.png",
   "tags": "1960s,1970s,classic rock,oldies,pop,the beatles",
   "state": "Goiás",
@@ -50,22 +50,22 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "3553483b-8f69-4edb-8add-626d28d08f5d",
-  "name": "Rádio Nova FM Anápolis",
-  "url": "https://player.g2play.com.br/proxy/27362",
-  "url_resolved": "https://player.g2play.com.br/proxy/27362",
-  "favicon": "",
-  "tags": "",
-  "state": "Goiás",
-  "bitrate": 128
- },
- {
   "stationuuid": "d2f8cb21-1530-42ea-b7be-880e0d2e1904",
   "name": "Rádio Studio Souto - The Beatles (AAC+)",
   "url": "https://centova5.transmissaodigital.com:20001/;",
   "url_resolved": "https://centova5.transmissaodigital.com:20001/;",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d2f8cb21-1530-42ea-b7be-880e0d2e1904-4d3666b3a4.png",
   "tags": "alternative rock,classic rock,rock,the beatles",
+  "state": "Goiás",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "3553483b-8f69-4edb-8add-626d28d08f5d",
+  "name": "Rádio Nova FM Anápolis",
+  "url": "https://player.g2play.com.br/proxy/27362",
+  "url_resolved": "https://player.g2play.com.br/proxy/27362",
+  "favicon": "",
+  "tags": "",
   "state": "Goiás",
   "bitrate": 128
  },
@@ -110,16 +110,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "21cc59d1-83c5-408c-bff1-f797e3916cbd",
-  "name": "sucesso fm 101,5",
-  "url": "https://www.radios.com.br/play/playlist/18220/listen-radio.m3u",
-  "url_resolved": "https://radio02.logicahost.com.br:7035/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/21cc59d1-83c5-408c-bff1-f797e3916cbd-1f89683ce0.png",
-  "tags": "",
-  "state": "Goias",
-  "bitrate": 128
- },
- {
   "stationuuid": "e03626d0-8df7-4ceb-ace4-c8e66a94d30e",
   "name": "Rádio Universitária UFG",
   "url": "https://streaming.ufg.br:8443/radiouniversitaria",
@@ -128,6 +118,16 @@
   "tags": "",
   "state": "Goias",
   "bitrate": 160
+ },
+ {
+  "stationuuid": "21cc59d1-83c5-408c-bff1-f797e3916cbd",
+  "name": "sucesso fm 101,5",
+  "url": "https://www.radios.com.br/play/playlist/18220/listen-radio.m3u",
+  "url_resolved": "https://radio02.logicahost.com.br:7035/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/21cc59d1-83c5-408c-bff1-f797e3916cbd-1f89683ce0.png",
+  "tags": "",
+  "state": "Goias",
+  "bitrate": 128
  },
  {
   "stationuuid": "46594381-95a0-4dde-b76e-4b6b24c1f688",
@@ -163,21 +163,11 @@
   "stationuuid": "424a13aa-4d3a-4b90-9932-1957d0324ca1",
   "name": "Rádio Amado Batista",
   "url": "https://stream-282.surfernetwork.com/aeab6tt0yqruv",
-  "url_resolved": "https://stream-282.surfernetwork.com/aeab6tt0yqruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhZWFiNnR0MHlxcnV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlI2REZENXNVUWo2Ylhid3ZZaHBYVmciLCJpYXQiOjE3OTUzMTk1NjAsImV4cCI6MTc5NTMxOTYyMH0.Rw9Hlal-g8rkJAsY1RaMe6v7GduwKJrQFL11EGtCxf0",
+  "url_resolved": "https://stream-282.surfernetwork.com/aeab6tt0yqruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhZWFiNnR0MHlxcnV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjFnNkVRTlB0U3Q2cU13Uk1JUnhaWnciLCJpYXQiOjE3OTU3NTE3MjIsImV4cCI6MTc5NTc1MTc4Mn0.mOOWdgzVGhyx51q8qlMykKWVddPz1wjt_rrKK3q_0E8",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/424a13aa-4d3a-4b90-9932-1957d0324ca1-dcdd94ede7.png",
   "tags": "brega,mpb,música sertaneja",
   "state": "Goiás",
   "bitrate": 96
- },
- {
-  "stationuuid": "c30ab7e7-4f34-4e86-9dc3-7594596fa9c9",
-  "name": "KWR - Kacopi Web Radiio",
-  "url": "https://radio.kacopi.com.br/radio",
-  "url_resolved": "https://radio.kacopi.com.br/radio",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c30ab7e7-4f34-4e86-9dc3-7594596fa9c9-69920a396a.png",
-  "tags": "",
-  "state": "Goias",
-  "bitrate": 128
  },
  {
   "stationuuid": "4bb0139a-94c2-4a87-8e1a-d72af921a921",
@@ -190,6 +180,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "c30ab7e7-4f34-4e86-9dc3-7594596fa9c9",
+  "name": "KWR - Kacopi Web Radiio",
+  "url": "https://radio.kacopi.com.br/radio",
+  "url_resolved": "https://radio.kacopi.com.br/radio",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c30ab7e7-4f34-4e86-9dc3-7594596fa9c9-69920a396a.png",
+  "tags": "",
+  "state": "Goias",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "7f56bc7c-2185-4271-9e3a-793bf920629f",
   "name": "Rádio Sertanejo Gospel",
   "url": "https://radiosnet.site/stream/sertanejogospel",
@@ -198,6 +198,16 @@
   "tags": "christian,gospel,religious",
   "state": "Goiás",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "e8923216-2170-4c87-bec9-18c472530901",
+  "name": "Radio Vida Plena",
+  "url": "https://cp-1.owh.radio.br/listen/owh_s35177/radio-mp3",
+  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35177/radio-mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e8923216-2170-4c87-bec9-18c472530901-eb5620c6f0.png",
+  "tags": "gospel",
+  "state": "Goiás",
+  "bitrate": 96
  },
  {
   "stationuuid": "4eca04fa-8ee1-48d7-bf76-4da8aadf4e21",

@@ -60,16 +60,6 @@
   "bitrate": 0
  },
  {
-  "stationuuid": "e0b4dd14-08e3-4fe5-b1be-a61944c8f241",
-  "name": "Rádio Coração 95.7 FM",
-  "url": "https://5a57bda70564a.streamlock.net/coracaohd/coracaohd.stream/chunklist_w23782252.m3u8",
-  "url_resolved": "https://5a57bda70564a.streamlock.net/coracaohd/coracaohd.stream/chunklist_w23782252.m3u8",
-  "favicon": "",
-  "tags": "brazilian music,catholic,christian,gospel,local news,news,religious,sertanejo",
-  "state": "Mato Grosso do Sul",
-  "bitrate": 0
- },
- {
   "stationuuid": "ae53c96b-9b16-4036-a078-8b9169c7f30e",
   "name": "Capital 95 - Campo Grande",
   "url": "https://stm1.srvif.com:7908/stream",
@@ -90,16 +80,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "e9582305-3b3a-4495-8fb3-41e0651f7ebe",
-  "name": "Rádio Mega 94",
-  "url": "https://play.audiopromax.com/listen/mega94cg/live",
-  "url_resolved": "https://play.audiopromax.com/listen/mega94cg/live",
-  "favicon": "",
-  "tags": "jovem,mpb,pop,variedades",
-  "state": "Mato Grosso do Sul",
-  "bitrate": 128
- },
- {
   "stationuuid": "5bc6fe06-6fd0-4bb0-9bf8-115295103c14",
   "name": "Rádio Líder 87,9 FM",
   "url": "https://9182.brasilstream.com.br/stream",
@@ -110,6 +90,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "e0b4dd14-08e3-4fe5-b1be-a61944c8f241",
+  "name": "Rádio Coração 95.7 FM",
+  "url": "https://5a57bda70564a.streamlock.net/coracaohd/coracaohd.stream/chunklist_w23782252.m3u8",
+  "url_resolved": "https://5a57bda70564a.streamlock.net/coracaohd/coracaohd.stream/chunklist_w23782252.m3u8",
+  "favicon": "",
+  "tags": "brazilian music,catholic,christian,gospel,local news,news,religious,sertanejo",
+  "state": "Mato Grosso do Sul",
+  "bitrate": 0
+ },
+ {
   "stationuuid": "773a6a80-ab20-4e48-8fd4-f30859fa246b",
   "name": "BLINK102FM - Campo Grande",
   "url": "https://27323.live.streamtheworld.com/BLINK102FMAAC.aac",
@@ -118,5 +108,25 @@
   "tags": "",
   "state": "Mato Grosso do Sul",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "e9582305-3b3a-4495-8fb3-41e0651f7ebe",
+  "name": "Rádio Mega 94",
+  "url": "https://play.audiopromax.com/listen/mega94cg/live",
+  "url_resolved": "https://play.audiopromax.com/listen/mega94cg/live",
+  "favicon": "",
+  "tags": "jovem,mpb,pop,variedades",
+  "state": "Mato Grosso do Sul",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "3bd6f962-8068-49f4-ab1c-ee4e0bbf9e8c",
+  "name": "Radio Flash Back Mix",
+  "url": "https://mc01.streammaximum.com:7005/stream",
+  "url_resolved": "https://mc01.streammaximum.com:7005/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3bd6f962-8068-49f4-ab1c-ee4e0bbf9e8c-b45cf95051.png",
+  "tags": "dance,flashback,mpb,pop",
+  "state": "Mato Grosso do Sul",
+  "bitrate": 128
  }
 ]

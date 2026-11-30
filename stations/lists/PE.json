@@ -23,7 +23,7 @@
   "stationuuid": "9643e575-0601-11e8-ae97-52543be04c81",
   "name": "Nova Brasil FM Recife (ZYD241, 94,3 MHz FM)",
   "url": "http://provisioning.streamtheworld.com/pls/NOVABRASIL_RECAAC.pls",
-  "url_resolved": "http://24373.live.streamtheworld.com:3690/NOVABRASIL_RECAAC_SC",
+  "url_resolved": "http://24493.live.streamtheworld.com:3690/NOVABRASIL_RECAAC_SC",
   "favicon": "",
   "tags": "brazilian music,local news,mpb,news,recife",
   "state": "Pernambuco",
@@ -80,6 +80,16 @@
   "bitrate": 36
  },
  {
+  "stationuuid": "f4a005b8-b99d-4234-bc06-0d7aa166e941",
+  "name": "Rádio Som Brega ",
+  "url": "https://stm5.painelcast.com:7588/stream",
+  "url_resolved": "https://stm5.painelcast.com:7588/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f4a005b8-b99d-4234-bc06-0d7aa166e941-82795f8b1f.png",
+  "tags": "musica brasileira",
+  "state": "Pernambuco",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "fdf5e292-9549-4d67-8b47-23d9f028c7a3",
   "name": "Rádio Criatividade FM",
   "url": "https://s04.maxcast.com.br:8148/live",
@@ -90,12 +100,12 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "f4a005b8-b99d-4234-bc06-0d7aa166e941",
-  "name": "Rádio Som Brega ",
-  "url": "https://stm5.painelcast.com:7588/stream",
-  "url_resolved": "https://stm5.painelcast.com:7588/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f4a005b8-b99d-4234-bc06-0d7aa166e941-82795f8b1f.png",
-  "tags": "musica brasileira",
+  "stationuuid": "913ad0d1-dbc9-4946-9035-6185387beedf",
+  "name": "Rádio Marano FM",
+  "url": "https://streaming.livespanel.com:21023/maranofm",
+  "url_resolved": "https://streaming.livespanel.com:21023/maranofm",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/913ad0d1-dbc9-4946-9035-6185387beedf-abeede3c0c.png",
+  "tags": "eclética,entretenimiento,entrevistas",
   "state": "Pernambuco",
   "bitrate": 128
  },
@@ -108,16 +118,6 @@
   "tags": "",
   "state": "Pernambuco",
   "bitrate": 96
- },
- {
-  "stationuuid": "913ad0d1-dbc9-4946-9035-6185387beedf",
-  "name": "Rádio Marano FM",
-  "url": "https://streaming.livespanel.com:21023/maranofm",
-  "url_resolved": "https://streaming.livespanel.com:21023/maranofm",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/913ad0d1-dbc9-4946-9035-6185387beedf-abeede3c0c.png",
-  "tags": "eclética,entretenimiento,entrevistas",
-  "state": "Pernambuco",
-  "bitrate": 128
  },
  {
   "stationuuid": "bdc15ed2-f76d-433d-ae51-bc231ab90e38",
@@ -180,6 +180,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "bdf9c69c-d858-4e73-b172-1a91bcaeb878",
+  "name": "Rádio Clube FM 99.1 - Recife (Oficial)",
+  "url": "https://radio.saopaulo01.com.br/8016/stream",
+  "url_resolved": "https://radio.saopaulo01.com.br/8016/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bdf9c69c-d858-4e73-b172-1a91bcaeb878-0ecb8aee70.png",
+  "tags": "forró,pernambuco,piseiro,pop,recife",
+  "state": "Pernambuco",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "541f6bfb-961a-4453-a22b-7cc27e596355",
   "name": "Frei Caneca FM",
   "url": "https://centova3.transmissaodigital.com/proxy/freicaneca/stream",
@@ -198,16 +208,6 @@
   "tags": "",
   "state": "Pernambuco",
   "bitrate": 96
- },
- {
-  "stationuuid": "bdf9c69c-d858-4e73-b172-1a91bcaeb878",
-  "name": "Rádio Clube FM 99.1 - Recife (Oficial)",
-  "url": "https://radio.saopaulo01.com.br/8016/stream",
-  "url_resolved": "https://radio.saopaulo01.com.br/8016/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bdf9c69c-d858-4e73-b172-1a91bcaeb878-0ecb8aee70.png",
-  "tags": "forró,pernambuco,piseiro,pop,recife",
-  "state": "Pernambuco",
-  "bitrate": 128
  },
  {
   "stationuuid": "0d675f09-0753-4a0b-9095-5b7374c7032c",
@@ -247,7 +247,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/567d7262-e75c-4d3c-b2a0-4e5b1b60b53c-e846aa09d4.png",
   "tags": "",
   "state": "Pernambuco ,Brasil",
-  "bitrate": 128
+  "bitrate": 0
  },
  {
   "stationuuid": "e89504a6-ab60-4501-8d7b-b10e92243200",

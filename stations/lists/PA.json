@@ -20,22 +20,22 @@
   "bitrate": 48
  },
  {
-  "stationuuid": "e22a9daa-8f48-4950-9c59-bda4356abe86",
-  "name": "Jovem pan 107,5 FM Belém",
-  "url": "https://radio01.zas.media/8038/stream",
-  "url_resolved": "https://radio01.zas.media/8038/stream",
-  "favicon": "",
-  "tags": "jovem,pop rock,top 40",
-  "state": "Pará",
-  "bitrate": 128
- },
- {
   "stationuuid": "6f6e79f3-3697-4707-b64a-0ef20df068ba",
   "name": "Radio Brega Paraense",
   "url": "https://stream-178.surfernetwork.com/6a4genq4by8uv",
   "url_resolved": "https://stream-178.surfernetwork.com/6a4genq4by8uv",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6f6e79f3-3697-4707-b64a-0ef20df068ba-ab5e28218c.png",
   "tags": "",
+  "state": "Pará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "e22a9daa-8f48-4950-9c59-bda4356abe86",
+  "name": "Jovem pan 107,5 FM Belém",
+  "url": "https://radio01.zas.media/8038/stream",
+  "url_resolved": "https://radio01.zas.media/8038/stream",
+  "favicon": "",
+  "tags": "jovem,pop rock,top 40",
   "state": "Pará",
   "bitrate": 128
  },

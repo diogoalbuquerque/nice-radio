@@ -43,7 +43,7 @@
   "stationuuid": "d649e7e1-d7a8-4790-a8d9-6a9f76a2a7cf",
   "name": "Rádio Nação Vitoriosa",
   "url": "http://stream.zeno.fm/2rsloyfvsy9tv",
-  "url_resolved": "http://stream-179.surfernetwork.com/2rsloyfvsy9tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIycnNsb3lmdnN5OXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InNvM2xqZDNYUnFLY21ob2t2bUJSZkEiLCJpYXQiOjE3OTUzMTQ1MTgsImV4cCI6MTc5NTMxNDU3OH0.gkLE_Go9kYAQOjjvrqIBLPTSe3-CtPP-0cghElch1Dk",
+  "url_resolved": "http://stream-179.surfernetwork.com/2rsloyfvsy9tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIycnNsb3lmdnN5OXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjhlYm4zVHlrUW0yOEc0SVZIUkVSV2ciLCJpYXQiOjE3OTU3NDY2NzcsImV4cCI6MTc5NTc0NjczN30.4kjL343B6mcTFgxrC3cf0ffVbtvmTV3Qi_YfNdraKh8",
   "favicon": "",
   "tags": "",
   "state": "Piaui",
@@ -90,6 +90,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "77b0bd81-c63b-4e9f-93fd-0c867f9c965f",
+  "name": "Rede Impacto Gospel",
+  "url": "https://radiosnet.site/stream/redeimpactogospel",
+  "url_resolved": "https://radiosnet.site/stream/redeimpactogospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/77b0bd81-c63b-4e9f-93fd-0c867f9c965f-7ab7913f3b.png",
+  "tags": "christian,gospel",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "b06e5e01-1e64-44f3-a579-1f302639f135",
   "name": "Cacais FM",
   "url": "https://webradio.amsolution.com.br/radio/8230/cocais",
@@ -100,12 +110,42 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "77b0bd81-c63b-4e9f-93fd-0c867f9c965f",
-  "name": "Rede Impacto Gospel",
-  "url": "https://radiosnet.site/stream/redeimpactogospel",
-  "url_resolved": "https://radiosnet.site/stream/redeimpactogospel",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/77b0bd81-c63b-4e9f-93fd-0c867f9c965f-7ab7913f3b.png",
-  "tags": "christian,gospel",
+  "stationuuid": "fad2e203-1ee2-4fcf-8e6b-35a7934f8676",
+  "name": "Rádio Super Brega",
+  "url": "https://stm7.xcast.com.br:10142/stream",
+  "url_resolved": "https://stm7.xcast.com.br:10142/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fad2e203-1ee2-4fcf-8e6b-35a7934f8676-ca01049d4b.png",
+  "tags": "brega,forró",
+  "state": "Piauí",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "b9e50f9f-420a-40c4-9a19-697030dc3fff",
+  "name": "Rádio Brasil Forró",
+  "url": "https://stm10.xcast.com.br:9296/stream",
+  "url_resolved": "https://stm10.xcast.com.br:9296/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b9e50f9f-420a-40c4-9a19-697030dc3fff-39d268927e.png",
+  "tags": "forró",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "15aa7d91-8523-4416-acf5-009bec79ffe3",
+  "name": "Rádio Flashback Teresina",
+  "url": "https://stm26.xcast.com.br:11378/stream",
+  "url_resolved": "https://stm26.xcast.com.br:11378/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/15aa7d91-8523-4416-acf5-009bec79ffe3-bd8fe3b301.png",
+  "tags": "flashback",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "f98b8684-e74c-417b-b763-2bef47fa0098",
+  "name": "Rádio Som do Céu",
+  "url": "https://radiosnet.site/stream/radiosomdoceu",
+  "url_resolved": "https://radiosnet.site/stream/radiosomdoceu",
+  "favicon": "",
+  "tags": "christian,gospel,religious",
   "state": "Piauí",
   "bitrate": 128
  },

@@ -53,7 +53,7 @@
   "stationuuid": "a071f06e-e7a2-4379-b9c9-3ca331f1db48",
   "name": "Jovem Pan FM - Blumenau - SC",
   "url": "https://ice.fabricahost.com.br/jpblumenau",
-  "url_resolved": "https://f108.fabricahost.com.br/jpblumenau?f=1795313447N01M80GACG1X6VMGYBJF9YX9T89&tid=01M80GACG14SX1404R8VE1BTA3",
+  "url_resolved": "https://f108.fabricahost.com.br/jpblumenau?f=1795745503N01M8DCBNSE7BV4ZTW2F099NQWC&tid=01M8DCBNSED6VYH6TX0EJ5XHTJ",
   "favicon": "",
   "tags": "brazilian pop,contemporary hits radio,dance,electronic dance music,eurodance,jovem,pop,pop rock,top 40",
   "state": "Santa Catarina",
@@ -80,16 +80,6 @@
   "bitrate": 96
  },
  {
-  "stationuuid": "cb9614ce-4676-4c83-ab9b-1d13f146d3bd",
-  "name": "Studio FM 99.1",
-  "url": "https://paineldj.com.br:20055/stream",
-  "url_resolved": "https://paineldj.com.br:20055/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cb9614ce-4676-4c83-ab9b-1d13f146d3bd-a572fa506d.png",
-  "tags": "sertanejo",
-  "state": "Santa Catarina",
-  "bitrate": 64
- },
- {
   "stationuuid": "f7ff2097-abdc-4187-b2b1-72308efc711c",
   "name": "GOLD INSTRUMENTAL",
   "url": "https://centova2.svdns.com.br:20038/stream",
@@ -100,12 +90,12 @@
   "bitrate": 160
  },
  {
-  "stationuuid": "ed7c66ee-e451-479e-8891-d38a1f3caa23",
-  "name": "Rádio Catarinense FM",
-  "url": "https://catarinensefm.streams.com.br/stream",
-  "url_resolved": "https://catarinensefm.streams.com.br/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ed7c66ee-e451-479e-8891-d38a1f3caa23-2447802edb.png",
-  "tags": "brazil",
+  "stationuuid": "cb9614ce-4676-4c83-ab9b-1d13f146d3bd",
+  "name": "Studio FM 99.1",
+  "url": "https://paineldj.com.br:20055/stream",
+  "url_resolved": "https://paineldj.com.br:20055/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cb9614ce-4676-4c83-ab9b-1d13f146d3bd-a572fa506d.png",
+  "tags": "sertanejo",
   "state": "Santa Catarina",
   "bitrate": 64
  },
@@ -120,12 +110,12 @@
   "bitrate": 96
  },
  {
-  "stationuuid": "2837e1ca-98bd-40dd-9cf9-eaee44dab925",
-  "name": "Udesc FM Joinville - FM 91,9 MHz",
-  "url": "https://icecast.loopert.com/81",
-  "url_resolved": "https://icecast.loopert.com/81",
-  "favicon": "",
-  "tags": "classical,local news,talk",
+  "stationuuid": "ed7c66ee-e451-479e-8891-d38a1f3caa23",
+  "name": "Rádio Catarinense FM",
+  "url": "https://catarinensefm.streams.com.br/stream",
+  "url_resolved": "https://catarinensefm.streams.com.br/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ed7c66ee-e451-479e-8891-d38a1f3caa23-2447802edb.png",
+  "tags": "brazil",
   "state": "Santa Catarina",
   "bitrate": 64
  },
@@ -138,6 +128,16 @@
   "tags": "60's & 70's,flashback",
   "state": "Santa Catarina, SC",
   "bitrate": 160
+ },
+ {
+  "stationuuid": "2837e1ca-98bd-40dd-9cf9-eaee44dab925",
+  "name": "Udesc FM Joinville - FM 91,9 MHz",
+  "url": "https://icecast.loopert.com/81",
+  "url_resolved": "https://icecast.loopert.com/81",
+  "favicon": "",
+  "tags": "classical,local news,talk",
+  "state": "Santa Catarina",
+  "bitrate": 64
  },
  {
   "stationuuid": "9022c744-15fa-4e1f-a5a6-55a0b6850034",
@@ -170,16 +170,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "71b0ee14-a29d-458d-be4c-9ffdf53d2f95",
-  "name": "Rádio São Bento FM - RSB 90.3",
-  "url": "https://cast2.youngtech.radio.br/listen/saobento903fm/radio",
-  "url_resolved": "https://cast2.youngtech.radio.br/listen/saobento903fm/radio",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/71b0ee14-a29d-458d-be4c-9ffdf53d2f95-ded5f4e91b.png",
-  "tags": "",
-  "state": "São Bento do Sul, Santa Catarina",
-  "bitrate": 32
- },
- {
   "stationuuid": "3d7b7836-b2e3-4fe4-b594-78f5681ea746",
   "name": "Rádio Condá",
   "url": "https://stm10.virtualcast.com.br:8292/conda",
@@ -188,6 +178,16 @@
   "tags": "esportes,futebol,gauchesca,popular",
   "state": "Santa Catarina, SC",
   "bitrate": 56
+ },
+ {
+  "stationuuid": "71b0ee14-a29d-458d-be4c-9ffdf53d2f95",
+  "name": "Rádio São Bento FM - RSB 90.3",
+  "url": "https://cast2.youngtech.radio.br/listen/saobento903fm/radio",
+  "url_resolved": "https://cast2.youngtech.radio.br/listen/saobento903fm/radio",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/71b0ee14-a29d-458d-be4c-9ffdf53d2f95-ded5f4e91b.png",
+  "tags": "",
+  "state": "São Bento do Sul, Santa Catarina",
+  "bitrate": 32
  },
  {
   "stationuuid": "68d4f434-4473-4c89-a21e-adcca9c2afdc",
@@ -230,16 +230,6 @@
   "bitrate": 0
  },
  {
-  "stationuuid": "f749626f-ebb4-4dd3-adcd-b59af58bbc61",
-  "name": "Capinzal FM",
-  "url": "https://noar.capinzalfm.com.br/capinzalfm.mp3",
-  "url_resolved": "https://noar.capinzalfm.com.br/capinzalfm.mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f749626f-ebb4-4dd3-adcd-b59af58bbc61-a9954a8974.png",
-  "tags": "",
-  "state": "Santa Catarina, SC",
-  "bitrate": 128
- },
- {
   "stationuuid": "e82b1aa7-bfd1-4208-bfd6-f9c5ab541b20",
   "name": "Rádio Brasil Novo 94.3 FM",
   "url": "https://stm10.virtualcast.com.br:8464/rbnjaraguasul",
@@ -260,6 +250,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "f749626f-ebb4-4dd3-adcd-b59af58bbc61",
+  "name": "Capinzal FM",
+  "url": "https://noar.capinzalfm.com.br/capinzalfm.mp3",
+  "url_resolved": "https://noar.capinzalfm.com.br/capinzalfm.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f749626f-ebb4-4dd3-adcd-b59af58bbc61-a9954a8974.png",
+  "tags": "",
+  "state": "Santa Catarina, SC",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "27ffe2ff-6177-473b-8301-593d7d73bd21",
   "name": "Radio Nossa fm",
   "url": "https://sv1.audiostream.com.br/radio/8120/stream",
@@ -268,36 +268,6 @@
   "tags": "",
   "state": "Santa Catarina, SC",
   "bitrate": 64
- },
- {
-  "stationuuid": "a9f0791e-6f6f-4450-ae80-e3bd721e4ffc",
-  "name": "Rádio Universo Virtual",
-  "url": "https://stm24.xcast.com.br:9142/stream",
-  "url_resolved": "https://stm24.xcast.com.br:9142/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a9f0791e-6f6f-4450-ae80-e3bd721e4ffc-f4573eee9f.png",
-  "tags": "",
-  "state": "Santa Catarina",
-  "bitrate": 128
- },
- {
-  "stationuuid": "372e4555-def0-4848-bc68-fe567650801b",
-  "name": "Rádio Videira FM 88.5",
-  "url": "https://5a2b083e9f360.streamlock.net/radiovideira/radiovideira.stream/playlist.m3u8",
-  "url_resolved": "https://5a2b083e9f360.streamlock.net/radiovideira/radiovideira.stream/playlist.m3u8",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/372e4555-def0-4848-bc68-fe567650801b-778cb9b525.png",
-  "tags": "",
-  "state": "Santa Catarina, SC",
-  "bitrate": 132
- },
- {
-  "stationuuid": "4c74936f-f6c9-4a63-be3b-23172b176ac3",
-  "name": "Massa FM - Blumenau",
-  "url": "https://stm04.virtualcast.com.br:8004/massablumenau",
-  "url_resolved": "https://stm04.virtualcast.com.br:8004/massablumenau",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4c74936f-f6c9-4a63-be3b-23172b176ac3-58d875f66b.png",
-  "tags": "",
-  "state": "Santa Catarina, SC",
-  "bitrate": 48
  },
  {
   "stationuuid": "45e54471-3ac1-4c29-90c6-fdd76fd92e8f",
@@ -318,6 +288,36 @@
   "tags": "esportes,futebol,gauchesca,local news,noticias,sertanejo",
   "state": "Santa Catarina",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "a9f0791e-6f6f-4450-ae80-e3bd721e4ffc",
+  "name": "Rádio Universo Virtual",
+  "url": "https://stm24.xcast.com.br:9142/stream",
+  "url_resolved": "https://stm24.xcast.com.br:9142/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a9f0791e-6f6f-4450-ae80-e3bd721e4ffc-f4573eee9f.png",
+  "tags": "",
+  "state": "Santa Catarina",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "372e4555-def0-4848-bc68-fe567650801b",
+  "name": "Rádio Videira FM 88.5",
+  "url": "https://5a2b083e9f360.streamlock.net/radiovideira/radiovideira.stream/playlist.m3u8",
+  "url_resolved": "https://5a2b083e9f360.streamlock.net/radiovideira/radiovideira.stream/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/372e4555-def0-4848-bc68-fe567650801b-778cb9b525.png",
+  "tags": "",
+  "state": "Santa Catarina, SC",
+  "bitrate": 135
+ },
+ {
+  "stationuuid": "4c74936f-f6c9-4a63-be3b-23172b176ac3",
+  "name": "Massa FM - Blumenau",
+  "url": "https://stm04.virtualcast.com.br:8004/massablumenau",
+  "url_resolved": "https://stm04.virtualcast.com.br:8004/massablumenau",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4c74936f-f6c9-4a63-be3b-23172b176ac3-58d875f66b.png",
+  "tags": "",
+  "state": "Santa Catarina, SC",
+  "bitrate": 48
  },
  {
   "stationuuid": "7064fb2b-9fb4-4ada-85fc-82be6ece2b04",
@@ -350,6 +350,16 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "0ca4d1f7-c92c-4537-a7db-b3b578d18bec",
+  "name": "Rádio Gaudéria",
+  "url": "https://hts01.brascast.com:12036/stream?1791940594702",
+  "url_resolved": "https://hts01.brascast.com:12036/stream?1791940594702",
+  "favicon": "",
+  "tags": "campeira,gauchesca,gaudéria,palhoça,sertanejo,tradicionalista",
+  "state": "Santa Catarina",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "4c63b03f-ef27-44f4-8e13-620a0df0f2f1",
   "name": "Frequência Um",
   "url": "https://cc6.streammaximum.com:20032/;",
@@ -370,6 +380,16 @@
   "bitrate": 0
  },
  {
+  "stationuuid": "269e3b89-1683-450b-bd35-a91b2a2766ac",
+  "name": "Tropical FM Treze Tílias",
+  "url": "https://share.google/dAZgk6qoQ2MvpbiIB",
+  "url_resolved": "https://share.google/dAZgk6qoQ2MvpbiIB",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/269e3b89-1683-450b-bd35-a91b2a2766ac-0fee0d2511.png",
+  "tags": "gaucha,pop,sertaneja",
+  "state": "Santa Catarina",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "3d25d3cb-84a6-4477-bfd9-8a3e460a797c",
   "name": "Nova Era FM 104.5",
   "url": "https://sonicpanel.oficialserver.com/8022/stream?type=http&nocache=1",
@@ -378,16 +398,6 @@
   "tags": "pop,rock,sertanejo",
   "state": "Santa Catarina, SC",
   "bitrate": 80
- },
- {
-  "stationuuid": "0ca4d1f7-c92c-4537-a7db-b3b578d18bec",
-  "name": "Rádio Gaudéria",
-  "url": "https://hts01.brascast.com:12036/stream?1791940594702",
-  "url_resolved": "https://hts01.brascast.com:12036/stream?1791940594702",
-  "favicon": "",
-  "tags": "campeira,gauchesca,gaudéria,palhoça,sertanejo,tradicionalista",
-  "state": "Santa Catarina",
-  "bitrate": 128
  },
  {
   "stationuuid": "fdbb0339-e51d-4922-bd90-0f556b9967cc",

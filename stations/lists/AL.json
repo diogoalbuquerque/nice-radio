@@ -30,6 +30,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "dce066a5-0682-4604-a4c3-66b8c0deaece",
+  "name": "Nova Brasil 106,5 FM Maceió",
+  "url": "https://26643.live.streamtheworld.com/NOVABRASIL_MACAAC.aac?dist=RadiosNet",
+  "url_resolved": "https://26643.live.streamtheworld.com/NOVABRASIL_MACAAC.aac?dist=RadiosNet",
+  "favicon": "",
+  "tags": "adult contemporary,contemporary hits,mpb",
+  "state": "Alagoas",
+  "bitrate": 48
+ },
+ {
   "stationuuid": "ef15c12d-fc7a-4559-852c-cdcc997f7b15",
   "name": "Francês FM 106,1 Maceió",
   "url": "https://26643.live.streamtheworld.com/FRANCESFM_MACAAC.aac?dist=RadiosNet",
@@ -40,14 +50,14 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "dce066a5-0682-4604-a4c3-66b8c0deaece",
-  "name": "Nova Brasil 106,5 FM Maceió",
-  "url": "https://26643.live.streamtheworld.com/NOVABRASIL_MACAAC.aac?dist=RadiosNet",
-  "url_resolved": "https://26643.live.streamtheworld.com/NOVABRASIL_MACAAC.aac?dist=RadiosNet",
-  "favicon": "",
-  "tags": "adult contemporary,contemporary hits,mpb",
+  "stationuuid": "37f2eb85-d9a8-4ca4-b113-01481d66c45d",
+  "name": "Pajuçara FM 103,7 Maceió",
+  "url": "https://cast3.hoost.com.br:8679/stream",
+  "url_resolved": "https://cast3.hoost.com.br:8679/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/37f2eb85-d9a8-4ca4-b113-01481d66c45d-029cb3c630.png",
+  "tags": "eclética,popular",
   "state": "Alagoas",
-  "bitrate": 48
+  "bitrate": 128
  },
  {
   "stationuuid": "a5c615ac-7cf2-47a7-89a6-b84a302fb9fc",
@@ -60,26 +70,6 @@
   "bitrate": 96
  },
  {
-  "stationuuid": "cb4b365b-bd73-4711-8baf-db3efc107487",
-  "name": "Alerta Penedo",
-  "url": "http://stm28.srvaudio.com.br:11706/stream",
-  "url_resolved": "http://stm28.srvaudio.com.br:11706/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cb4b365b-bd73-4711-8baf-db3efc107487-b487b324da.png",
-  "tags": "eclética",
-  "state": "Alagoas",
-  "bitrate": 128
- },
- {
-  "stationuuid": "d27508c7-9b6b-4eba-812a-09a94143f68a",
-  "name": "Jovem pan 100,7 FM Maceió",
-  "url": "https://directradios.net/proxy/jpmaceio?mp=/stream",
-  "url_resolved": "https://directradios.net/proxy/jpmaceio?mp=/stream",
-  "favicon": "",
-  "tags": "jovem,top 40",
-  "state": "Alagoas",
-  "bitrate": 128
- },
- {
   "stationuuid": "0dda9883-f824-46ff-8989-634daf5b53a3",
   "name": "Alagoas FM 102,5 Penedo",
   "url": "https://stm26.xcast.com.br:11260/stream",
@@ -88,6 +78,16 @@
   "tags": "jornalismo(all news)",
   "state": "Alagoas",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "cb4b365b-bd73-4711-8baf-db3efc107487",
+  "name": "Alerta Penedo",
+  "url": "http://stm28.srvaudio.com.br:11706/stream",
+  "url_resolved": "http://stm28.srvaudio.com.br:11706/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cb4b365b-bd73-4711-8baf-db3efc107487-b487b324da.png",
+  "tags": "eclética",
+  "state": "Alagoas",
+  "bitrate": 128
  },
  {
   "stationuuid": "e9fce72c-61dc-44a0-a6cd-11e5fd297ebd",
@@ -110,22 +110,12 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "81d917bd-da4c-4ee5-b880-435256c2f5c4",
-  "name": "Imaculada 92,3 FM Maceió",
-  "url": "https://radio.saopaulo01.com.br:10862/stream",
-  "url_resolved": "https://radio.saopaulo01.com.br:10862/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/81d917bd-da4c-4ee5-b880-435256c2f5c4-4c60c3bf64.png",
-  "tags": "católica",
-  "state": "Alagoas",
-  "bitrate": 128
- },
- {
-  "stationuuid": "a41c5dcc-7cd8-44da-a071-d74a3ea01ce4",
-  "name": "Metropolitana FM 97,7 Maceió",
-  "url": "https://streaming.livespanel.com:8032/maceiofm",
-  "url_resolved": "https://streaming.livespanel.com:8032/maceiofm",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a41c5dcc-7cd8-44da-a071-d74a3ea01ce4-5a68ceb82f.png",
-  "tags": "pop rock popular,sertaneja",
+  "stationuuid": "d27508c7-9b6b-4eba-812a-09a94143f68a",
+  "name": "Jovem pan 100,7 FM Maceió",
+  "url": "https://directradios.net/proxy/jpmaceio?mp=/stream",
+  "url_resolved": "https://directradios.net/proxy/jpmaceio?mp=/stream",
+  "favicon": "",
+  "tags": "jovem,top 40",
   "state": "Alagoas",
   "bitrate": 128
  },
@@ -170,22 +160,32 @@
   "bitrate": 32
  },
  {
+  "stationuuid": "81d917bd-da4c-4ee5-b880-435256c2f5c4",
+  "name": "Imaculada 92,3 FM Maceió",
+  "url": "https://radio.saopaulo01.com.br:10862/stream",
+  "url_resolved": "https://radio.saopaulo01.com.br:10862/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/81d917bd-da4c-4ee5-b880-435256c2f5c4-4c60c3bf64.png",
+  "tags": "católica",
+  "state": "Alagoas",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "a41c5dcc-7cd8-44da-a071-d74a3ea01ce4",
+  "name": "Metropolitana FM 97,7 Maceió",
+  "url": "https://streaming.livespanel.com:8032/maceiofm",
+  "url_resolved": "https://streaming.livespanel.com:8032/maceiofm",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a41c5dcc-7cd8-44da-a071-d74a3ea01ce4-5a68ceb82f.png",
+  "tags": "pop rock popular,sertaneja",
+  "state": "Alagoas",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "552e5477-0986-494e-af5c-33724580a1bd",
   "name": "Mix FM 98,3 Maceió",
   "url": "https://virtues.live:8184/stream",
   "url_resolved": "https://virtues.live:8184/stream",
   "favicon": "",
   "tags": "jovem,pop rock",
-  "state": "Alagoas",
-  "bitrate": 128
- },
- {
-  "stationuuid": "37f2eb85-d9a8-4ca4-b113-01481d66c45d",
-  "name": "Pajuçara FM 103,7 Maceió",
-  "url": "https://cast3.hoost.com.br:8679/stream",
-  "url_resolved": "https://cast3.hoost.com.br:8679/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/37f2eb85-d9a8-4ca4-b113-01481d66c45d-029cb3c630.png",
-  "tags": "eclética,popular",
   "state": "Alagoas",
   "bitrate": 128
  },
@@ -208,6 +208,16 @@
   "tags": "comunitária,eclética",
   "state": "Alagoas",
   "bitrate": 104
+ },
+ {
+  "stationuuid": "0c7b22e4-b262-4f98-80e7-e4bdc097cc35",
+  "name": "Maragogi Fm 97.3",
+  "url": "https://04.painelstreaming.com.br:27124/;",
+  "url_resolved": "https://04.painelstreaming.com.br:27124/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0c7b22e4-b262-4f98-80e7-e4bdc097cc35-78b637d7e5.png",
+  "tags": "contemporary music,forró,local news,mpb",
+  "state": "Alagoas",
+  "bitrate": 128
  },
  {
   "stationuuid": "33db71c9-ceb8-42ea-9414-a422ac94ece3",
@@ -247,7 +257,7 @@
   "favicon": "",
   "tags": "eclética,musical",
   "state": "Alagoas",
-  "bitrate": 128
+  "bitrate": 96
  },
  {
   "stationuuid": "49666676-d7b1-4a78-a2c2-b051f7b81d2c",
@@ -257,16 +267,6 @@
   "favicon": "",
   "tags": "",
   "state": "alagoas",
-  "bitrate": 128
- },
- {
-  "stationuuid": "0c7b22e4-b262-4f98-80e7-e4bdc097cc35",
-  "name": "Maragogi Fm 97.3",
-  "url": "https://04.painelstreaming.com.br:27124/;",
-  "url_resolved": "https://04.painelstreaming.com.br:27124/;",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0c7b22e4-b262-4f98-80e7-e4bdc097cc35-78b637d7e5.png",
-  "tags": "contemporary music,forró,local news,mpb",
-  "state": "Alagoas",
   "bitrate": 128
  }
 ]

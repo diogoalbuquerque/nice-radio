@@ -60,16 +60,6 @@
   "bitrate": 49
  },
  {
-  "stationuuid": "8aa8eeac-b0f5-4eed-b601-974ec0309762",
-  "name": "Rádio Serrana Mix",
-  "url": "https://stream03.dghost.com.br:8260/stream?1725121241607",
-  "url_resolved": "https://stream03.dghost.com.br:8260/stream?1725121241607",
-  "favicon": "",
-  "tags": "ecletic,ecletica",
-  "state": "Espírito Santo",
-  "bitrate": 128
- },
- {
   "stationuuid": "31fa0dbf-da4b-4b5b-b5e1-dd4f76723c2f",
   "name": "SpaceSex 93.1",
   "url": "https://8846.brasilstream.com.br/stream",
@@ -78,6 +68,16 @@
   "tags": "eletronic,flashback,música pop",
   "state": "Espírito Santo",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "8aa8eeac-b0f5-4eed-b601-974ec0309762",
+  "name": "Rádio Serrana Mix",
+  "url": "https://stream03.dghost.com.br:8260/stream?1725121241607",
+  "url_resolved": "https://stream03.dghost.com.br:8260/stream?1725121241607",
+  "favicon": "",
+  "tags": "ecletic,ecletica",
+  "state": "Espírito Santo",
+  "bitrate": 128
  },
  {
   "stationuuid": "4239e6f5-3046-407f-9b53-ac811664e9cd",
@@ -90,16 +90,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "c3499a5f-6cc9-4ee3-9d13-ba28d3955e1c",
-  "name": "Radio Monte Sinai",
-  "url": "https://stm9.voxhd.com.br:7794/",
-  "url_resolved": "https://stm9.voxhd.com.br:7794/",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c3499a5f-6cc9-4ee3-9d13-ba28d3955e1c-5647a381db.png",
-  "tags": "gospel",
-  "state": "Espírito Santo",
-  "bitrate": 64
- },
- {
   "stationuuid": "70bedac5-8e8b-4a49-9bdf-9a4f75defb49",
   "name": "RÁDIO CIDADE  (SATÉLITE)",
   "url": "https://cp-1.owh.radio.br/listen/owh_s35226/radio-mp3",
@@ -108,6 +98,16 @@
   "tags": "popular",
   "state": "Espírito santo",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "c3499a5f-6cc9-4ee3-9d13-ba28d3955e1c",
+  "name": "Radio Monte Sinai",
+  "url": "https://stm9.voxhd.com.br:7794/",
+  "url_resolved": "https://stm9.voxhd.com.br:7794/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c3499a5f-6cc9-4ee3-9d13-ba28d3955e1c-5647a381db.png",
+  "tags": "gospel",
+  "state": "Espírito Santo",
+  "bitrate": 64
  },
  {
   "stationuuid": "33b3e547-375e-4674-bcdf-f28968ac1111",

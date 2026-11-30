@@ -60,26 +60,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "dbb02536-91dc-40b8-83a0-c3284105bf33",
-  "name": "Rádio Verde Oliva - Manaus (98.3 FM)",
-  "url": "https://ice.fabricahost.com.br/verdeolivama",
-  "url_resolved": "https://ice.fabricahost.com.br/verdeolivama",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dbb02536-91dc-40b8-83a0-c3284105bf33-3ad19e4e0b.png",
-  "tags": "adult contemporary,mpb,música popular brasileira,pop,soft adult contemporary",
-  "state": "Amazonas",
-  "bitrate": 48
- },
- {
-  "stationuuid": "b3a9cf30-7b88-436b-b5c7-ca92eac44091",
-  "name": "Radio Web Coopnews",
-  "url": "https://painel.streamcasthost.com/listen/radio_web_coopnews/radio",
-  "url_resolved": "https://painel.streamcasthost.com/listen/radio_web_coopnews/radio",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b3a9cf30-7b88-436b-b5c7-ca92eac44091-016175f725.png",
-  "tags": "",
-  "state": "Amazonas",
-  "bitrate": 64
- },
- {
   "stationuuid": "7152317d-bf6a-4be9-a7a7-9e8c57a89c45",
   "name": "Rádio Xibé",
   "url": "https://radio.terrapreta.org.br/listen/xibe/radio.mp3",
@@ -98,6 +78,26 @@
   "tags": "amazonas,barcelos,musica,noticias,variado",
   "state": "Amazonas",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "dbb02536-91dc-40b8-83a0-c3284105bf33",
+  "name": "Rádio Verde Oliva - Manaus (98.3 FM)",
+  "url": "https://ice.fabricahost.com.br/verdeolivama",
+  "url_resolved": "https://ice.fabricahost.com.br/verdeolivama",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dbb02536-91dc-40b8-83a0-c3284105bf33-3ad19e4e0b.png",
+  "tags": "adult contemporary,mpb,música popular brasileira,pop,soft adult contemporary",
+  "state": "Amazonas",
+  "bitrate": 48
+ },
+ {
+  "stationuuid": "b3a9cf30-7b88-436b-b5c7-ca92eac44091",
+  "name": "Radio Web Coopnews",
+  "url": "https://painel.streamcasthost.com/listen/radio_web_coopnews/radio",
+  "url_resolved": "https://painel.streamcasthost.com/listen/radio_web_coopnews/radio",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b3a9cf30-7b88-436b-b5c7-ca92eac44091-016175f725.png",
+  "tags": "",
+  "state": "Amazonas",
+  "bitrate": 64
  },
  {
   "stationuuid": "4b72d2d8-53f5-4c88-a14d-8183f2ac75cd",

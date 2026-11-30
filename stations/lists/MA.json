@@ -50,22 +50,22 @@
   "bitrate": 119
  },
  {
-  "stationuuid": "efb11e94-09bd-4851-a67a-9139d85632fd",
-  "name": "Rádio Reprise",
-  "url": "https://usa10.fastcast4u.com:1890/;?type=http&nocache=1791042940",
-  "url_resolved": "https://usa10.fastcast4u.com:1890/;?type=http&nocache=1791042940",
-  "favicon": "",
-  "tags": "cristã,gospel,jovem",
-  "state": "Maranhão",
-  "bitrate": 128
- },
- {
   "stationuuid": "34860139-5bdd-472e-83fe-45a9ce949255",
   "name": "Newton Bello FM",
   "url": "https://stm1.voxnovo.com.br:7010/stream",
   "url_resolved": "https://stm1.voxnovo.com.br:7010/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/34860139-5bdd-472e-83fe-45a9ce949255-f97f9692b4.png",
   "tags": "ecletica,forró,radio comunitaria,sertanejo",
+  "state": "Maranhão",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "efb11e94-09bd-4851-a67a-9139d85632fd",
+  "name": "Rádio Reprise",
+  "url": "https://usa10.fastcast4u.com:1890/;?type=http&nocache=1791042940",
+  "url_resolved": "https://usa10.fastcast4u.com:1890/;?type=http&nocache=1791042940",
+  "favicon": "",
+  "tags": "cristã,gospel,jovem",
   "state": "Maranhão",
   "bitrate": 128
  }
