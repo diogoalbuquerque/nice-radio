@@ -1,10 +1,11 @@
 # Lista de estações
 
-**A partir da próxima versão do app**, ele baixa a lista de rádios e os logos
-daqui (publicados na Cloudflare), não mais direto da Radio Browser. Até lá, as
-edições são publicadas mas o app instalado ainda não as lê. A pipeline `.github/workflows/stations.yml`
-atualiza tudo **toda segunda-feira** e também **na hora** em que você muda
-`overrides.json` ou `custom_logos/`.
+O app baixa a lista de rádios do Brasil e os logos daqui (publicados na
+Cloudflare), não direto da Radio Browser. A pipeline
+`.github/workflows/stations.yml` atualiza tudo **toda segunda-feira** e também
+**na hora** em que você muda `overrides.json` ou `custom_logos/`. No celular, a
+lista é baixada ao abrir o app e, com ele aberto há mais de um dia, ao voltar
+para ele.
 
 | Arquivo | Quem mexe | Para quê |
 |---|---|---|

@@ -128,7 +128,7 @@ String _streamKey(String url) {
 
 /// How old the station list may get before returning to the app downloads it
 /// again (the CDN publishes weekly, or right after a hand edit).
-const stationListMaxAge = Duration(hours: 3);
+const stationListMaxAge = Duration(days: 1);
 
 bool isStationListStale(DateTime fetchedAt, DateTime now) =>
     now.difference(fetchedAt) >= stationListMaxAge;

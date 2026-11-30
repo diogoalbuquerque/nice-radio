@@ -36,6 +36,7 @@ import '../theme/app_theme.dart';
 import '../widgets/choose_station_button.dart';
 import '../widgets/empty_station_card.dart';
 import '../widgets/error_banner.dart';
+import '../widgets/home_header.dart';
 import '../widgets/lamp_icon.dart';
 import '../widgets/no_state_selected.dart';
 import '../widgets/playback_controls.dart';
@@ -225,25 +226,8 @@ class _HomeContent extends ConsumerWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(22, 10, 22, 18),
       children: [
-        Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            Row(
-              children: [
-                // The app's actual launcher icon, not a generic Material
-                // icon — so the header's own "logo" matches what the
-                // person sees on their home screen, instead of two
-                // different pictures both claiming to represent the app.
-                ClipRRect(
-                  borderRadius: BorderRadius.circular(8),
-                  child: Image.asset('assets/icon/icon.png', width: 28, height: 28),
-                ),
-                const SizedBox(width: 8),
-                const Text('Nice Radio', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
-              ],
-            ),
-            Row(
-              children: [
+        HomeHeader(
+          actions: [
                 // A lamp, not a sun/moon pair: the icon's *shape* (a lit
                 // bulb with rays vs. the same bulb with no rays) carries
                 // the primary meaning, so this still isn't relying on
@@ -255,16 +239,19 @@ class _HomeContent extends ConsumerWidget {
                 // drawn by hand instead of switching between two
                 // different Material icons.
                 RoundButton(
-                  iconWidget: LampIcon(lit: !darkModeEnabled, color: headerIconColor),
+                  // `LampIcon` is drawn at 22px; scaled up with the others.
+                  iconWidget: SizedBox.square(
+                    dimension: HomeHeader.iconSize,
+                    child: FittedBox(child: LampIcon(lit: !darkModeEnabled, color: headerIconColor)),
+                  ),
                   tooltip: darkModeEnabled ? context.l10n.lightModeOn : context.l10n.darkModeOn,
-                  iconSize: 22,
-                  padding: const EdgeInsets.all(12),
+                  iconSize: HomeHeader.iconSize,
+                  padding: const EdgeInsets.all(13),
                   onTap: () {
                     ref.trackTap('night_mode_toggle');
                     ref.read(settingsProvider.notifier).toggleDarkMode();
                   },
                 ),
-                const SizedBox(width: 8),
                 SleepButton(
                   minutes: player.sleepRemainingMinutes,
                   color: headerIconColor,
@@ -273,20 +260,17 @@ class _HomeContent extends ConsumerWidget {
                     Navigator.of(context).push(MaterialPageRoute(settings: const RouteSettings(name: 'sleep'), builder: (_) => const SleepScreen()));
                   },
                 ),
-                const SizedBox(width: 8),
                 RoundButton(
                   icon: Icons.settings,
                   color: headerIconColor,
                   tooltip: context.l10n.settingsTitle,
-                  iconSize: 22,
-                  padding: const EdgeInsets.all(12),
+                  iconSize: HomeHeader.iconSize,
+                  padding: const EdgeInsets.all(13),
                   onTap: () {
                     ref.trackTap('settings_open');
                     Navigator.of(context).push(MaterialPageRoute(settings: const RouteSettings(name: 'settings'), builder: (_) => const SettingsScreen()));
                   },
                 ),
-              ],
-            ),
           ],
         ),
         const SizedBox(height: 12),

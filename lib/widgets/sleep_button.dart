@@ -16,27 +16,27 @@ class SleepButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return RoundButton(
       iconWidget: SizedBox.square(
-        dimension: 22,
+        dimension: 30,
         child: Stack(
           clipBehavior: Clip.none,
           alignment: Alignment.center,
           children: [
-            Icon(Icons.snooze, color: color),
+            Icon(Icons.snooze, size: 30, color: color),
             // Red pill centered on the icon: the red is what gives the number
             // contrast. Fixed max size + `scaleDown` keep it inside the button
             // at any system font size.
             if (minutes > 0)
               ConstrainedBox(
-                constraints: const BoxConstraints(minWidth: 22, maxWidth: 34, minHeight: 22, maxHeight: 22),
+                constraints: const BoxConstraints(minWidth: 28, maxWidth: 44, minHeight: 28, maxHeight: 28),
                 child: DecoratedBox(
-                  decoration: BoxDecoration(color: Theme.of(context).colorScheme.error, borderRadius: BorderRadius.circular(11)),
+                  decoration: BoxDecoration(color: Theme.of(context).colorScheme.error, borderRadius: BorderRadius.circular(14)),
                   child: Padding(
                     padding: const EdgeInsets.symmetric(horizontal: 4),
                     child: FittedBox(
                       fit: BoxFit.scaleDown,
                       child: Text(
                         '$minutes',
-                        style: TextStyle(fontSize: 16, fontWeight: FontWeight.w900, height: 1.4, color: Theme.of(context).colorScheme.onError),
+                        style: TextStyle(fontSize: 19, fontWeight: FontWeight.w900, height: 1.4, color: Theme.of(context).colorScheme.onError),
                       ),
                     ),
                   ),
@@ -46,8 +46,8 @@ class SleepButton extends StatelessWidget {
         ),
       ),
       tooltip: minutes > 0 ? context.l10n.sleepRemainingTooltip(minutes) : context.l10n.sleepTitle,
-      iconSize: 22,
-      padding: const EdgeInsets.all(12),
+      iconSize: 30,
+      padding: const EdgeInsets.all(13),
       onTap: onTap,
     );
   }

@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../providers/player_provider.dart';
 import '../services/analytics_service.dart';
+import '../utils/large_text.dart';
 import '../theme/app_theme.dart';
 import 'round_button.dart';
 import 'section_card.dart';
@@ -29,6 +30,7 @@ class VolumeCard extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Row(
+                mainAxisAlignment: isLargeText(context) ? MainAxisAlignment.center : MainAxisAlignment.start,
                 children: [
                   Icon(Icons.volume_down, size: 18, color: AppColors.textSecondary),
                   const SizedBox(width: 8),

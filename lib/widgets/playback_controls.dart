@@ -50,7 +50,12 @@ class PlaybackControls extends StatelessWidget {
     // list has nothing to skip to either), so the center button stays
     // tappable on its own condition instead of `hasStation`.
     final canTapCenter = isRefreshMode ? true : hasStation;
-    return Row(
+    // `scaleDown`: the row is 296dp, more than a phone with a large "display
+    // size" has. It shrinks as a whole there and is untouched otherwise.
+    return FittedBox(
+      fit: BoxFit.scaleDown,
+      child: Row(
+      mainAxisSize: MainAxisSize.min,
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         RoundButton(icon: Icons.skip_previous, tooltip: context.l10n.previousStation, size: 76, onTap: hasStation ? onPrevious : null),
@@ -87,6 +92,7 @@ class PlaybackControls extends StatelessWidget {
         const SizedBox(width: 26),
         RoundButton(icon: Icons.skip_next, tooltip: context.l10n.nextStation, size: 76, onTap: hasStation ? onNext : null),
       ],
+      ),
     );
   }
 }

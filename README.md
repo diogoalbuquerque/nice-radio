@@ -39,9 +39,12 @@ Quando a pessoa abre o Nice Radio pela primeira vez:
 1. O app pede permissão de localização e descobre em qual **estado do
    Brasil** ela está (só uma vez, nunca fica guardado nem é enviado a
    lugar nenhum além dessa consulta).
-2. Ele busca as rádios daquele estado numa base de dados aberta e
-   gratuita (a [Radio Browser API](https://www.radio-browser.info/)),
-   já ordenadas pela frequência — como um dial de rádio de verdade —
+2. Ele baixa as rádios daquele estado do servidor do próprio Nice
+   Radio, montado toda semana a partir de uma base aberta e gratuita (a
+   [Radio Browser](https://www.radio-browser.info/); veja
+   [`stations/README.md`](stations/README.md)). A lista é atualizada ao
+   abrir o app e, com ele aberto há mais de um dia, ao voltar para ele.
+   Elas vêm já ordenadas pela frequência — como um dial de rádio de verdade —
    e mostrando a frequência primeiro no nome de cada estação (ex.:
    "94,7 FM — Antena 1").
 3. A pessoa vê uma tela só com: a rádio atual, um botão grande de
@@ -672,7 +675,8 @@ implementa:
 | Quero... | Vá em... |
 |---|---|
 | Mudar as cores do app | [`lib/theme/app_theme.dart`](lib/theme/app_theme.dart) — é o único lugar com cores no projeto inteiro |
-| Mudar um texto que aparece na tela | O arquivo da tela correspondente, dentro de [`lib/screens/`](lib/screens) |
+| Mudar um texto ou tradução (português, inglês, espanhol) | `lib/l10n/app_pt.arb`, `app_en.arb` e `app_es.arb`, e depois `flutter gen-l10n`. O app segue o idioma do celular; em outros idiomas, usa inglês |
+| Mudar quando o app pede avaliação na loja | [`lib/utils/review_policy.dart`](lib/utils/review_policy.dart) |
 | Mudar a aparência de um botão/cartão que aparece em vários lugares (ex.: os botões redondos, o "cartão" arredondado por trás dos blocos) | O arquivo correspondente em [`lib/widgets/`](lib/widgets) — cada pedaço reaproveitado da tela principal tem seu próprio arquivo lá, nomeado pelo que ele é (`round_button.dart`, `section_card.dart`, etc.) |
 | Mudar o nome do aplicativo | [`pubspec.yaml`](pubspec.yaml), [`android/app/src/main/AndroidManifest.xml`](android/app/src/main/AndroidManifest.xml) e [`ios/Runner/Info.plist`](ios/Runner/Info.plist) — o `applicationId`/bundle id também precisam mudar, em mais lugares (`grep -rniE "nice.?radio"` na raiz do projeto ajuda a achar todos os lugares) |
 | Trocar o ícone do aplicativo | Editar as 3 imagens em [`assets/icon/`](assets/icon) e rodar `dart run flutter_launcher_icons` (veja "Ícones e imagens do projeto" abaixo) |
@@ -686,7 +690,7 @@ implementa:
 | Mudar as favoritas | [`lib/providers/favorites_provider.dart`](lib/providers/favorites_provider.dart) |
 | Mudar o alternador Favoritas/Todas, ou como as rádios duplicadas são unidas | [`lib/providers/stations_provider.dart`](lib/providers/stations_provider.dart) e [`lib/utils/station_lists.dart`](lib/utils/station_lists.dart) (a lógica) e [`lib/widgets/segmented_toggle.dart`](lib/widgets/segmented_toggle.dart) (o botão) |
 | Mudar como/onde os dados ficam salvos no celular | [`lib/services/storage_service.dart`](lib/services/storage_service.dart) — é o único lugar que fala com o armazenamento do aparelho |
-| Mudar a fonte das rádios (hoje é a Radio Browser API) | [`lib/services/radio_browser_service.dart`](lib/services/radio_browser_service.dart) |
+| Mudar de onde o app baixa a lista de rádios | [`lib/services/station_list_service.dart`](lib/services/station_list_service.dart); a lista é montada por [`tool/build_stations.py`](tool/build_stations.py) (veja [`stations/README.md`](stations/README.md)) |
 | Mudar como o estado (São Paulo, Bahia, etc.) é descoberto pelo GPS | [`lib/services/location_service.dart`](lib/services/location_service.dart) |
 | Mudar a lista/normalização dos 27 estados | [`lib/utils/brazilian_states.dart`](lib/utils/brazilian_states.dart) |
 | Mudar o atalho "Tocar rádio atual" no ícone do app | [`lib/services/quick_actions_service.dart`](lib/services/quick_actions_service.dart) |
@@ -768,15 +772,19 @@ nice-radio/
 │   ├── main.dart                 # ponto de entrada: Firebase, MaterialApp, onboarding-ou-home
 │   ├── app/
 │   │   └── platform_sync.dart    # liga o player ao widget da tela inicial, atalhos e ao retorno do app
+│   ├── l10n/                     # textos em português, inglês e espanhol
 │   ├── theme/
 │   │   └── app_theme.dart        # todas as cores e estilos, num só lugar
 │   ├── utils/
 │   │   ├── brazilian_states.dart # os 27 estados + reconhecimento de nomes
+│   │   ├── review_policy.dart    # quando pedir avaliação na loja
+│   │   ├── large_text.dart       # letra muito grande: tela principal centralizada
 │   │   └── station_lists.dart    # ordenar, unir duplicadas e buscar rádios (funções puras)
 │   ├── models/
 │   │   └── radio_station.dart    # o que é uma "rádio" dentro do app
 │   ├── services/                 # falam com a internet e o celular
-│   │   ├── radio_browser_service.dart  # busca as rádios na internet
+│   │   ├── station_list_service.dart   # baixa a lista de rádios
+│   │   ├── review_service.dart         # avaliação na loja
 │   │   ├── location_service.dart       # GPS → estado do Brasil
 │   │   ├── storage_service.dart        # tudo que é salvo no celular
 │   │   ├── system_volume_service.dart  # volume real do aparelho
@@ -817,6 +825,8 @@ nice-radio/
 │   │   ├── volume_card.dart            # cartão de volume com os botões +/-
 │   │   ├── sleep_button.dart           # botão "Dormir" do cabeçalho (lua + minutos)
 │   │   ├── sleep_options.dart          # opções do timer de dormir (tela Dormir)
+│   │   ├── home_header.dart            # topo: ícone, nome e os três botões
+│   │   ├── tuner_icon.dart             # a régua de sintonia desse botão
 │   │   ├── choose_station_button.dart  # botão "Escolher estação"
 │   │   └── no_state_selected.dart      # tela de "ainda não sabemos seu estado"
 │   └── screens/                  # as telas do app
@@ -866,6 +876,8 @@ importantes, e para que cada uma serve:
 | [`firebase_core`](https://pub.dev/packages/firebase_core) | Conecta o app ao projeto Firebase — base para os dois pacotes abaixo |
 | [`firebase_analytics`](https://pub.dev/packages/firebase_analytics) | Registra cliques em botões, qual rádio/estado é mais escolhido, e em qual tela a pessoa passa mais tempo |
 | [`firebase_crashlytics`](https://pub.dev/packages/firebase_crashlytics) | Envia relatórios de erro/crash — veja [`lib/services/analytics_service.dart`](lib/services/analytics_service.dart) |
+| [`in_app_review`](https://pub.dev/packages/in_app_review) | Pede a avaliação na loja e abre a página do app |
+| [`flutter_localizations`](https://docs.flutter.dev/ui/accessibility-and-internationalization/internationalization) e [`intl`](https://pub.dev/packages/intl) | Traduções (português, inglês, espanhol) |
 | [`marquee`](https://pub.dev/packages/marquee) | Faz o nome da rádio/música "andar" na tela quando é comprido demais para caber |
 | [`flutter_launcher_icons`](https://pub.dev/packages/flutter_launcher_icons) *(dev)* | Gera o ícone do app para Android/iOS/web a partir das imagens em `assets/icon/` |
 
@@ -917,8 +929,7 @@ estrutura de `lib/`) — é uma política do projeto, não uma sugestão.
 As exceções são os arquivos que falam direto com um player de áudio
 real ou com a rede, sem uma versão "falsa" para testar
 (`player_provider.dart`, `audio_player_handler.dart`,
-`audio_routing_service.dart`, `audio_interruption_pauser.dart` e
-`radio_browser_service.dart`) — por isso a lógica pura que dava para
+`audio_routing_service.dart` e `audio_interruption_pauser.dart`) — por isso a lógica pura que dava para
 separar (`ListeningTracker`, `PlayerState`, `station_lists.dart`) tem
 testes próprios.
 
