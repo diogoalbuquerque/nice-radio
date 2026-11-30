@@ -262,7 +262,8 @@
           <h3>Localização aproximada</h3>
           <p>Na primeira abertura, o app pede permissão de localização aproximada e a usa <strong>uma única
           vez</strong> para descobrir seu estado. As coordenadas ficam só na memória do aparelho: não são
-          gravadas nem enviadas por nós a nenhum servidor.</p>
+          gravadas nem enviadas por nós a nenhum servidor. O estado encontrado fica salvo no aparelho, e o nome dele
+          entra nas estatísticas de uso (seção 4).</p>
         </article>
         <article class="card">
           <span class="tag">Sempre</span>
@@ -349,13 +350,20 @@
       <p>Usado para saber quais botões são mais usados, em quais estados e emissoras o app é mais ouvido,
       quanto tempo as pessoas ouvem e para corrigir falhas. São coletados:</p>
       <ul>
-        <li>um identificador anônimo da instalação do aplicativo;</li>
-        <li>eventos de uso (por exemplo, toques em botões, estação tocada, estado escolhido, tempo de escuta);</li>
-        <li>dados técnicos quando o app trava (modelo do aparelho, versão do sistema e do aplicativo).</li>
+        <li>identificadores gerados para a instalação do aplicativo, que não dizem quem você é;</li>
+        <li>eventos de uso: toques em botões, telas abertas, estação tocada, estado escolhido e tempo de escuta;</li>
+        <li>informações que o Firebase registra sozinho: primeira abertura, sessões de uso, modelo do aparelho,
+        versão do sistema e do aplicativo e idioma. No Android, também a origem da instalação informada pela
+        loja;</li>
+        <li>região aproximada (como país e cidade), que o Google estima a partir do endereço IP. Ela não usa a
+        permissão de localização do aparelho;</li>
+        <li>dados técnicos quando o app trava ou apresenta erro.</li>
       </ul>
+      <p>O Firebase é usado <strong>somente para estatísticas de uso e correção de falhas</strong>. O app não tem
+      anúncios, não usa o identificador de publicidade do aparelho e não pede permissão de rastreamento.</p>
       <div class="callout warm">
-        <p>Esses dados <strong>não incluem nome, e-mail, telefone nem localização exata</strong> e não são
-        usados para anúncios. Eles são processados pelo Google, que pode armazená-los fora do Brasil. Saiba
+        <p>Esses dados <strong>não incluem nome, e-mail, telefone nem localização exata</strong>, e o app não os
+        usa para anúncios. Eles são processados pelo Google, que pode armazená-los fora do Brasil. Saiba
         mais em <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
       </div>
     </div>
@@ -405,8 +413,8 @@
         <li>revogar permissões a qualquer momento (para a localização, use os Ajustes do aparelho).</li>
       </ul>
       <p>Para solicitações sobre dados de uso, escreva para
-      <a href="mailto:shfumaca@gmail.com">shfumaca@gmail.com</a>. Como as estatísticas são anônimas, talvez não
-      seja possível identificar os registros de uma pessoa específica.</p>
+      <a href="mailto:shfumaca@gmail.com">shfumaca@gmail.com</a>. Como as estatísticas não são ligadas
+      ao seu nome nem a uma conta, talvez não seja possível identificar os registros de uma pessoa específica.</p>
     </div>
   </section>
 
