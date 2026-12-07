@@ -33,7 +33,7 @@
   "stationuuid": "5dc7a91f-c5b9-49aa-9c49-dd6fe31fb776",
   "name": "Rádio The Beatles (MP3)",
   "url": "http://stream.zeno.fm/6gnr5yq68nhvv",
-  "url_resolved": "http://stream-284.surfernetwork.com/6gnr5yq68nhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2Z25yNXlxNjhuaHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkhheEVPMElVUmVTZkc5YTAtcno5OFEiLCJpYXQiOjE3OTU3NzI5ODksImV4cCI6MTc5NTc3MzA0OX0.3atAN1LmucyxDCd4ugwUMpdN0FKjGWsNvx3ifPxVdy0",
+  "url_resolved": "http://stream-284.surfernetwork.com/6gnr5yq68nhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2Z25yNXlxNjhuaHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Imd6MngySlptUmV1RGxvRnRrWHdhWnciLCJpYXQiOjE3OTYyMjAwNjcsImV4cCI6MTc5NjIyMDEyN30.wyEhy7jh-6nmGYB1f-oSYj759PU5G0WFtOUOgT8igfo",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5dc7a91f-c5b9-49aa-9c49-dd6fe31fb776-6158940e8a.png",
   "tags": "1960s,1970s,classic rock,oldies,pop,the beatles",
   "state": "Goiás",
@@ -97,7 +97,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d4b4155c-a2a7-4a3a-b946-9eedc4c6231d-875ee680f1.png",
   "tags": "",
   "state": "Goias",
-  "bitrate": 128
+  "bitrate": 64
  },
  {
   "stationuuid": "eb129913-2c84-4272-b4da-ac0475989fb2",
@@ -163,7 +163,7 @@
   "stationuuid": "424a13aa-4d3a-4b90-9932-1957d0324ca1",
   "name": "Rádio Amado Batista",
   "url": "https://stream-282.surfernetwork.com/aeab6tt0yqruv",
-  "url_resolved": "https://stream-282.surfernetwork.com/aeab6tt0yqruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhZWFiNnR0MHlxcnV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjFnNkVRTlB0U3Q2cU13Uk1JUnhaWnciLCJpYXQiOjE3OTU3NTE3MjIsImV4cCI6MTc5NTc1MTc4Mn0.mOOWdgzVGhyx51q8qlMykKWVddPz1wjt_rrKK3q_0E8",
+  "url_resolved": "https://stream-282.surfernetwork.com/aeab6tt0yqruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhZWFiNnR0MHlxcnV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkxYenB2WWtVU1h1OHNIVHkycXhpc3ciLCJpYXQiOjE3OTYxODUwMTYsImV4cCI6MTc5NjE4NTA3Nn0.LLzFqAZ6r8HNxRTt0u21z2vstk3F8CpK22HL1qRHHHQ",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/424a13aa-4d3a-4b90-9932-1957d0324ca1-dcdd94ede7.png",
   "tags": "brega,mpb,música sertaneja",
   "state": "Goiás",
@@ -208,6 +208,16 @@
   "tags": "gospel",
   "state": "Goiás",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "4cc3a060-9993-4e65-a879-920d51935688",
+  "name": "P8 The Anthemz Goiânia",
+  "url": "https://stream.zeno.fm/u95ve61rmm0uv",
+  "url_resolved": "https://stream-176.surfernetwork.com/u95ve61rmm0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1OTV2ZTYxcm1tMHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJJZ1JTSENpZVM5S29vNUhXcURUdGVnIiwiaWF0IjoxNzk2MDc5MTE3LCJleHAiOjE3OTYwNzkxNzd9.eZinY_aaGk_k_IVaEIk4b3zEVu7eNYDOp4F0-zpiOdY",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4cc3a060-9993-4e65-a879-920d51935688-80b736298c.png",
+  "tags": "dance,hits,pop",
+  "state": "Goiás",
+  "bitrate": 64
  },
  {
   "stationuuid": "4eca04fa-8ee1-48d7-bf76-4da8aadf4e21",

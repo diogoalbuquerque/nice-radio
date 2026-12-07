@@ -110,6 +110,16 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "98652e1f-f81f-430e-b5bd-f1a074db5aca",
+  "name": "Rádio Verdade Brasil",
+  "url": "https://radio.radioverdadebrasil.com/listen/radio_verdade_brasil_/radio.mp3",
+  "url_resolved": "https://radio.radioverdadebrasil.com/listen/radio_verdade_brasil_/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/98652e1f-f81f-430e-b5bd-f1a074db5aca-591b68804d.png",
+  "tags": "gospel",
+  "state": "Espírito Santo",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "33b3e547-375e-4674-bcdf-f28968ac1111",
   "name": "Rádio Nova Onda 104.9 FM",
   "url": "https://virtues.live:8076/stream",

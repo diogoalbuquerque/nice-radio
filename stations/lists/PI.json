@@ -43,7 +43,7 @@
   "stationuuid": "d649e7e1-d7a8-4790-a8d9-6a9f76a2a7cf",
   "name": "Rádio Nação Vitoriosa",
   "url": "http://stream.zeno.fm/2rsloyfvsy9tv",
-  "url_resolved": "http://stream-179.surfernetwork.com/2rsloyfvsy9tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIycnNsb3lmdnN5OXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjhlYm4zVHlrUW0yOEc0SVZIUkVSV2ciLCJpYXQiOjE3OTU3NDY2NzcsImV4cCI6MTc5NTc0NjczN30.4kjL343B6mcTFgxrC3cf0ffVbtvmTV3Qi_YfNdraKh8",
+  "url_resolved": "http://stream-179.surfernetwork.com/2rsloyfvsy9tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIycnNsb3lmdnN5OXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImE3QzFXcnY1U2gyMzNTdFd5QzVEX3ciLCJpYXQiOjE3OTYxNzkxNzQsImV4cCI6MTc5NjE3OTIzNH0.c_AFmyexa24_wXMY6BzTjPtQeka_z2-y_dg10kC7nvs",
   "favicon": "",
   "tags": "",
   "state": "Piaui",
@@ -110,16 +110,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "fad2e203-1ee2-4fcf-8e6b-35a7934f8676",
-  "name": "Rádio Super Brega",
-  "url": "https://stm7.xcast.com.br:10142/stream",
-  "url_resolved": "https://stm7.xcast.com.br:10142/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fad2e203-1ee2-4fcf-8e6b-35a7934f8676-ca01049d4b.png",
-  "tags": "brega,forró",
-  "state": "Piauí",
-  "bitrate": 64
- },
- {
   "stationuuid": "b9e50f9f-420a-40c4-9a19-697030dc3fff",
   "name": "Rádio Brasil Forró",
   "url": "https://stm10.xcast.com.br:9296/stream",
@@ -140,14 +130,14 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "f98b8684-e74c-417b-b763-2bef47fa0098",
-  "name": "Rádio Som do Céu",
-  "url": "https://radiosnet.site/stream/radiosomdoceu",
-  "url_resolved": "https://radiosnet.site/stream/radiosomdoceu",
-  "favicon": "",
-  "tags": "christian,gospel,religious",
+  "stationuuid": "fad2e203-1ee2-4fcf-8e6b-35a7934f8676",
+  "name": "Rádio Super Brega",
+  "url": "https://stm7.xcast.com.br:10142/stream",
+  "url_resolved": "https://stm7.xcast.com.br:10142/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fad2e203-1ee2-4fcf-8e6b-35a7934f8676-ca01049d4b.png",
+  "tags": "brega,forró",
   "state": "Piauí",
-  "bitrate": 128
+  "bitrate": 64
  },
  {
   "stationuuid": "f0a273b9-4be0-47d9-b233-866e3f54e2c1",
@@ -155,6 +145,16 @@
   "url": "https://radiosnet.site/stream/radioestacaogospeloficial",
   "url_resolved": "https://radiosnet.site/stream/radioestacaogospeloficial",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f0a273b9-4be0-47d9-b233-866e3f54e2c1-f0937aab65.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "f98b8684-e74c-417b-b763-2bef47fa0098",
+  "name": "Rádio Som do Céu",
+  "url": "https://radiosnet.site/stream/radiosomdoceu",
+  "url_resolved": "https://radiosnet.site/stream/radiosomdoceu",
+  "favicon": "",
   "tags": "christian,gospel,religious",
   "state": "Piauí",
   "bitrate": 128

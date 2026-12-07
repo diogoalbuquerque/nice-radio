@@ -48,5 +48,25 @@
   "tags": "",
   "state": "Pará",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "c64ce3ef-f4b1-422e-9d2d-1effbd1bd74d",
+  "name": "Web rádio cidade",
+  "url": "https://cp-1.owh.radio.br/listen/owh_s35615/radio-mp3",
+  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35615/radio-mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c64ce3ef-f4b1-422e-9d2d-1effbd1bd74d-13ead8bd64.png",
+  "tags": "popular",
+  "state": "Pará",
+  "bitrate": 96
+ },
+ {
+  "stationuuid": "e46fc126-2cd3-4a55-afda-6e114e8cf6ab",
+  "name": "OWH_S35639",
+  "url": "https://cp-1.owh.radio.br/listen/owh_s35639/radio-mp3",
+  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35639/radio-mp3",
+  "favicon": "",
+  "tags": "popular",
+  "state": "Pará",
+  "bitrate": 96
  }
 ]

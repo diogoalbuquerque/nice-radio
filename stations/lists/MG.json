@@ -63,10 +63,20 @@
   "stationuuid": "cab8d5ed-4b9a-4fff-abde-a9d07032529d",
   "name": "Liberdade 92.9 (Belo Horizonte - MG)",
   "url": "http://8335.brasilstream.com.br/stream.m3u",
-  "url_resolved": "http://srv15.brasilstream.com.br:8335/stream",
+  "url_resolved": "http://srv14.brasilstream.com.br:8335/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cab8d5ed-4b9a-4fff-abde-a9d07032529d-afdd3588c9.png",
   "tags": "sertanejo",
   "state": "Minas Gerais",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "b0d6222c-8bf8-4fe9-8666-e4b66f7a9057",
+  "name": "Rádio Café Viola",
+  "url": "https://stm6.xcast.com.br:9328/;?1685284162874",
+  "url_resolved": "https://stm6.xcast.com.br:9328/;?1685284162874",
+  "favicon": "",
+  "tags": "sertaneja,sertanejo,sertanejo raiz",
+  "state": "Minas Gerais Brasil",
   "bitrate": 128
  },
  {
@@ -78,16 +88,6 @@
   "tags": "",
   "state": "Minas Gerais",
   "bitrate": 64
- },
- {
-  "stationuuid": "b0d6222c-8bf8-4fe9-8666-e4b66f7a9057",
-  "name": "Rádio Café Viola",
-  "url": "https://stm6.xcast.com.br:9328/;?1685284162874",
-  "url_resolved": "https://stm6.xcast.com.br:9328/;?1685284162874",
-  "favicon": "",
-  "tags": "sertaneja,sertanejo,sertanejo raiz",
-  "state": "Minas Gerais Brasil",
-  "bitrate": 128
  },
  {
   "stationuuid": "3998f9ae-ed80-4319-8109-0acb29efb256",
@@ -397,7 +397,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/327d35f3-ddea-48bb-ba97-632d38c5890b-298e8bdfed.png",
   "tags": "alternative,alternative / indie,alternative rock,brazilian rock,modern rock,pop rock,rock",
   "state": "Minas Gerais",
-  "bitrate": 128
+  "bitrate": 96
  },
  {
   "stationuuid": "b9ab2a19-2a03-4a59-928f-73b8b056891b",
@@ -453,7 +453,7 @@
   "stationuuid": "0db29eac-2354-4cd6-8fcc-1810993bce03",
   "name": "Musirama FM 92.1 MHz ZYC709 (Sete Lagoas - MG)",
   "url": "https://ice.fabricahost.com.br/musirama",
-  "url_resolved": "https://f100.fabricahost.com.br/musirama?f=1795758359N01M8DRM10HWXP6HM7PQP42WXPN&tid=01M8DRM10H3ANGK4MH150DCPA5",
+  "url_resolved": "https://f108.fabricahost.com.br/musirama?f=1796190861N01M8TN2Y1C48RZ57DC0D4V8Y5N&tid=01M8TN2Y1CR2AZN57RK6WD4TWT",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0db29eac-2354-4cd6-8fcc-1810993bce03-96261f315f.png",
   "tags": "brazilian music,misc",
   "state": "Minas Gerais",
@@ -660,16 +660,6 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "dd921cac-7264-49dd-aeac-47ecb5c4f100",
-  "name": "Rádio Ponte Nova FM 89.7 MHz (Ponte Nova - MG)",
-  "url": "http://wz1.dnip.com.br:1935/pontenova/pontenova.stream/playlist.m3u8",
-  "url_resolved": "http://wz1.dnip.com.br:1935/pontenova/pontenova.stream/playlist.m3u8",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dd921cac-7264-49dd-aeac-47ecb5c4f100-c2ed819734.png",
-  "tags": "misc",
-  "state": "Minas Gerais",
-  "bitrate": 128
- },
- {
   "stationuuid": "65631bce-f20e-4cda-a420-eb11bbe3aa5c",
   "name": "Rádio Café Viola",
   "url": "https://stm6.xcast.com.br:9328/",
@@ -677,6 +667,16 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/65631bce-f20e-4cda-a420-eb11bbe3aa5c-e61dc13135.png",
   "tags": "",
   "state": "Patos de Minas, Minas Gerais Brasil",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "dd921cac-7264-49dd-aeac-47ecb5c4f100",
+  "name": "Rádio Ponte Nova FM 89.7 MHz (Ponte Nova - MG)",
+  "url": "http://wz1.dnip.com.br:1935/pontenova/pontenova.stream/playlist.m3u8",
+  "url_resolved": "http://wz1.dnip.com.br:1935/pontenova/pontenova.stream/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dd921cac-7264-49dd-aeac-47ecb5c4f100-c2ed819734.png",
+  "tags": "misc",
+  "state": "Minas Gerais",
   "bitrate": 128
  },
  {
@@ -730,6 +730,26 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "609182ef-e88a-4fbe-99ae-68f5fe7c8579",
+  "name": "Psybrazil - Main",
+  "url": "https://radio.psybrazil.com.br/psybr",
+  "url_resolved": "https://radio.psybrazil.com.br/psybr",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/609182ef-e88a-4fbe-99ae-68f5fe7c8579-59de00d3c5.png",
+  "tags": "electronic,psychedelic,psytrance",
+  "state": "Minas Gerais",
+  "bitrate": 256
+ },
+ {
+  "stationuuid": "a8368d61-2e7c-47c9-8ae2-943fe5b2fff5",
+  "name": "Psybrazil - LowBPM",
+  "url": "https://radio.psybrazil.com.br/lowbpm",
+  "url_resolved": "https://radio.psybrazil.com.br/lowbpm",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a8368d61-2e7c-47c9-8ae2-943fe5b2fff5-e0858b81d8.png",
+  "tags": "electronic,minimal techno,psytrance",
+  "state": "Minas Gerais",
+  "bitrate": 256
+ },
+ {
   "stationuuid": "dccc4010-9c0a-489b-a216-d47df5e4bafd",
   "name": "Rádio Bom Sucesso 95.5 FM",
   "url": "http://euroticast5.euroti.com.br:8110/stream",
@@ -750,6 +770,36 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "d5c86265-5c96-4d18-a206-0d6c8cdad0b3",
+  "name": "Viola Viva Instrumental",
+  "url": "https://centova.euroti.com.br:20191//stream",
+  "url_resolved": "https://centova.euroti.com.br:20191//stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d5c86265-5c96-4d18-a206-0d6c8cdad0b3-673aef4eca.png",
+  "tags": "caipira,folclore,modao",
+  "state": "Minas Gerais",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "ca715499-e254-4609-8823-a1a533339246",
+  "name": "Psybrazil - Electro",
+  "url": "https://radio.psybrazil.com.br/electro",
+  "url_resolved": "https://radio.psybrazil.com.br/electro",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ca715499-e254-4609-8823-a1a533339246-087f8d44b4.png",
+  "tags": "electronic,house,progressive",
+  "state": "Minas Gerais",
+  "bitrate": 192
+ },
+ {
+  "stationuuid": "93325b02-1b6b-4602-b18e-9356129d54ca",
+  "name": "Psybrazil - Progressive",
+  "url": "https://radio.psybrazil.com.br/progressive",
+  "url_resolved": "https://radio.psybrazil.com.br/progressive",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/93325b02-1b6b-4602-b18e-9356129d54ca-8d2b282601.png",
+  "tags": "hard techno,progressive,techno",
+  "state": "Minas Gerais",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "aba56ee3-be9c-4b85-add0-c748b679fbfb",
   "name": "Jovem Pan BH",
   "url": "https://8062.brasilstream.com.br/stream",
@@ -758,6 +808,16 @@
   "tags": "entertainment,music,pop",
   "state": "Minas Gerais",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "c41ca905-b8fc-4d4c-9678-791c4650f22c",
+  "name": "Pagode pra Valer",
+  "url": "https://stm15.xcast.com.br:12534/;",
+  "url_resolved": "https://stm15.xcast.com.br:12534/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c41ca905-b8fc-4d4c-9678-791c4650f22c-0289a796ac.png",
+  "tags": "pagode,samba",
+  "state": "Minas Gerais",
+  "bitrate": 128
  },
  {
   "stationuuid": "f0ba63f6-43e7-4fcc-8db7-d62f731fa88f",
@@ -770,24 +830,24 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "609182ef-e88a-4fbe-99ae-68f5fe7c8579",
-  "name": "Psybrazil - Main",
-  "url": "https://radio.psybrazil.com.br/psybr",
-  "url_resolved": "https://radio.psybrazil.com.br/psybr",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/609182ef-e88a-4fbe-99ae-68f5fe7c8579-59de00d3c5.png",
+  "stationuuid": "64ed000d-85be-4a30-ad96-a8b34d09c02f",
+  "name": "Psybrazil - Dumangue",
+  "url": "https://radio.psybrazil.com.br/dumangue",
+  "url_resolved": "https://radio.psybrazil.com.br/dumangue",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/64ed000d-85be-4a30-ad96-a8b34d09c02f-bf29a9b762.png",
   "tags": "electronic,psychedelic,psytrance",
   "state": "Minas Gerais",
-  "bitrate": 256
+  "bitrate": 192
  },
  {
-  "stationuuid": "a8368d61-2e7c-47c9-8ae2-943fe5b2fff5",
-  "name": "Psybrazil - LowBPM",
-  "url": "https://radio.psybrazil.com.br/lowbpm",
-  "url_resolved": "https://radio.psybrazil.com.br/lowbpm",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a8368d61-2e7c-47c9-8ae2-943fe5b2fff5-e0858b81d8.png",
-  "tags": "electronic,minimal techno,psytrance",
+  "stationuuid": "293a9c9f-d3f8-4ce5-a074-7caa268c5dac",
+  "name": "Itatiaia FM 105.3 MHz (Juiz de Fora/MG)",
+  "url": "https://8372.brasilstream.com.br/stream",
+  "url_resolved": "https://8372.brasilstream.com.br/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/293a9c9f-d3f8-4ce5-a074-7caa268c5dac-239659e4fe.png",
+  "tags": "",
   "state": "Minas Gerais",
-  "bitrate": 256
+  "bitrate": 64
  },
  {
   "stationuuid": "7055ef6e-d084-4fa6-a98b-75de2d76dc35",
@@ -810,36 +870,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "d5c86265-5c96-4d18-a206-0d6c8cdad0b3",
-  "name": "Viola Viva Instrumental",
-  "url": "https://centova.euroti.com.br:20191//stream",
-  "url_resolved": "https://centova.euroti.com.br:20191//stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d5c86265-5c96-4d18-a206-0d6c8cdad0b3-673aef4eca.png",
-  "tags": "caipira,folclore,modao",
-  "state": "Minas Gerais",
-  "bitrate": 128
- },
- {
-  "stationuuid": "293a9c9f-d3f8-4ce5-a074-7caa268c5dac",
-  "name": "Itatiaia FM 105.3 MHz (Juiz de Fora/MG)",
-  "url": "https://8372.brasilstream.com.br/stream",
-  "url_resolved": "https://8372.brasilstream.com.br/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/293a9c9f-d3f8-4ce5-a074-7caa268c5dac-239659e4fe.png",
-  "tags": "",
-  "state": "Minas Gerais",
-  "bitrate": 64
- },
- {
-  "stationuuid": "93325b02-1b6b-4602-b18e-9356129d54ca",
-  "name": "Psybrazil - Progressive",
-  "url": "https://radio.psybrazil.com.br/progressive",
-  "url_resolved": "https://radio.psybrazil.com.br/progressive",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/93325b02-1b6b-4602-b18e-9356129d54ca-8d2b282601.png",
-  "tags": "hard techno,progressive,techno",
-  "state": "Minas Gerais",
-  "bitrate": 128
- },
- {
   "stationuuid": "75a77837-026a-4346-8cb3-1e15f0787fe3",
   "name": "Web Rádio Fraternidade",
   "url": "https://paineldj5.com.br:2100/stream?type=.mp3",
@@ -848,66 +878,6 @@
   "tags": "espiritismo,espiritual,rádio espírita",
   "state": "Minas Gerais Brasil",
   "bitrate": 64
- },
- {
-  "stationuuid": "64ed000d-85be-4a30-ad96-a8b34d09c02f",
-  "name": "Psybrazil - Dumangue",
-  "url": "https://radio.psybrazil.com.br/dumangue",
-  "url_resolved": "https://radio.psybrazil.com.br/dumangue",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/64ed000d-85be-4a30-ad96-a8b34d09c02f-bf29a9b762.png",
-  "tags": "electronic,psychedelic,psytrance",
-  "state": "Minas Gerais",
-  "bitrate": 192
- },
- {
-  "stationuuid": "ca715499-e254-4609-8823-a1a533339246",
-  "name": "Psybrazil - Electro",
-  "url": "https://radio.psybrazil.com.br/electro",
-  "url_resolved": "https://radio.psybrazil.com.br/electro",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ca715499-e254-4609-8823-a1a533339246-087f8d44b4.png",
-  "tags": "electronic,house,progressive",
-  "state": "Minas Gerais",
-  "bitrate": 192
- },
- {
-  "stationuuid": "c41ca905-b8fc-4d4c-9678-791c4650f22c",
-  "name": "Pagode pra Valer",
-  "url": "https://stm15.xcast.com.br:12534/;",
-  "url_resolved": "https://stm15.xcast.com.br:12534/;",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c41ca905-b8fc-4d4c-9678-791c4650f22c-0289a796ac.png",
-  "tags": "pagode,samba",
-  "state": "Minas Gerais",
-  "bitrate": 128
- },
- {
-  "stationuuid": "36cb3478-f5ad-4bf1-a387-2a3b440b013f",
-  "name": "Benchi FM",
-  "url": "https://radio.pevaio.top/listen/benchi/radio.mp3",
-  "url_resolved": "https://radio.pevaio.top/listen/benchi/radio.mp3",
-  "favicon": "",
-  "tags": "eclectic",
-  "state": "Minas Gerais",
-  "bitrate": 192
- },
- {
-  "stationuuid": "4034497d-cbcc-4a14-8ef3-ad9f15293c00",
-  "name": "Rádio Grande Vale 93.1 FM",
-  "url": "https://sonicpanel.oficialserver.com:7004/;stream.nsv&type=ac+",
-  "url_resolved": "https://sonicpanel.oficialserver.com:7004/;stream.nsv&type=ac+",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4034497d-cbcc-4a14-8ef3-ad9f15293c00-96026b6261.png",
-  "tags": "brazilian music,brazilian pop,sertanejo",
-  "state": "Minas Gerais",
-  "bitrate": 48
- },
- {
-  "stationuuid": "13f079c2-cfb8-4d7d-8c77-aca6bd0f8608",
-  "name": "Rádio jovem pan 107,3 FM Varginha",
-  "url": "https://server01.ouvir.radio.br:8042/stream",
-  "url_resolved": "https://server01.ouvir.radio.br:8042/stream",
-  "favicon": "",
-  "tags": "jovem,top 40",
-  "state": "Minas Gerais Brasil",
-  "bitrate": 32
  },
  {
   "stationuuid": "2dbfee14-d5a9-4a26-aee2-3c54a7c5b599",
@@ -930,6 +900,26 @@
   "bitrate": 96
  },
  {
+  "stationuuid": "4034497d-cbcc-4a14-8ef3-ad9f15293c00",
+  "name": "Rádio Grande Vale 93.1 FM",
+  "url": "https://sonicpanel.oficialserver.com:7004/;stream.nsv&type=ac+",
+  "url_resolved": "https://sonicpanel.oficialserver.com:7004/;stream.nsv&type=ac+",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4034497d-cbcc-4a14-8ef3-ad9f15293c00-96026b6261.png",
+  "tags": "brazilian music,brazilian pop,sertanejo",
+  "state": "Minas Gerais",
+  "bitrate": 48
+ },
+ {
+  "stationuuid": "13f079c2-cfb8-4d7d-8c77-aca6bd0f8608",
+  "name": "Rádio jovem pan 107,3 FM Varginha",
+  "url": "https://server01.ouvir.radio.br:8042/stream",
+  "url_resolved": "https://server01.ouvir.radio.br:8042/stream",
+  "favicon": "",
+  "tags": "jovem,top 40",
+  "state": "Minas Gerais Brasil",
+  "bitrate": 32
+ },
+ {
   "stationuuid": "c08d9307-11d0-425b-a0ab-3adc0f734a98",
   "name": "Rádio 98.1 FM",
   "url": "https://9526.brasilstream.com.br/stream?1771933780794",
@@ -948,6 +938,16 @@
   "tags": "brazilian,latin,mpb,rock",
   "state": "Minas Gerais",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "eef39d40-44ad-4281-b5be-f50410b2ec7f",
+  "name": "Rádio Eldorado 87.9 FM - Paracatu MG",
+  "url": "https://srv2.braudio.com.br/7174",
+  "url_resolved": "https://srv2.braudio.com.br/7174",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/eef39d40-44ad-4281-b5be-f50410b2ec7f-505113a02c.png",
+  "tags": "ecletica,música pop,pop rock,sertaneja",
+  "state": "Minas Gerais",
+  "bitrate": 128
  },
  {
   "stationuuid": "9f71efdf-0c84-4c52-9e2c-48b7d87948f3",

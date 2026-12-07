@@ -58,5 +58,95 @@
   "tags": "",
   "state": "Mato Grosso",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "275cc44b-4c23-4e6d-88a0-a3111dcab109",
+  "name": "P6 PopAsia",
+  "url": "https://ec5.yesstreaming.net:1360/stream",
+  "url_resolved": "https://ec5.yesstreaming.net:1360/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/275cc44b-4c23-4e6d-88a0-a3111dcab109-2ea0f8ab01.png",
+  "tags": "c-pop,j-pop,k-pop",
+  "state": "Mato Grosso",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "e43c6db8-a1e7-4ae6-a3cb-7a67f54d5af7",
+  "name": "P7 Nosta",
+  "url": "https://mais-tuner-replay-production.up.railway.app/live/p7",
+  "url_resolved": "https://mais-tuner-replay-production.up.railway.app/live/p7",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e43c6db8-a1e7-4ae6-a3cb-7a67f54d5af7-c7bc93a686.png",
+  "tags": "classic hits,pop",
+  "state": "Mato Grosso",
+  "bitrate": 135
+ },
+ {
+  "stationuuid": "b397caa7-810a-4b5b-bafc-0509dd79575d",
+  "name": "P5 Hits",
+  "url": "https://ec5.yesstreaming.net:1155/stream",
+  "url_resolved": "https://ec5.yesstreaming.net:1155/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b397caa7-810a-4b5b-bafc-0509dd79575d-7645781772.png",
+  "tags": "brasil,pop,top 40",
+  "state": "Mato Grosso",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "3970d64c-f68f-40ab-954e-157fd2f3fae1",
+  "name": "P12 Hitmix",
+  "url": "https://ec5.yesstreaming.net:2130/;?type=http&nocache=1788151963",
+  "url_resolved": "https://ec5.yesstreaming.net:2130/;?type=http&nocache=1788151963",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3970d64c-f68f-40ab-954e-157fd2f3fae1-0bbd050c0e.png",
+  "tags": "hits,mix,pop",
+  "state": "Mato Grosso",
+  "bitrate": 192
+ },
+ {
+  "stationuuid": "df128ba3-2a1f-4edc-accb-097deb81ab40",
+  "name": "Rádio Mais Cuiabá",
+  "url": "https://hts01.brascast.com:12102/live",
+  "url_resolved": "https://hts01.brascast.com:12102/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/df128ba3-2a1f-4edc-accb-097deb81ab40-f33934c4a9.png",
+  "tags": "adult contemporary,pop,top 40",
+  "state": "Mato Grosso",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "3fa68716-1969-42ce-9035-cfcc94cd0b8d",
+  "name": "Rádio Mais Poconé",
+  "url": "https://stream03.dghost.com.br:8410/stream?_ic2=1783808616614",
+  "url_resolved": "https://stream03.dghost.com.br:8410/stream?_ic2=1783808616614",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3fa68716-1969-42ce-9035-cfcc94cd0b8d-8b57f5f0ec.png",
+  "tags": "hits,pop",
+  "state": "Mato Grosso",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "7b118193-915f-4d15-bd4c-ec658ee3ec35",
+  "name": "PNS Novo Som",
+  "url": "https://ec5.yesstreaming.net:1370/hls/stream_8_aac.m3u8",
+  "url_resolved": "https://ec5.yesstreaming.net:1370/hls/stream_8_aac.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7b118193-915f-4d15-bd4c-ec658ee3ec35-9d4f570413.png",
+  "tags": "alternative,indie,pop",
+  "state": "Mato Grosso",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "fc6adc0b-04c6-4520-a4ca-e6c603cd2f5d",
+  "name": "NRG Rádio Energia",
+  "url": "https://ec5.yesstreaming.net:1370/hls/stream_7_aac.m3u8",
+  "url_resolved": "https://ec5.yesstreaming.net:1370/hls/stream_7_aac.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fc6adc0b-04c6-4520-a4ca-e6c603cd2f5d-66b5138648.png",
+  "tags": "dance,electronic,hits",
+  "state": "Mato Grosso",
+  "bitrate": 192
+ },
+ {
+  "stationuuid": "c8fb890f-59b5-494a-9af3-a68cb11851b5",
+  "name": "MAIS EXTRA HD",
+  "url": "https://ec5.yesstreaming.net:1740/stream",
+  "url_resolved": "https://ec5.yesstreaming.net:1740/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c8fb890f-59b5-494a-9af3-a68cb11851b5-0dcac5a1d6.png",
+  "tags": "hits,pop",
+  "state": "Mato Grosso",
+  "bitrate": 0
  }
 ]

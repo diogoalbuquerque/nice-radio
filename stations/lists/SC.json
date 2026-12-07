@@ -53,7 +53,7 @@
   "stationuuid": "a071f06e-e7a2-4379-b9c9-3ca331f1db48",
   "name": "Jovem Pan FM - Blumenau - SC",
   "url": "https://ice.fabricahost.com.br/jpblumenau",
-  "url_resolved": "https://f108.fabricahost.com.br/jpblumenau?f=1795745503N01M8DCBNSE7BV4ZTW2F099NQWC&tid=01M8DCBNSED6VYH6TX0EJ5XHTJ",
+  "url_resolved": "https://f108.fabricahost.com.br/jpblumenau?f=1796182758N01M8TDBNH71PRDCDMH6TRG01PY&tid=01M8TDBNH7Z1C6NT31X2FXMCB9",
   "favicon": "",
   "tags": "brazilian pop,contemporary hits radio,dance,electronic dance music,eurodance,jovem,pop,pop rock,top 40",
   "state": "Santa Catarina",
@@ -73,7 +73,7 @@
   "stationuuid": "2776340d-7615-4c03-ab16-59a058c26c94",
   "name": "Rádio Atlântida FM Florianópolis",
   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ATL_FLO.mp3",
-  "url_resolved": "https://27393.live.streamtheworld.com:443/ATL_FLO.mp3",
+  "url_resolved": "https://26493.live.streamtheworld.com:443/ATL_FLO.mp3",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2776340d-7615-4c03-ab16-59a058c26c94-0405a7f223.png",
   "tags": "pop rock",
   "state": "Santa Catarina",
@@ -100,10 +100,20 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "1445d0a2-372d-43cd-80b8-586557985b9b",
+  "name": "GOLD CLASSIC",
+  "url": "https://centova2.svdns.com.br:20009/stream",
+  "url_resolved": "https://centova2.svdns.com.br:20009/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1445d0a2-372d-43cd-80b8-586557985b9b-c859c69ea3.png",
+  "tags": "60's & 70's,flashback",
+  "state": "Santa Catarina, SC",
+  "bitrate": 160
+ },
+ {
   "stationuuid": "a40bf14b-ad2a-4c21-8628-c0ac7c855e55",
   "name": "Atlantida Blumenau",
   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ATL_BLU.mp3",
-  "url_resolved": "https://24383.live.streamtheworld.com:443/ATL_BLU.mp3",
+  "url_resolved": "https://27393.live.streamtheworld.com:443/ATL_BLU.mp3",
   "favicon": "",
   "tags": "",
   "state": "Santa Catarina, SC",
@@ -118,16 +128,6 @@
   "tags": "brazil",
   "state": "Santa Catarina",
   "bitrate": 64
- },
- {
-  "stationuuid": "1445d0a2-372d-43cd-80b8-586557985b9b",
-  "name": "GOLD CLASSIC",
-  "url": "https://centova2.svdns.com.br:20009/stream",
-  "url_resolved": "https://centova2.svdns.com.br:20009/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1445d0a2-372d-43cd-80b8-586557985b9b-c859c69ea3.png",
-  "tags": "60's & 70's,flashback",
-  "state": "Santa Catarina, SC",
-  "bitrate": 160
  },
  {
   "stationuuid": "2837e1ca-98bd-40dd-9cf9-eaee44dab925",
@@ -160,26 +160,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "697279d0-dccb-4773-a49f-1c856aca4617",
-  "name": "Massa FM Capinzal",
-  "url": "https://paineldj.com.br:20004/live",
-  "url_resolved": "https://paineldj.com.br:20004/live",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/697279d0-dccb-4773-a49f-1c856aca4617-7ad4454100.png",
-  "tags": "",
-  "state": "Santa Catarina, SC",
-  "bitrate": 128
- },
- {
-  "stationuuid": "3d7b7836-b2e3-4fe4-b594-78f5681ea746",
-  "name": "Rádio Condá",
-  "url": "https://stm10.virtualcast.com.br:8292/conda",
-  "url_resolved": "https://stm10.virtualcast.com.br:8292/conda",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3d7b7836-b2e3-4fe4-b594-78f5681ea746-2d751a9646.png",
-  "tags": "esportes,futebol,gauchesca,popular",
-  "state": "Santa Catarina, SC",
-  "bitrate": 56
- },
- {
   "stationuuid": "71b0ee14-a29d-458d-be4c-9ffdf53d2f95",
   "name": "Rádio São Bento FM - RSB 90.3",
   "url": "https://cast2.youngtech.radio.br/listen/saobento903fm/radio",
@@ -198,6 +178,26 @@
   "tags": "",
   "state": "Santa Catarina, SC",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "697279d0-dccb-4773-a49f-1c856aca4617",
+  "name": "Massa FM Capinzal",
+  "url": "https://paineldj.com.br:20004/live",
+  "url_resolved": "https://paineldj.com.br:20004/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/697279d0-dccb-4773-a49f-1c856aca4617-7ad4454100.png",
+  "tags": "",
+  "state": "Santa Catarina, SC",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "3d7b7836-b2e3-4fe4-b594-78f5681ea746",
+  "name": "Rádio Condá",
+  "url": "https://stm10.virtualcast.com.br:8292/conda",
+  "url_resolved": "https://stm10.virtualcast.com.br:8292/conda",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3d7b7836-b2e3-4fe4-b594-78f5681ea746-2d751a9646.png",
+  "tags": "esportes,futebol,gauchesca,popular",
+  "state": "Santa Catarina, SC",
+  "bitrate": 56
  },
  {
   "stationuuid": "468ededb-bcb3-452b-bdaf-03f3ec3e620a",
@@ -307,7 +307,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/372e4555-def0-4848-bc68-fe567650801b-778cb9b525.png",
   "tags": "",
   "state": "Santa Catarina, SC",
-  "bitrate": 135
+  "bitrate": 133
  },
  {
   "stationuuid": "4c74936f-f6c9-4a63-be3b-23172b176ac3",
@@ -380,12 +380,32 @@
   "bitrate": 0
  },
  {
+  "stationuuid": "8628edce-aa5b-43a7-8ccb-85512bfb362a",
+  "name": "Rádio Cambirela - Virtual,mas real.",
+  "url": "https://stm1.srvif.com:7244/stream",
+  "url_resolved": "https://stm1.srvif.com:7244/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Santa Catarina,SC",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "269e3b89-1683-450b-bd35-a91b2a2766ac",
   "name": "Tropical FM Treze Tílias",
   "url": "https://share.google/dAZgk6qoQ2MvpbiIB",
   "url_resolved": "https://share.google/dAZgk6qoQ2MvpbiIB",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/269e3b89-1683-450b-bd35-a91b2a2766ac-0fee0d2511.png",
   "tags": "gaucha,pop,sertaneja",
+  "state": "Santa Catarina",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "1b29dcce-1472-4925-9c67-3ddb56916ed7",
+  "name": "Rádio Magia 107.3 FM",
+  "url": "https://play.wisestream.io/magiafm",
+  "url_resolved": "https://play.wisestream.io/magiafm",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1b29dcce-1472-4925-9c67-3ddb56916ed7-7e65a73fdc.png",
+  "tags": "",
   "state": "Santa Catarina",
   "bitrate": 128
  },
@@ -398,6 +418,16 @@
   "tags": "pop,rock,sertanejo",
   "state": "Santa Catarina, SC",
   "bitrate": 80
+ },
+ {
+  "stationuuid": "887f57ae-452a-4fdb-9f8b-c4ec113e9419",
+  "name": "Rádio Conexão Total",
+  "url": "https://stm26.xcast.com.br:9840/stream",
+  "url_resolved": "https://stm26.xcast.com.br:9840/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/887f57ae-452a-4fdb-9f8b-c4ec113e9419-0fe4dc5b2d.png",
+  "tags": "brazilian music,pop,sertanejo",
+  "state": "Santa Catarina, SC",
+  "bitrate": 192
  },
  {
   "stationuuid": "fdbb0339-e51d-4922-bd90-0f556b9967cc",

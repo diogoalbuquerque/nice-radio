@@ -127,7 +127,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/722f6b0d-0bdd-42d7-9c85-61fa474f6e0d-aadc16994f.png",
   "tags": "",
   "state": "Paraíba",
-  "bitrate": 128
+  "bitrate": 64
  },
  {
   "stationuuid": "c593daee-3e50-45db-a208-4eaed1be8165",
@@ -138,5 +138,15 @@
   "tags": "",
   "state": "Paraiba",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "692acc84-76e4-431a-848b-8b99b1ec0ce4",
+  "name": "Serra Branca FM",
+  "url": "https://serrabrancafm.jmvstream.com/stream](https://serrabrancafm.jmvstream.com/stream)",
+  "url_resolved": "https://serrabrancafm.jmvstream.com/stream](https://serrabrancafm.jmvstream.com/stream)",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/692acc84-76e4-431a-848b-8b99b1ec0ce4-ba08f51dc0.png",
+  "tags": "",
+  "state": "Paraiba",
+  "bitrate": 128
  }
 ]

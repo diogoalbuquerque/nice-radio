@@ -128,5 +128,55 @@
   "tags": "dance,flashback,mpb,pop",
   "state": "Mato Grosso do Sul",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "136e5111-adf0-40a8-a001-87ea62ed28f0",
+  "name": "Band FM 100,9 Grande Dourados",
+  "url": "https://rvn01.painelstream.net:9268/stream",
+  "url_resolved": "https://rvn01.painelstream.net:9268/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/136e5111-adf0-40a8-a001-87ea62ed28f0-38bab8ba39.png",
+  "tags": "band fm,dourados,fatima do sul,mato grosso do sul,popular,sertanejo",
+  "state": "Mato Grosso do Sul",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "7267a35d-24b9-4851-9a17-944e5d5634cb",
+  "name": "Band FM 88,5 Paranhos",
+  "url": "https://rvn01.painelstream.net:9282/stream",
+  "url_resolved": "https://rvn01.painelstream.net:9282/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7267a35d-24b9-4851-9a17-944e5d5634cb-b211b8cbff.png",
+  "tags": "band fm,mato grosso do sul,paranhos,popular,sertanejo",
+  "state": "Mato Grosso do Sul",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "9384d577-6d5b-4842-899f-ce2cf6c0b55c",
+  "name": "Montana FM 89,9 Inocência",
+  "url": "https://rvn01.painelstream.net:9280/stream",
+  "url_resolved": "https://rvn01.painelstream.net:9280/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9384d577-6d5b-4842-899f-ce2cf6c0b55c-9e53aa9ee2.png",
+  "tags": "inocencia,mato grosso do sul,montana fm,popular,sertanejo",
+  "state": "Mato Grosso do Sul",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "f45f05fc-cc72-4691-bc17-54af209043c9",
+  "name": "Serra FM 106,5 Rio Verde de MT",
+  "url": "https://rvn01.painelstream.net:9276/stream",
+  "url_resolved": "https://rvn01.painelstream.net:9276/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f45f05fc-cc72-4691-bc17-54af209043c9-8dd77e240d.png",
+  "tags": "mato grosso do sul,popular,rio verde de mato grosso,serra fm,sertanejo",
+  "state": "Mato Grosso do Sul",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "53a036ff-f865-4747-9b1a-17d66c282c65",
+  "name": "Serrana FM 91,3 Nioaque",
+  "url": "https://rvn01.painelstream.net:9278/stream",
+  "url_resolved": "https://rvn01.painelstream.net:9278/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/53a036ff-f865-4747-9b1a-17d66c282c65-cf577c457b.png",
+  "tags": "guia lopes da laguna,mato grosso do sul,nioaque,popular,serrana fm,sertanejo",
+  "state": "Mato Grosso do Sul",
+  "bitrate": 64
  }
 ]
