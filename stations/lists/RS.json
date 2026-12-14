@@ -50,6 +50,16 @@
   "bitrate": 1000
  },
  {
+  "stationuuid": "d1f5394d-984f-4244-9461-da318d026dd8",
+  "name": "Rádio I Love anos 80's",
+  "url": "https://shit-is-merda.stream.laut.fm/shit-is-merda",
+  "url_resolved": "https://shit-is-merda.stream.laut.fm/shit-is-merda",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d1f5394d-984f-4244-9461-da318d026dd8-fbccb9d5ba.png",
+  "tags": "alternative rock,anos 80,romantic",
+  "state": "Rio Grande do Sul",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "e6daf94b-d5aa-11e9-a861-52543be04c81",
   "name": "Caiçara (Porto Alegre)",
   "url": "http://cast4.audiostream.com.br:8654/mp3",
@@ -270,6 +280,16 @@
   "bitrate": 1000
  },
  {
+  "stationuuid": "6e90460a-bb4b-4c59-8d50-54fdb17242de",
+  "name": "Continental AM 1120 Porto Alegre",
+  "url": "http://streaming10.hstbr.net:8042/live",
+  "url_resolved": "http://streaming10.hstbr.net:8042/live",
+  "favicon": "",
+  "tags": "",
+  "state": "Rio Grande do Sul",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "e5623144-c167-4495-86d7-37e5ffb29645",
   "name": "Rádio Universidade (1.160 KHz - Pelotas)",
   "url": "http://suaradio2.dyndns.ws:8098/stream",
@@ -380,6 +400,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "63d91d0f-794a-4862-819d-9ccaf2604a61",
+  "name": "Rádio Prime",
+  "url": "https://sv1.audiostream.com.br:8000/prime",
+  "url_resolved": "https://sv1.audiostream.com.br:8000/prime",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/63d91d0f-794a-4862-819d-9ccaf2604a61-6cf7261905.png",
+  "tags": "",
+  "state": "Rio Grande do Sul",
+  "bitrate": 64
+ },
+ {
   "stationuuid": "e9e32558-7654-11e9-8b97-52543be04c81",
   "name": "Web Ijuí (Ijuí)",
   "url": "http://stm22.srvaudio.com.br:10282/;",
@@ -470,16 +500,6 @@
   "bitrate": 96
  },
  {
-  "stationuuid": "80ff27cd-9267-4a38-ba95-974722cb0cb7",
-  "name": "Mundial (Ijuí)",
-  "url": "https://centova4.transmissaodigital.com:20071/;",
-  "url_resolved": "https://centova4.transmissaodigital.com:20071/;",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/80ff27cd-9267-4a38-ba95-974722cb0cb7-01c91a8e3f.png",
-  "tags": "",
-  "state": "Rio Grande do Sul",
-  "bitrate": 96
- },
- {
   "stationuuid": "388cf178-1497-40da-a8c0-f2155362a6dd",
   "name": "Rádio Atlântida 94.3 FM - Porto Alegre",
   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RBS_RADIOSAAC.m3u8",
@@ -488,6 +508,16 @@
   "tags": "brazilian music,classic rock,rock,world music",
   "state": "Rio Grande do Sul",
   "bitrate": 48
+ },
+ {
+  "stationuuid": "80ff27cd-9267-4a38-ba95-974722cb0cb7",
+  "name": "Mundial (Ijuí)",
+  "url": "https://centova4.transmissaodigital.com:20071/;",
+  "url_resolved": "https://centova4.transmissaodigital.com:20071/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/80ff27cd-9267-4a38-ba95-974722cb0cb7-01c91a8e3f.png",
+  "tags": "",
+  "state": "Rio Grande do Sul",
+  "bitrate": 96
  },
  {
   "stationuuid": "e5edcc05-c286-4bed-8ddf-67ae9db9c295",
@@ -510,6 +540,16 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "303f1348-9f0d-4c9f-bfb2-ff48aeed312d",
+  "name": "104 FM",
+  "url": "https://cast4.audiostream.com.br:2651/mp3",
+  "url_resolved": "https://cast4.audiostream.com.br:2651/mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/303f1348-9f0d-4c9f-bfb2-ff48aeed312d-5c5068ec01.png",
+  "tags": "pop",
+  "state": "Rio Grande do Sul",
+  "bitrate": 96
+ },
+ {
   "stationuuid": "7ebac1d9-4195-472e-bf22-6f0e70b8e210",
   "name": "Rádio Regional Net",
   "url": "https://servidor26-2.brlogic.com:8280/live",
@@ -528,6 +568,16 @@
   "tags": "",
   "state": "Rio Grande do Sul",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "c05601d4-9455-492b-a16b-3c088c793aca",
+  "name": "Rádio da UFRGS",
+  "url": "http://radioaovivo.ufrgs.br:8000/stream.mp3",
+  "url_resolved": "http://radioaovivo.ufrgs.br:8000/stream.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "Rio Grande do Sul",
+  "bitrate": 128
  },
  {
   "stationuuid": "1261b546-da1d-4525-8119-44d5c7112ec8",
@@ -560,6 +610,16 @@
   "bitrate": 96
  },
  {
+  "stationuuid": "c0829600-4f00-40f7-a1bf-59151182f995",
+  "name": "Sonora webradio",
+  "url": "https://stream.zeno.fm/023qsahrr0hvv",
+  "url_resolved": "https://stream.zeno.fm/023qsahrr0hvv",
+  "favicon": "",
+  "tags": "",
+  "state": "Rio Grande do Sul",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "5be9a097-5d3e-443f-9265-32418c20b48d",
   "name": "Portal da Tradição",
   "url": "https://servidor18-3.brlogic.com:8486/live?source=website",
@@ -568,6 +628,26 @@
   "tags": "",
   "state": "Rio Grande do Sul",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "809daa08-65e3-404a-8ea3-01685cf1dbd7",
+  "name": "Rádio Fandango 102.5 FM",
+  "url": "https://s01.transmissaodigital.com:7112/stream",
+  "url_resolved": "https://s01.transmissaodigital.com:7112/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/809daa08-65e3-404a-8ea3-01685cf1dbd7-3a3a4e6c80.png",
+  "tags": "",
+  "state": "Rio Grande do Sul",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "b5b4a7e2-9a09-479f-9c58-adb9773c67b6",
+  "name": " Terra Gaúcha",
+  "url": "https://5a57bda70564a.streamlock.net/terragaucha/terragaucha.stream/playlist.m3u8",
+  "url_resolved": "https://5a57bda70564a.streamlock.net/terragaucha/terragaucha.stream/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b5b4a7e2-9a09-479f-9c58-adb9773c67b6-64a2302877.png",
+  "tags": "gaúcha,nativista,tradicionalista",
+  "state": "Rio Grande do Sul",
+  "bitrate": 64
  },
  {
   "stationuuid": "f71c6531-1af4-4886-8ce8-533f7daa90a5",
@@ -600,21 +680,21 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "6ec83fbd-9025-4c5c-a2dc-244997fbef68",
+  "name": "Rádio Osório",
+  "url": "https://stm19.voxhd.com.br:9324/stream",
+  "url_resolved": "https://stm19.voxhd.com.br:9324/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6ec83fbd-9025-4c5c-a2dc-244997fbef68-c969e0012f.png",
+  "tags": "local news",
+  "state": "Rio Grande do Sul",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "8d5776d2-80a0-4a00-a1bb-527f7f8d6a7f",
   "name": "Rádio Mega FM Sananduva",
   "url": "https://stm01.virtualcast.com.br:8312/megasananduva",
   "url_resolved": "https://stm01.virtualcast.com.br:8312/megasananduva",
   "favicon": "",
-  "tags": "",
-  "state": "Rio Grande do Sul",
-  "bitrate": 128
- },
- {
-  "stationuuid": "809daa08-65e3-404a-8ea3-01685cf1dbd7",
-  "name": "Rádio Fandango 102.5 FM",
-  "url": "https://s01.transmissaodigital.com:7112/stream",
-  "url_resolved": "https://s01.transmissaodigital.com:7112/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/809daa08-65e3-404a-8ea3-01685cf1dbd7-3a3a4e6c80.png",
   "tags": "",
   "state": "Rio Grande do Sul",
   "bitrate": 128
@@ -627,7 +707,7 @@
   "favicon": "",
   "tags": "hits,pop,rock,sertanejo",
   "state": "Rio Grande do Sul",
-  "bitrate": 26
+  "bitrate": 24
  },
  {
   "stationuuid": "efb9d0cc-9d9e-41ef-acdd-a98a4247009e",
@@ -680,6 +760,36 @@
   "bitrate": 24
  },
  {
+  "stationuuid": "b23336e3-3e07-43d8-967a-7f22fd11dbc6",
+  "name": "Tua Rádio Fátima",
+  "url": "https://painel.sintonizar.tv.br/stream/fatima",
+  "url_resolved": "https://painel.sintonizar.tv.br/stream/fatima",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b23336e3-3e07-43d8-967a-7f22fd11dbc6-6ce9dc616b.png",
+  "tags": "",
+  "state": "Rio Grande do Sul",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "56bc3c1f-ca97-49f6-a212-e047dda93239",
+  "name": "Kero Rock",
+  "url": "https://stm1.painelwshost.com.br:7012/",
+  "url_resolved": "https://stm1.painelwshost.com.br:7012/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/56bc3c1f-ca97-49f6-a212-e047dda93239-bce8864d3f.png",
+  "tags": "classic rock,rock",
+  "state": "Rio Grande do Sul",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "f08ea35e-f7f4-4bae-bd22-b7e1243e18a4",
+  "name": "Rádio Agulha",
+  "url": "https://titton.dvr.ovh:6702/stream",
+  "url_resolved": "https://titton.dvr.ovh:6702/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f08ea35e-f7f4-4bae-bd22-b7e1243e18a4-d795ea476b.png",
+  "tags": "alternative / indie,ecletic,mpb",
+  "state": "Rio Grande do Sul",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "b4442bfc-4f67-47eb-b88b-44a2785cc6df",
   "name": "Rádio Gazeta 107.9 FM",
   "url": "https://www.radios.com.br/play/playlist/13201/listen-radio.asx",
@@ -698,26 +808,6 @@
   "tags": "",
   "state": "Rio Grande do Sul",
   "bitrate": 128
- },
- {
-  "stationuuid": "56bc3c1f-ca97-49f6-a212-e047dda93239",
-  "name": "Kero Rock",
-  "url": "https://stm1.painelwshost.com.br:7012/",
-  "url_resolved": "https://stm1.painelwshost.com.br:7012/",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/56bc3c1f-ca97-49f6-a212-e047dda93239-bce8864d3f.png",
-  "tags": "classic rock,rock",
-  "state": "Rio Grande do Sul",
-  "bitrate": 128
- },
- {
-  "stationuuid": "cc068951-5c09-4828-8b1f-447e83906fb5",
-  "name": "Rádio Yard Sounds",
-  "url": "https://hts10.brascast.com:7966/live",
-  "url_resolved": "https://hts10.brascast.com:7966/live",
-  "favicon": "",
-  "tags": "reggae,rock",
-  "state": "Rio Grande do Sul",
-  "bitrate": 320
  },
  {
   "stationuuid": "4ee36915-3e13-45d2-9b7a-cb6558350c34",
@@ -740,6 +830,36 @@
   "bitrate": 256
  },
  {
+  "stationuuid": "7c1aa1c2-7651-4b6a-8936-4efea94e572a",
+  "name": "Radio Mais FM Santa Rosa - Santo Cristo",
+  "url": "https://virtues.live:8168/stream",
+  "url_resolved": "https://virtues.live:8168/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7c1aa1c2-7651-4b6a-8936-4efea94e572a-d22177d5fa.png",
+  "tags": "",
+  "state": "Rio Grande do Sul",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "cc068951-5c09-4828-8b1f-447e83906fb5",
+  "name": "Rádio Yard Sounds",
+  "url": "https://hts10.brascast.com:7966/live",
+  "url_resolved": "https://hts10.brascast.com:7966/live",
+  "favicon": "",
+  "tags": "reggae,rock",
+  "state": "Rio Grande do Sul",
+  "bitrate": 320
+ },
+ {
+  "stationuuid": "f9cc88ea-1d7c-4290-8db4-28e5e761e3e3",
+  "name": "94fm",
+  "url": "https://8567.brasilstream.com.br/stream",
+  "url_resolved": "https://8567.brasilstream.com.br/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f9cc88ea-1d7c-4290-8db4-28e5e761e3e3-41b21c843f.png",
+  "tags": "",
+  "state": "Rio Grande do Sul",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "209986f7-e934-4291-bbc2-b6190b20aabf",
   "name": "Jaguarão FM 87,9",
   "url": "https://stm19.xcast.com.br:11526/",
@@ -760,6 +880,16 @@
   "bitrate": 192
  },
  {
+  "stationuuid": "16e3f362-b943-4b56-a609-531ee9c14bf3",
+  "name": "Esmeralda",
+  "url": "https://stm7.conectastreaming.com:8476/stream",
+  "url_resolved": "https://stm7.conectastreaming.com:8476/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/16e3f362-b943-4b56-a609-531ee9c14bf3-57be1ce9a4.png",
+  "tags": "",
+  "state": "Rio Grande do Sul",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "8eb049c1-ff57-4c44-856c-d6355b56ec56",
   "name": "Independente FM",
   "url": "https://8563.brasilstream.com.br/stream",
@@ -770,34 +900,24 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "f9cc88ea-1d7c-4290-8db4-28e5e761e3e3",
-  "name": "94fm",
-  "url": "https://8567.brasilstream.com.br/stream",
-  "url_resolved": "https://8567.brasilstream.com.br/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f9cc88ea-1d7c-4290-8db4-28e5e761e3e3-41b21c843f.png",
-  "tags": "",
-  "state": "Rio Grande do Sul",
-  "bitrate": 128
- },
- {
   "stationuuid": "ac9c0013-04d2-4ddc-9845-ac1db4172ad5",
   "name": "Rádio Web Sangue Gaúcho",
   "url": "https://stm8.srvvox.com.br:7200/stream",
   "url_resolved": "https://stm8.srvvox.com.br:7200/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ac9c0013-04d2-4ddc-9845-ac1db4172ad5-7bb8ca2f9d.png",
-  "tags": "gauchesca,tradicionalista gaúcha,campeira,gaudéria",
+  "tags": "campeira,gauchesca,gaudéria,tradicionalista gaúcha",
   "state": "Rio Grande do Sul",
   "bitrate": 64
  },
  {
-  "stationuuid": "7c1aa1c2-7651-4b6a-8936-4efea94e572a",
-  "name": "Radio Mais FM Santa Rosa - Santo Cristo",
-  "url": "https://virtues.live:8168/stream",
-  "url_resolved": "https://virtues.live:8168/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7c1aa1c2-7651-4b6a-8936-4efea94e572a-d22177d5fa.png",
-  "tags": "",
+  "stationuuid": "786a5387-e402-40cb-8e54-7c6ba33e50f6",
+  "name": "Rádio Atlântida 93.3 FM",
+  "url": "https://www.radios.com.br/play/playlist/17504/listen-radio.m3u",
+  "url_resolved": "https://liverdatlsc.rbsdirect.com.br/primary/atl_scr.sdp/playlist.m3u8",
+  "favicon": "",
+  "tags": "jovem,jungle,pop rock",
   "state": "Rio Grande do Sul",
-  "bitrate": 128
+  "bitrate": 1000
  },
  {
   "stationuuid": "fe6da4f5-f85f-4c36-a346-4f78d384a2a4",
@@ -840,112 +960,12 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "9f5846e5-0db1-4657-b04f-5cfddc110fe3",
-  "name": "BandNews FM 93.3 Porto Alegre",
-  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_POAAAC.m3u8",
-  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_POAAAC.m3u8",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9f5846e5-0db1-4657-b04f-5cfddc110fe3-5bce815317.png",
-  "tags": "esportes,jornalismo(all news),noticias",
-  "state": "Rio Grande do Sul",
-  "bitrate": 64
- },
- {
-  "stationuuid": "786a5387-e402-40cb-8e54-7c6ba33e50f6",
-  "name": "Rádio Atlântida 93.3 FM",
-  "url": "https://www.radios.com.br/play/playlist/17504/listen-radio.m3u",
-  "url_resolved": "https://liverdatlsc.rbsdirect.com.br/primary/atl_scr.sdp/playlist.m3u8",
-  "favicon": "",
-  "tags": "jovem,jungle,pop rock",
-  "state": "Rio Grande do Sul",
-  "bitrate": 1000
- },
- {
-  "stationuuid": "cfa64fd4-8c2b-4cdc-b240-9a53d2789010",
-  "name": "Rádio Guajuvira",
-  "url": "https://s01.svrdedicado.org:7492/stream",
-  "url_resolved": "https://s01.svrdedicado.org:7492/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cfa64fd4-8c2b-4cdc-b240-9a53d2789010-c130c559a7.png",
-  "tags": "",
-  "state": "Rio Grande do Sul",
-  "bitrate": 48
- },
- {
   "stationuuid": "bab4080b-5584-4de5-b15c-ac04ba3ba0be",
   "name": "DinamicoFM",
   "url": "https://medicp.radiovinil.com.br:2020/stream/dinamicofm",
   "url_resolved": "https://medicp.radiovinil.com.br:2020/stream/dinamicofm",
   "favicon": "",
   "tags": "rock em geral",
-  "state": "Rio Grande do Sul",
-  "bitrate": 128
- },
- {
-  "stationuuid": "be7c6ab1-5092-45dd-a088-0232c7dc30da",
-  "name": "Rádio Fábrica de Gaiteiros",
-  "url": "https://servidor28-1.brlogic.com:8540/live",
-  "url_resolved": "https://servidor28-1.brlogic.com:8540/live",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/be7c6ab1-5092-45dd-a088-0232c7dc30da-22bff2449a.png",
-  "tags": "gaita,instrumental,regional,tradicionalista",
-  "state": "Rio Grande do Sul",
-  "bitrate": 128
- },
- {
-  "stationuuid": "99a8db21-bde4-4f3a-a7ae-a0e3553a7ced",
-  "name": "Rádio Caxias",
-  "url": "https://stream.radiocaxias.com.br/listen/radiocaxias/radio.mp3",
-  "url_resolved": "https://stream.radiocaxias.com.br/listen/radiocaxias/radio.mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/99a8db21-bde4-4f3a-a7ae-a0e3553a7ced-13ae124ffc.png",
-  "tags": "caxias do sul,journalism,news,sports,talk",
-  "state": "Rio Grande do Sul",
-  "bitrate": 192
- },
- {
-  "stationuuid": "3906490c-bf8e-4536-b91c-f9035168da60",
-  "name": "Capão FM",
-  "url": "https://cast4.audiostream.com.br:2656/mp3",
-  "url_resolved": "https://cast4.audiostream.com.br:2656/mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3906490c-bf8e-4536-b91c-f9035168da60-918b7d31e7.png",
-  "tags": "2000's,80's,90's,hits",
-  "state": "Rio Grande do Sul",
-  "bitrate": 96
- },
- {
-  "stationuuid": "610d8546-7428-42ff-be3b-d69c732fed7a",
-  "name": "Rádio Difusão FM Erechim ",
-  "url": "http://stm10.virtualcast.com.br:8322/difusaoerechimfm",
-  "url_resolved": "http://stm10.virtualcast.com.br:8322/difusaoerechimfm",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/610d8546-7428-42ff-be3b-d69c732fed7a-deea2e58b7.png",
-  "tags": "gauchesca",
-  "state": "Rio Grande do Sul",
-  "bitrate": 64
- },
- {
-  "stationuuid": "365c7548-2eff-426d-b76d-6ddb85cb9215",
-  "name": "RDW Rádio Web",
-  "url": "https://radiowebzonasulpoa.duckdns.org/listen/webradiozonasulpoa/radio.mp3",
-  "url_resolved": "https://radiowebzonasulpoa.duckdns.org/listen/webradiozonasulpoa/radio.mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/365c7548-2eff-426d-b76d-6ddb85cb9215-6d59ab0e24.png",
-  "tags": "brazilian,mpb,pop,porto alegre,sertanejo,variedades,web radio",
-  "state": "Rio Grande do Sul",
-  "bitrate": 192
- },
- {
-  "stationuuid": "6f57ce47-4767-462d-8b48-34517cdecdba",
-  "name": "RÁDIO S.H.O",
-  "url": "https://sv11.hdradios.net:8092/steam",
-  "url_resolved": "https://sv11.hdradios.net:8092/steam",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6f57ce47-4767-462d-8b48-34517cdecdba-a0043ca3a2.png",
-  "tags": "bailão,eclético,popular,regional",
-  "state": "Rio Grande do Sul",
-  "bitrate": 128
- },
- {
-  "stationuuid": "aa7bac93-f6d7-4fbd-99e9-5624702da94e",
-  "name": "Radio Planalto Fm",
-  "url": "https://r18.ciclano.io/proxy/rdplanaltofm/stream",
-  "url_resolved": "https://r18.ciclano.io/proxy/rdplanaltofm/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/aa7bac93-f6d7-4fbd-99e9-5624702da94e-3d088319ae.png",
-  "tags": "",
   "state": "Rio Grande do Sul",
   "bitrate": 128
  },
@@ -960,33 +980,13 @@
   "bitrate": 96
  },
  {
-  "stationuuid": "40e55089-34d3-410b-8ee6-ec88de709c43",
-  "name": "Tramandaí FM 96,5",
-  "url": "https://cast4.audiostream.com.br:2658/mp3",
-  "url_resolved": "https://cast4.audiostream.com.br:2658/mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/40e55089-34d3-410b-8ee6-ec88de709c43-d266c7d6ca.png",
-  "tags": "2000's,80's,90's,hits",
-  "state": "Rio Grande do Sul",
-  "bitrate": 96
- },
- {
-  "stationuuid": "712091dc-0bab-44e6-b2f4-487681022d8a",
-  "name": "Spaço FM",
-  "url": "https://www.radios.com.br/play/playlist/14674/listen-radio.m3u",
-  "url_resolved": "https://painel.sintonizar.tv.br/stream/spacoaudio/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/712091dc-0bab-44e6-b2f4-487681022d8a-f9d72e84c1.png",
-  "tags": "pop music",
+  "stationuuid": "9f5846e5-0db1-4657-b04f-5cfddc110fe3",
+  "name": "BandNews FM 93.3 Porto Alegre",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_POAAAC.m3u8",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_POAAAC.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9f5846e5-0db1-4657-b04f-5cfddc110fe3-5bce815317.png",
+  "tags": "esportes,jornalismo(all news),noticias",
   "state": "Rio Grande do Sul",
   "bitrate": 64
- },
- {
-  "stationuuid": "afe8b858-c5bf-40b8-b270-02e4cac71abb",
-  "name": "Xangri-lá FM",
-  "url": "https://cast4.audiostream.com.br:2659/mp3",
-  "url_resolved": "https://cast4.audiostream.com.br:2659/mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/afe8b858-c5bf-40b8-b270-02e4cac71abb-7e09394edd.png",
-  "tags": "80's,hits",
-  "state": "Rio Grande do Sul",
-  "bitrate": 96
  }
 ]

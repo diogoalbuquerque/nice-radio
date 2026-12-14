@@ -26,7 +26,7 @@
   "url_resolved": "https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ef07dbb2-1176-4b09-bb87-9e841300c3cf-24a67115f4.png",
   "tags": "jazz,smooth jazz,smooth lounge",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -36,7 +36,7 @@
   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4a17b7fa-42a0-4c32-bdc6-dc1c59066c96-f3bb335e6f.png",
   "tags": "news,news talk",
-  "state": "State of São Paulo",
+  "state": "São Paulo",
   "bitrate": 64
  },
  {
@@ -46,7 +46,7 @@
   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c8cfc213-6a39-4b45-b925-3c6acb3f8b68-4a457da34d.png",
   "tags": "pop",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 0
  },
  {
@@ -56,7 +56,7 @@
   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac",
   "favicon": "",
   "tags": "news,sports",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -76,7 +76,7 @@
   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KISSFMAAC.aac?1655609055880",
   "favicon": "",
   "tags": "",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 64
  },
  {
@@ -86,7 +86,7 @@
   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC_SC",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b3a2b935-fa76-4086-9db3-22da3bb1ee9c-f47b5e6a0d.png",
   "tags": "news,sports",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 64
  },
  {
@@ -96,7 +96,7 @@
   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC_SC",
   "favicon": "",
   "tags": "news,sports",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -106,7 +106,7 @@
   "url_resolved": "http://live2.livemus.com.br:27400/live",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c7654109-7d20-4e41-b3e2-afcfdb988be2-6773fa8a78.png",
   "tags": "",
-  "state": "São Paulo (SP)",
+  "state": "São Paulo",
   "bitrate": 96
  },
  {
@@ -117,7 +117,7 @@
   "favicon": "",
   "tags": "anos 80,anos 90,brazilian music,moda de viola,romantica,sertaneja,sertanejo,sertanejo raiz",
   "state": "São Paulo",
-  "bitrate": 160
+  "bitrate": 128
  },
  {
   "stationuuid": "7f1cf5bb-bbea-4d51-b98d-9b024d595043",
@@ -156,7 +156,7 @@
   "url_resolved": "https://stream.zeno.fm/c45wbq2us3buv",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8e9b5ba4-dcc1-4dad-8ddf-e7cc04c33a00-376e59ea90.png",
   "tags": "entertainment,journalism,music,sport",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -190,16 +190,6 @@
   "bitrate": 48
  },
  {
-  "stationuuid": "4d9b07cb-51a6-4389-97a3-4de5f8aac911",
-  "name": "Rádio Bandeirantes 90.9 FM",
-  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC",
-  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC",
-  "favicon": "",
-  "tags": "entertainment,news,sports",
-  "state": "Sao Paulo",
-  "bitrate": 0
- },
- {
   "stationuuid": "c40c4d59-b54c-11e8-afe1-52543be04c81",
   "name": "Digital Jazz",
   "url": "http://stm01.virtualcast.com.br:8190/live",
@@ -208,6 +198,16 @@
   "tags": "blues,bossa nova,jazz",
   "state": "São Paulo",
   "bitrate": 48
+ },
+ {
+  "stationuuid": "4d9b07cb-51a6-4389-97a3-4de5f8aac911",
+  "name": "Rádio Bandeirantes 90.9 FM",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC",
+  "favicon": "",
+  "tags": "entertainment,news,sports",
+  "state": "São Paulo",
+  "bitrate": 0
  },
  {
   "stationuuid": "b3a7491f-e14e-4c1e-83c2-f404e084207b",
@@ -226,7 +226,7 @@
   "url_resolved": "https://stream.zeno.fm/vlcraijc6yiuv",
   "favicon": "",
   "tags": "news,sports",
-  "state": "São Paulo (SP)",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -236,7 +236,7 @@
   "url_resolved": "https://stm23.xcast.com.br:11284/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/030efc7c-8bd0-4fd2-9b52-e5d4e5d72f96-e206534127.png",
   "tags": "journalism,soccer",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 96
  },
  {
@@ -266,7 +266,7 @@
   "url_resolved": "https://cloud1.cdnseguro.com:2190/;",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/55594c6e-bd3d-42ac-ab88-edc155ba303f-97f6173242.png",
   "tags": "00s,dance,edm,electronic,techno,trance",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -290,6 +290,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "8267e5f1-5100-4d13-8d14-8e28635d9b63",
+  "name": "Cultura FM 103.3",
+  "url": "https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8",
+  "url_resolved": "https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8267e5f1-5100-4d13-8d14-8e28635d9b63-d925b7cc5c.png",
+  "tags": "",
+  "state": "São Paulo",
+  "bitrate": 716
+ },
+ {
   "stationuuid": "a5f3e934-50d3-470a-ba18-a9bb29070b23",
   "name": "Hunter.FM - O Canal MPB",
   "url": "https://live.hunter.fm/mpb_normal",
@@ -306,7 +316,7 @@
   "url_resolved": "http://srv1.braudio.com.br:7308/;stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/296adbae-e14a-4c08-bad3-38e04877cc1d-2668d39f3f.png",
   "tags": "",
-  "state": "SÃO PAULO",
+  "state": "São Paulo",
   "bitrate": 256
  },
  {
@@ -316,7 +326,7 @@
   "url_resolved": "https://stm4.voxhd.com.br:7086/;",
   "favicon": "",
   "tags": "flashback",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -326,7 +336,7 @@
   "url_resolved": "http://srv1.braudio.com.br:7008/stream",
   "favicon": "",
   "tags": "",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 320
  },
  {
@@ -336,7 +346,7 @@
   "url_resolved": "https://ice.fabricahost.com.br/metropolitanampb",
   "favicon": "",
   "tags": "brasil,brazil,mpb",
-  "state": "São Paulo (SP)",
+  "state": "São Paulo",
   "bitrate": 48
  },
  {
@@ -346,7 +356,7 @@
   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/56363d79-d9d7-40eb-9612-0ff1bcb0346a-f3bb335e6f.png",
   "tags": "news,sports",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 0
  },
  {
@@ -366,7 +376,7 @@
   "url_resolved": "https://stm4.voxhd.com.br:7086/",
   "favicon": "",
   "tags": "sertanejo raiz",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -390,23 +400,13 @@
   "bitrate": 48
  },
  {
-  "stationuuid": "9bd72422-4f0a-4006-9bc8-10fa7bf80f2e",
-  "name": "Rádio Scalla Instrumental São Paulo / SP - Brasil",
-  "url": "https://s01.svrdedicado.org:6782/stream",
-  "url_resolved": "https://s01.svrdedicado.org:6782/stream",
-  "favicon": "",
-  "tags": "",
-  "state": "Sao Paulo (Brazil)",
-  "bitrate": 192
- },
- {
   "stationuuid": "df804611-72ca-4207-9031-e6d663fc825d",
   "name": "Radio Trans Mundial",
   "url": "https://video.midiaserverbr.com:3975/live/rtmbrlive.m3u8",
   "url_resolved": "https://video.midiaserverbr.com:3975/live/rtmbrlive.m3u8",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/df804611-72ca-4207-9031-e6d663fc825d-98ffff856c.png",
   "tags": "",
-  "state": "São Paulo Braszil",
+  "state": "São Paulo",
   "bitrate": 0
  },
  {
@@ -416,8 +416,18 @@
   "url_resolved": "https://8214.brasilstream.com.br/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/09d32090-d718-4168-8720-ea4517e3481e-4c772b421d.png",
   "tags": "debates & interviews,journalism,soccer",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "9bd72422-4f0a-4006-9bc8-10fa7bf80f2e",
+  "name": "Rádio Scalla Instrumental São Paulo / SP - Brasil",
+  "url": "https://s01.svrdedicado.org:6782/stream",
+  "url_resolved": "https://s01.svrdedicado.org:6782/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "São Paulo",
+  "bitrate": 192
  },
  {
   "stationuuid": "17e7e4db-ccf1-430d-80c8-7ec5b2d7ca54",
@@ -426,7 +436,7 @@
   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_89FM_ADP.aac?dist=site-89fm",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/17e7e4db-ccf1-430d-80c8-7ec5b2d7ca54-1a2b811d24.png",
   "tags": "classic rock,rock",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -446,14 +456,24 @@
   "url_resolved": "http://station.radionanet.com:8330/stream?1713376151781",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b98c8ab0-5378-4a4f-806b-fc58589f6366-49fb8b8006.png",
   "tags": "sertanejo,sertanejo raiz",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "5a2a4794-fbbc-4226-90af-39c80dd3c29b",
+  "name": "Rádio Amigos do Sertanejo ",
+  "url": "https://stm10.voxhd.com.br:7846/;",
+  "url_resolved": "https://stm10.voxhd.com.br:7846/;",
+  "favicon": "",
+  "tags": "",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
   "stationuuid": "8eb03f0d-ebf8-4f97-ba85-cdce78522733",
   "name": "Rádio Notícias Tatuí - 98,3 FM",
   "url": "https://ice.fabricahost.com.br/radionoticias",
-  "url_resolved": "https://f100.fabricahost.com.br/radionoticias?f=1796195591N01M8TSK8ZF8XJJ9Y28M4EP9SG2&tid=01M8TSK8ZFA5RFT7TJVJVJNVW7",
+  "url_resolved": "https://f100.fabricahost.com.br/radionoticias?f=1797217481N01M9S84WX64ZTH9BAFJBV7MJFG&tid=01M9S84WX6GZNH7WWK9VC7BVMV",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8eb03f0d-ebf8-4f97-ba85-cdce78522733-e545291d1f.png",
   "tags": "",
   "state": "São Paulo",
@@ -466,17 +486,7 @@
   "url_resolved": "https://stm01.virtualcast.com.br:8000/massasaopaulo",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/334768d5-38df-4e20-bd97-285acfaec937-230055d964.png",
   "tags": "entertainment,music",
-  "state": "Sao Paulo",
-  "bitrate": 128
- },
- {
-  "stationuuid": "5a2a4794-fbbc-4226-90af-39c80dd3c29b",
-  "name": "Rádio Amigos do Sertanejo ",
-  "url": "https://stm10.voxhd.com.br:7846/;",
-  "url_resolved": "https://stm10.voxhd.com.br:7846/;",
-  "favicon": "",
-  "tags": "",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -496,7 +506,7 @@
   "url_resolved": "https://paineldj5.com.br:20028/stream",
   "favicon": "",
   "tags": "pop,rock",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -506,7 +516,27 @@
   "url_resolved": "https://antenaone.crossradio.com.br/stream/2;",
   "favicon": "",
   "tags": "",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "5f8b9cca-998a-4685-bbd7-a405acd252ef",
+  "name": "Radio do Jhoninho",
+  "url": "https://radio.joao.tec.br:8443/radio",
+  "url_resolved": "https://radio.joao.tec.br:8443/radio",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5f8b9cca-998a-4685-bbd7-a405acd252ef-036859fcc2.png",
+  "tags": "",
+  "state": "São Paulo",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "b9e48686-f197-11e9-a96c-52543be04c81",
+  "name": "SM Brasil",
+  "url": "http://stream.zeno.fm/xt4tf9zsxeruv",
+  "url_resolved": "http://stream-179.surfernetwork.com/xt4tf9zsxeruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4dDR0Zjl6c3hlcnV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjNGd3N4cnF6UXpHVXVUdWhxYzFRM3ciLCJpYXQiOjE3OTcyMDQ1ODksImV4cCI6MTc5NzIwNDY0OX0.Sj-6V_Dd1FT0GK9qamBNc1yj0LxXcBKLvSYnWr-4Jps",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b9e48686-f197-11e9-a96c-52543be04c81-70219ca63a.png",
+  "tags": "",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -515,16 +545,6 @@
   "url": "https://radio.punkfm.com.br/listen/punkfmbrasil/punkfmbrasil.mp3",
   "url_resolved": "https://radio.punkfm.com.br/listen/punkfmbrasil/punkfmbrasil.mp3",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/03beadd2-ce1d-4949-bab4-0dcce1894412-59955443d7.png",
-  "tags": "",
-  "state": "Sao Paulo (Brazil)",
-  "bitrate": 128
- },
- {
-  "stationuuid": "b9e48686-f197-11e9-a96c-52543be04c81",
-  "name": "SM Brasil",
-  "url": "http://stream.zeno.fm/xt4tf9zsxeruv",
-  "url_resolved": "http://stream-179.surfernetwork.com/xt4tf9zsxeruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4dDR0Zjl6c3hlcnV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImlNTWZvLWNCVGlDdjZ6Q0JJb01HeXciLCJpYXQiOjE3OTYyMjQ2MTIsImV4cCI6MTc5NjIyNDY3Mn0.pNdOOyrRRHoMqkJaLwZo-n08J0l9zLaTKsVjbOq62NM",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b9e48686-f197-11e9-a96c-52543be04c81-70219ca63a.png",
   "tags": "",
   "state": "São Paulo",
   "bitrate": 128
@@ -536,7 +556,7 @@
   "url_resolved": "http://jpdofunk3.com.br:8242/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/487a6dc9-07d0-4d47-9da8-10c3b7a56e2c-b6341b97b5.png",
   "tags": "",
-  "state": "São Paulo (SP)",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -556,7 +576,7 @@
   "url_resolved": "https://usa3.fastcast4u.com/proxy/teomidiainstr?mp=/1",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c4d92d80-8a7c-4076-9373-3fe4ca74d5af-be594031f4.png",
   "tags": "gospel,instrumental",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 64
  },
  {
@@ -566,7 +586,7 @@
   "url_resolved": "https://cloud1.cdnseguro.com:20492/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0fead09a-0739-46e1-88b6-fa4617ad688b-f57ad67376.png",
   "tags": "",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 32
  },
  {
@@ -576,17 +596,17 @@
   "url_resolved": "https://ssl.voxhd.com.br:7086/;",
   "favicon": "",
   "tags": "eclética",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
   "stationuuid": "4dbf247c-52c0-44e8-bf5f-f9803f401fbd",
   "name": "107 FM Tatuí",
   "url": "https://ice.fabricahost.com.br/107fm",
-  "url_resolved": "https://f100.fabricahost.com.br/107fm?f=1796170266N01M8T1EDVJHBSH2AWAR7TXRF4Z&tid=01M8T1EDVJ83PADEBB42BRC0D8",
+  "url_resolved": "https://f108.fabricahost.com.br/107fm?f=1797169810N01M9QTP3FX925XYZYVGYVFVEG0&tid=01M9QTP3FX2YHC7A9WHYTZ7Q58",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4dbf247c-52c0-44e8-bf5f-f9803f401fbd-f22379e260.png",
   "tags": "local news,news,noticias,pop,rock",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 48
  },
  {
@@ -596,6 +616,16 @@
   "url_resolved": "https://26593.live.streamtheworld.com/RADIO_KISSFM_ADP.aac",
   "favicon": "",
   "tags": "rock",
+  "state": "São Paulo",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "70d52c80-84b7-4fc5-99c7-5972f75ded87",
+  "name": "Difusora Jundiaí",
+  "url": "http://shout35.crossradio.com.br:8112/stream?1653871122262",
+  "url_resolved": "http://shout35.crossradio.com.br:8112/stream?1653871122262",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/70d52c80-84b7-4fc5-99c7-5972f75ded87-cc9473ee03.png",
+  "tags": "popular",
   "state": "São Paulo",
   "bitrate": 128
  },
@@ -610,32 +640,22 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "ea035d44-e6bf-4974-9bf0-a766b44df5ac",
-  "name": "Rádio Joli MPB",
-  "url": "http://stream.zeno.fm/mrutsyhkc3quv",
-  "url_resolved": "http://stream.zeno.fm/mrutsyhkc3quv",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ea035d44-e6bf-4974-9bf0-a766b44df5ac-0b7fdef573.png",
-  "tags": "adult contemporary,mpb,música popular brasileira",
-  "state": "São Paulo",
-  "bitrate": 128
- },
- {
   "stationuuid": "91f47e52-5346-44d7-b6f8-6dd9e8cda89c",
   "name": "Radio Amigos do Rock Nacional ",
   "url": "https://stm10.voxhd.com.br:7846/",
   "url_resolved": "https://stm10.voxhd.com.br:7846/",
   "favicon": "",
   "tags": "",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
-  "stationuuid": "70d52c80-84b7-4fc5-99c7-5972f75ded87",
-  "name": "Difusora Jundiaí",
-  "url": "http://shout35.crossradio.com.br:8112/stream?1653871122262",
-  "url_resolved": "http://shout35.crossradio.com.br:8112/stream?1653871122262",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/70d52c80-84b7-4fc5-99c7-5972f75ded87-cc9473ee03.png",
-  "tags": "popular",
+  "stationuuid": "ea035d44-e6bf-4974-9bf0-a766b44df5ac",
+  "name": "Rádio Joli MPB",
+  "url": "http://stream.zeno.fm/mrutsyhkc3quv",
+  "url_resolved": "http://stream.zeno.fm/mrutsyhkc3quv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ea035d44-e6bf-4974-9bf0-a766b44df5ac-0b7fdef573.png",
+  "tags": "adult contemporary,mpb,música popular brasileira",
   "state": "São Paulo",
   "bitrate": 128
  },
@@ -656,17 +676,7 @@
   "url_resolved": "https://azura.mundialmusic.net/radio/8010/radio.mp3",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8ee67b0d-757c-4adc-83db-5ab5e26ba2b7-52728add60.png",
   "tags": "",
-  "state": "Sao Paulo (Brazil)",
-  "bitrate": 128
- },
- {
-  "stationuuid": "ed0de608-fb9a-49ab-9fd9-91609929be1d",
-  "name": "Rádio Jovem Pan 91.1 FM",
-  "url": "https://cast2.hoost.com.br:8039/stream",
-  "url_resolved": "https://cast2.hoost.com.br:8039/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ed0de608-fb9a-49ab-9fd9-91609929be1d-3c2b5bf403.png",
-  "tags": "pop rock,young",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -690,14 +700,44 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "ed0de608-fb9a-49ab-9fd9-91609929be1d",
+  "name": "Rádio Jovem Pan 91.1 FM",
+  "url": "https://cast2.hoost.com.br:8039/stream",
+  "url_resolved": "https://cast2.hoost.com.br:8039/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ed0de608-fb9a-49ab-9fd9-91609929be1d-3c2b5bf403.png",
+  "tags": "pop rock,young",
+  "state": "São Paulo",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "f509ca0d-b4fd-44fa-bf88-5a20ddbc7e2d",
   "name": "012 Rock News",
   "url": "http://9881.brasilstream.com.br/stream",
   "url_resolved": "http://9881.brasilstream.com.br/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f509ca0d-b4fd-44fa-bf88-5a20ddbc7e2d-cb9664eec6.png",
   "tags": "",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "daa66033-d260-4369-a67e-ec52ae87acf5",
+  "name": "Indie 98",
+  "url": "http://indie.dyndns.tv:34100/indie98",
+  "url_resolved": "http://indie.dyndns.tv:34100/indie98",
+  "favicon": "",
+  "tags": "alternative / indie",
+  "state": "São Paulo",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "3453d39d-ddc7-4995-a1a3-a0668d6da794",
+  "name": "Rádio Mix 106.3 FM",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3453d39d-ddc7-4995-a1a3-a0668d6da794-4d3f7ff066.png",
+  "tags": "chr,pop-rock,youth",
+  "state": "São Paulo",
+  "bitrate": 64
  },
  {
   "stationuuid": "b09e4efe-a1c0-4cd4-8994-b4edf32dc5ed",
@@ -706,7 +746,7 @@
   "url_resolved": "https://flow.emm.usp.br:8008/radiousp-128.mp3",
   "favicon": "",
   "tags": "mpb",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -716,7 +756,7 @@
   "url_resolved": "https://stm22.xcast.com.br:11282/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/eeacb245-039b-4706-8775-07f31e712a71-5c885e598a.png",
   "tags": "dance,pop,pop/rock",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 96
  },
  {
@@ -730,23 +770,13 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "3453d39d-ddc7-4995-a1a3-a0668d6da794",
-  "name": "Rádio Mix 106.3 FM",
-  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac",
-  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3453d39d-ddc7-4995-a1a3-a0668d6da794-4d3f7ff066.png",
-  "tags": "chr,pop-rock,youth",
-  "state": "Sao Paulo",
-  "bitrate": 64
- },
- {
   "stationuuid": "5e738d23-9ec6-4629-ac55-f45380f4a03b",
   "name": "Rádio Difusora 960",
   "url": "https://s23.maxcast.com.br:8130/live",
   "url_resolved": "https://s23.maxcast.com.br:8130/live",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5e738d23-9ec6-4629-ac55-f45380f4a03b-12a451222d.png",
   "tags": "flashback",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 128
  },
  {
@@ -756,7 +786,7 @@
   "url_resolved": "https://8018.brasilstream.com.br/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c1fb5788-5031-4eeb-bbc9-e08a8e9878df-c00473b46e.png",
   "tags": "news,sports",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 32
  },
  {
@@ -766,7 +796,7 @@
   "url_resolved": "https://servidor30-4.brlogic.com:7398/live",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6f850954-dc06-4952-a785-dab3dd1e387f-815da27d80.png",
   "tags": "evangelical,missionary",
-  "state": "Sao Paulo",
+  "state": "São Paulo",
   "bitrate": 64
  },
  {
@@ -776,8 +806,18 @@
   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BRA_SP.mp3",
   "favicon": "",
   "tags": "jovem,pop rock,sertanejo",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "56e9dd24-5b4b-4ff8-9f73-84db20f69283",
+  "name": "Gazeta FM SP",
+  "url": "https://static.gazetafm.com.br/uploads/2025/06/01.-ME-AMA-OU-ME-LARGA.mp3",
+  "url_resolved": "https://static.gazetafm.com.br/uploads/2025/06/01.-ME-AMA-OU-ME-LARGA.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/56e9dd24-5b4b-4ff8-9f73-84db20f69283-3b718f280c.png",
+  "tags": "",
+  "state": "São Paulo",
+  "bitrate": 0
  },
  {
   "stationuuid": "54866938-8bf3-456e-8a16-da5695124d72",
@@ -788,6 +828,16 @@
   "tags": "adult,adulta,pop,pop rock",
   "state": "São Paulo",
   "bitrate": 0
+ },
+ {
+  "stationuuid": "9eb9764c-6cf0-46f0-9c12-fd4ad013197e",
+  "name": "97 Rock Web Radio",
+  "url": "http://euroticast5.euroti.com.br:8094/stream?1696889015855",
+  "url_resolved": "http://euroticast5.euroti.com.br:8094/stream?1696889015855",
+  "favicon": "",
+  "tags": "alternative,rock,rock-pop",
+  "state": "São Paulo",
+  "bitrate": 128
  },
  {
   "stationuuid": "cea91be9-7157-45ff-a871-afe6dc962f91",
@@ -806,7 +856,7 @@
   "url_resolved": "https://servidor37.brlogic.com:7094/live",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/42b7407d-5cfc-4a0a-85ca-7c5315181802-4f7ccfb961.png",
   "tags": "brasil",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 96
  },
  {
@@ -816,28 +866,8 @@
   "url_resolved": "https://hts03.brascast.com:8430/live",
   "favicon": "",
   "tags": "music,noticias",
-  "state": "State of São Paulo",
-  "bitrate": 128
- },
- {
-  "stationuuid": "ef610251-1302-47b2-99c5-0c17f13ed95f",
-  "name": "Super Rede Boa Vontade 1230 AM",
-  "url": "https://9000.brasilstream.com.br/stream",
-  "url_resolved": "https://9000.brasilstream.com.br/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ef610251-1302-47b2-99c5-0c17f13ed95f-9e9e567f8a.png",
-  "tags": "ecumenical,gospel",
-  "state": "Sao Paulo",
-  "bitrate": 96
- },
- {
-  "stationuuid": "36fb00ed-0774-41c1-a8fb-9e13cef330c9",
-  "name": "FM Vale Verde",
-  "url": "https://ice.fabricahost.com.br/fmvaleverde",
-  "url_resolved": "https://f100.fabricahost.com.br/fmvaleverde?f=1796169423N01M8T0MPQWXQFBK64ZTPGB9FHP&tid=01M8T0MPQWVFPNP560JCHAF6W1",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/36fb00ed-0774-41c1-a8fb-9e13cef330c9-8031d73744.png",
-  "tags": "música pop,sertanejo",
   "state": "São Paulo",
-  "bitrate": 48
+  "bitrate": 128
  },
  {
   "stationuuid": "86089540-925b-4dd8-8e12-d69c9308386c",
@@ -846,78 +876,8 @@
   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOTRANSMUNDIALAAC_SC",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/86089540-925b-4dd8-8e12-d69c9308386c-c27c2df687.png",
   "tags": "gospel",
-  "state": "Sao Paulo",
-  "bitrate": 32
- },
- {
-  "stationuuid": "f5a792cd-ad3a-47d8-97d4-f9e3d7817303",
-  "name": "Rádio Band 106.7 FM",
-  "url": "https://stm2.xcast.com.br:11264/stream",
-  "url_resolved": "https://stm2.xcast.com.br:11264/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f5a792cd-ad3a-47d8-97d4-f9e3d7817303-4e6f43c618.png",
-  "tags": "pagode,popular,samba,sertanejo",
-  "state": "Sao Paulo",
-  "bitrate": 96
- },
- {
-  "stationuuid": "0c026a08-982f-45a6-9013-920644969844",
-  "name": "CBN Grandes Lagos",
-  "url": "http://stm10.conectastm.com:8276/stream",
-  "url_resolved": "http://stm10.conectastm.com:8276/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0c026a08-982f-45a6-9013-920644969844-af981fff57.png",
-  "tags": "news,sports",
-  "state": "Sao Paulo",
-  "bitrate": 128
- },
- {
-  "stationuuid": "69cb2356-459d-44a4-94d2-846f5d006cd3",
-  "name": "Radio Fut Music",
-  "url": "http://stm4.voxhd.com.br:7086/",
-  "url_resolved": "http://stm4.voxhd.com.br:7086/",
-  "favicon": "",
-  "tags": "",
-  "state": "Sao Paulo",
-  "bitrate": 128
- },
- {
-  "stationuuid": "005fe0e9-cb6f-4f75-8459-8b01c8970eac",
-  "name": "Rádio Viva 106.7 FM",
-  "url": "http://stm51.conectastm.com:11314/stream",
-  "url_resolved": "http://stm51.conectastm.com:11314/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/005fe0e9-cb6f-4f75-8459-8b01c8970eac-f49f5210ea.png",
-  "tags": "aracatuba,araçatuba,cultura am,eclética,futebol,popular,ronda policial",
-  "state": "Sao Paulo (Brazil)",
-  "bitrate": 128
- },
- {
-  "stationuuid": "52684b6d-700f-4d6d-8f50-92f239026d3e",
-  "name": "Rádio Shekinah Só Louvor",
-  "url": "https://player.voxpainel.com.br/proxy/7076",
-  "url_resolved": "https://player.voxpainel.com.br/proxy/7076",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/52684b6d-700f-4d6d-8f50-92f239026d3e-5dea724bcd.png",
-  "tags": "gospel",
-  "state": "Sao Paulo (Brazil)",
-  "bitrate": 128
- },
- {
-  "stationuuid": "d8361663-3d7e-425f-85af-b0370d41ce80",
-  "name": "Aquele Rock",
-  "url": "https://azura.servercast.com.br/listen/radio_leandro/radio.mp3?refresh=1744219941974",
-  "url_resolved": "https://azura.servercast.com.br/listen/radio_leandro/radio.mp3?refresh=1744219941974",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d8361663-3d7e-425f-85af-b0370d41ce80-b8d5e5f1aa.png",
-  "tags": "",
   "state": "São Paulo",
-  "bitrate": 128
- },
- {
-  "stationuuid": "5da057e1-2928-40a8-a9fb-09d57e77c679",
-  "name": "Rádio Teomidia English",
-  "url": "https://usa3.fastcast4u.com/proxy/atos420engl?mp=/1",
-  "url_resolved": "https://usa3.fastcast4u.com/proxy/atos420engl?mp=/1",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5da057e1-2928-40a8-a9fb-09d57e77c679-57364cc574.png",
-  "tags": "contemporary christian,gospel",
-  "state": "Sao Paulo",
-  "bitrate": 64
+  "bitrate": 32
  },
  {
   "stationuuid": "1dd615a5-46f4-4262-888a-a5470c603d5c",
@@ -926,37 +886,77 @@
   "url_resolved": "https://26683.live.streamtheworld.com/ENERGIA_97_FM.mp3?dist=site",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1dd615a5-46f4-4262-888a-a5470c603d5c-161b620dd0.png",
   "tags": "",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 96
  },
  {
-  "stationuuid": "0a1ea001-513d-440e-a2ea-2468cec197f7",
-  "name": "Radio Calhambeque",
-  "url": "https://s01.transmissaodigital.com:7096/stream",
-  "url_resolved": "https://s01.transmissaodigital.com:7096/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0a1ea001-513d-440e-a2ea-2468cec197f7-ba861266ec.png",
+  "stationuuid": "ef610251-1302-47b2-99c5-0c17f13ed95f",
+  "name": "Super Rede Boa Vontade 1230 AM",
+  "url": "https://9000.brasilstream.com.br/stream",
+  "url_resolved": "https://9000.brasilstream.com.br/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ef610251-1302-47b2-99c5-0c17f13ed95f-9e9e567f8a.png",
+  "tags": "ecumenical,gospel",
+  "state": "São Paulo",
+  "bitrate": 96
+ },
+ {
+  "stationuuid": "52684b6d-700f-4d6d-8f50-92f239026d3e",
+  "name": "Rádio Shekinah Só Louvor",
+  "url": "https://player.voxpainel.com.br/proxy/7076",
+  "url_resolved": "https://player.voxpainel.com.br/proxy/7076",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/52684b6d-700f-4d6d-8f50-92f239026d3e-5dea724bcd.png",
+  "tags": "gospel",
+  "state": "São Paulo",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "36fb00ed-0774-41c1-a8fb-9e13cef330c9",
+  "name": "FM Vale Verde",
+  "url": "https://ice.fabricahost.com.br/fmvaleverde",
+  "url_resolved": "https://f100.fabricahost.com.br/fmvaleverde?f=1797186042N01M9RA5ERDZEPX6T0NY4PN9CYF&tid=01M9RA5ERDTF8MZ0HVM73EWEGZ",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/36fb00ed-0774-41c1-a8fb-9e13cef330c9-8031d73744.png",
+  "tags": "música pop,sertanejo",
+  "state": "São Paulo",
+  "bitrate": 48
+ },
+ {
+  "stationuuid": "0c026a08-982f-45a6-9013-920644969844",
+  "name": "CBN Grandes Lagos",
+  "url": "http://stm10.conectastm.com:8276/stream",
+  "url_resolved": "http://stm10.conectastm.com:8276/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0c026a08-982f-45a6-9013-920644969844-af981fff57.png",
+  "tags": "news,sports",
+  "state": "São Paulo",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "5364f2f7-342d-47c9-9839-b486f55f64f5",
+  "name": "Rádio Metropolitana 101.9",
+  "url": "https://cloud.cdnseguro.com:2008/",
+  "url_resolved": "https://cloud.cdnseguro.com:2008/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5364f2f7-342d-47c9-9839-b486f55f64f5-34913aea90.png",
+  "tags": "community,other",
+  "state": "São Paulo",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "f5a792cd-ad3a-47d8-97d4-f9e3d7817303",
+  "name": "Rádio Band 106.7 FM",
+  "url": "https://stm2.xcast.com.br:11264/stream",
+  "url_resolved": "https://stm2.xcast.com.br:11264/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f5a792cd-ad3a-47d8-97d4-f9e3d7817303-4e6f43c618.png",
+  "tags": "pagode,popular,samba,sertanejo",
+  "state": "São Paulo",
+  "bitrate": 96
+ },
+ {
+  "stationuuid": "69cb2356-459d-44a4-94d2-846f5d006cd3",
+  "name": "Radio Fut Music",
+  "url": "http://stm4.voxhd.com.br:7086/",
+  "url_resolved": "http://stm4.voxhd.com.br:7086/",
+  "favicon": "",
   "tags": "",
-  "state": "Sao Paulo (Brazil)",
+  "state": "São Paulo",
   "bitrate": 64
- },
- {
-  "stationuuid": "b5da1b5e-9b00-44eb-b86b-a6997f1bdf92",
-  "name": "Rádio USP 107.9 FM",
-  "url": "https://flow.emm.usp.br:8008/radiousp-rp-128.mp3",
-  "url_resolved": "https://flow.emm.usp.br:8008/radiousp-rp-128.mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b5da1b5e-9b00-44eb-b86b-a6997f1bdf92-8ca0347f11.png",
-  "tags": "varieties",
-  "state": "Sao Paulo",
-  "bitrate": 128
- },
- {
-  "stationuuid": "34559f57-54f4-4f03-b3c7-cb63316f3864",
-  "name": "Rádio Amigos do Samba ",
-  "url": "https://stm8.voxhd.com.br:8342/",
-  "url_resolved": "https://stm8.voxhd.com.br:8342/",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/34559f57-54f4-4f03-b3c7-cb63316f3864-0a57415a14.png",
-  "tags": "samba pagode",
-  "state": "Sao Paulo (Brazil)",
-  "bitrate": 128
  }
 ]

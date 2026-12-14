@@ -6,7 +6,7 @@
   "url_resolved": "http://servidor40.brlogic.com:8044/live",
   "favicon": "",
   "tags": "brazilian rock,rock",
-  "state": "Parana",
+  "state": "Paraná",
   "bitrate": 128
  },
  {
@@ -16,8 +16,18 @@
   "url_resolved": "http://wz4.dnip.com.br/marumbyaac/marumbyaac.stream/playlist.m3u8",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d7fa2104-e3a4-11e9-a8ba-52543be04c81-737c8ebf5a.png",
   "tags": "radio cristiana",
-  "state": "Parana",
+  "state": "Paraná",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "45b2f3d4-b188-42ae-bb8c-d57e95d652ce",
+  "name": "Massa FM 101,1 (Ponta Grossa - PR)",
+  "url": "https://live.virtualcast.com.br/massapontagrossa",
+  "url_resolved": "https://stm01.virtualcast.com.br:8160/massapontagrossa",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/45b2f3d4-b188-42ae-bb8c-d57e95d652ce-77953c2519.png",
+  "tags": "pop music,pop rock,sertanejo,sertanejo raiz",
+  "state": "Paraná",
+  "bitrate": 48
  },
  {
   "stationuuid": "fb1097c0-370b-45de-9d32-7f1f46c13d4e",
@@ -26,8 +36,28 @@
   "url_resolved": "https://servidor37-1.brlogic.com:8100/live",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fb1097c0-370b-45de-9d32-7f1f46c13d4e-398f67cf21.png",
   "tags": "hard rock,progressive rock",
-  "state": "Parana",
+  "state": "Paraná",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "9cc39d6a-ee85-4b81-95bf-92b6141670c8",
+  "name": "Rádio Transamérica 100.1 FM",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RT_SPAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/RT_SPAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9cc39d6a-ee85-4b81-95bf-92b6141670c8-44b5bf0be0.png",
+  "tags": "música pop,sertanejo,sertanejo raiz",
+  "state": "Paraná",
+  "bitrate": 32
+ },
+ {
+  "stationuuid": "3d72d9ae-d7e4-4742-b901-d9fa6e49a8a6",
+  "name": "Mundo Livre FM",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MUNDOLIVRE_CWBAAC_64.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/MUNDOLIVRE_CWBAAC_64.aac",
+  "favicon": "",
+  "tags": "alternative rock",
+  "state": "Paraná",
+  "bitrate": 128
  },
  {
   "stationuuid": "6841c7c3-d33d-42ea-adf0-36b19405ba98",
@@ -36,7 +66,7 @@
   "url_resolved": "https://9121.brasilstream.com.br/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6841c7c3-d33d-42ea-adf0-36b19405ba98-754b17b22b.png",
   "tags": "comunitaria,gospel",
-  "state": "Parana",
+  "state": "Paraná",
   "bitrate": 128
  },
  {
@@ -46,17 +76,27 @@
   "url_resolved": "https://8239.brasilstream.com.br/stream?origem=radios.com.br",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1b31973c-7180-4d25-b19d-7825afa8298e-9683a33618.png",
   "tags": "",
-  "state": "Curitiba Paraná",
+  "state": "Paraná",
   "bitrate": 64
  },
  {
   "stationuuid": "cdd11572-fa0e-4d39-82fe-517efbce772c",
   "name": "Grauna FM 95,5",
   "url": "https://ice.fabricahost.com.br/graunafm",
-  "url_resolved": "https://f108.fabricahost.com.br/graunafm?f=1796183049N01M8TDMHEMFTAPP4MNER25235H&tid=01M8TDMHEMZ0MS57H7C7SABJX8",
+  "url_resolved": "https://f100.fabricahost.com.br/graunafm?f=1797211341N01M9S29GET3NW2DBCZ4YHDQQX2&tid=01M9S29GETQ4D1MQJ7314CEBK7",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cdd11572-fa0e-4d39-82fe-517efbce772c-4c5146a69e.png",
   "tags": "",
-  "state": "Paraná(Brazil)",
+  "state": "Paraná",
+  "bitrate": 48
+ },
+ {
+  "stationuuid": "d4e2ea20-500a-4f8f-a1cc-c7b53698df18",
+  "name": "Alpha FM 90.1 Curitiba p PR",
+  "url": "https://radio901.webnimbus.cloud/radioalpha/icecast.audio",
+  "url_resolved": "https://radio901.webnimbus.cloud/radioalpha/icecast.audio",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d4e2ea20-500a-4f8f-a1cc-c7b53698df18-c3e306c33c.png",
+  "tags": "adult contemporary",
+  "state": "Paraná",
   "bitrate": 48
  },
  {
@@ -66,27 +106,7 @@
   "url_resolved": "http://servidor32.brlogic.com:8198/live",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bd4a33d0-ace4-4c12-9810-92e9a1be635f-eb85bba496.png",
   "tags": "",
-  "state": "Curitiba Paraná",
-  "bitrate": 128
- },
- {
-  "stationuuid": "d4e2ea20-500a-4f8f-a1cc-c7b53698df18",
-  "name": "Alpha FM 90.1 Curitiba p PR",
-  "url": "https://radio901.webnimbus.cloud/radioalpha/icecast.audio",
-  "url_resolved": "https://radio901.webnimbus.cloud/radioalpha/icecast.audio",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d4e2ea20-500a-4f8f-a1cc-c7b53698df18-c3e306c33c.png",
-  "tags": "adult contemporary",
-  "state": "Paraná(Brazil)",
-  "bitrate": 48
- },
- {
-  "stationuuid": "9932609a-b3d8-4d16-8a51-c2cccedf958f",
-  "name": "RC FM 98,1",
-  "url": "https://player.transmissaodigital.com/proxy/7434/",
-  "url_resolved": "https://player.transmissaodigital.com/proxy/7434/",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9932609a-b3d8-4d16-8a51-c2cccedf958f-ed88f19708.png",
-  "tags": "",
-  "state": "Paraná(Brazil)",
+  "state": "Paraná",
   "bitrate": 128
  },
  {
@@ -96,7 +116,27 @@
   "url_resolved": "https://rrdns-continental.webnow.com.br/mllondrina.mp3",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ae513bd4-a22e-4aec-85af-d06fcb4504fb-c5ea8cb53a.png",
   "tags": "londrina,rock",
-  "state": "Parana",
+  "state": "Paraná",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "91b43e8e-5a05-45b6-a43e-f2a9b739efea",
+  "name": "Ilha do Mel FM",
+  "url": "https://str1.streamhostpg.com.br:8002/stream",
+  "url_resolved": "https://str1.streamhostpg.com.br:8002/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/91b43e8e-5a05-45b6-a43e-f2a9b739efea-7694ab7098.png",
+  "tags": "local news,pop,sports",
+  "state": "Paraná",
+  "bitrate": 96
+ },
+ {
+  "stationuuid": "9932609a-b3d8-4d16-8a51-c2cccedf958f",
+  "name": "RC FM 98,1",
+  "url": "https://player.transmissaodigital.com/proxy/7434/",
+  "url_resolved": "https://player.transmissaodigital.com/proxy/7434/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9932609a-b3d8-4d16-8a51-c2cccedf958f-ed88f19708.png",
+  "tags": "",
+  "state": "Paraná",
   "bitrate": 128
  },
  {
@@ -106,7 +146,7 @@
   "url_resolved": "https://ice.fabricahost.com.br/paiquere917",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/24378572-cb36-4bb2-bcd7-15c097b2f1b9-926cded061.png",
   "tags": "news,pop",
-  "state": "Londrina, Paraná",
+  "state": "Paraná",
   "bitrate": 64
  },
  {
@@ -116,28 +156,8 @@
   "url_resolved": "https://ice.fabricahost.com.br/tribunafm",
   "favicon": "",
   "tags": "flashback",
-  "state": "Paraná(Brazil)",
+  "state": "Paraná",
   "bitrate": 48
- },
- {
-  "stationuuid": "91b43e8e-5a05-45b6-a43e-f2a9b739efea",
-  "name": "Ilha do Mel FM",
-  "url": "https://str1.streamhostpg.com.br:8002/stream",
-  "url_resolved": "https://str1.streamhostpg.com.br:8002/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/91b43e8e-5a05-45b6-a43e-f2a9b739efea-7694ab7098.png",
-  "tags": "local news,pop,sports",
-  "state": "Paraná(Brazil)",
-  "bitrate": 96
- },
- {
-  "stationuuid": "1dd87c07-f5b6-4801-b148-3a2ddd9949cd",
-  "name": "Norte FM - Londrina",
-  "url": "https://servidor17.brlogic.com:9394/live",
-  "url_resolved": "https://servidor17.brlogic.com:9394/live",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1dd87c07-f5b6-4801-b148-3a2ddd9949cd-6aa6d251eb.png",
-  "tags": "eclectic",
-  "state": "Parana",
-  "bitrate": 320
  },
  {
   "stationuuid": "6116adf7-d0c7-49ca-91d9-c9e5553d250c",
@@ -146,8 +166,18 @@
   "url_resolved": "https://8522.brasilstream.com.br/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6116adf7-d0c7-49ca-91d9-c9e5553d250c-f2937c3b62.png",
   "tags": "brasil,brazilian music,classic hits,curitiba,ouro verde,paraná,pop,pop rock",
-  "state": "Parana",
+  "state": "Paraná",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "1dd87c07-f5b6-4801-b148-3a2ddd9949cd",
+  "name": "Norte FM - Londrina",
+  "url": "https://servidor17.brlogic.com:9394/live",
+  "url_resolved": "https://servidor17.brlogic.com:9394/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1dd87c07-f5b6-4801-b148-3a2ddd9949cd-6aa6d251eb.png",
+  "tags": "eclectic",
+  "state": "Paraná",
+  "bitrate": 320
  },
  {
   "stationuuid": "2e8a3aae-ef0e-410f-841f-42638f6db041",
@@ -156,7 +186,7 @@
   "url_resolved": "https://audio-edge-es6pf.mia.g.radiomast.io/ec065d59-f358-48c9-a288-4efc797e5860",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2e8a3aae-ef0e-410f-841f-42638f6db041-0fa469189b.png",
   "tags": "gospel",
-  "state": "Parana",
+  "state": "Paraná",
   "bitrate": 64
  },
  {
@@ -166,8 +196,38 @@
   "url_resolved": "http://servidor24.brlogic.com:8808/live?1662557159610",
   "favicon": "",
   "tags": "gospel",
-  "state": "Paraná(Brazil)",
+  "state": "Paraná",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "7959112c-12b8-4b0e-8804-1451fb0963ab",
+  "name": "Rádio Cidade 670 AM",
+  "url": "http://cast.youngtech.radio.br:8550/radio",
+  "url_resolved": "http://cast.youngtech.radio.br:8550/radio",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7959112c-12b8-4b0e-8804-1451fb0963ab-9f0b620334.png",
+  "tags": "",
+  "state": "Paraná",
+  "bitrate": 32
+ },
+ {
+  "stationuuid": "9c504337-c7ca-4cc4-b20b-9e773a107aa7",
+  "name": "Rádio Pão Diário",
+  "url": "https://servidor24.brlogic.com:8808/live",
+  "url_resolved": "https://servidor24.brlogic.com:8808/live",
+  "favicon": "",
+  "tags": "gospel",
+  "state": "Paraná",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "6d9cd4c0-e779-49a0-8d2e-881ba82ea1d4",
+  "name": "Rádio Mundi 99,3 FM",
+  "url": "https://ice.fabricahost.com.br/mundifm",
+  "url_resolved": "https://ice.fabricahost.com.br/mundifm",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6d9cd4c0-e779-49a0-8d2e-881ba82ea1d4-754bde56a0.png",
+  "tags": "jazz,pop music,sertanejo,sertanejo raiz",
+  "state": "Paraná",
+  "bitrate": 48
  },
  {
   "stationuuid": "999fce80-0743-445a-9507-6e79358bd980",
@@ -176,7 +236,7 @@
   "url_resolved": "https://stm2.streaminghd.net.br:7318/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/999fce80-0743-445a-9507-6e79358bd980-290177cb99.png",
   "tags": "clássico,country,sertanejo",
-  "state": "Parana",
+  "state": "Paraná",
   "bitrate": 128
  },
  {
@@ -186,8 +246,18 @@
   "url_resolved": "https://srv2.braudio.com.br/7598//stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8cc31e48-61fd-4dee-ae96-3b74561565ef-fe91850067.png",
   "tags": "",
-  "state": "Paraná(Brazil)",
+  "state": "Paraná",
   "bitrate": 32
+ },
+ {
+  "stationuuid": "1d4c34ed-3c32-4182-9232-6c3304f75b12",
+  "name": "Rádio Itay 88.7 FM",
+  "url": "https://stm1.streamproarte.com.br:7530/stream",
+  "url_resolved": "https://stm1.streamproarte.com.br:7530/stream",
+  "favicon": "",
+  "tags": "pop music,sertanejo,sertanejo raiz",
+  "state": "Paraná",
+  "bitrate": 128
  },
  {
   "stationuuid": "35066a3c-c987-4961-ab88-42587b41db13",
@@ -196,6 +266,16 @@
   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/RT_CWB.mp3",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/35066a3c-c987-4961-ab88-42587b41db13-bd647ff29b.png",
   "tags": "news,sports,talk",
+  "state": "Paraná",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "a47805d9-6f2b-494a-b786-ca1b1dee012e",
+  "name": "Rádio Capital do Papel 101,9 FM",
+  "url": "https://5a57bda70564a.streamlock.net/capitaldopapelpr/capitaldopapelpr.stream/playlist.m3u8",
+  "url_resolved": "https://5a57bda70564a.streamlock.net/capitaldopapelpr/capitaldopapelpr.stream/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a47805d9-6f2b-494a-b786-ca1b1dee012e-7f2fc734bc.png",
+  "tags": "pop music,sertanejo,sertanejo raiz",
   "state": "Paraná",
   "bitrate": 128
  },
@@ -216,7 +296,7 @@
   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/MUNDOLIVRE_MGAAAC.aac",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cf4b3098-b6ff-4386-a8c6-b37b19b0b7ce-c5ea8cb53a.png",
   "tags": "alternative rock,indie rock,rock",
-  "state": "Paraná(Brazil)",
+  "state": "Paraná",
   "bitrate": 64
  },
  {
@@ -226,7 +306,7 @@
   "url_resolved": "https://radio.saopaulo01.com.br/8110/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/543b1952-3701-45dc-9a57-b6c27c8c0326-7fbdc5d02c.png",
   "tags": "",
-  "state": "Paraná(Brazil)",
+  "state": "Paraná",
   "bitrate": 128
  },
  {
@@ -236,7 +316,7 @@
   "url_resolved": "https://stm01.virtualcast.com.br:8116/massamaringa",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fb299bc3-a9fc-4f53-b5ce-457d0cbd1780-7239320720.png",
   "tags": "brazilian,popular,sertanejo",
-  "state": "Paraná(Brazil)",
+  "state": "Paraná",
   "bitrate": 64
  },
  {
@@ -250,34 +330,14 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "78870d0c-b443-431d-9379-1710fd2a0563",
-  "name": "Radio Harmonia Mercosul FM 100.7 MHZ",
-  "url": "https://stm1.srvif.com:13938/stream",
-  "url_resolved": "https://stm1.srvif.com:13938/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/78870d0c-b443-431d-9379-1710fd2a0563-239eca4670.png",
-  "tags": "",
-  "state": "Paraná(Brazil)",
-  "bitrate": 40
- },
- {
-  "stationuuid": "66cb7295-1596-43b4-8983-90a3afce42f2",
-  "name": "Jovem pan FM Curitiba 103,9",
-  "url": "https://e-spo-102.fabricahost.com.br/jpcuritiba?f=1781705068N01KVAYBM544A2EGMJKGEDZMDQP&tid=01KVAYBM54RGVTWKGWCDASFWKH",
-  "url_resolved": "https://f100.fabricahost.com.br/jpcuritiba?f=1796193582N01M8TQNZWEFQWNWARHVN92PT1Q&tid=01M8TQNZWE3H3BG3P3P1WX6B0X",
-  "favicon": "",
-  "tags": "jovem,pop rock",
-  "state": "Parana",
-  "bitrate": 128
- },
- {
-  "stationuuid": "39efea04-18a0-47d6-b871-7c98939cdef1",
-  "name": "Clube FM 101,5 Curitiba",
-  "url": "https://df1.cdnsimba.com.br/bpk-tv/Df1_fm_1015/hls/master.m3u8",
-  "url_resolved": "https://df1.cdnsimba.com.br/bpk-tv/Df1_fm_1015/hls/master.m3u8",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/39efea04-18a0-47d6-b871-7c98939cdef1-96bfe16899.png",
-  "tags": "sertanejo",
-  "state": "Curitiba Paraná",
-  "bitrate": 120
+  "stationuuid": "760d9e36-57aa-4a75-a373-44d10400e4d7",
+  "name": "Rádio Estoica ",
+  "url": "https://servidor20-2.brlogic.com:7052/live",
+  "url_resolved": "https://servidor20-2.brlogic.com:7052/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/760d9e36-57aa-4a75-a373-44d10400e4d7-4164b749d5.png",
+  "tags": "flashback",
+  "state": "Paraná",
+  "bitrate": 96
  },
  {
   "stationuuid": "5f89a01a-fd55-4b12-8b48-ca6f74ef6be1",
@@ -286,18 +346,38 @@
   "url_resolved": "https://stm01.virtualcast.com.br:8116/massamaringa",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5f89a01a-fd55-4b12-8b48-ca6f74ef6be1-7239320720.png",
   "tags": "",
-  "state": "Paraná(Brazil)",
+  "state": "Paraná",
   "bitrate": 64
  },
  {
-  "stationuuid": "f9008d87-9351-4a8f-9673-544b0ad1a039",
-  "name": "Jovem pan 101,3 FM Maringá",
-  "url": "https://shout35.crossradio.com.br:18040/stream",
-  "url_resolved": "https://shout35.crossradio.com.br:18040/stream",
+  "stationuuid": "e0b4edf9-e423-47df-8042-ac6db559c08b",
+  "name": "Rádio Gospel Hits",
+  "url": "https://webradio.bsoundradio.com.br/listen/gospelhits/live",
+  "url_resolved": "https://webradio.bsoundradio.com.br/listen/gospelhits/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e0b4edf9-e423-47df-8042-ac6db559c08b-a1f9a6b681.png",
+  "tags": "christian,gospel,pop,rock,worship",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "78870d0c-b443-431d-9379-1710fd2a0563",
+  "name": "Radio Harmonia Mercosul FM 100.7 MHZ",
+  "url": "https://stm1.srvif.com:13938/stream",
+  "url_resolved": "https://stm1.srvif.com:13938/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/78870d0c-b443-431d-9379-1710fd2a0563-239eca4670.png",
+  "tags": "",
+  "state": "Paraná",
+  "bitrate": 32
+ },
+ {
+  "stationuuid": "66cb7295-1596-43b4-8983-90a3afce42f2",
+  "name": "Jovem pan FM Curitiba 103,9",
+  "url": "https://e-spo-102.fabricahost.com.br/jpcuritiba?f=1781705068N01KVAYBM544A2EGMJKGEDZMDQP&tid=01KVAYBM54RGVTWKGWCDASFWKH",
+  "url_resolved": "https://f100.fabricahost.com.br/jpcuritiba?f=1797181951N01M9R68K9QKA17TYXJMRJ5FBST&tid=01M9R68K9Q3W11JDEFMX8WATZM",
   "favicon": "",
   "tags": "jovem,pop rock",
-  "state": "Parana",
-  "bitrate": 64
+  "state": "Paraná",
+  "bitrate": 128
  },
  {
   "stationuuid": "763ee8a1-b002-4f5c-a9d4-2d3db4d01cef",
@@ -310,34 +390,14 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "4672d88f-c5ad-41d2-97a0-61b89aebfb37",
-  "name": "Radio Manancial FM",
-  "url": "https://radio.saopaulo01.com.br/8024/stream",
-  "url_resolved": "https://radio.saopaulo01.com.br/8024/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4672d88f-c5ad-41d2-97a0-61b89aebfb37-dd0e7d5b96.png",
-  "tags": "",
-  "state": "Paraná(Brazil)",
-  "bitrate": 32
- },
- {
-  "stationuuid": "10e7cc34-ec4e-407c-ba48-1d54b447476d",
-  "name": "Maior Amor",
-  "url": "https://tgaurl.com.br/maioramor",
-  "url_resolved": "https://tgaurl.com.br/maioramor",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/10e7cc34-ec4e-407c-ba48-1d54b447476d-b957f948d0.png",
-  "tags": "cristiana,evangelical,gospel",
-  "state": "Paraná(Brazil)",
-  "bitrate": 96
- },
- {
-  "stationuuid": "69b374ec-62ab-4f2b-b320-a527cec49895",
-  "name": "Difusora FM 101,9",
-  "url": "https://8545.brasilstream.com.br/stream?origem=site",
-  "url_resolved": "https://8545.brasilstream.com.br/stream?origem=site",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/69b374ec-62ab-4f2b-b320-a527cec49895-54e4737914.png",
-  "tags": "curitiba",
-  "state": "Curitiba Paraná",
-  "bitrate": 64
+  "stationuuid": "39efea04-18a0-47d6-b871-7c98939cdef1",
+  "name": "Clube FM 101,5 Curitiba",
+  "url": "https://df1.cdnsimba.com.br/bpk-tv/Df1_fm_1015/hls/master.m3u8",
+  "url_resolved": "https://df1.cdnsimba.com.br/bpk-tv/Df1_fm_1015/hls/master.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/39efea04-18a0-47d6-b871-7c98939cdef1-96bfe16899.png",
+  "tags": "sertanejo",
+  "state": "Paraná",
+  "bitrate": 120
  },
  {
   "stationuuid": "01944866-91da-43a7-8359-6445ce3c5774",
@@ -348,6 +408,46 @@
   "tags": "",
   "state": "Paraná",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "f9008d87-9351-4a8f-9673-544b0ad1a039",
+  "name": "Jovem pan 101,3 FM Maringá",
+  "url": "https://shout35.crossradio.com.br:18040/stream",
+  "url_resolved": "https://shout35.crossradio.com.br:18040/stream",
+  "favicon": "",
+  "tags": "jovem,pop rock",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "4672d88f-c5ad-41d2-97a0-61b89aebfb37",
+  "name": "Radio Manancial FM",
+  "url": "https://radio.saopaulo01.com.br/8024/stream",
+  "url_resolved": "https://radio.saopaulo01.com.br/8024/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4672d88f-c5ad-41d2-97a0-61b89aebfb37-dd0e7d5b96.png",
+  "tags": "",
+  "state": "Paraná",
+  "bitrate": 32
+ },
+ {
+  "stationuuid": "10e7cc34-ec4e-407c-ba48-1d54b447476d",
+  "name": "Maior Amor",
+  "url": "https://tgaurl.com.br/maioramor",
+  "url_resolved": "https://tgaurl.com.br/maioramor",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/10e7cc34-ec4e-407c-ba48-1d54b447476d-b957f948d0.png",
+  "tags": "cristiana,evangelical,gospel",
+  "state": "Paraná",
+  "bitrate": 96
+ },
+ {
+  "stationuuid": "69b374ec-62ab-4f2b-b320-a527cec49895",
+  "name": "Difusora FM 101,9",
+  "url": "https://8545.brasilstream.com.br/stream?origem=site",
+  "url_resolved": "https://8545.brasilstream.com.br/stream?origem=site",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/69b374ec-62ab-4f2b-b320-a527cec49895-54e4737914.png",
+  "tags": "curitiba",
+  "state": "Paraná",
+  "bitrate": 64
  },
  {
   "stationuuid": "ec4d7c72-d4ca-43fd-8838-77879dfb9f24",
@@ -366,7 +466,7 @@
   "url_resolved": "https://player-ssl.painelstream.net:8394/live?1791939878154",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c7d885bb-025e-49b2-b20a-63d6f37e445e-b25a0aa1ba.png",
   "tags": "gauchesca,gaudéria,sertanejo raiz,tradicionalista",
-  "state": "Parana",
+  "state": "Paraná",
   "bitrate": 64
  },
  {
@@ -386,7 +486,47 @@
   "url_resolved": "https://servidor28-2.brlogic.com:8646/live?source=website",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b69e9a65-f57a-4914-bea9-95c3afc3dc6c-d3c48c4321.png",
   "tags": "forró,forró e sertanejo,sertanejo",
-  "state": "Cerro Azul Paraná",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "52987cde-b935-49b9-ba3b-ef90524e4883",
+  "name": "Rádio Overmix",
+  "url": "https://radio01.kingcast.com.br:6756/stream",
+  "url_resolved": "https://radio01.kingcast.com.br:6756/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/52987cde-b935-49b9-ba3b-ef90524e4883-bd5b610083.png",
+  "tags": "pop",
+  "state": "Paraná",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "04cc02f0-9ecf-4be9-b295-f3e87c519749",
+  "name": "SidechainFM",
+  "url": "https://admin.sidechainfm.com/listen/sidechainfm/radio.mp3",
+  "url_resolved": "https://admin.sidechainfm.com/listen/sidechainfm/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/04cc02f0-9ecf-4be9-b295-f3e87c519749-c67daac806.png",
+  "tags": "drum n bass,electronic,grime,industrial,jungle,techno,uk garage",
+  "state": "Paraná",
+  "bitrate": 320
+ },
+ {
+  "stationuuid": "1a42ca10-2136-4a12-ae11-ba50c8077257",
+  "name": "Capital do Papel Fm - Telêmaco Borba PR",
+  "url": "https://live.paineldj.com.br/proxy/capitaldopapelpr?mp=/stream",
+  "url_resolved": "https://live.paineldj.com.br/proxy/capitaldopapelpr?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1a42ca10-2136-4a12-ae11-ba50c8077257-e16606ba17.png",
+  "tags": "popular",
+  "state": "Paraná",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "6136e10e-46cb-418c-8c66-d887c0a9f5fa",
+  "name": "Rádio T Fm (Ponta Grossa - PR)",
+  "url": "https://ice.fabricahost.com.br/radiotpontagrossa",
+  "url_resolved": "https://ice.fabricahost.com.br/radiotpontagrossa",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
   "bitrate": 64
  },
  {
@@ -403,7 +543,7 @@
   "stationuuid": "4d01daf5-d90b-4899-accb-3a89e04fdb89",
   "name": "Rádio Cidade 100.1 FM Foz",
   "url": "https://ice.fabricahost.com.br/cidadefmfoz",
-  "url_resolved": "https://f108.fabricahost.com.br/cidadefmfoz?f=1796194127N01M8TR6KP1ZHTVJVE7N8B2H3YV&tid=01M8TR6KP1W44SVW80T72GD28P",
+  "url_resolved": "https://f100.fabricahost.com.br/cidadefmfoz?f=1797212479N01M9S3C7Q3MR70HNFE7N3WF82A&tid=01M9S3C7Q3409P3XX3SBG5DWKX",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4d01daf5-d90b-4899-accb-3a89e04fdb89-2eda3a4db0.png",
   "tags": "brasil,foz do iguacu,parana",
   "state": "Paraná",
@@ -433,11 +573,21 @@
   "stationuuid": "592d2688-be71-44b0-9d85-b67f629f02f8",
   "name": "Rádio 104 FM Iguaçu",
   "url": "https://stream.zeno.fm/xaullu1qjpktv",
-  "url_resolved": "https://stream-281.surfernetwork.com/xaullu1qjpktv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4YXVsbHUxcWpwa3R2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InkxUTl3NVlYUk9ldENKeDVWSUJydXciLCJpYXQiOjE3OTYxNjE2NDYsImV4cCI6MTc5NjE2MTcwNn0.BDTrBx1LiIzijOJ3qQB22WoG9QoEbH8We7-A_jJwDb0",
+  "url_resolved": "https://stream-281.surfernetwork.com/xaullu1qjpktv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4YXVsbHUxcWpwa3R2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InZIbGFxcnptU0tLTzJYWjE4UDVuOVEiLCJpYXQiOjE3OTcxNjA4MTMsImV4cCI6MTc5NzE2MDg3M30.4rBmQ_NqdF56IS4x9oye4Di7EYkwX2jjjyyPjk9v_cE",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/592d2688-be71-44b0-9d85-b67f629f02f8-24da419cc6.png",
   "tags": "brasil,foz do iguacu,parana",
   "state": "Paraná",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "482e7658-9d8e-42fb-b337-5b3229900699",
+  "name": "Rádio T Fm (Palotina - PR)",
+  "url": "https://ice.fabricahost.com.br/radiotpalotina",
+  "url_resolved": "https://ice.fabricahost.com.br/radiotpalotina",
+  "favicon": "",
+  "tags": "pop,sertanejo raiz",
+  "state": "Paraná",
+  "bitrate": 64
  },
  {
   "stationuuid": "bd0e5734-5702-4588-b45a-36279d695cd0",
@@ -446,18 +596,328 @@
   "url_resolved": "https://8590.omegastreaming.com.br/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bd0e5734-5702-4588-b45a-36279d695cd0-870101c92d.png",
   "tags": "bandinha,comunitária,quedas do iguaçu,sertanejo",
-  "state": "Paraná(Brazil)",
+  "state": "Paraná",
   "bitrate": 64
  },
  {
-  "stationuuid": "04cc02f0-9ecf-4be9-b295-f3e87c519749",
-  "name": "SidechainFM",
-  "url": "https://admin.sidechainfm.com/listen/sidechainfm/radio.mp3",
-  "url_resolved": "https://admin.sidechainfm.com/listen/sidechainfm/radio.mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/04cc02f0-9ecf-4be9-b295-f3e87c519749-c67daac806.png",
-  "tags": "drum n bass,electronic,grime,industrial,jungle,techno,uk garage",
-  "state": "Paraná(Brazil)",
-  "bitrate": 320
+  "stationuuid": "042a6b88-55d6-410f-8158-d99f5bb04b8d",
+  "name": "Rádio Livre Som",
+  "url": "https://amigosdawebradio.com.br/listen/r%C3%A1dio_livre_som/radio.aac",
+  "url_resolved": "https://amigosdawebradio.com.br/listen/r%C3%A1dio_livre_som/radio.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/042a6b88-55d6-410f-8158-d99f5bb04b8d-e91c612f0e.png",
+  "tags": "variedades",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "8dde1d1d-375d-4bbc-aa1d-a9d0f219010e",
+  "name": "Rádio Cidade Fazenda Rio Grande",
+  "url": "https://trocoradios.shop/listen/r%C3%A1dio_cidade_-_fazenda_rio_grande/radio.aac",
+  "url_resolved": "https://trocoradios.shop/listen/r%C3%A1dio_cidade_-_fazenda_rio_grande/radio.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8dde1d1d-375d-4bbc-aa1d-a9d0f219010e-2c1f88bd1e.png",
+  "tags": "variedades",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "39623500-91a7-48f5-b111-0e72319355bc",
+  "name": "Rádio Gazeta Fazenda Rio Grande",
+  "url": "https://trocoradios.shop/listen/r%C3%A1dio_gazeta/radio.aac",
+  "url_resolved": "https://trocoradios.shop/listen/r%C3%A1dio_gazeta/radio.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/39623500-91a7-48f5-b111-0e72319355bc-49d56fe252.png",
+  "tags": "sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "a6ce4b63-646d-45af-9240-9f1f23d11cdc",
+  "name": "Rádio T Fm (Wenceslau Braz - PR)",
+  "url": "https://ice.fabricahost.com.br/radiotwenceslaubraz",
+  "url_resolved": "https://play-a-01.fabricahost.com.br/listen/radiotwenceslaubras/stream",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "4980f5a5-a3de-4814-9367-68abd260e142",
+  "name": "Rádio T Fm (Faxinal - PR)",
+  "url": "https://ice.fabricahost.com.br/radiotfaxinal",
+  "url_resolved": "https://ice.fabricahost.com.br/radiotfaxinal",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "0926e229-2116-4b30-8d21-3bfb20b60cae",
+  "name": "Rádio T Fm (Ibaiti - PR)",
+  "url": "https://ice.fabricahost.com.br/radiotibaiti",
+  "url_resolved": "https://ice.fabricahost.com.br/radiotibaiti",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "fd988fca-726f-4d85-96d3-7f94c081b055",
+  "name": "Rádio T Fm (Mamborê - PR)",
+  "url": "https://ice.fabricahost.com.br/radiotmambore",
+  "url_resolved": "https://ice.fabricahost.com.br/radiotmambore",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "b545f021-7b8b-43db-b4de-d8f994b4515b",
+  "name": "Rádio T Fm (Matinhos - PR)",
+  "url": "https://ice.fabricahost.com.br/radiotmatinhos",
+  "url_resolved": "https://ice.fabricahost.com.br/radiotmatinhos",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "9cfa6f92-c80d-483d-8212-ac4ccba55b44",
+  "name": "Ativa Gospel",
+  "url": "https://radiosnet.site/stream/radioativagospel",
+  "url_resolved": "https://radiosnet.site/stream/radioativagospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9cfa6f92-c80d-483d-8212-ac4ccba55b44-b44a9a6148.png",
+  "tags": "christian,gospel,religious",
+  "state": "Paraná",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "9cf8121a-2905-4072-be84-50cc3d8fa872",
+  "name": "Rádio T Fm (Paranacity - PR)",
+  "url": "https://ice.fabricahost.com.br/radiotparanacity",
+  "url_resolved": "https://ice.fabricahost.com.br/radiotparanacity",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "070e3606-a4f6-4b14-9c8c-4aecdf3904fa",
+  "name": "Rádio T Fm - Brasil",
+  "url": "https://ice.fabricahost.com.br/radiotweb",
+  "url_resolved": "https://ice.fabricahost.com.br/radiotweb",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "314dded8-6d54-44fd-a554-46e64b3a03f6",
+  "name": "Rádio Caminho Eterno",
+  "url": "https://radiosnet.site/stream/radiocaminhoeterno",
+  "url_resolved": "https://radiosnet.site/stream/radiocaminhoeterno",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/314dded8-6d54-44fd-a554-46e64b3a03f6-8b781d37bb.png",
+  "tags": "",
+  "state": "Paraná",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "a39082e4-e36a-43e1-94fc-8a6c4783947e",
+  "name": "Rádio T Fm (Campo Mourão - PR)",
+  "url": "https://ice.fabricahost.com.br/radiotcampomourao",
+  "url_resolved": "https://f108.fabricahost.com.br/radiotcampomourao?f=1797261394N01M9TJ107EN50Y7PV4YDJDAHF6&tid=01M9TJ107EYTQ9RTQKZXX4T152",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "7c184bd6-2563-4df3-b3eb-cac90231b13b",
+  "name": "Rádio T",
+  "url": "https://f100.fabricahost.com.br/radiotpontagrossa?f=1796843292N01M9E39HYATGYKY3WW867XA9P3&tid=01M9E39HYAEXER9QS90DWHGKV2",
+  "url_resolved": "https://f100.fabricahost.com.br/radiotpontagrossa?f=1796843292N01M9E39HYATGYKY3WW867XA9P3&tid=01M9E39HYAEXER9QS90DWHGKV2",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "28e82a66-c12a-4b43-bbe0-b60ef8bf8912",
+  "name": "Rádio Inspiração",
+  "url": "https://radiosnet.site/stream/radioinspiracao",
+  "url_resolved": "https://radiosnet.site/stream/radioinspiracao",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/28e82a66-c12a-4b43-bbe0-b60ef8bf8912-b8e553ccf3.png",
+  "tags": "",
+  "state": "Paraná",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "f7f66d5e-c3b6-4e8e-8cb3-f190edb96884",
+  "name": "Adulta Fm",
+  "url": "https://s1.mediacp.com.br:8042/stream",
+  "url_resolved": "https://s1.mediacp.com.br:8042/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f7f66d5e-c3b6-4e8e-8cb3-f190edb96884-27eb618dd2.png",
+  "tags": "adult contemporary",
+  "state": "Paraná",
+  "bitrate": 192
+ },
+ {
+  "stationuuid": "235647bb-6652-4650-ba48-81011e94a3aa",
+  "name": "Rádio T (Curitiba - PR)",
+  "url": "https://f100.fabricahost.com.br/radiotcuritiba?f=1796847179N01M9E705PN8R05FSX5M8VSGBRG&tid=01M9E705PNY5KVX4AQ8WB8V8QQ",
+  "url_resolved": "https://f100.fabricahost.com.br/radiotcuritiba?f=1796847179N01M9E705PN8R05FSX5M8VSGBRG&tid=01M9E705PNY5KVX4AQ8WB8V8QQ",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "8ce8e6c0-29d6-4029-9ccf-d9ddfa3f6b42",
+  "name": "Rádio Gospel Hits",
+  "url": "https://stream.radiogospelhits.com.br/listen/gospelhits/live",
+  "url_resolved": "https://stream.radiogospelhits.com.br/listen/gospelhits/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8ce8e6c0-29d6-4029-9ccf-d9ddfa3f6b42-b9eca7e552.png",
+  "tags": "contemporary christian,eletrônica,gospel,pop",
+  "state": "Paraná",
+  "bitrate": 0
+ },
+ {
+  "stationuuid": "9db9bf31-e769-4f99-b2d5-83ea2a0bb195",
+  "name": "Rádio Maresia",
+  "url": "https://stream3.svrdedicado.org:8132/stream",
+  "url_resolved": "https://stream3.svrdedicado.org:8132/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9db9bf31-e769-4f99-b2d5-83ea2a0bb195-7469b0acac.png",
+  "tags": "flashback,música romântica,pop rock,reggae,surf music",
+  "state": "Paraná",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "c4e7a419-74e6-4594-8e0a-63b3346d267a",
+  "name": "Rádio T Fm (Ponta Grossa - PR)",
+  "url": "https://f108.fabricahost.com.br/radiotpontagrossa?f=1796850924N01M9EAJF6RTPQBE40YB1VTE88Z&tid=01M9EAJF6R2B0FDSVFR37TRVAN",
+  "url_resolved": "https://f108.fabricahost.com.br/radiotpontagrossa?f=1796850924N01M9EAJF6RTPQBE40YB1VTE88Z&tid=01M9EAJF6R2B0FDSVFR37TRVAN",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "15628339-6c27-4799-b7e7-5f6190b52e0c",
+  "name": "Rádio T Fm (Maringá - PR)",
+  "url": "https://s1.mediacp.com.br:8002/stream",
+  "url_resolved": "https://s1.mediacp.com.br:8002/stream",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 192
+ },
+ {
+  "stationuuid": "6be95f9b-8bb7-4181-88ae-2d90292b017e",
+  "name": "Rádio T Fm (Telêmaco Borba - PR",
+  "url": "https://f108.fabricahost.com.br/radiottelemacoborba?f=1796851441N01M9EB28370ZYFH93NDYS8B4HW&tid=01M9EB28372G5N8SEGG48BKW40",
+  "url_resolved": "https://f108.fabricahost.com.br/radiottelemacoborba?f=1796851441N01M9EB28370ZYFH93NDYS8B4HW&tid=01M9EB28372G5N8SEGG48BKW40",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "f93d501b-5f56-4507-b3fe-d77d717baf97",
+  "name": "Adulta Fm - Paraná",
+  "url": "https://wz7.servidoresbrasil.com:8012/stream",
+  "url_resolved": "https://wz7.servidoresbrasil.com:8012/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f93d501b-5f56-4507-b3fe-d77d717baf97-bb2e1343a2.png",
+  "tags": "adult contemporary",
+  "state": "Paraná",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "f9095ccd-be86-4c07-ad49-b238508aa982",
+  "name": "Rádio T Fm (Curitiba - PR)",
+  "url": "https://f108.fabricahost.com.br/radiotcuritiba?f=1796853414N01M9ECYF241KMVQP7TJ5J79ARA&tid=01M9ECYF24F77014EJPFVAAEE0",
+  "url_resolved": "https://f108.fabricahost.com.br/radiotcuritiba?f=1796853414N01M9ECYF241KMVQP7TJ5J79ARA&tid=01M9ECYF24F77014EJPFVAAEE0",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "5ba832da-2bd7-4579-9a0e-0707e2d2fc55",
+  "name": "Rádio T Fm (Cascavel - PR)",
+  "url": "https://f100.fabricahost.com.br/radiotcascavel?f=1796854124N01M9EDM47QNDQZDCM0W48NB7PY&tid=01M9EDM47Q28JW8GB18T3KZJ3F",
+  "url_resolved": "https://f100.fabricahost.com.br/radiotcascavel?f=1796854124N01M9EDM47QNDQZDCM0W48NB7PY&tid=01M9EDM47Q28JW8GB18T3KZJ3F",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "2b42f48c-665f-4592-82e2-9e4ccb6b9542",
+  "name": "Rádio T Fm (Londrina - PR)",
+  "url": "https://f100.fabricahost.com.br/radiotlondrina?f=1796854388N01M9EDW5W3V46TKBK8AQF5R7R0&tid=01M9EDW5W3THJH7WD39H73SAEM",
+  "url_resolved": "https://f100.fabricahost.com.br/radiotlondrina?f=1796854388N01M9EDW5W3V46TKBK8AQF5R7R0&tid=01M9EDW5W3THJH7WD39H73SAEM",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "75da56f2-a788-4351-b254-a2aa81adaa94",
+  "name": "Rádio T Fm (Guarapuava - PR)",
+  "url": "https://f108.fabricahost.com.br/radiotguarapuava?f=1796854470N01M9EDYP1V6C8BEE05A0W0YNNM&tid=01M9EDYP1VGRQQ1FZ633FXC2RG",
+  "url_resolved": "https://f108.fabricahost.com.br/radiotguarapuava?f=1796854470N01M9EDYP1V6C8BEE05A0W0YNNM&tid=01M9EDYP1VGRQQ1FZ633FXC2RG",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "5b04773c-4103-47ee-baf2-8ad8208a370d",
+  "name": "Rádio T Fm (Andirá - PR)",
+  "url": "https://f100.fabricahost.com.br/radiotandira?f=1796855111N01M9EEJ7T299WJ9RXWVBDA93XP&tid=01M9EEJ7T2KGBZ16Z8MTDGB9V3",
+  "url_resolved": "https://f100.fabricahost.com.br/radiotandira?f=1796855111N01M9EEJ7T299WJ9RXWVBDA93XP&tid=01M9EEJ7T2KGBZ16Z8MTDGB9V3",
+  "favicon": "",
+  "tags": "",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "2e1af6fc-8ff5-45e4-b798-a7c26f10f7b3",
+  "name": "Rádio T Fm (Curitiba - PR)",
+  "url": "https://s1.mediacp.com.br:20120/stream",
+  "url_resolved": "https://s1.mediacp.com.br:20120/stream",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 0
+ },
+ {
+  "stationuuid": "927f2a3b-a9d2-4752-92aa-1f8937f5c994",
+  "name": "Rádio T Fm (Brasilândia do Sul - PR)",
+  "url": "https://f100.fabricahost.com.br/radiotbrasilandia?f=1796855322N01M9EERNZFMPHHVNFZFH39QCG0&tid=01M9EERNZG638H9XX693GJTT5G",
+  "url_resolved": "https://f100.fabricahost.com.br/radiotbrasilandia?f=1796855322N01M9EERNZFMPHHVNFZFH39QCG0&tid=01M9EERNZG638H9XX693GJTT5G",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "fe158d3a-24a5-40ff-9ba5-afb2698a37c7",
+  "name": "Rádio T Fm (Campo Mourão - PR)",
+  "url": "https://f100.fabricahost.com.br/radiotcampomourao?f=1796855432N01M9EEW11G85C7VVJ86Y75RV0X&tid=01M9EEW11G2N7QFBC0Z37S7PH0",
+  "url_resolved": "https://f100.fabricahost.com.br/radiotcampomourao?f=1796855432N01M9EEW11G85C7VVJ86Y75RV0X&tid=01M9EEW11G2N7QFBC0Z37S7PH0",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "8518f471-6d17-48bb-9370-6065f042f143",
+  "name": "JM HITS",
+  "url": "https://cp-1.owh.radio.br/listen/owh_s35721/radio-mp3",
+  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35721/radio-mp3",
+  "favicon": "",
+  "tags": "funk",
+  "state": "Paraná",
+  "bitrate": 96
  },
  {
   "stationuuid": "067e73f1-7437-4683-84b6-f7690c17c6f6",
@@ -466,6 +926,26 @@
   "url_resolved": "https://stm8.painelvox.com:8224/;",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/067e73f1-7437-4683-84b6-f7690c17c6f6-a4a64e377a.png",
   "tags": "brasil,foz do iguacu,noticias,parana,pop",
+  "state": "Paraná",
+  "bitrate": 32
+ },
+ {
+  "stationuuid": "8eec5a4a-2d43-442a-9f64-891f6579e83b",
+  "name": "Rádio T Fm (Londrina - PR)",
+  "url": "https://ice.fabricahost.com.br/radiotlondrina",
+  "url_resolved": "https://ice.fabricahost.com.br/radiotlondrina",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "965c6b87-b046-46b2-9e7c-8a5bed86a0b5",
+  "name": "Rádio T Fm (Telêmaco Borba - PR)",
+  "url": "https://ice.fabricahost.com.br/radiottelemacoborba",
+  "url_resolved": "https://ice.fabricahost.com.br/radiottelemacoborba",
+  "favicon": "",
+  "tags": "pop,sertanejo",
   "state": "Paraná",
   "bitrate": 64
  },
@@ -480,33 +960,43 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "1735e2d6-61dc-44e9-9444-dbce6d7c4bf0",
-  "name": "Viola FM 91.7 Foz",
-  "url": "https://ice.fabricahost.com.br/radioviolafoz",
-  "url_resolved": "https://f100.fabricahost.com.br/radioviolafoz?f=1796180289N01M8TB09GKTAYQG675HSCTF9BX&tid=01M8TB09GKX885GAP377Y03SHZ",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1735e2d6-61dc-44e9-9444-dbce6d7c4bf0-e09c3d8ce4.png",
-  "tags": "brasil,foz do iguacu,parana",
-  "state": "Paraná",
-  "bitrate": 48
- },
- {
-  "stationuuid": "ccab4653-ba5e-461e-ae92-f6b0032724ce",
-  "name": "93 FM Foz",
-  "url": "https://radio02.zas.media/proxy/fozdoiguacu93/stream",
-  "url_resolved": "https://radio02.zas.media/proxy/fozdoiguacu93/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ccab4653-ba5e-461e-ae92-f6b0032724ce-b426d15288.png",
-  "tags": "brasil,foz do iguacu,parana",
-  "state": "Paraná",
-  "bitrate": 128
- },
- {
-  "stationuuid": "3346c8bc-a9d4-40c8-b71c-2532dc453b9d",
-  "name": "Viola FM 98.1",
-  "url": "https://ice-br.fabricahost.com.br/play/violafm",
-  "url_resolved": "https://f100.fabricahost.com.br/violafm?f=1796242424N01M8W68GTDR8EKSFQSFQDZZZC8&tid=01M8W68GTDDGSTXYJZV9KXV5EA",
+  "stationuuid": "814df383-ee29-4939-9606-3348af3971ad",
+  "name": "Rádio T Fm (Cascavel - PR)",
+  "url": "https://ice.fabricahost.com.br/radiotcascavel",
+  "url_resolved": "https://ice.fabricahost.com.br/radiotcascavel",
   "favicon": "",
-  "tags": "sertanejo",
+  "tags": "pop,sertanejo",
   "state": "Paraná",
-  "bitrate": 48
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "9085f63e-6ac9-4fc5-901a-e9cbf7e9baba",
+  "name": "Rádio T Fm (Guarapuava - PR)",
+  "url": "https://ice.fabricahost.com.br/radiotguarapuava",
+  "url_resolved": "https://ice.fabricahost.com.br/radiotguarapuava",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "b90c9c75-b920-422b-ae3e-f726ca7e0d24",
+  "name": "Rádio T Fm (Foz do Iguaçu - PR)",
+  "url": "https://ice.fabricahost.com.br/radiotfozdoiguacu",
+  "url_resolved": "https://f100.fabricahost.com.br/radiotfozdoiguacu?f=1797268514N01M9TRT9EHD8P6CK3EVMCM8K0T&tid=01M9TRT9EHB5DT4QX7RA8B2K84",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "ae2cbc79-a31e-4980-a9a1-c6780d7164e5",
+  "name": "Rádio T Fm (Irati - PR)",
+  "url": "https://ice.fabricahost.com.br/radiotirati",
+  "url_resolved": "https://ice.fabricahost.com.br/radiotirati",
+  "favicon": "",
+  "tags": "pop,sertanejo",
+  "state": "Paraná",
+  "bitrate": 64
  }
 ]

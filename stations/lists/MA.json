@@ -68,5 +68,45 @@
   "tags": "cristã,gospel,jovem",
   "state": "Maranhão",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "7c5a646e-b11a-44f8-96e6-3612653bbb70",
+  "name": "Rádio Estreito Gospel",
+  "url": "https://radiosnet.site/stream/radioestreitogospel",
+  "url_resolved": "https://radiosnet.site/stream/radioestreitogospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7c5a646e-b11a-44f8-96e6-3612653bbb70-20130154e7.png",
+  "tags": "christian,gospel,religious",
+  "state": "Maranhão",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "6c6b2d8b-64a1-4c0e-965f-ac5cd56ac8f5",
+  "name": "Rádio Eterna Canção",
+  "url": "https://radiosnet.site/stream/radioeternacancao",
+  "url_resolved": "https://radiosnet.site/stream/radioeternacancao",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6c6b2d8b-64a1-4c0e-965f-ac5cd56ac8f5-33b324cd68.png",
+  "tags": "",
+  "state": "Maranhão",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "2b0d05e0-5f8f-4cd0-8ec2-5211057eb052",
+  "name": "Rádio Petrus",
+  "url": "https://radiosnet.site/stream/radiopetrus",
+  "url_resolved": "https://radiosnet.site/stream/radiopetrus",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2b0d05e0-5f8f-4cd0-8ec2-5211057eb052-a1c5a547f1.png",
+  "tags": "",
+  "state": "Maranhão",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "aebecdf8-0893-4505-9dcf-37e9867ffa4a",
+  "name": "Reflexão Gospel",
+  "url": "https://radiosnet.site/stream/radioreflexaogospel",
+  "url_resolved": "https://radiosnet.site/stream/radioreflexaogospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/aebecdf8-0893-4505-9dcf-37e9867ffa4a-8a2ef67633.png",
+  "tags": "christian,gospel,religious",
+  "state": "Maranhão",
+  "bitrate": 128
  }
 ]

@@ -10,6 +10,16 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "07604a13-094e-4eb1-83c3-0adf5d77a8a9",
+  "name": "Jovem Pan Natal",
+  "url": "http://pannatal.jmvstream.com:8522/stream/",
+  "url_resolved": "http://pannatal.jmvstream.com:8522/stream/",
+  "favicon": "",
+  "tags": "entreterimento,esportes,notícias,política",
+  "state": "Rio Grande do Norte",
+  "bitrate": 64
+ },
+ {
   "stationuuid": "86e9afc9-e7bd-4864-87ab-58166e97662d",
   "name": "94 FM Natal | Rádio Cidade",
   "url": "https://cidadedosolaac.jmvstream.com/stream",
@@ -53,9 +63,19 @@
   "stationuuid": "61b9176a-a6b2-4d41-b6d7-3462d643c968",
   "name": "Rádio Grafith",
   "url": "https://stream-152.zeno.fm/qxabz8qwfzzuv?zs=gmU4MKWKQPeTDQAQsYjKiw",
-  "url_resolved": "https://stream-177.surfernetwork.com/qxabz8qwfzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxeGFiejhxd2Z6enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjU2ZmJxdmFKUi1lZ3RtN2NCT3dHU2ciLCJpYXQiOjE3OTYxOTU5MDksImV4cCI6MTc5NjE5NTk2OX0.AoSbQXMjPhxxzAC9yVmQZTQ-B680mo6zeijZDjuPggg",
+  "url_resolved": "https://stream-177.surfernetwork.com/qxabz8qwfzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxeGFiejhxd2Z6enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjlYd0RwTmJVVGEyLTNzcjMyUnB0akEiLCJpYXQiOjE3OTcxNTc4NDYsImV4cCI6MTc5NzE1NzkwNn0.9qbm98ZWY0V9Hz9_gMN43CVXbZEj16zXO-wGBtPSgG4",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/61b9176a-a6b2-4d41-b6d7-3462d643c968-917e935469.png",
   "tags": "eclectic",
+  "state": "Rio Grande do Norte",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "f9602e05-ad18-41a7-a7dc-58a74649d965",
+  "name": "Radio difusora de Mossoró ",
+  "url": "https://www.radios.com.br/play/playlist/12813/listen-radio.m3u",
+  "url_resolved": "https://stm2.voxhd.com.br:8204/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f9602e05-ad18-41a7-a7dc-58a74649d965-21f6dd1f9d.png",
+  "tags": "",
   "state": "Rio Grande do Norte",
   "bitrate": 128
  },
@@ -88,5 +108,15 @@
   "tags": "",
   "state": "Rio Grande do Norte",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "d7c7b5b8-e132-4fa9-a71a-38d1342b6662",
+  "name": "OWH_S35718",
+  "url": "https://cp-1.owh.radio.br/listen/owh_s35718/radio-mp3",
+  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35718/radio-mp3",
+  "favicon": "",
+  "tags": "popular",
+  "state": "Rio Grande do Norte",
+  "bitrate": 96
  }
 ]

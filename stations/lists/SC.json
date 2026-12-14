@@ -26,7 +26,7 @@
   "url_resolved": "https://stream.zeno.fm/jjgtqyoqkpvuv",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f34d64aa-b0a8-4551-b65f-9bbf4b765b9b-43b88063bf.png",
   "tags": "flashback,pop,pop-rock,rock",
-  "state": "Santa Catarina ",
+  "state": "Santa Catarina",
   "bitrate": 128
  },
  {
@@ -38,6 +38,16 @@
   "tags": "german,multi,tirol",
   "state": "Santa Catarina",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "e9ce38b7-9115-431b-a47a-f13899c72033",
+  "name": "Rádio Atlântida 104.3 FM - Joinville",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ATL_JOIAAC.aac?1697701252085",
+  "url_resolved": "https://26673.live.streamtheworld.com:443/ATL_JOIAAC.aac?1697701252085",
+  "favicon": "",
+  "tags": "",
+  "state": "Santa Catarina",
+  "bitrate": 64
  },
  {
   "stationuuid": "02a3cf55-e3cf-11e9-a8ba-52543be04c81",
@@ -53,7 +63,7 @@
   "stationuuid": "a071f06e-e7a2-4379-b9c9-3ca331f1db48",
   "name": "Jovem Pan FM - Blumenau - SC",
   "url": "https://ice.fabricahost.com.br/jpblumenau",
-  "url_resolved": "https://f108.fabricahost.com.br/jpblumenau?f=1796182758N01M8TDBNH71PRDCDMH6TRG01PY&tid=01M8TDBNH7Z1C6NT31X2FXMCB9",
+  "url_resolved": "https://f108.fabricahost.com.br/jpblumenau?f=1797177233N01M9R1RKSPVZP1XHS7PC163Y5V&tid=01M9R1RKSP78NA35WJE4JJAC5J",
   "favicon": "",
   "tags": "brazilian pop,contemporary hits radio,dance,electronic dance music,eurodance,jovem,pop,pop rock,top 40",
   "state": "Santa Catarina",
@@ -66,7 +76,7 @@
   "url_resolved": "http://cast.hoost.com.br:9701/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e2c08cc1-862c-434d-80f2-bb4a4e27558c-8d74e24a1a.png",
   "tags": "journalism,local music,local news",
-  "state": "Santa Catarina, SC",
+  "state": "Santa Catarina",
   "bitrate": 48
  },
  {
@@ -86,8 +96,18 @@
   "url_resolved": "https://centova2.svdns.com.br:20038/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f7ff2097-abdc-4187-b2b1-72308efc711c-b3128b8bc3.png",
   "tags": "easy listening,instrumental",
-  "state": "Santa Catarina, SC",
+  "state": "Santa Catarina",
   "bitrate": 160
+ },
+ {
+  "stationuuid": "530ec93e-8e60-404f-8a32-f77b76096d9e",
+  "name": "Rádio Joinville Cultural FM",
+  "url": "https://cast.youngtech.radio.br/listen/fundacaoculturaljlle/radio",
+  "url_resolved": "https://cast.youngtech.radio.br/listen/fundacaoculturaljlle/radio",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/530ec93e-8e60-404f-8a32-f77b76096d9e-49199ba87b.png",
+  "tags": "music,news,sports",
+  "state": "Santa Catarina",
+  "bitrate": 32
  },
  {
   "stationuuid": "cb9614ce-4676-4c83-ab9b-1d13f146d3bd",
@@ -100,34 +120,34 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "e5807e3a-2f41-4a30-9721-bda637a31f23",
+  "name": "107.5 simplesmente diferente",
+  "url": "https://cast2.youngtech.radio.br/radio/8290/radio",
+  "url_resolved": "https://cast2.youngtech.radio.br/radio/8290/radio",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e5807e3a-2f41-4a30-9721-bda637a31f23-5cf2c401a7.png",
+  "tags": "gospel music",
+  "state": "Santa Catarina",
+  "bitrate": 32
+ },
+ {
   "stationuuid": "1445d0a2-372d-43cd-80b8-586557985b9b",
   "name": "GOLD CLASSIC",
   "url": "https://centova2.svdns.com.br:20009/stream",
   "url_resolved": "https://centova2.svdns.com.br:20009/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1445d0a2-372d-43cd-80b8-586557985b9b-c859c69ea3.png",
   "tags": "60's & 70's,flashback",
-  "state": "Santa Catarina, SC",
+  "state": "Santa Catarina",
   "bitrate": 160
  },
  {
   "stationuuid": "a40bf14b-ad2a-4c21-8628-c0ac7c855e55",
   "name": "Atlantida Blumenau",
   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ATL_BLU.mp3",
-  "url_resolved": "https://27393.live.streamtheworld.com:443/ATL_BLU.mp3",
+  "url_resolved": "https://26493.live.streamtheworld.com:443/ATL_BLU.mp3",
   "favicon": "",
   "tags": "",
-  "state": "Santa Catarina, SC",
-  "bitrate": 96
- },
- {
-  "stationuuid": "ed7c66ee-e451-479e-8891-d38a1f3caa23",
-  "name": "Rádio Catarinense FM",
-  "url": "https://catarinensefm.streams.com.br/stream",
-  "url_resolved": "https://catarinensefm.streams.com.br/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ed7c66ee-e451-479e-8891-d38a1f3caa23-2447802edb.png",
-  "tags": "brazil",
   "state": "Santa Catarina",
-  "bitrate": 64
+  "bitrate": 96
  },
  {
   "stationuuid": "2837e1ca-98bd-40dd-9cf9-eaee44dab925",
@@ -140,13 +160,23 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "ed7c66ee-e451-479e-8891-d38a1f3caa23",
+  "name": "Rádio Catarinense FM",
+  "url": "https://catarinensefm.streams.com.br/stream",
+  "url_resolved": "https://catarinensefm.streams.com.br/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ed7c66ee-e451-479e-8891-d38a1f3caa23-2447802edb.png",
+  "tags": "brazil",
+  "state": "Santa Catarina",
+  "bitrate": 64
+ },
+ {
   "stationuuid": "9022c744-15fa-4e1f-a5a6-55a0b6850034",
   "name": "Rádio 105 FM",
   "url": "https://wz7.servidoresbrasil.com:8070/stream?1771865978025",
   "url_resolved": "https://wz7.servidoresbrasil.com:8070/stream?1771865978025",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9022c744-15fa-4e1f-a5a6-55a0b6850034-caa74c8deb.png",
   "tags": "hits,popular,sertaneja",
-  "state": " Santa Catarina",
+  "state": "Santa Catarina",
   "bitrate": 48
  },
  {
@@ -166,7 +196,7 @@
   "url_resolved": "https://cast2.youngtech.radio.br/listen/saobento903fm/radio",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/71b0ee14-a29d-458d-be4c-9ffdf53d2f95-ded5f4e91b.png",
   "tags": "",
-  "state": "São Bento do Sul, Santa Catarina",
+  "state": "Santa Catarina",
   "bitrate": 32
  },
  {
@@ -176,18 +206,8 @@
   "url_resolved": "https://26673.live.streamtheworld.com/CBN_FLOAAC.aac",
   "favicon": "",
   "tags": "",
-  "state": "Santa Catarina, SC",
+  "state": "Santa Catarina",
   "bitrate": 64
- },
- {
-  "stationuuid": "697279d0-dccb-4773-a49f-1c856aca4617",
-  "name": "Massa FM Capinzal",
-  "url": "https://paineldj.com.br:20004/live",
-  "url_resolved": "https://paineldj.com.br:20004/live",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/697279d0-dccb-4773-a49f-1c856aca4617-7ad4454100.png",
-  "tags": "",
-  "state": "Santa Catarina, SC",
-  "bitrate": 128
  },
  {
   "stationuuid": "3d7b7836-b2e3-4fe4-b594-78f5681ea746",
@@ -196,7 +216,7 @@
   "url_resolved": "https://stm10.virtualcast.com.br:8292/conda",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3d7b7836-b2e3-4fe4-b594-78f5681ea746-2d751a9646.png",
   "tags": "esportes,futebol,gauchesca,popular",
-  "state": "Santa Catarina, SC",
+  "state": "Santa Catarina",
   "bitrate": 56
  },
  {
@@ -206,8 +226,18 @@
   "url_resolved": "https://26573.live.streamtheworld.com/ATL_CRI_FM.mp3",
   "favicon": "",
   "tags": "",
-  "state": "Santa Catarina, SC",
+  "state": "Santa Catarina",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "697279d0-dccb-4773-a49f-1c856aca4617",
+  "name": "Massa FM Capinzal",
+  "url": "https://paineldj.com.br:20004/live",
+  "url_resolved": "https://paineldj.com.br:20004/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/697279d0-dccb-4773-a49f-1c856aca4617-7ad4454100.png",
+  "tags": "",
+  "state": "Santa Catarina",
+  "bitrate": 128
  },
  {
   "stationuuid": "12ced942-05bd-4cab-bbe0-afbd16936388",
@@ -227,7 +257,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/18d50a3e-b4a6-4bc2-9fb1-675145b1de83-e015dbc695.png",
   "tags": "",
   "state": "Santa Catarina",
-  "bitrate": 0
+  "bitrate": 192
  },
  {
   "stationuuid": "e82b1aa7-bfd1-4208-bfd6-f9c5ab541b20",
@@ -236,7 +266,7 @@
   "url_resolved": "https://stm10.virtualcast.com.br:8464/rbnjaraguasul",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e82b1aa7-bfd1-4208-bfd6-f9c5ab541b20-fa9413a907.png",
   "tags": "hits,popular,sertaneja",
-  "state": "Santa Catarina, SC",
+  "state": "Santa Catarina",
   "bitrate": 64
  },
  {
@@ -246,7 +276,7 @@
   "url_resolved": "http://stm25.xcast.com.br:6862/",
   "favicon": "",
   "tags": "blues,blues rock,classic rock,rock en español,soft rock",
-  "state": "Santa Catarina, SC",
+  "state": "Santa Catarina",
   "bitrate": 128
  },
  {
@@ -256,18 +286,18 @@
   "url_resolved": "https://noar.capinzalfm.com.br/capinzalfm.mp3",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f749626f-ebb4-4dd3-adcd-b59af58bbc61-a9954a8974.png",
   "tags": "",
-  "state": "Santa Catarina, SC",
+  "state": "Santa Catarina",
   "bitrate": 128
  },
  {
-  "stationuuid": "27ffe2ff-6177-473b-8301-593d7d73bd21",
-  "name": "Radio Nossa fm",
-  "url": "https://sv1.audiostream.com.br/radio/8120/stream",
-  "url_resolved": "https://sv1.audiostream.com.br/radio/8120/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/27ffe2ff-6177-473b-8301-593d7d73bd21-15d773c6a6.png",
-  "tags": "",
-  "state": "Santa Catarina, SC",
-  "bitrate": 64
+  "stationuuid": "d21726ed-280f-4396-b39f-88af899f2508",
+  "name": "Alpha FM Floripa 91.3 -",
+  "url": "https://www.radios.com.br/play/playlist/26125/listen-radio.m3u",
+  "url_resolved": "https://radio01.zas.media/8006/stream",
+  "favicon": "",
+  "tags": "80s,90s",
+  "state": "Santa Catarina",
+  "bitrate": 128
  },
  {
   "stationuuid": "45e54471-3ac1-4c29-90c6-fdd76fd92e8f",
@@ -276,6 +306,26 @@
   "url_resolved": "https://live.paineldj.com.br/proxy/radiofm89f?mp=/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/45e54471-3ac1-4c29-90c6-fdd76fd92e8f-4a8246b251.png",
   "tags": "brega,esportes,forró,gauchesca,local news,mpb,noticias,sertanejo,sports",
+  "state": "Santa Catarina",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "e03dc3e5-a352-4d90-b8f2-50673eb81e1c",
+  "name": "GOLD WEB RADIO",
+  "url": "https://centova2.svdns.com.br:20056/stream",
+  "url_resolved": "https://centova2.svdns.com.br:20056/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e03dc3e5-a352-4d90-b8f2-50673eb81e1c-d28e72e8bb.png",
+  "tags": "1980's hits,1980s,1990's",
+  "state": "Santa Catarina",
+  "bitrate": 160
+ },
+ {
+  "stationuuid": "27ffe2ff-6177-473b-8301-593d7d73bd21",
+  "name": "Radio Nossa fm",
+  "url": "https://sv1.audiostream.com.br/radio/8120/stream",
+  "url_resolved": "https://sv1.audiostream.com.br/radio/8120/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/27ffe2ff-6177-473b-8301-593d7d73bd21-15d773c6a6.png",
+  "tags": "",
   "state": "Santa Catarina",
   "bitrate": 64
  },
@@ -306,8 +356,8 @@
   "url_resolved": "https://5a2b083e9f360.streamlock.net/radiovideira/radiovideira.stream/playlist.m3u8",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/372e4555-def0-4848-bc68-fe567650801b-778cb9b525.png",
   "tags": "",
-  "state": "Santa Catarina, SC",
-  "bitrate": 133
+  "state": "Santa Catarina",
+  "bitrate": 132
  },
  {
   "stationuuid": "4c74936f-f6c9-4a63-be3b-23172b176ac3",
@@ -316,18 +366,8 @@
   "url_resolved": "https://stm04.virtualcast.com.br:8004/massablumenau",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4c74936f-f6c9-4a63-be3b-23172b176ac3-58d875f66b.png",
   "tags": "",
-  "state": "Santa Catarina, SC",
-  "bitrate": 48
- },
- {
-  "stationuuid": "7064fb2b-9fb4-4ada-85fc-82be6ece2b04",
-  "name": "Rádio Difusora de Imbituba 100.3 FM",
-  "url": "http://r13.ciclano.io:8927/stream",
-  "url_resolved": "http://r13.ciclano.io:8927/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7064fb2b-9fb4-4ada-85fc-82be6ece2b04-fc91e49129.png",
-  "tags": "brega,esportes,gauchesca,local news,mpb,notícias,sertanejo",
   "state": "Santa Catarina",
-  "bitrate": 192
+  "bitrate": 48
  },
  {
   "stationuuid": "fc76f66d-f894-40da-a3fd-8ff7f111e29e",
@@ -340,14 +380,84 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "7064fb2b-9fb4-4ada-85fc-82be6ece2b04",
+  "name": "Rádio Difusora de Imbituba 100.3 FM",
+  "url": "http://r13.ciclano.io:8927/stream",
+  "url_resolved": "http://r13.ciclano.io:8927/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7064fb2b-9fb4-4ada-85fc-82be6ece2b04-fc91e49129.png",
+  "tags": "brega,esportes,gauchesca,local news,mpb,notícias,sertanejo",
+  "state": "Santa Catarina",
+  "bitrate": 192
+ },
+ {
+  "stationuuid": "4c63b03f-ef27-44f4-8e13-620a0df0f2f1",
+  "name": "Frequência Um",
+  "url": "https://cc6.streammaximum.com:20032/;",
+  "url_resolved": "https://cc6.streammaximum.com:20032/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4c63b03f-ef27-44f4-8e13-620a0df0f2f1-01444e1b3b.png",
+  "tags": "local news,music,regional",
+  "state": "Santa Catarina",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "7dd7c091-74ba-4bcf-90fc-68e674fcc44a",
+  "name": "Rádio Gospel Brasil",
+  "url": "https://radiosnet.site/stream/radiogospelbrasil",
+  "url_resolved": "https://radiosnet.site/stream/radiogospelbrasil",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7dd7c091-74ba-4bcf-90fc-68e674fcc44a-6cba995ab5.png",
+  "tags": "christian,gospel,religious",
+  "state": "Santa Catarina",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "5ef2c452-f4fb-4b69-a67c-f4f14f41e48a",
+  "name": "Rádio Nação 95.7 FM",
+  "url": "https://stm01.virtualcast.com.br:8014/nacaojoinville?1776797312625",
+  "url_resolved": "https://stm01.virtualcast.com.br:8014/nacaojoinville?1776797312625",
+  "favicon": "",
+  "tags": "gospel evangélica",
+  "state": "Santa Catarina",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "d10e224c-0deb-4602-b304-4d6862844fda",
+  "name": "Nilton Vanin",
+  "url": "https://stm16.srvstm.com:7794/stream",
+  "url_resolved": "https://stm16.srvstm.com:7794/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d10e224c-0deb-4602-b304-4d6862844fda-85926586ae.png",
+  "tags": "",
+  "state": "Santa Catarina",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "464cf96f-8dda-4e62-a5d7-5a5a2ebb9ad2",
+  "name": "Na Paz",
+  "url": "https://superaudio.radio.br/radio/8050/stream",
+  "url_resolved": "https://superaudio.radio.br/radio/8050/stream",
+  "favicon": "",
+  "tags": "adult contemporary,pop",
+  "state": "Santa Catarina",
+  "bitrate": 96
+ },
+ {
   "stationuuid": "8bf5bdf3-13c2-4cf1-bb28-a8244d78b415",
   "name": "Rádio Adorai Alto Vale",
   "url": "https://hts02.brascast.com:8682/stream",
   "url_resolved": "https://hts02.brascast.com:8682/stream",
   "favicon": "",
   "tags": "adoracion,adoração,cristo,deus,gospel,gospel evangélica,gospel pentecostal,jesus,levitas,louvor,louvores,meditation,meditação,pentecostal",
-  "state": "Santa Catarina, SC",
+  "state": "Santa Catarina",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "3d25d3cb-84a6-4477-bfd9-8a3e460a797c",
+  "name": "Nova Era FM 104.5",
+  "url": "https://sonicpanel.oficialserver.com/8022/stream?type=http&nocache=1",
+  "url_resolved": "https://sonicpanel.oficialserver.com/8022/stream?type=http&nocache=1",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3d25d3cb-84a6-4477-bfd9-8a3e460a797c-7c23d714ac.png",
+  "tags": "pop,rock,sertanejo",
+  "state": "Santa Catarina",
+  "bitrate": 80
  },
  {
   "stationuuid": "0ca4d1f7-c92c-4537-a7db-b3b578d18bec",
@@ -360,13 +470,23 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "4c63b03f-ef27-44f4-8e13-620a0df0f2f1",
-  "name": "Frequência Um",
-  "url": "https://cc6.streammaximum.com:20032/;",
-  "url_resolved": "https://cc6.streammaximum.com:20032/;",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4c63b03f-ef27-44f4-8e13-620a0df0f2f1-01444e1b3b.png",
-  "tags": "local news,music,regional",
-  "state": "Santa Catarina, SC",
+  "stationuuid": "5963a80f-1e65-4cd1-9836-f1e2a9d6ae28",
+  "name": "Rádio Antenados Gospel",
+  "url": "https://radiosnet.site/stream/radioantenadosgospel",
+  "url_resolved": "https://radiosnet.site/stream/radioantenadosgospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5963a80f-1e65-4cd1-9836-f1e2a9d6ae28-58734e0630.png",
+  "tags": "christian,gospel,religious",
+  "state": "Santa Catarina",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "72225571-2ade-4464-8dd8-22e75db1a4ac",
+  "name": "Rádio Pregação Pentecostal",
+  "url": "https://radiosnet.site/stream/radioevangelhopleno",
+  "url_resolved": "https://radiosnet.site/stream/radioevangelhopleno",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/72225571-2ade-4464-8dd8-22e75db1a4ac-59d088eed4.png",
+  "tags": "christian,gospel,religious",
+  "state": "Santa Catarina",
   "bitrate": 128
  },
  {
@@ -376,7 +496,7 @@
   "url_resolved": "https://5a57bda70564a.streamlock.net/videiravideo/videiravideo.sdp/chunklist_w2105992852.m3u8",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7503a23c-9855-41a1-887d-3c1ea10c2607-79e9d6e42a.png",
   "tags": "",
-  "state": "Santa Catarina, SC",
+  "state": "Santa Catarina",
   "bitrate": 0
  },
  {
@@ -386,7 +506,7 @@
   "url_resolved": "https://stm1.srvif.com:7244/stream",
   "favicon": "",
   "tags": "",
-  "state": "Santa Catarina,SC",
+  "state": "Santa Catarina",
   "bitrate": 128
  },
  {
@@ -410,23 +530,13 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "3d25d3cb-84a6-4477-bfd9-8a3e460a797c",
-  "name": "Nova Era FM 104.5",
-  "url": "https://sonicpanel.oficialserver.com/8022/stream?type=http&nocache=1",
-  "url_resolved": "https://sonicpanel.oficialserver.com/8022/stream?type=http&nocache=1",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3d25d3cb-84a6-4477-bfd9-8a3e460a797c-7c23d714ac.png",
-  "tags": "pop,rock,sertanejo",
-  "state": "Santa Catarina, SC",
-  "bitrate": 80
- },
- {
   "stationuuid": "887f57ae-452a-4fdb-9f8b-c4ec113e9419",
   "name": "Rádio Conexão Total",
   "url": "https://stm26.xcast.com.br:9840/stream",
   "url_resolved": "https://stm26.xcast.com.br:9840/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/887f57ae-452a-4fdb-9f8b-c4ec113e9419-0fe4dc5b2d.png",
   "tags": "brazilian music,pop,sertanejo",
-  "state": "Santa Catarina, SC",
+  "state": "Santa Catarina",
   "bitrate": 192
  },
  {
@@ -436,8 +546,38 @@
   "url_resolved": "https://srv1.braudio.com.br:7020/;",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fdbb0339-e51d-4922-bd90-0f556b9967cc-9a2948929f.png",
   "tags": "",
-  "state": "Santa Catarina, SC",
+  "state": "Santa Catarina",
   "bitrate": 256
+ },
+ {
+  "stationuuid": "5c37f770-b6eb-486b-8cff-0ff2861fdc75",
+  "name": "Nômade FM",
+  "url": "https://server17.srvsh.com.br:8582/stream/",
+  "url_resolved": "https://server17.srvsh.com.br:8582/stream/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5c37f770-b6eb-486b-8cff-0ff2861fdc75-e5f53c5dd7.png",
+  "tags": "news,pop,talk,travel,variety",
+  "state": "Santa Catarina",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "8e961cce-85ad-46cc-8062-17c8f6dd348f",
+  "name": "Rádio Geração Top",
+  "url": "https://radiosnet.site/stream/radiogeracaotop",
+  "url_resolved": "https://radiosnet.site/stream/radiogeracaotop",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8e961cce-85ad-46cc-8062-17c8f6dd348f-e67fac3841.png",
+  "tags": "",
+  "state": "Santa Catarina",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "60cfaf4b-1210-4962-94e8-046131e6e5c8",
+  "name": "Rádio Pregação Pentecostal",
+  "url": "https://radiosnet.site/stream/radiovaledabencao",
+  "url_resolved": "https://radiosnet.site/stream/radiovaledabencao",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/60cfaf4b-1210-4962-94e8-046131e6e5c8-59d088eed4.png",
+  "tags": "christian,gospel,religious",
+  "state": "Santa Catarina",
+  "bitrate": 128
  },
  {
   "stationuuid": "7eddae85-f286-4014-9b12-11c75e66b1f1",
@@ -446,7 +586,7 @@
   "url_resolved": "https://sv14.hdradios.net:8216/stream",
   "favicon": "",
   "tags": "",
-  "state": "Florianópolis ( Santa Catarina ) .",
+  "state": "Santa Catarina",
   "bitrate": 64
  },
  {
@@ -456,6 +596,16 @@
   "url_resolved": "https://radiosnet.site/stream/radiopregacaopentecostal",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fcdc9336-75d3-42a5-9fe8-5b96b7a973f4-36d57d71f3.png",
   "tags": "christian,gospel,religious",
+  "state": "Santa Catarina",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "fab73436-732f-4078-8966-3c65adb6d583",
+  "name": "Radio Esperança",
+  "url": "https://stm10.xcast.com.br:12112/",
+  "url_resolved": "https://stm10.xcast.com.br:12112/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fab73436-732f-4078-8966-3c65adb6d583-90ad96c771.png",
+  "tags": "christian-gospel,gospel,gospel music,música religiosa,religious",
   "state": "Santa Catarina",
   "bitrate": 128
  }

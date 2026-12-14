@@ -8,5 +8,15 @@
   "tags": "sertanejo",
   "state": "Rondônia",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "4a2cdf20-ed93-4981-adbc-a5ea6e08dc19",
+  "name": "Rádio Novo Alvorecer",
+  "url": "https://radiosnet.site/stream/radionovoalvorecer",
+  "url_resolved": "https://radiosnet.site/stream/radionovoalvorecer",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4a2cdf20-ed93-4981-adbc-a5ea6e08dc19-d246d4ed9e.png",
+  "tags": "",
+  "state": "Rondônia",
+  "bitrate": 128
  }
 ]

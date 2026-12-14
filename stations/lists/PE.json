@@ -23,7 +23,7 @@
   "stationuuid": "9643e575-0601-11e8-ae97-52543be04c81",
   "name": "Nova Brasil FM Recife (ZYD241, 94,3 MHz FM)",
   "url": "http://provisioning.streamtheworld.com/pls/NOVABRASIL_RECAAC.pls",
-  "url_resolved": "http://27323.live.streamtheworld.com/NOVABRASIL_RECAAC_SC",
+  "url_resolved": "http://26663.live.streamtheworld.com/NOVABRASIL_RECAAC_SC",
   "favicon": "",
   "tags": "brazilian music,local news,mpb,news,recife",
   "state": "Pernambuco",
@@ -32,10 +32,10 @@
  {
   "stationuuid": "f4e01db7-ffe6-11e9-bbf2-52543be04c81",
   "name": "Rádio Comunitária Aconchego",
-  "url": "https://fm.radioaconchego.org",
-  "url_resolved": "https://fm.radioaconchego.org",
+  "url": "https://fm.radioaconchego.org/",
+  "url_resolved": "https://fm.radioaconchego.org/",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f4e01db7-ffe6-11e9-bbf2-52543be04c81-80edbb0277.png",
-  "tags": "autonomia, tecnologica,comunitaria,engenho do meio,livre,popular,recife,roda de fogo,saúde integral,serviço integrado de saúde,sitio das palmeiras,torrões",
+  "tags": "autonomia,comunitaria,engenho do meio,livre,popular,recife,roda de fogo,saúde integral,serviço integrado de saúde,sitio das palmeiras,tecnologica,torrões",
   "state": "Pernambuco",
   "bitrate": 128
  },
@@ -48,6 +48,16 @@
   "tags": "community radio,full service,petrolina,petrolinafm",
   "state": "Pernambuco",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "c9b3e557-2215-49d0-9997-2b5ba6f1deab",
+  "name": "CBN Recife",
+  "url": "https://video09.logicahost.com.br/cbnrecife/cbnrecife/playlist.m3u8",
+  "url_resolved": "https://video09.logicahost.com.br/cbnrecife/cbnrecife/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c9b3e557-2215-49d0-9997-2b5ba6f1deab-501aeca5a6.png",
+  "tags": "",
+  "state": "Pernambuco",
+  "bitrate": 319
  },
  {
   "stationuuid": "70d46b47-0f0e-4f37-a14a-310e5a06e23b",
@@ -156,8 +166,18 @@
   "url_resolved": "https://stream.animu.moe/192",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c34d5589-cc8c-445d-ace0-3a0a26576e0b-889fdc3bfe.png",
   "tags": "anime,anime endings,anime openings,game,japonese anime soundtracks,jpop,song requests,vgm ost",
-  "state": "Santa Cruz do Capibaribe - Pernambuco",
+  "state": "Pernambuco",
   "bitrate": 192
+ },
+ {
+  "stationuuid": "84336e3e-a093-4259-841f-cb94d29b0b3e",
+  "name": "Capitania",
+  "url": "https://sv15.hdradios.net:9140/stream",
+  "url_resolved": "https://sv15.hdradios.net:9140/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/84336e3e-a093-4259-841f-cb94d29b0b3e-bda4536793.png",
+  "tags": "",
+  "state": "Pernambuco",
+  "bitrate": 64
  },
  {
   "stationuuid": "2d632e1b-346b-43f7-9acf-fae672c7c6e1",
@@ -166,16 +186,6 @@
   "url_resolved": "https://stm5.painelcast.com:7574/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2d632e1b-346b-43f7-9acf-fae672c7c6e1-ee1d7fe49c.png",
   "tags": "catholic",
-  "state": "Pernambuco",
-  "bitrate": 128
- },
- {
-  "stationuuid": "bdf9c69c-d858-4e73-b172-1a91bcaeb878",
-  "name": "Rádio Clube FM 99.1 - Recife (Oficial)",
-  "url": "https://radio.saopaulo01.com.br/8016/stream",
-  "url_resolved": "https://radio.saopaulo01.com.br/8016/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bdf9c69c-d858-4e73-b172-1a91bcaeb878-0ecb8aee70.png",
-  "tags": "forró,pernambuco,piseiro,pop,recife",
   "state": "Pernambuco",
   "bitrate": 128
  },
@@ -190,6 +200,36 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "3cc0b126-effc-4bfb-810e-785859101e46",
+  "name": "Rádio Local SIVB",
+  "url": "https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6&port=4825&type=s1",
+  "url_resolved": "https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6&port=4825&type=s1",
+  "favicon": "",
+  "tags": "",
+  "state": "Pernambuco",
+  "bitrate": 0
+ },
+ {
+  "stationuuid": "bdf9c69c-d858-4e73-b172-1a91bcaeb878",
+  "name": "Rádio Clube FM 99.1 - Recife (Oficial)",
+  "url": "https://radio.saopaulo01.com.br/8016/stream",
+  "url_resolved": "https://radio.saopaulo01.com.br/8016/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bdf9c69c-d858-4e73-b172-1a91bcaeb878-0ecb8aee70.png",
+  "tags": "forró,pernambuco,piseiro,pop,recife",
+  "state": "Pernambuco",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "65b4e046-721d-4000-8803-e597f55ecfbc",
+  "name": "RÁDIO POSITIVA FM RECIFE ",
+  "url": "https://stm5.voxhd.com.br:9726/",
+  "url_resolved": "https://stm5.voxhd.com.br:9726/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/65b4e046-721d-4000-8803-e597f55ecfbc-f12b54c681.png",
+  "tags": "",
+  "state": "Pernambuco",
+  "bitrate": 96
+ },
+ {
   "stationuuid": "670827c3-b66b-4d60-a4ea-5d4b993e79a0",
   "name": "Rádio Local SIVB",
   "url": "https://s19.maxcast.com.br:8966/live",
@@ -200,12 +240,12 @@
   "bitrate": 96
  },
  {
-  "stationuuid": "0d675f09-0753-4a0b-9095-5b7374c7032c",
-  "name": "Rádio Agnus Dei FM",
-  "url": "https://hts03.brascast.com:9144/live",
-  "url_resolved": "https://hts03.brascast.com:9144/live",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0d675f09-0753-4a0b-9095-5b7374c7032c-f64b1e3222.png",
-  "tags": "catholic,catolica",
+  "stationuuid": "85b7aaec-e1b3-4dc1-a5e7-9572521c6c8b",
+  "name": "Jovem pan 95,9 FM",
+  "url": "https://cast4.audiostream.com.br:20004/jp95",
+  "url_resolved": "https://cast4.audiostream.com.br:20004/jp95",
+  "favicon": "",
+  "tags": "jovem,pop rock",
   "state": "Pernambuco",
   "bitrate": 128
  },
@@ -220,13 +260,43 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "0d675f09-0753-4a0b-9095-5b7374c7032c",
+  "name": "Rádio Agnus Dei FM",
+  "url": "https://hts03.brascast.com:9144/live",
+  "url_resolved": "https://hts03.brascast.com:9144/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0d675f09-0753-4a0b-9095-5b7374c7032c-f64b1e3222.png",
+  "tags": "catholic,catolica",
+  "state": "Pernambuco",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "c1300021-e3e0-4b68-9336-a09a8e671d12",
+  "name": "Rádio Kerigma",
+  "url": "https://radiosnet.site/stream/radiokerigma",
+  "url_resolved": "https://radiosnet.site/stream/radiokerigma",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c1300021-e3e0-4b68-9336-a09a8e671d12-7146867a09.png",
+  "tags": "",
+  "state": "Pernambuco",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "60c7f037-0811-4f97-9ec9-ae290ee02d32",
+  "name": "Tribuna FM 107.9 Recife",
+  "url": "https://servidor25-4.brlogic.com:7010/live?source=5258",
+  "url_resolved": "https://servidor25-4.brlogic.com:7010/live?source=5258",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/60c7f037-0811-4f97-9ec9-ae290ee02d32-de0764daf7.png",
+  "tags": "",
+  "state": "Pernambuco",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "ceda4928-608c-4db7-99c7-f4658d4b24cb",
   "name": "RadioYAH",
   "url": "https://cp-1.owh.radio.br/listen/owh_s35277/radio-mp3",
   "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35277/radio-mp3",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ceda4928-608c-4db7-99c7-f4658d4b24cb-30340f9269.png",
   "tags": "tshuvah",
-  "state": "pernambuco",
+  "state": "Pernambuco",
   "bitrate": 96
  },
  {
@@ -236,7 +306,7 @@
   "url_resolved": "https://audio01.stmserver.com/radio/8010/radio",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/567d7262-e75c-4d3c-b2a0-4e5b1b60b53c-e846aa09d4.png",
   "tags": "",
-  "state": "Pernambuco ,Brasil",
+  "state": "Pernambuco",
   "bitrate": 0
  },
  {
@@ -246,8 +316,18 @@
   "url_resolved": "http://ice.stmserver.com/radio/8020/radio",
   "favicon": "",
   "tags": "",
-  "state": "Pernambuco ,Brasil",
+  "state": "Pernambuco",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "152f7ab0-8ff8-41ff-995e-1373ec4f4dc0",
+  "name": "Rádio cruzes fm",
+  "url": "https://stm.voxhd.com.br:11564/",
+  "url_resolved": "https://stm.voxhd.com.br:11564/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/152f7ab0-8ff8-41ff-995e-1373ec4f4dc0-ebda048123.png",
+  "tags": "rádio cruzes fm sucesso em primeiro lugar",
+  "state": "Pernambuco",
+  "bitrate": 96
  },
  {
   "stationuuid": "a8c654ae-ef89-4f82-9684-e79a7da51cdf",
@@ -260,11 +340,11 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "c1300021-e3e0-4b68-9336-a09a8e671d12",
-  "name": "Rádio Kerigma",
-  "url": "https://radiosnet.site/stream/radiokerigma",
-  "url_resolved": "https://radiosnet.site/stream/radiokerigma",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c1300021-e3e0-4b68-9336-a09a8e671d12-7146867a09.png",
+  "stationuuid": "b0942ac5-2a81-44f7-baac-f382fd8265c6",
+  "name": "Petrolina FM",
+  "url": "https://stm1.matutos.com.br:8324/;",
+  "url_resolved": "https://stm1.matutos.com.br:8324/;",
+  "favicon": "",
   "tags": "",
   "state": "Pernambuco",
   "bitrate": 128
@@ -290,23 +370,13 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "60c7f037-0811-4f97-9ec9-ae290ee02d32",
-  "name": "Tribuna FM 107.9 Recife",
-  "url": "https://servidor25-4.brlogic.com:7010/live?source=5258",
-  "url_resolved": "https://servidor25-4.brlogic.com:7010/live?source=5258",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/60c7f037-0811-4f97-9ec9-ae290ee02d32-de0764daf7.png",
-  "tags": "",
-  "state": "Pernambuco",
-  "bitrate": 128
- },
- {
   "stationuuid": "18631784-cadc-4702-bcc2-743b302a0022",
   "name": "Rádio cidade 99.5 FM ",
   "url": "https://stm18.voxhd.com.br:10762/",
   "url_resolved": "https://stm18.voxhd.com.br:10762/",
   "favicon": "",
   "tags": "rádio cidade fm sucesso em primeiro lugar",
-  "state": "Pernambuco ,Brasil",
+  "state": "Pernambuco",
   "bitrate": 128
  },
  {

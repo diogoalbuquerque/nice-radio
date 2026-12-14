@@ -38,5 +38,15 @@
   "tags": "",
   "state": "Roraima",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "fa87d473-b100-440a-b96f-0f2bf03edb5c",
+  "name": "Rádio Amazônia Gospel",
+  "url": "https://radiosnet.site/stream/radioamazoniagospel",
+  "url_resolved": "https://radiosnet.site/stream/radioamazoniagospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fa87d473-b100-440a-b96f-0f2bf03edb5c-9060bff69c.png",
+  "tags": "christian,gospel,religious",
+  "state": "Roraima",
+  "bitrate": 128
  }
 ]

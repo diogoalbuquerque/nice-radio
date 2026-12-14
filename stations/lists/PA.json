@@ -6,8 +6,18 @@
   "url_resolved": "http://177.105.192.70:9750/liberalfm.mp3",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/44313e8b-8999-4e00-ac9d-3d59c62c3a50-8113fb305d.png",
   "tags": "local music",
-  "state": "Para",
+  "state": "Pará",
   "bitrate": 32
+ },
+ {
+  "stationuuid": "6be9089f-3fef-4b9f-ae3d-277c21986092",
+  "name": "Radio Clube do Pará",
+  "url": "https://carajas2.jmvstream.com/live",
+  "url_resolved": "https://carajas2.jmvstream.com/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6be9089f-3fef-4b9f-ae3d-277c21986092-9971d8d65b.png",
+  "tags": "música y noticias",
+  "state": "Pará",
+  "bitrate": 128
  },
  {
   "stationuuid": "35fafa39-7784-43bd-897e-605b72d5e11d",
@@ -40,6 +50,96 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "97cddc11-f27e-48e9-930e-a7aa16910eb9",
+  "name": "Radio 1ª Classe",
+  "url": "https://cp-1.owh.radio.br/listen/owh_s35320/radio-mp3",
+  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35320/radio-mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/97cddc11-f27e-48e9-930e-a7aa16910eb9-e38c3072f0.png",
+  "tags": "classic hits",
+  "state": "Pará",
+  "bitrate": 96
+ },
+ {
+  "stationuuid": "90d11ce5-7a40-4af9-afe2-6ad8422be04f",
+  "name": "Arara Azul FM",
+  "url": "https://azura.ez1fm.com/listen/arara_azul/radio.mp3",
+  "url_resolved": "https://azura.ez1fm.com/listen/arara_azul/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/90d11ce5-7a40-4af9-afe2-6ad8422be04f-e2babf1646.png",
+  "tags": "",
+  "state": "Pará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "cf3e7cdf-8b31-455f-8477-35d4b48ff9f8",
+  "name": "Nativa Web Rádio Marabá ",
+  "url": "https://america.jmservers.com.br:8040/radio",
+  "url_resolved": "https://america.jmservers.com.br:8040/radio",
+  "favicon": "",
+  "tags": "",
+  "state": "Pará",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "066a87ef-8a32-4070-a713-182e5125113e",
+  "name": "Rádio Voz da Esperança Gospel",
+  "url": "https://stm.painelmegahost.com.br:7002/stream",
+  "url_resolved": "https://stm.painelmegahost.com.br:7002/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/066a87ef-8a32-4070-a713-182e5125113e-4ac19b917a.png",
+  "tags": "gospel",
+  "state": "Pará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "34325809-6d03-4aee-a42b-a649d08f04f3",
+  "name": "Radio Caipira de Altamira",
+  "url": "https://painel.infocelradios.com/listen/radiocaipira/radio.mp3",
+  "url_resolved": "https://painel.infocelradios.com/listen/radiocaipira/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/34325809-6d03-4aee-a42b-a649d08f04f3-8e5cd214a1.png",
+  "tags": "caipira",
+  "state": "Pará",
+  "bitrate": 256
+ },
+ {
+  "stationuuid": "c64ce3ef-f4b1-422e-9d2d-1effbd1bd74d",
+  "name": "WEB RÁDIO CIDADE",
+  "url": "https://cp-1.owh.radio.br/listen/owh_s35615/radio-mp3",
+  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35615/radio-mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c64ce3ef-f4b1-422e-9d2d-1effbd1bd74d-13ead8bd64.png",
+  "tags": "eclética",
+  "state": "Pará",
+  "bitrate": 96
+ },
+ {
+  "stationuuid": "9779d460-48a5-440b-8adf-aca1aec9b008",
+  "name": "Rádio Água Azul",
+  "url": "https://stm4.srvif.com:8460/stream",
+  "url_resolved": "https://stm4.srvif.com:8460/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9779d460-48a5-440b-8adf-aca1aec9b008-306cc893f3.png",
+  "tags": "cristã,ecletica,gospel,popular",
+  "state": "Pará",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "ccf41a41-14f5-4e6e-99ee-7bbcac96a881",
+  "name": "Rádio Latina Gospel",
+  "url": "https://radiosnet.site/stream/radiolatinagospel",
+  "url_resolved": "https://radiosnet.site/stream/radiolatinagospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ccf41a41-14f5-4e6e-99ee-7bbcac96a881-5cb4d7f6f5.png",
+  "tags": "christian,gospel,religious",
+  "state": "Pará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "6222a8a1-6154-4808-b13c-1ee23fbfd365",
+  "name": "Rádio Mais Gospel",
+  "url": "https://radiosnet.site/stream/radiomaisgospel",
+  "url_resolved": "https://radiosnet.site/stream/radiomaisgospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6222a8a1-6154-4808-b13c-1ee23fbfd365-9c57fb9b6d.png",
+  "tags": "christian,gospel,religious",
+  "state": "Pará",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "f1432da2-33fa-4f18-aedc-fd1ea646eaa9",
   "name": "Liberal FM Web",
   "url": "https://s09.maxcast.com.br:8122/live",
@@ -50,23 +150,53 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "c64ce3ef-f4b1-422e-9d2d-1effbd1bd74d",
-  "name": "Web rádio cidade",
-  "url": "https://cp-1.owh.radio.br/listen/owh_s35615/radio-mp3",
-  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35615/radio-mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c64ce3ef-f4b1-422e-9d2d-1effbd1bd74d-13ead8bd64.png",
+  "stationuuid": "408e9159-a7ce-4711-9ece-a8dd4d5f66ad",
+  "name": "Rádio Voz da Esperança Gospel",
+  "url": "https://stm.painelmegahost.com.br:7002/",
+  "url_resolved": "https://stm.painelmegahost.com.br:7002/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/408e9159-a7ce-4711-9ece-a8dd4d5f66ad-4ac19b917a.png",
+  "tags": "gospel",
+  "state": "Pará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "c469b3d3-ec85-4e6b-b04f-3a463b34b170",
+  "name": "WebRadio RedexGospel",
+  "url": "https://cp-1.owh.radio.br/listen/owh_s35741/radio-mp3",
+  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35741/radio-mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c469b3d3-ec85-4e6b-b04f-3a463b34b170-e4dff1507a.png",
   "tags": "popular",
   "state": "Pará",
   "bitrate": 96
  },
  {
-  "stationuuid": "e46fc126-2cd3-4a55-afda-6e114e8cf6ab",
-  "name": "OWH_S35639",
-  "url": "https://cp-1.owh.radio.br/listen/owh_s35639/radio-mp3",
-  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35639/radio-mp3",
-  "favicon": "",
-  "tags": "popular",
+  "stationuuid": "4bbbeeb8-4ed9-4a25-b4ad-cc6f35f3efbc",
+  "name": "Rádio Pracuúba Gospel",
+  "url": "https://radiosnet.site/stream/radiopracuubagospel",
+  "url_resolved": "https://radiosnet.site/stream/radiopracuubagospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4bbbeeb8-4ed9-4a25-b4ad-cc6f35f3efbc-095b2f321a.png",
+  "tags": "christian,gospel,religious",
   "state": "Pará",
-  "bitrate": 96
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "13363596-46b1-4b40-8dab-746e42448ca4",
+  "name": "Rádio Portel Gospel",
+  "url": "https://radiosnet.site/stream/radioportelgospel",
+  "url_resolved": "https://radiosnet.site/stream/radioportelgospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/13363596-46b1-4b40-8dab-746e42448ca4-5b26ce5268.png",
+  "tags": "christian,gospel,religious",
+  "state": "Pará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "1c497fbf-54e6-4305-ae4c-2c760dd5cab1",
+  "name": "Rádio Tucupi 87.5 FM",
+  "url": "https://radiosnet.site/stream/radiotucupi",
+  "url_resolved": "https://radiosnet.site/stream/radiotucupi",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1c497fbf-54e6-4305-ae4c-2c760dd5cab1-c78bc39b69.png",
+  "tags": "",
+  "state": "Pará",
+  "bitrate": 128
  }
 ]

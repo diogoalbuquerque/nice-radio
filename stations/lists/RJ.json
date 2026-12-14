@@ -33,7 +33,7 @@
   "stationuuid": "96487106-0601-11e8-ae97-52543be04c81",
   "name": "Mix Rio 102.1 Rio de Janeiro, RJ",
   "url": "http://provisioning.streamtheworld.com/pls/MIXRIOAAC.pls",
-  "url_resolved": "http://27443.live.streamtheworld.com:3690/MIXRIOAAC_SC",
+  "url_resolved": "http://24233.live.streamtheworld.com/MIXRIOAAC_SC",
   "favicon": "",
   "tags": "brazilian pop,rio de janeiro,top 40",
   "state": "Rio de Janeiro",
@@ -63,11 +63,21 @@
   "stationuuid": "9d4cc69b-bb83-41c3-b76c-9da2eacee424",
   "name": "Rádio Globo - Rio de Janeiro",
   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_GLOBO_RJAAC.aac?dist=site",
-  "url_resolved": "https://26453.live.streamtheworld.com:443/RADIO_GLOBO_RJAAC.aac?dist=site",
+  "url_resolved": "https://24423.live.streamtheworld.com:443/RADIO_GLOBO_RJAAC.aac?dist=site",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9d4cc69b-bb83-41c3-b76c-9da2eacee424-454bd8c0f1.png",
   "tags": "",
   "state": "Rio de Janeiro",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "19de4652-e683-11e8-a9cc-52543be04c81",
+  "name": "Rádio Musical",
+  "url": "http://stm21.conectastm.com:6892/stream",
+  "url_resolved": "http://stm21.conectastm.com:6892/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/19de4652-e683-11e8-a9cc-52543be04c81-fff9420096.png",
+  "tags": "anos 2000,anos 80,anos 90,eclética,musica romantica,músicas atuais",
+  "state": "Rio de Janeiro",
+  "bitrate": 96
  },
  {
   "stationuuid": "9ab23180-17de-11e8-ae97-52543be04c81",
@@ -117,7 +127,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/475aef60-45f3-48ce-8e6e-a9f0a0212cdc-d77ae830d1.png",
   "tags": "brazilian pop,dance",
   "state": "Rio de Janeiro",
-  "bitrate": 192
+  "bitrate": 128
  },
  {
   "stationuuid": "22ae5ff0-a313-11e8-abb8-52543be04c81",
@@ -213,9 +223,29 @@
   "stationuuid": "c8ae4940-7857-4273-8640-e12d743bd659",
   "name": "Radio UENF",
   "url": "https://stream-172.zeno.fm/pfsm8zen0lguv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwZnNtOHplbjBsZ3V2IiwiaG9zdCI6InN0cmVhbS0xNzIuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlM1R0dLaktPVFh5cHdkSzRTd1NtSnciLCJpYXQiOjE3NDAyNDg3NDEsImV4cCI6MTc0MDI0ODgwMX0.zRlAJC0hMSi3Kk3NDNBt-XgwR29XnagIU6WYqFLfJi0&1740248741087",
-  "url_resolved": "https://stream-177.surfernetwork.com/pfsm8zen0lguv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwZnNtOHplbjBsZ3V2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImRSSHdkeHRvUjFheG5LNXJ2eGhHSXciLCJpYXQiOjE3OTYxODkxNDksImV4cCI6MTc5NjE4OTIwOX0.SVA6mSkQlq4GD6bGHrcvZgQGHaKrpB5sM6bVwx18YbU&1740248741087",
+  "url_resolved": "https://stream-177.surfernetwork.com/pfsm8zen0lguv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwZnNtOHplbjBsZ3V2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InhXb2tPSHI1U3p5cDhfUThyXzR0akEiLCJpYXQiOjE3OTcyMDI0OTEsImV4cCI6MTc5NzIwMjU1MX0.F8zq0c08x9thBJfm3TD88xF-tK4iecTuh31PboCzgqU&1740248741087",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c8ae4940-7857-4273-8640-e12d743bd659-89d0d869c0.png",
   "tags": "cultural",
+  "state": "Rio de Janeiro",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "a49ae0e2-978d-4a50-a43b-150693abb00f",
+  "name": "Planeta Reggae",
+  "url": "https://stream3.svrdedicado.org:8302/stream",
+  "url_resolved": "https://stream3.svrdedicado.org:8302/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a49ae0e2-978d-4a50-a43b-150693abb00f-3645b28612.png",
+  "tags": "",
+  "state": "Rio de Janeiro",
+  "bitrate": 320
+ },
+ {
+  "stationuuid": "700ae020-2d60-452b-b1c5-1292f34ab4e4",
+  "name": "Morena FM /Rio",
+  "url": "https://centova5.transmissaodigital.com:20005/stream",
+  "url_resolved": "https://centova5.transmissaodigital.com:20005/stream",
+  "favicon": "",
+  "tags": "adult contemporary,brazilian music,classic rock,pop,rock",
   "state": "Rio de Janeiro",
   "bitrate": 128
  },
@@ -240,6 +270,16 @@
   "bitrate": 235
  },
  {
+  "stationuuid": "ca7d9a61-eb28-49bc-99ba-5a140869919c",
+  "name": "Positividade FM",
+  "url": "https://27573.live.streamtheworld.com/POSITIVIDADE_FM_SC",
+  "url_resolved": "https://27573.live.streamtheworld.com/POSITIVIDADE_FM_SC",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ca7d9a61-eb28-49bc-99ba-5a140869919c-f19e371ae5.png",
+  "tags": "adult contemporary,música pop,pop",
+  "state": "Rio de Janeiro",
+  "bitrate": 96
+ },
+ {
   "stationuuid": "a5f67526-96c9-46b7-a01f-b07f791535b9",
   "name": "Rádio MEC AM",
   "url": "https://radiomec-stream.ebc.com.br/ebc/radiomec/playlist.m3u8",
@@ -260,14 +300,14 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "ca7d9a61-eb28-49bc-99ba-5a140869919c",
-  "name": "Positividade FM",
-  "url": "https://27573.live.streamtheworld.com/POSITIVIDADE_FM_SC",
-  "url_resolved": "https://27573.live.streamtheworld.com/POSITIVIDADE_FM_SC",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ca7d9a61-eb28-49bc-99ba-5a140869919c-f19e371ae5.png",
-  "tags": "adult contemporary,música pop,pop",
+  "stationuuid": "637c36d6-7c28-4184-8340-f569700c2d28",
+  "name": "Rádio LAM",
+  "url": "https://stream1.svrdedicado.org/8028/stream",
+  "url_resolved": "https://stream1.svrdedicado.org/8028/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/637c36d6-7c28-4184-8340-f569700c2d28-799ca36456.png",
+  "tags": "alternative rock,blues,brazilian rock,classic rock,rock",
   "state": "Rio de Janeiro",
-  "bitrate": 96
+  "bitrate": 128
  },
  {
   "stationuuid": "5cdbc574-c119-4dec-8d18-acbf1a7b352d",
@@ -276,16 +316,6 @@
   "url_resolved": "https://servidor21.brlogic.com:7976/live?1661877997950",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5cdbc574-c119-4dec-8d18-acbf1a7b352d-dd24237d56.png",
   "tags": "gospel",
-  "state": "Rio de Janeiro",
-  "bitrate": 128
- },
- {
-  "stationuuid": "637c36d6-7c28-4184-8340-f569700c2d28",
-  "name": "Rádio LAM",
-  "url": "https://stream1.svrdedicado.org/8028/stream",
-  "url_resolved": "https://stream1.svrdedicado.org/8028/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/637c36d6-7c28-4184-8340-f569700c2d28-799ca36456.png",
-  "tags": "alternative rock,blues,brazilian rock,classic rock,rock",
   "state": "Rio de Janeiro",
   "bitrate": 128
  },
@@ -300,16 +330,6 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "71660681-3835-4a98-85c6-4579a931e3b5",
-  "name": "102 FM Itaperuna",
-  "url": "https://radio.saopaulo01.com.br:10948/stream",
-  "url_resolved": "https://radio.saopaulo01.com.br:10948/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/71660681-3835-4a98-85c6-4579a931e3b5-7c3f96ce24.png",
-  "tags": "",
-  "state": "Itaperuna, Rio de Janeiro",
-  "bitrate": 48
- },
- {
   "stationuuid": "274bab6a-72af-42bf-b503-01a9fd64dcdb",
   "name": "CLUBE DA BLACK MUSIC",
   "url": "https://servidor37-2.brlogic.com:8066/live?source=website",
@@ -318,6 +338,16 @@
   "tags": "",
   "state": "Rio de Janeiro",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "71660681-3835-4a98-85c6-4579a931e3b5",
+  "name": "102 FM Itaperuna",
+  "url": "https://radio.saopaulo01.com.br:10948/stream",
+  "url_resolved": "https://radio.saopaulo01.com.br:10948/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/71660681-3835-4a98-85c6-4579a931e3b5-7c3f96ce24.png",
+  "tags": "",
+  "state": "Rio de Janeiro",
+  "bitrate": 48
  },
  {
   "stationuuid": "6c6187ff-4866-47d0-a340-38967e9dc237",
@@ -336,7 +366,7 @@
   "url_resolved": "https://stm39.srvstm.com:8758/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/800634cc-33c3-4093-8ad0-26888f2434c3-639042330f.png",
   "tags": "",
-  "state": "Rio de Janeiro, Petropólis",
+  "state": "Rio de Janeiro",
   "bitrate": 128
  },
  {
@@ -356,16 +386,6 @@
   "url_resolved": "https://s42.maxcast.com.br:8180/live?_ts=1779664758220",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9b8abf01-0deb-4b96-85f1-dd7e45563415-3ff9ab3891.png",
   "tags": "sertaneja,sertanejo,sertanejo raiz",
-  "state": "Itaperuna, Rio de Janeiro",
-  "bitrate": 128
- },
- {
-  "stationuuid": "bda04c1b-4276-426a-b7fa-7b81beff0ddb",
-  "name": "Rádio Rede 3.16",
-  "url": "https://servidor21.brlogic.com:7976/live",
-  "url_resolved": "https://servidor21.brlogic.com:7976/live",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bda04c1b-4276-426a-b7fa-7b81beff0ddb-dd24237d56.png",
-  "tags": "gospel,varieties",
   "state": "Rio de Janeiro",
   "bitrate": 128
  },
@@ -380,14 +400,24 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "2caa092a-68c0-46db-a32a-9317e36b1ca0",
-  "name": "93FM",
-  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/FM93AAC.aac?dist=RadiosNet",
-  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/FM93AAC.aac?dist=RadiosNet",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2caa092a-68c0-46db-a32a-9317e36b1ca0-0a10c777ca.png",
-  "tags": "",
+  "stationuuid": "bda04c1b-4276-426a-b7fa-7b81beff0ddb",
+  "name": "Rádio Rede 3.16",
+  "url": "https://servidor21.brlogic.com:7976/live",
+  "url_resolved": "https://servidor21.brlogic.com:7976/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bda04c1b-4276-426a-b7fa-7b81beff0ddb-dd24237d56.png",
+  "tags": "gospel,varieties",
   "state": "Rio de Janeiro",
-  "bitrate": 48
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "ab623c89-651e-49e6-8f78-714a2c260a90",
+  "name": "VG Radio",
+  "url": "https://vgradio.sytes.net/listen/vg_radio/radio",
+  "url_resolved": "https://vgradio.sytes.net/listen/vg_radio/radio",
+  "favicon": "",
+  "tags": "game,gamemusic,video game,video game music,videogame music,videogames",
+  "state": "Rio de Janeiro",
+  "bitrate": 128
  },
  {
   "stationuuid": "66623675-5487-4432-a032-c4dc510b73b8",
@@ -400,6 +430,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "2caa092a-68c0-46db-a32a-9317e36b1ca0",
+  "name": "93FM",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/FM93AAC.aac?dist=RadiosNet",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/FM93AAC.aac?dist=RadiosNet",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2caa092a-68c0-46db-a32a-9317e36b1ca0-0a10c777ca.png",
+  "tags": "",
+  "state": "Rio de Janeiro",
+  "bitrate": 48
+ },
+ {
   "stationuuid": "962f0545-c8ec-4fcd-8dae-1d7ddc5a531e",
   "name": "Manchete FM",
   "url": "https://8410.brasilstream.com.br/stream?origem=site",
@@ -408,6 +448,16 @@
   "tags": "",
   "state": "Rio de Janeiro",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "04f3b40e-5d70-4bc2-bc5f-c40753b2351d",
+  "name": "Globo FM 88,1",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_GLOBO_RJAAC.aac?dist=radioscombr",
+  "url_resolved": "https://26453.live.streamtheworld.com:443/RADIO_GLOBO_RJAAC.aac?dist=radioscombr",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/04f3b40e-5d70-4bc2-bc5f-c40753b2351d-9c8aa6940d.png",
+  "tags": "esportes,músicas atuais",
+  "state": "Rio de Janeiro",
+  "bitrate": 128
  },
  {
   "stationuuid": "7e18c18d-dabe-404c-941d-9ebe811ddd90",
@@ -430,6 +480,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "a24e7acf-71f2-478e-8d33-61201a901eea",
+  "name": "Rádio Hits 106.9 FM",
+  "url": "https://wz7.servidoresbrasil.com:9984/stream?1771864365030",
+  "url_resolved": "https://wz7.servidoresbrasil.com:9984/stream?1771864365030",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a24e7acf-71f2-478e-8d33-61201a901eea-9fd10f7757.png",
+  "tags": "adulta,flashback,mpb",
+  "state": "Rio de Janeiro",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "5a45dd8c-9269-435b-8395-fde4f5c80f63",
   "name": "Roberto Carlos Web",
   "url": "https://centova5.transmissaodigital.com:20032/stream",
@@ -440,19 +500,9 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "790e2018-20dd-425f-a451-2e5825ab7cda",
-  "name": "Rádio Coroados AM 1310",
-  "url": "https://s41.maxcast.com.br:8176/live?1740250777185",
-  "url_resolved": "https://s41.maxcast.com.br:8176/live?1740250777185",
-  "favicon": "",
-  "tags": "",
-  "state": "Rio de Janeiro",
-  "bitrate": 96
- },
- {
   "stationuuid": "32d4ce82-424c-43c6-97e6-e910b2976875",
   "name": "maracutaia.fm",
-  "url": "https://stream.maracutaia.fm",
+  "url": "https://stream.maracutaia.fm/",
   "url_resolved": "https://maracutaiafm.radiocult.fm/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/32d4ce82-424c-43c6-97e6-e910b2976875-35d6e94723.png",
   "tags": "dance,electronica,experimental,house,techno,world music",
@@ -470,6 +520,26 @@
   "bitrate": 192
  },
  {
+  "stationuuid": "790e2018-20dd-425f-a451-2e5825ab7cda",
+  "name": "Rádio Coroados AM 1310",
+  "url": "https://s41.maxcast.com.br:8176/live?1740250777185",
+  "url_resolved": "https://s41.maxcast.com.br:8176/live?1740250777185",
+  "favicon": "",
+  "tags": "",
+  "state": "Rio de Janeiro",
+  "bitrate": 96
+ },
+ {
+  "stationuuid": "84054769-d5b3-4ec7-a51f-5f89bf359c28",
+  "name": "Radio 021",
+  "url": "https://sv14.hdradios.net:8868/stream",
+  "url_resolved": "https://sv14.hdradios.net:8868/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/84054769-d5b3-4ec7-a51f-5f89bf359c28-6699049cf1.png",
+  "tags": "00s,70s,80s,90s,adult contemporary,brazilian music,classic hits,eclectic,flashback,pop",
+  "state": "Rio de Janeiro",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "22e73d38-9092-4e05-8092-fc36a4899ded",
   "name": "SO Kakarecos Light",
   "url": "http://sokakarecos.ddns.net:9005/",
@@ -478,6 +548,16 @@
   "tags": "musica romantica,retro,soft rock",
   "state": "Rio de Janeiro",
   "bitrate": 160
+ },
+ {
+  "stationuuid": "4bf3be0e-a138-46a3-ab52-72b8816a7038",
+  "name": "Aloha Web Rádio",
+  "url": "https://servidor27-3.brlogic.com:8156/live?source=website",
+  "url_resolved": "https://servidor27-3.brlogic.com:8156/live?source=website",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4bf3be0e-a138-46a3-ab52-72b8816a7038-626ec21825.png",
+  "tags": "classick rock,pop rock,reggae,rock,surf music",
+  "state": "Rio de Janeiro",
+  "bitrate": 96
  },
  {
   "stationuuid": "18487161-666a-4d59-8ccb-5150d0c8c23e",
@@ -530,23 +610,13 @@
   "bitrate": 32
  },
  {
-  "stationuuid": "4bf3be0e-a138-46a3-ab52-72b8816a7038",
-  "name": "Aloha Web Rádio",
-  "url": "https://servidor27-3.brlogic.com:8156/live?source=website",
-  "url_resolved": "https://servidor27-3.brlogic.com:8156/live?source=website",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4bf3be0e-a138-46a3-ab52-72b8816a7038-626ec21825.png",
-  "tags": "classick rock,pop rock,reggae,rock,surf music",
+  "stationuuid": "582dc478-2741-409d-99a7-c10322f992f9",
+  "name": "Radio Uai do Tony",
+  "url": "https://stream2.svrdedicado.org:7186/stream",
+  "url_resolved": "https://stream2.svrdedicado.org:7186/stream",
+  "favicon": "",
+  "tags": "pop hits e flashbacks em geral",
   "state": "Rio de Janeiro",
-  "bitrate": 96
- },
- {
-  "stationuuid": "84054769-d5b3-4ec7-a51f-5f89bf359c28",
-  "name": "Radio 021",
-  "url": "https://sv14.hdradios.net:8868/stream",
-  "url_resolved": "https://sv14.hdradios.net:8868/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/84054769-d5b3-4ec7-a51f-5f89bf359c28-6699049cf1.png",
-  "tags": "00s,70s,80s,90s,adult contemporary,brazilian music,classic hits,eclectic,flashback,pop",
-  "state": "Rio de Janeiro - RJ",
   "bitrate": 128
  },
  {
@@ -560,16 +630,6 @@
   "bitrate": 256
  },
  {
-  "stationuuid": "d1fecc11-107d-45a7-907c-bce459619357",
-  "name": "Radio Mistureba",
-  "url": "https://paineldj.com.br:20057/stream",
-  "url_resolved": "https://paineldj.com.br:20057/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d1fecc11-107d-45a7-907c-bce459619357-4185f2c5a1.png",
-  "tags": "diversos",
-  "state": "Rio de Janeiro - RJ",
-  "bitrate": 128
- },
- {
   "stationuuid": "d7bda278-d367-415e-959b-72c53e011b4c",
   "name": "Rio Sul Radio",
   "url": "https://stream.riosulradio.com/",
@@ -580,14 +640,14 @@
   "bitrate": 192
  },
  {
-  "stationuuid": "6017fa3a-3529-49cc-a38c-31ebb4f953ac",
-  "name": "Rádio Saudade Gospel",
-  "url": "https://radiosnet.site/stream/radiosaudadegospel",
-  "url_resolved": "https://radiosnet.site/stream/radiosaudadegospel",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6017fa3a-3529-49cc-a38c-31ebb4f953ac-34fdc25f96.png",
-  "tags": "christian,gospel,religious",
+  "stationuuid": "70530afe-afcd-4217-9bf8-257034d6de6f",
+  "name": "Radio Retroativa",
+  "url": "https://stream.radioretroativa.com/radio",
+  "url_resolved": "https://stream.radioretroativa.com/radio",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/70530afe-afcd-4217-9bf8-257034d6de6f-8c3925ee32.png",
+  "tags": "70s,80s,90s,classic hits,oldies",
   "state": "Rio de Janeiro",
-  "bitrate": 128
+  "bitrate": 104
  },
  {
   "stationuuid": "f5e47b29-9241-4906-a218-e84da6a1eb17",
@@ -600,6 +660,56 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "d1fecc11-107d-45a7-907c-bce459619357",
+  "name": "Radio Mistureba",
+  "url": "https://paineldj.com.br:20057/stream",
+  "url_resolved": "https://paineldj.com.br:20057/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d1fecc11-107d-45a7-907c-bce459619357-4185f2c5a1.png",
+  "tags": "diversos",
+  "state": "Rio de Janeiro",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "c99c44c7-580f-4a89-9b04-7283d1c17e33",
+  "name": "Funk Gospel",
+  "url": "https://radiosnet.site/stream/radiofunkgospel",
+  "url_resolved": "https://radiosnet.site/stream/radiofunkgospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c99c44c7-580f-4a89-9b04-7283d1c17e33-e6ac5a2337.png",
+  "tags": "christian,gospel,religious",
+  "state": "Rio de Janeiro",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "f8a8b280-9f1d-453e-9dfb-8c9878fbd459",
+  "name": "Rádio Mix Gospel",
+  "url": "https://radiosnet.site/stream/radiomixgospel",
+  "url_resolved": "https://radiosnet.site/stream/radiomixgospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f8a8b280-9f1d-453e-9dfb-8c9878fbd459-d7ef6c6671.png",
+  "tags": "christian,gospel,religious",
+  "state": "Rio de Janeiro",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "6017fa3a-3529-49cc-a38c-31ebb4f953ac",
+  "name": "Rádio Saudade Gospel",
+  "url": "https://radiosnet.site/stream/radiosaudadegospel",
+  "url_resolved": "https://radiosnet.site/stream/radiosaudadegospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6017fa3a-3529-49cc-a38c-31ebb4f953ac-34fdc25f96.png",
+  "tags": "christian,gospel,religious",
+  "state": "Rio de Janeiro",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "f3bd45d5-e8a8-4994-8297-5961e992eaec",
+  "name": "Rádio Grande Rio Gospel",
+  "url": "https://stm4.xcast.com.br:6858/stream",
+  "url_resolved": "https://stm4.xcast.com.br:6858/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f3bd45d5-e8a8-4994-8297-5961e992eaec-de76e1cbc2.png",
+  "tags": "christian,gospel,news,religious",
+  "state": "Rio de Janeiro",
+  "bitrate": 96
+ },
+ {
   "stationuuid": "acf7f401-8a0b-4174-919e-c8989c73780c",
   "name": "Hits FM 897",
   "url": "https://s44.maxcast.com.br:8255/live",
@@ -608,6 +718,36 @@
   "tags": "",
   "state": "Rio de Janeiro",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "cf11a3f2-7d97-4505-9033-597f9f45b131",
+  "name": "Rádio onda digital",
+  "url": "https://stream.pvtelecom.com.br/listen/ondadigital/radio.mp3",
+  "url_resolved": "https://stream.pvtelecom.com.br/listen/ondadigital/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cf11a3f2-7d97-4505-9033-597f9f45b131-b3c43a9168.png",
+  "tags": "",
+  "state": "Rio de Janeiro",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "396f264e-c2be-4e14-970f-cd1d015b46b9",
+  "name": "Rádio Verde Oliva - Resende",
+  "url": "https://ice.fabricahost.com.br/verdeolivaresende",
+  "url_resolved": "https://ice.fabricahost.com.br/verdeolivaresende",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/396f264e-c2be-4e14-970f-cd1d015b46b9-4da046c6aa.png",
+  "tags": "",
+  "state": "Rio de Janeiro",
+  "bitrate": 48
+ },
+ {
+  "stationuuid": "a5f56f44-f369-441e-bfa1-afcd60ddf8cc",
+  "name": "Rádio Real FM 93.9",
+  "url": "https://centova2.svdns.com.br:20077/stream",
+  "url_resolved": "https://centova2.svdns.com.br:20077/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a5f56f44-f369-441e-bfa1-afcd60ddf8cc-55aeded4cd.png",
+  "tags": "",
+  "state": "Rio de Janeiro",
+  "bitrate": 64
  },
  {
   "stationuuid": "ea3c45d3-6a11-4e57-86d9-7fe01f07303e",
@@ -620,13 +760,13 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "2a5e6c05-3b5a-4a91-b4fd-f6e91301de41",
-  "name": "Rádio Dosvox",
-  "url": "https://streaming.studioshopping.com.br:8200/stream",
-  "url_resolved": "https://streaming.studioshopping.com.br:8200/stream",
-  "favicon": "",
-  "tags": "college,variety",
-  "state": "Rio de Janeiro - RJ",
+  "stationuuid": "2ccb3054-dfae-4d5f-8765-170751e09965",
+  "name": "On Gospel",
+  "url": "https://radiosnet.site/stream/webradioongospel",
+  "url_resolved": "https://radiosnet.site/stream/webradioongospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2ccb3054-dfae-4d5f-8765-170751e09965-60927a7e19.png",
+  "tags": "christian,gospel,religious",
+  "state": "Rio de Janeiro",
   "bitrate": 128
  },
  {
@@ -638,6 +778,36 @@
   "tags": "rock",
   "state": "Rio de Janeiro",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "81926382-c7e1-4b15-a1bc-3675beacf368",
+  "name": "Nova Sertaneja RJ",
+  "url": "https://stm31.xcast.com.br:9164/stream",
+  "url_resolved": "https://stm31.xcast.com.br:9164/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/81926382-c7e1-4b15-a1bc-3675beacf368-93bdcad42e.png",
+  "tags": "brazilian,portuguese,sertanejo",
+  "state": "Rio de Janeiro",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "448486ad-a6ba-4f1a-b16e-fc6f5f8bb632",
+  "name": "Ritmo Gospel",
+  "url": "https://radiosnet.site/stream/radioritmogospel",
+  "url_resolved": "https://radiosnet.site/stream/radioritmogospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/448486ad-a6ba-4f1a-b16e-fc6f5f8bb632-7de1c36abc.png",
+  "tags": "christian,gospel,religious",
+  "state": "Rio de Janeiro",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "059d2a75-7908-433c-b87d-d64be06bafe6",
+  "name": "Rádio Capital Rio",
+  "url": "https://stream3.svrdedicado.org/8040/stream",
+  "url_resolved": "https://stream3.svrdedicado.org/8040/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/059d2a75-7908-433c-b87d-d64be06bafe6-68935b366f.png",
+  "tags": "eclética",
+  "state": "Rio de Janeiro",
+  "bitrate": 128
  },
  {
   "stationuuid": "4eb77e6b-7034-4335-b85f-271fc641e873",

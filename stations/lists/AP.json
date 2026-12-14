@@ -1,1 +1,12 @@
-[]
+[
+ {
+  "stationuuid": "905ca717-9050-4ba0-bef1-0089f89ec6e5",
+  "name": "Rádio Kairós",
+  "url": "https://radiosnet.site/stream/radiokairos",
+  "url_resolved": "https://radiosnet.site/stream/radiokairos",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/905ca717-9050-4ba0-bef1-0089f89ec6e5-2f2903b395.png",
+  "tags": "",
+  "state": "Amapá",
+  "bitrate": 128
+ }
+]

@@ -1,5 +1,15 @@
 [
  {
+  "stationuuid": "963361ca-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Transamérica Hits (Barreiras)",
+  "url": "http://servidor39.brlogic.com:8146/live",
+  "url_resolved": "http://servidor39.brlogic.com:8146/live",
+  "favicon": "",
+  "tags": "brazilian pop",
+  "state": "Bahia",
+  "bitrate": 48
+ },
+ {
   "stationuuid": "7b630dda-fb58-4c39-ba30-2f6eed3361ef",
   "name": "Piatã FM",
   "url": "https://streaming.livespanel.com:9430/stream",
@@ -40,16 +50,6 @@
   "bitrate": 96
  },
  {
-  "stationuuid": "cc1d42e7-85ba-49e1-a085-a43840b6318f",
-  "name": "BRADO RADIO",
-  "url": "https://servidor17-5.brlogic.com:8300/live",
-  "url_resolved": "https://servidor17-5.brlogic.com:8300/live",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cc1d42e7-85ba-49e1-a085-a43840b6318f-337a4ae9a6.png",
-  "tags": "",
-  "state": "Bahia",
-  "bitrate": 128
- },
- {
   "stationuuid": "d744c6d4-fbe9-4538-a279-b2e4d05b2a69",
   "name": "Rádio Nativa 93.7 FM Irecê - BA",
   "url": "http://stm3.srvif.com:7128/stream?1716397382938=",
@@ -58,6 +58,16 @@
   "tags": "forró,sertanejo",
   "state": "Bahia",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "cc1d42e7-85ba-49e1-a085-a43840b6318f",
+  "name": "BRADO RADIO",
+  "url": "https://servidor17-5.brlogic.com:8300/live",
+  "url_resolved": "https://servidor17-5.brlogic.com:8300/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cc1d42e7-85ba-49e1-a085-a43840b6318f-337a4ae9a6.png",
+  "tags": "",
+  "state": "Bahia",
+  "bitrate": 128
  },
  {
   "stationuuid": "0ed5a697-31d6-401b-bfa5-bb9d13156e24",
@@ -86,7 +96,7 @@
   "url_resolved": "https://stm24.srvaudio.com.br:9306/;",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bc0d26be-3ac9-4e98-954b-a65919b528c0-ed46178bb5.png",
   "tags": "\"today's best country\"",
-  "state": "bahia ",
+  "state": "Bahia",
   "bitrate": 128
  },
  {
@@ -103,7 +113,7 @@
   "stationuuid": "b57a7a67-0f63-4412-b79c-3274f64d4d47",
   "name": "Bahia FM Sul 102.1",
   "url": "https://ice.fabricahost.com.br/bahiafmsul",
-  "url_resolved": "https://f100.fabricahost.com.br/bahiafmsul?f=1796189278N01M8TKJM0CW9G6M0G83E4P1TTE&tid=01M8TKJM0CY6SX8H00ABWM6KMR",
+  "url_resolved": "https://f100.fabricahost.com.br/bahiafmsul?f=1797209863N01M9S0WCXYQ53Z9V73E29MQHNS&tid=01M9S0WCXY7WE3W3HM5SHXVA9X",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b57a7a67-0f63-4412-b79c-3274f64d4d47-eb8f85e75c.png",
   "tags": "brazilian music,entretenimento,música popular brasileira",
   "state": "Bahia",
@@ -123,7 +133,7 @@
   "stationuuid": "9c8d1f36-5266-4027-bedb-11a626cfb7b8",
   "name": "Rádio boa fm",
   "url": "http://stream.zeno.fm/svapy9sa7f8uv",
-  "url_resolved": "http://stream-177.surfernetwork.com/svapy9sa7f8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzdmFweTlzYTdmOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlV1dTh3bVF6UUxTUExrQXcyaU1tc2ciLCJpYXQiOjE3OTYyMTQzNjMsImV4cCI6MTc5NjIxNDQyM30.iceoTv3MEjP_BaOaRn4FKaIPnluYygMRv272g3IZcaE",
+  "url_resolved": "http://stream-177.surfernetwork.com/svapy9sa7f8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzdmFweTlzYTdmOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlF1aFRTTDk5VFZHeEd6RWNDamNzX0EiLCJpYXQiOjE3OTcyMDE5MjMsImV4cCI6MTc5NzIwMTk4M30.rfH-c8Qo0Cuuj4Az_Wfuky8ZG43AS5eZIdy8OzRWC-k",
   "favicon": "",
   "tags": "",
   "state": "Bahia",
@@ -143,7 +153,7 @@
   "stationuuid": "ccff0729-31ee-4717-abd0-e4ebec61ab2d",
   "name": "Rádio 93 FM",
   "url": "https://stream.zenolive.com/3x2dtz84qzzuv.aac",
-  "url_resolved": "https://stream-282.surfernetwork.com/3x2dtz84qzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzeDJkdHo4NHF6enV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlVOb3Rjdm9UUlNtMmZRRTVvb0NUREEiLCJpYXQiOjE3OTYxODAxMTUsImV4cCI6MTc5NjE4MDE3NX0.iZVp9obnmV9nrhTjH5q3xZxV-lW2Ndicv0ONNIxnSZE",
+  "url_resolved": "https://stream-282.surfernetwork.com/3x2dtz84qzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzeDJkdHo4NHF6enV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InlOWXlPaDNIUkE2OHA3MHJFbmllR1EiLCJpYXQiOjE3OTcwMTk3NzcsImV4cCI6MTc5NzAxOTgzN30.L5Qs7TgKg9c8lKBjk1SwV0p7P3uqK1lvFGn__N6xpmY",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ccff0729-31ee-4717-abd0-e4ebec61ab2d-c26575d9ac.png",
   "tags": "adulta,flashback,mpb",
   "state": "Bahia",
@@ -183,21 +193,21 @@
   "stationuuid": "a8e3f689-4c8a-4e6c-be47-f611871965b0",
   "name": "Nova Brasil FM Salvador",
   "url": "https://stream.zeno.fm/gkbgs81xvfztv",
-  "url_resolved": "https://stream-177.surfernetwork.com/gkbgs81xvfztv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJna2JnczgxeHZmenR2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Imh2dUh1OGl5VDU2RnpKdlFacF9mWUEiLCJpYXQiOjE3OTYyMTM3NTYsImV4cCI6MTc5NjIxMzgxNn0.jTJ57oI6_zPn6d2Ood3h1jB-4cVUvCKUvFtqKOsLZN8",
+  "url_resolved": "https://stream-177.surfernetwork.com/gkbgs81xvfztv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJna2JnczgxeHZmenR2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik5jb0cxOC1jU3l1VXAxYXhZUmlMYUEiLCJpYXQiOjE3OTcyMDk1NjksImV4cCI6MTc5NzIwOTYyOX0.LNe9Ka47Pi3GjtFYeFtukwosPU0oEt5hOPnX4wdnqWg",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a8e3f689-4c8a-4e6c-be47-f611871965b0-7b527601df.png",
   "tags": "musicas nacionais e internacionais",
   "state": "Bahia",
   "bitrate": 128
  },
  {
-  "stationuuid": "2f9956ae-b407-46d0-99ff-9f18de4e98ad",
-  "name": "Radio 93 FM",
-  "url": "https://cast.radiu.live:9346/stream",
-  "url_resolved": "https://cast.radiu.live:9346/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2f9956ae-b407-46d0-99ff-9f18de4e98ad-c26575d9ac.png",
+  "stationuuid": "5f873558-7062-4a38-8281-989c367bc6d2",
+  "name": "Rádio Cristã Online",
+  "url": "https://servidor40.brlogic.com:8004/live",
+  "url_resolved": "https://servidor40.brlogic.com:8004/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5f873558-7062-4a38-8281-989c367bc6d2-46812ab964.png",
   "tags": "",
   "state": "Bahia",
-  "bitrate": 128
+  "bitrate": 64
  },
  {
   "stationuuid": "3e87cb57-27a0-4344-be4d-d8d20a7f4587",
@@ -208,6 +218,16 @@
   "tags": "entertainment,news,pop,talk",
   "state": "Bahia",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "2f9956ae-b407-46d0-99ff-9f18de4e98ad",
+  "name": "Radio 93 FM",
+  "url": "https://cast.radiu.live:9346/stream",
+  "url_resolved": "https://cast.radiu.live:9346/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2f9956ae-b407-46d0-99ff-9f18de4e98ad-c26575d9ac.png",
+  "tags": "",
+  "state": "Bahia",
+  "bitrate": 128
  },
  {
   "stationuuid": "24e13dea-b6e0-4d07-9f8b-b73d02c7d495",
@@ -260,6 +280,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "a49e4f2c-95d4-4fc0-9166-7269aa47398b",
+  "name": "Rádio Cristã Online -Alagoinhas",
+  "url": "https://servidor40-3.brlogic.com:8004/live",
+  "url_resolved": "https://servidor40-3.brlogic.com:8004/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a49e4f2c-95d4-4fc0-9166-7269aa47398b-0670077654.png",
+  "tags": "cristã,gospel,hits,pop",
+  "state": "Bahia",
+  "bitrate": 64
+ },
+ {
   "stationuuid": "3630e4a3-c1b5-46f1-b828-3cadc072427f",
   "name": "Namoro Web Rádio",
   "url": "https://stream.namorowebradio.com.br/listen/namoro_webradio/namorowebradio.aac",
@@ -280,6 +310,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "1e2009fe-5449-4cbe-a953-20ebc0aa3c80",
+  "name": "Toka Web Radio",
+  "url": "https://stream.zeno.fm/06ybx31t0v8uv",
+  "url_resolved": "https://stream.zeno.fm/06ybx31t0v8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1e2009fe-5449-4cbe-a953-20ebc0aa3c80-fd9d81c35d.png",
+  "tags": "flashback",
+  "state": "Bahia",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "cfcd4939-2052-45fc-b2a2-54680decef18",
   "name": "Jovem pan 100,9 FM feira de Santana",
   "url": "https://8046.brasilstream.com.br/stream",
@@ -290,22 +330,22 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "6531caf5-ab54-4045-9767-9d977b95830f",
-  "name": "RADIO EJN",
-  "url": "https://s10.maxcast.com.br:8304/live",
-  "url_resolved": "https://s10.maxcast.com.br:8304/live",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6531caf5-ab54-4045-9767-9d977b95830f-fd6592d90c.png",
-  "tags": "eclectic prog",
-  "state": "bahia",
-  "bitrate": 128
- },
- {
   "stationuuid": "43e8d928-1b59-47b2-9ffb-d33c175ec1bc",
   "name": "Rádio XPsky",
   "url": "https://radio.xpsky.online/stream",
   "url_resolved": "https://radio.xpsky.online/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/43e8d928-1b59-47b2-9ffb-d33c175ec1bc-ef3ea206c7.png",
   "tags": "edm,lofi,rap,rock",
+  "state": "Bahia",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "6531caf5-ab54-4045-9767-9d977b95830f",
+  "name": "RADIO EJN",
+  "url": "https://s10.maxcast.com.br:8304/live",
+  "url_resolved": "https://s10.maxcast.com.br:8304/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6531caf5-ab54-4045-9767-9d977b95830f-fd6592d90c.png",
+  "tags": "eclectic prog",
   "state": "Bahia",
   "bitrate": 128
  },
@@ -330,6 +370,16 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "0f2ee084-9a81-40aa-a5a5-086fb2369c73",
+  "name": "Rede Grauna FM",
+  "url": "https://centova11.ipstm.net:20032/stream",
+  "url_resolved": "https://centova11.ipstm.net:20032/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0f2ee084-9a81-40aa-a5a5-086fb2369c73-4fa8698adb.png",
+  "tags": "brasil,local news,mpb,música popular brasileira,pop rock,various",
+  "state": "Bahia",
+  "bitrate": 48
+ },
+ {
   "stationuuid": "62f3f2d6-adcf-4eab-a700-7e02e0b3fc5d",
   "name": "Jovem Pan FM",
   "url": "https://stream-280.surfernetwork.com/c45wbq2us3buv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjNDV3YnEydXMzYnV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ilo4Qzl3MFYxUm1tX3l2b2p6elE5R3ciLCJpYXQiOjE3OTI2NDQyNDUsImV4cCI6MTc5MjY0NDMwNX0.vimk_dUGx3HfUkCbO08d4S43xox0Iqnw52t5Ymw2XzU",
@@ -340,12 +390,32 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "235a4670-59af-4dca-9760-2a65387b7d6a",
+  "name": "Web Rádio ABN",
+  "url": "https://hts02.brascast.com:8272/stream",
+  "url_resolved": "https://hts02.brascast.com:8272/stream",
+  "favicon": "",
+  "tags": "eclética",
+  "state": "Bahia",
+  "bitrate": 64
+ },
+ {
   "stationuuid": "a38c11b9-ba9a-4b5b-a2cb-4cf40b1d26c9",
   "name": "Radio Rede Dakota",
   "url": "https://stream.zeno.fm/rpudyh6mfuhvv",
   "url_resolved": "https://stream.zeno.fm/rpudyh6mfuhvv",
   "favicon": "",
   "tags": "",
+  "state": "Bahia",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "48c11d12-5a09-4534-9ce6-363b24f49334",
+  "name": "Radio A Voz da Salvação Divina ",
+  "url": "https://cast1.midiazdx.com.br:6678/stream",
+  "url_resolved": "https://cast1.midiazdx.com.br:6678/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/48c11d12-5a09-4534-9ce6-363b24f49334-7c3125cf37.png",
+  "tags": "radio cristal",
   "state": "Bahia",
   "bitrate": 128
  },
@@ -410,6 +480,16 @@
   "bitrate": 192
  },
  {
+  "stationuuid": "ff923e82-730f-43b8-89fc-0fadb05e63c6",
+  "name": "Radi Ouro Negro FM 100,7",
+  "url": "http://stm50.conectastm.com:24964/stream?1773415212921",
+  "url_resolved": "http://stm50.conectastm.com:24964/stream?1773415212921",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ff923e82-730f-43b8-89fc-0fadb05e63c6-eaf594addf.png",
+  "tags": "",
+  "state": "Bahia",
+  "bitrate": 96
+ },
+ {
   "stationuuid": "6a28e578-a55e-4760-adab-fc9d69c39edf",
   "name": "Rádio MB FM",
   "url": "https://stm3.xcast.com.br:7420/",
@@ -430,6 +510,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "bfbdc311-b922-4e47-8e8e-ce2e4d4692df",
+  "name": "Rádio Bom Jesus 98.1 FM",
+  "url": "https://stream19.streamingdevideo.com.br:18050/stream?1785695163267",
+  "url_resolved": "https://stream19.streamingdevideo.com.br:18050/stream?1785695163267",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bfbdc311-b922-4e47-8e8e-ce2e4d4692df-07a89d2d06.png",
+  "tags": "",
+  "state": "Bahia",
+  "bitrate": 0
+ },
+ {
   "stationuuid": "d29d93f1-62c8-47b2-9dc5-1b027cd2eeec",
   "name": "Jovem pan 91,3 FM ",
   "url": "https://e-spo-101.fabricahost.com.br/jpsalvador?f=1781720454N01KVBD156X2QB7Q3HVYGECQMZ5&tid=01KVBD156XN96YD5591R27V2R9",
@@ -438,16 +528,6 @@
   "tags": "jovem,pop rock",
   "state": "Bahia",
   "bitrate": 48
- },
- {
-  "stationuuid": "48c11d12-5a09-4534-9ce6-363b24f49334",
-  "name": "Radio A Voz da Salvação Divina ",
-  "url": "https://cast1.midiazdx.com.br:6678/stream",
-  "url_resolved": "https://cast1.midiazdx.com.br:6678/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/48c11d12-5a09-4534-9ce6-363b24f49334-7c3125cf37.png",
-  "tags": "radio cristal",
-  "state": "Bahia",
-  "bitrate": 128
  },
  {
   "stationuuid": "4f940d33-6279-44ab-8a0f-6288da0cc98f",
@@ -490,12 +570,12 @@
   "bitrate": 192
  },
  {
-  "stationuuid": "bfbdc311-b922-4e47-8e8e-ce2e4d4692df",
-  "name": "Rádio Bom Jesus 98.1 FM",
-  "url": "https://stream19.streamingdevideo.com.br:18050/stream?1785695163267",
-  "url_resolved": "https://stream19.streamingdevideo.com.br:18050/stream?1785695163267",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bfbdc311-b922-4e47-8e8e-ce2e4d4692df-07a89d2d06.png",
-  "tags": "",
+  "stationuuid": "3c414b42-6185-4792-9bd2-dc581f22bbc6",
+  "name": "Ideal Gospel",
+  "url": "https://radiosnet.site/stream/webradioidealgospel",
+  "url_resolved": "https://radiosnet.site/stream/webradioidealgospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3c414b42-6185-4792-9bd2-dc581f22bbc6-f8b9ddd3ed.png",
+  "tags": "christian,gospel,religious",
   "state": "Bahia",
   "bitrate": 128
  },
@@ -510,13 +590,13 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "0f2ee084-9a81-40aa-a5a5-086fb2369c73",
-  "name": "Rede Grauna FM",
-  "url": "https://centova11.ipstm.net:20032/stream",
-  "url_resolved": "https://centova11.ipstm.net:20032/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0f2ee084-9a81-40aa-a5a5-086fb2369c73-4fa8698adb.png",
-  "tags": "brasil,local news,mpb,música popular brasileira,pop rock,various",
+  "stationuuid": "dd15e9fb-baa6-4d8a-a382-cfec184a1bb1",
+  "name": "Rádio Betesda",
+  "url": "https://radiosnet.site/stream/radiobetesda",
+  "url_resolved": "https://radiosnet.site/stream/radiobetesda",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dd15e9fb-baa6-4d8a-a382-cfec184a1bb1-a4b2529389.png",
+  "tags": "",
   "state": "Bahia",
-  "bitrate": 48
+  "bitrate": 128
  }
 ]

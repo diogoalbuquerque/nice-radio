@@ -17,7 +17,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ce9e3fa7-331d-43af-9248-9d1d59f6cfec-ac54da2b60.png",
   "tags": "brasil,brazilian music,sertanejo",
   "state": "Mato Grosso",
-  "bitrate": 128
+  "bitrate": 64
  },
  {
   "stationuuid": "ad3b4743-8400-4b41-8351-60b0bac9fc4b",
@@ -40,6 +40,26 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "d04e6feb-05bc-4881-b1e6-48c5ded20acc",
+  "name": "Rádio 105 FM - Rondonópolis",
+  "url": "https://s01.brascast.com:9914/live",
+  "url_resolved": "https://s01.brascast.com:9914/live",
+  "favicon": "",
+  "tags": "flashback,música pop,sertanejo",
+  "state": "Mato Grosso",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "c5c6c991-5c48-4b42-822a-457883c3548e",
+  "name": "MS Web Rádio",
+  "url": "https://s25.maxcast.com.br:8108/live?1771879594681",
+  "url_resolved": "https://s25.maxcast.com.br:8108/live?1771879594681",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c5c6c991-5c48-4b42-822a-457883c3548e-eacddc931a.png",
+  "tags": "esportes,hits,sertaneja",
+  "state": "Mato Grosso",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "e106985b-2404-4c66-b420-2544ab8510f4",
   "name": "Rádio Amorim 104.1 FM",
   "url": "http://streaming05.maxcast.com.br:8080/live",
@@ -50,22 +70,22 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "fce1fac2-1606-49aa-a6c0-fd942d508337",
-  "name": "Radio Nova FM Nova Canaã",
-  "url": "http://stream.splug.com.br:8000/Radio136",
-  "url_resolved": "http://stream.splug.com.br:8000/Radio136",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fce1fac2-1606-49aa-a6c0-fd942d508337-37c0c2a8f3.png",
-  "tags": "",
-  "state": "Mato Grosso",
-  "bitrate": 128
- },
- {
   "stationuuid": "275cc44b-4c23-4e6d-88a0-a3111dcab109",
   "name": "P6 PopAsia",
   "url": "https://ec5.yesstreaming.net:1360/stream",
   "url_resolved": "https://ec5.yesstreaming.net:1360/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/275cc44b-4c23-4e6d-88a0-a3111dcab109-2ea0f8ab01.png",
   "tags": "c-pop,j-pop,k-pop",
+  "state": "Mato Grosso",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "fce1fac2-1606-49aa-a6c0-fd942d508337",
+  "name": "Radio Nova FM Nova Canaã",
+  "url": "http://stream.splug.com.br:8000/Radio136",
+  "url_resolved": "http://stream.splug.com.br:8000/Radio136",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fce1fac2-1606-49aa-a6c0-fd942d508337-37c0c2a8f3.png",
+  "tags": "",
   "state": "Mato Grosso",
   "bitrate": 128
  },
@@ -148,5 +168,15 @@
   "tags": "hits,pop",
   "state": "Mato Grosso",
   "bitrate": 0
+ },
+ {
+  "stationuuid": "f5873fb8-a8d2-4291-b24a-8940382fe5a6",
+  "name": "Rádio Metropolitana Gospel",
+  "url": "https://radiosnet.site/stream/radiometropolitanagospel",
+  "url_resolved": "https://radiosnet.site/stream/radiometropolitanagospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f5873fb8-a8d2-4291-b24a-8940382fe5a6-bd3c2e7f57.png",
+  "tags": "christian,gospel,religious",
+  "state": "Mato Grosso",
+  "bitrate": 128
  }
 ]

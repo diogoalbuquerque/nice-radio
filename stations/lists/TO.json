@@ -7,7 +7,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/48045353-18f1-11e8-9a35-52543be04c81-3913e7d485.png",
   "tags": "pop rock,popular",
   "state": "Tocantins",
-  "bitrate": 48
+  "bitrate": 96
  },
  {
   "stationuuid": "657b7033-e4fb-47f3-8c43-629244f5f3da",
@@ -48,5 +48,35 @@
   "tags": "",
   "state": "Tocantins",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "4fd16b48-c059-48c9-9460-661e89b515b3",
+  "name": "Rádio Wording  76.3 FM ",
+  "url": "http://radio02.zas.media:8156/stream",
+  "url_resolved": "http://radio02.zas.media:8156/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4fd16b48-c059-48c9-9460-661e89b515b3-8a648820a8.png",
+  "tags": "",
+  "state": "Tocantins",
+  "bitrate": 88
+ },
+ {
+  "stationuuid": "c991c916-fd25-4748-b2a0-a418c70dacb5",
+  "name": "Rádio Som do Secreto",
+  "url": "https://radiosnet.site/stream/radiosomdosecreto",
+  "url_resolved": "https://radiosnet.site/stream/radiosomdosecreto",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c991c916-fd25-4748-b2a0-a418c70dacb5-ab6b2281b2.png",
+  "tags": "",
+  "state": "Tocantins",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "9f881211-dde0-4edb-a4ea-a3e4daa7d172",
+  "name": "Rádio Wording 76,3 FM",
+  "url": "https://radio02.zas.media/proxy/wordday/stream",
+  "url_resolved": "https://radio02.zas.media/proxy/wordday/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Tocantins",
+  "bitrate": 88
  }
 ]

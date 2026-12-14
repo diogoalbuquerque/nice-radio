@@ -20,16 +20,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "3533ed9c-d371-4202-91a5-ab77aa600492",
-  "name": "96 FM Maceió",
-  "url": "https://streaming.livespanel.com:20096/radio96fm",
-  "url_resolved": "https://streaming.livespanel.com:20096/radio96fm",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3533ed9c-d371-4202-91a5-ab77aa600492-bc8512b22e.png",
-  "tags": "eclética,hits,popular",
-  "state": "Alagoas",
-  "bitrate": 128
- },
- {
   "stationuuid": "dce066a5-0682-4604-a4c3-66b8c0deaece",
   "name": "Nova Brasil 106,5 FM Maceió",
   "url": "https://26643.live.streamtheworld.com/NOVABRASIL_MACAAC.aac?dist=RadiosNet",
@@ -40,12 +30,32 @@
   "bitrate": 48
  },
  {
+  "stationuuid": "3533ed9c-d371-4202-91a5-ab77aa600492",
+  "name": "96 FM Maceió",
+  "url": "https://streaming.livespanel.com:20096/radio96fm",
+  "url_resolved": "https://streaming.livespanel.com:20096/radio96fm",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3533ed9c-d371-4202-91a5-ab77aa600492-bc8512b22e.png",
+  "tags": "eclética,hits,popular",
+  "state": "Alagoas",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "ef15c12d-fc7a-4559-852c-cdcc997f7b15",
   "name": "Francês FM 106,1 Maceió",
   "url": "https://26643.live.streamtheworld.com/FRANCESFM_MACAAC.aac?dist=RadiosNet",
   "url_resolved": "https://26643.live.streamtheworld.com/FRANCESFM_MACAAC.aac?dist=RadiosNet",
   "favicon": "",
   "tags": "eclética,popular",
+  "state": "Alagoas",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "e24dea61-3ca4-4bbb-8ba2-2125b5b1233e",
+  "name": "Jovem pan News Maceió 102,7 FM",
+  "url": "https://streaming.livespanel.com:20520/",
+  "url_resolved": "https://streaming.livespanel.com:20520/",
+  "favicon": "",
+  "tags": "jornalismo(all news)",
   "state": "Alagoas",
   "bitrate": 128
  },
@@ -68,16 +78,6 @@
   "tags": "gospel music",
   "state": "Alagoas",
   "bitrate": 96
- },
- {
-  "stationuuid": "e24dea61-3ca4-4bbb-8ba2-2125b5b1233e",
-  "name": "Jovem pan News Maceió 102,7 FM",
-  "url": "https://streaming.livespanel.com:20520/",
-  "url_resolved": "https://streaming.livespanel.com:20520/",
-  "favicon": "",
-  "tags": "jornalismo(all news)",
-  "state": "Alagoas",
-  "bitrate": 128
  },
  {
   "stationuuid": "0dda9883-f824-46ff-8989-634daf5b53a3",
@@ -190,6 +190,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "0c7b22e4-b262-4f98-80e7-e4bdc097cc35",
+  "name": "Maragogi Fm 97.3",
+  "url": "https://04.painelstreaming.com.br:27124/;",
+  "url_resolved": "https://04.painelstreaming.com.br:27124/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0c7b22e4-b262-4f98-80e7-e4bdc097cc35-78b637d7e5.png",
+  "tags": "contemporary music,forró,local news,mpb",
+  "state": "Alagoas",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "f7387e77-0e61-4078-987e-bbae8504c053",
   "name": "Penedo FM 97,3",
   "url": "https://stm16.painelcast.com:7206/stream",
@@ -208,16 +218,6 @@
   "tags": "comunitária,eclética",
   "state": "Alagoas",
   "bitrate": 104
- },
- {
-  "stationuuid": "0c7b22e4-b262-4f98-80e7-e4bdc097cc35",
-  "name": "Maragogi Fm 97.3",
-  "url": "https://04.painelstreaming.com.br:27124/;",
-  "url_resolved": "https://04.painelstreaming.com.br:27124/;",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0c7b22e4-b262-4f98-80e7-e4bdc097cc35-78b637d7e5.png",
-  "tags": "contemporary music,forró,local news,mpb",
-  "state": "Alagoas",
-  "bitrate": 128
  },
  {
   "stationuuid": "33db71c9-ceb8-42ea-9414-a422ac94ece3",
@@ -257,7 +257,37 @@
   "favicon": "",
   "tags": "eclética,musical",
   "state": "Alagoas",
-  "bitrate": 96
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "3e2c5f26-fc82-4900-be91-62cfa1af6603",
+  "name": "Virgem dos Pobres FM",
+  "url": "https://trocoradios.shop/listen/web_r%C3%A1dio_virgem_dos_pobres/radio.aac",
+  "url_resolved": "https://trocoradios.shop/listen/web_r%C3%A1dio_virgem_dos_pobres/radio.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3e2c5f26-fc82-4900-be91-62cfa1af6603-1ab64c3adb.png",
+  "tags": "reggae",
+  "state": "Alagoas",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "4710e990-8602-4a6a-b3e5-47360684ed6b",
+  "name": "Rádio DJ Rock",
+  "url": "https://trocoradios.shop/listen/web_r%C3%A1dio_virgem_dos_pobres/radio.mp3",
+  "url_resolved": "https://trocoradios.shop/listen/web_r%C3%A1dio_virgem_dos_pobres/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4710e990-8602-4a6a-b3e5-47360684ed6b-1ab64c3adb.png",
+  "tags": "reggae",
+  "state": "Alagoas",
+  "bitrate": 192
+ },
+ {
+  "stationuuid": "0ee52f84-13ce-48e0-a3e5-a1edb52f26d0",
+  "name": "Rádio Gospel Oásis",
+  "url": "https://radiosnet.site/stream/radiogospeloasis",
+  "url_resolved": "https://radiosnet.site/stream/radiogospeloasis",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0ee52f84-13ce-48e0-a3e5-a1edb52f26d0-170c3d5325.png",
+  "tags": "christian,gospel,religious",
+  "state": "Alagoas",
+  "bitrate": 128
  },
  {
   "stationuuid": "49666676-d7b1-4a78-a2c2-b051f7b81d2c",
@@ -266,7 +296,7 @@
   "url_resolved": "https://stm20.srvaudio.com.br:9990/;",
   "favicon": "",
   "tags": "",
-  "state": "alagoas",
+  "state": "Alagoas",
   "bitrate": 128
  }
 ]

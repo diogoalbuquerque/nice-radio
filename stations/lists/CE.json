@@ -6,7 +6,17 @@
   "url_resolved": "https://stream-173.zeno.fm/xuh02vfzurhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4dWgwMnZmenVyaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkJHc3RGbW5SUmtHcGZRaU1BeWYwQVEiLCJpYXQiOjE3MzIzMTc5ODQsImV4cCI6MTczMjMxODA0NH0.hliqQ3jfax1Meam5u3WqqW_DM-nDoS3rj-ZgxCB4b0M",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1c071369-7d75-48c7-8565-6c67cedf2b8d-f72be85861.png",
   "tags": "mix",
-  "state": "Fortaleza, Ceará",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "bb288396-6b88-4bf1-b8d0-80c8e9196cab",
+  "name": "Rádio Gospel Jireh ",
+  "url": "https://stm9.xcast.com.br:9922/",
+  "url_resolved": "https://stm9.xcast.com.br:9922/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bb288396-6b88-4bf1-b8d0-80c8e9196cab-aedb699be4.png",
+  "tags": "gospel",
+  "state": "Ceará",
   "bitrate": 128
  },
  {
@@ -16,7 +26,7 @@
   "url_resolved": "https://str.7br.com.br/radio/8170/stream",
   "favicon": "",
   "tags": "notícias",
-  "state": "Ceara",
+  "state": "Ceará",
   "bitrate": 48
  },
  {
@@ -26,7 +36,7 @@
   "url_resolved": "http://www.radioideal.net:8026/;stream/1",
   "favicon": "",
   "tags": "",
-  "state": "Ceara",
+  "state": "Ceará",
   "bitrate": 128
  },
  {
@@ -46,7 +56,7 @@
   "url_resolved": "https://s.bul.tec.br:8020/128",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3765672e-9137-448d-ad49-d7feb6cfc314-5a6d788e3d.png",
   "tags": "adult,adult contemporary,christian-gospel,flash back,flashback,gospel",
-  "state": "Ceara",
+  "state": "Ceará",
   "bitrate": 128
  },
  {
@@ -56,7 +66,7 @@
   "url_resolved": "http://webradio.amsolution.com.br/radio/8030/sobral",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c3a7fe1d-c087-4ad1-8f9c-ec27a43e2545-735e1c8328.png",
   "tags": "",
-  "state": "Ceara",
+  "state": "Ceará",
   "bitrate": 0
  },
  {
@@ -66,17 +76,7 @@
   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_FORAAC.aac",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/17802543-f4c6-4657-a4b0-ad13ff900859-95c14ad0f1.png",
   "tags": "brasil,brasileira,brazilian,brazilian music,local news,mpb,música popular brasileira,notícias",
-  "state": "Fortaleza, Ceará",
-  "bitrate": 64
- },
- {
-  "stationuuid": "bb48f7f6-a90f-45ae-9d66-4bcfed6a3158",
-  "name": "Rádio Voz do Povo 104.9 FM",
-  "url": "http://stm8.painelcast.com:7454/stream?1661881380835",
-  "url_resolved": "http://stm8.painelcast.com:7454/stream?1661881380835",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bb48f7f6-a90f-45ae-9d66-4bcfed6a3158-7bce57c35c.png",
-  "tags": "gospel",
-  "state": "Ceara",
+  "state": "Ceará",
   "bitrate": 64
  },
  {
@@ -86,8 +86,18 @@
   "url_resolved": "https://5a1c76baf08c0.streamlock.net/z18-live/stream/playlist.m3u8",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c371db98-d7af-46ed-b9d5-e749ac4e3c93-bc54e1a397.png",
   "tags": "mix",
-  "state": "Fortaleza, Ceará",
+  "state": "Ceará",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "bb48f7f6-a90f-45ae-9d66-4bcfed6a3158",
+  "name": "Rádio Voz do Povo 104.9 FM",
+  "url": "http://stm8.painelcast.com:7454/stream?1661881380835",
+  "url_resolved": "http://stm8.painelcast.com:7454/stream?1661881380835",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bb48f7f6-a90f-45ae-9d66-4bcfed6a3158-7bce57c35c.png",
+  "tags": "gospel",
+  "state": "Ceará",
+  "bitrate": 64
  },
  {
   "stationuuid": "7ba98642-6001-42fe-9e32-72a9231e8bfa",
@@ -96,7 +106,7 @@
   "url_resolved": "https://streaming.livespanel.com:21057/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7ba98642-6001-42fe-9e32-72a9231e8bfa-a01c3ad278.png",
   "tags": "",
-  "state": "Fortaleza, Ceará",
+  "state": "Ceará",
   "bitrate": 128
  },
  {
@@ -106,17 +116,17 @@
   "url_resolved": "https://stm4.srvstm.com:9716/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6e3f1913-08da-46ff-bfe3-9af841d22424-d0a4c7a963.png",
   "tags": "instrumental,mpb",
-  "state": "Ceara",
+  "state": "Ceará",
   "bitrate": 128
  },
  {
   "stationuuid": "98568cdf-2ef1-45ac-8db7-992cd781050c",
   "name": "RÁDIO WEB LUNA ",
   "url": "https://stream.zeno.fm/1qxe7gsah0hvv",
-  "url_resolved": "https://stream-178.surfernetwork.com/1qxe7gsah0hvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIxcXhlN2dzYWgwaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlR2dUs2MThKVHBDU19WNnFKTldRLXciLCJpYXQiOjE3OTYyMDQyOTcsImV4cCI6MTc5NjIwNDM1N30.prfOFlFMuVVvKCRmIImDwcDXd8-GK7BdY5hJhe1IrOU",
+  "url_resolved": "https://stream-178.surfernetwork.com/1qxe7gsah0hvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIxcXhlN2dzYWgwaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImNad2l6ZU1SUVl1a21VbTE0MXJSTXciLCJpYXQiOjE3OTcxOTgxNzcsImV4cCI6MTc5NzE5ODIzN30.CuFjtsKUzI_SDiN5Ftl_TXM4dpvkrqaRTflb4M9ipls",
   "favicon": "",
   "tags": "eclectic programming,popular music",
-  "state": "Ceará ",
+  "state": "Ceará",
   "bitrate": 64
  },
  {
@@ -130,13 +140,23 @@
   "bitrate": 56
  },
  {
+  "stationuuid": "77fb6707-06b7-4e21-9b06-2c2f4e5837f5",
+  "name": "FM DOM BOSCO 96.1",
+  "url": "http://stream.zeno.fm/wb1ptm05dkhvv",
+  "url_resolved": "http://stream.zeno.fm/wb1ptm05dkhvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/77fb6707-06b7-4e21-9b06-2c2f4e5837f5-83a905c703.png",
+  "tags": "",
+  "state": "Ceará",
+  "bitrate": 96
+ },
+ {
   "stationuuid": "6b3092d4-bbfc-4f72-98c9-bc70958def7f",
   "name": "Rádio 93 FM",
   "url": "http://zoeweb.net:8176/stream",
   "url_resolved": "http://zoeweb.net:8176/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6b3092d4-bbfc-4f72-98c9-bc70958def7f-ee1b104bc8.png",
   "tags": "mix",
-  "state": "Fortaleza, Ceará",
+  "state": "Ceará",
   "bitrate": 128
  },
  {
@@ -146,7 +166,7 @@
   "url_resolved": "http://stream.zeno.fm/3mydb487f0hvv",
   "favicon": "",
   "tags": "",
-  "state": "Ceara",
+  "state": "Ceará",
   "bitrate": 128
  },
  {
@@ -163,21 +183,31 @@
   "stationuuid": "f028b48f-8b12-4b19-99b5-2f8e7000964b",
   "name": "Rádio 100 FM",
   "url": "https://stream-012.zeno.fm/3x2dtz84qzzuv?zs=3I6xOdjNTymq-ntfNuxrdg?dist=mix-web-player-radio-ao-vivo&803368.5984383549",
-  "url_resolved": "https://stream-282.surfernetwork.com/3x2dtz84qzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzeDJkdHo4NHF6enV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlFJMWZpRUQwU0VpdWY5TFMwS1ZNUHciLCJpYXQiOjE3OTYxOTkyMzcsImV4cCI6MTc5NjE5OTI5N30.nFNQinVMoFFWDhhVDIjJa5P6VVGz2-uHx-uSnNva-Zw&803368.5984383549",
+  "url_resolved": "https://stream-282.surfernetwork.com/3x2dtz84qzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzeDJkdHo4NHF6enV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikh5YVJ1bk9hUkdXbEhfSE9iWTlKbkEiLCJpYXQiOjE3OTcyMDY1MDcsImV4cCI6MTc5NzIwNjU2N30.dMxLskDqDunizF3U5_8lEc3wcPYjV4G_8-6a47FGq9s&803368.5984383549",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f028b48f-8b12-4b19-99b5-2f8e7000964b-7471591d80.png",
   "tags": "mix",
-  "state": "Fortaleza, Ceará",
+  "state": "Ceará",
   "bitrate": 128
  },
  {
   "stationuuid": "d8c71837-e70f-476e-97b9-e213009d5b3a",
   "name": "Rádio Forró Brega",
   "url": "https://stream.zeno.fm/38zc8xggntzuv",
-  "url_resolved": "https://stream-280.surfernetwork.com/38zc8xggntzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzOHpjOHhnZ250enV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImxXbmNzdy1NVEJXT3Nmc21MVEN1TXciLCJpYXQiOjE3OTYyMDE1OTQsImV4cCI6MTc5NjIwMTY1NH0.Ol8FaioDvCqktJUoEAHLZHad8X5ttRFytb6BnbYNBZE",
+  "url_resolved": "https://stream-177.surfernetwork.com/38zc8xggntzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzOHpjOHhnZ250enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InFSVXI3dm1jU2ZLdjl0RFlyTHo0NXciLCJpYXQiOjE3OTcxNzI5NDAsImV4cCI6MTc5NzE3MzAwMH0.iywcxQB8sYGQ_KBEM33pd7DK7BPlzxPwneDJYO9fu88",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d8c71837-e70f-476e-97b9-e213009d5b3a-e7bfd470c4.png",
   "tags": "folclore,regional",
   "state": "Ceará",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "a0c7991f-1d4b-4933-b283-c027210d14d9",
+  "name": "RadioNOS",
+  "url": "https://nos.radio.br/stream/13/;",
+  "url_resolved": "https://nos.radio.br/stream/13/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a0c7991f-1d4b-4933-b283-c027210d14d9-229250fa40.png",
+  "tags": "choro,electronica,experimental,jazz",
+  "state": "Ceará",
+  "bitrate": 32
  },
  {
   "stationuuid": "c6e94ff2-ce2f-4ddf-be5f-25a2604c9395",
@@ -186,7 +216,7 @@
   "url_resolved": "http://centova2.svdns.com.br:8315/live",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c6e94ff2-ce2f-4ddf-be5f-25a2604c9395-30ef30c3e9.png",
   "tags": "",
-  "state": "Fortaleza, Ceará",
+  "state": "Ceará",
   "bitrate": 128
  },
  {
@@ -196,26 +226,6 @@
   "url_resolved": "https://sws.onradio.biz:9972/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ac3e370d-c885-4173-87ed-068dc9c30088-662c12858c.png",
   "tags": "jaguaribe",
-  "state": "Ceará",
-  "bitrate": 128
- },
- {
-  "stationuuid": "5edff0bc-af5c-497f-b9f8-7c1b23b1af24",
-  "name": "Alternativa FM Quixadá 93.7",
-  "url": "https://srv1.braudio.com.br:7412/stream",
-  "url_resolved": "https://srv1.braudio.com.br:7412/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5edff0bc-af5c-497f-b9f8-7c1b23b1af24-686e19380b.png",
-  "tags": "eclética",
-  "state": "Quixadá, Ceará",
-  "bitrate": 128
- },
- {
-  "stationuuid": "c0f65217-cfb7-41bb-8a30-53354fd21437",
-  "name": "Radio Sinal Fm 91,1",
-  "url": "https://cdn-radiosin.ciclano.io/proxy/radiosin/stream",
-  "url_resolved": "https://cdn-radiosin.ciclano.io/proxy/radiosin/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c0f65217-cfb7-41bb-8a30-53354fd21437-aaf5a8e03b.png",
-  "tags": "",
   "state": "Ceará",
   "bitrate": 128
  },
@@ -230,13 +240,63 @@
   "bitrate": 96
  },
  {
+  "stationuuid": "5edff0bc-af5c-497f-b9f8-7c1b23b1af24",
+  "name": "Alternativa FM Quixadá 93.7",
+  "url": "https://srv1.braudio.com.br:7412/stream",
+  "url_resolved": "https://srv1.braudio.com.br:7412/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5edff0bc-af5c-497f-b9f8-7c1b23b1af24-686e19380b.png",
+  "tags": "eclética",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "c0f65217-cfb7-41bb-8a30-53354fd21437",
+  "name": "Radio Sinal Fm 91,1",
+  "url": "https://cdn-radiosin.ciclano.io/proxy/radiosin/stream",
+  "url_resolved": "https://cdn-radiosin.ciclano.io/proxy/radiosin/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c0f65217-cfb7-41bb-8a30-53354fd21437-aaf5a8e03b.png",
+  "tags": "",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "66ca3d3a-ccac-4401-b5bd-74f3a168bdd4",
+  "name": "VoxPulse FM ",
+  "url": "https://stm18.voxhd.com.br:12192/",
+  "url_resolved": "https://stm18.voxhd.com.br:12192/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/66ca3d3a-ccac-4401-b5bd-74f3a168bdd4-39884630ea.png",
+  "tags": "",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "3336d71f-2f1c-4233-9336-bc3a1f82fd0e",
+  "name": "Radio RCK+",
+  "url": "https://stm1.colossocastpro.com.br:7064/stream",
+  "url_resolved": "https://stm1.colossocastpro.com.br:7064/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3336d71f-2f1c-4233-9336-bc3a1f82fd0e-a41ef6b9f5.png",
+  "tags": "",
+  "state": "Ceará",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "13ddf741-6332-4b11-bed8-07e34774cb2f",
+  "name": "Rádio Bíblia NVT",
+  "url": "https://radiosnet.site/stream/biblianvt",
+  "url_resolved": "https://radiosnet.site/stream/biblianvt",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/13ddf741-6332-4b11-bed8-07e34774cb2f-3c0d7438cd.png",
+  "tags": "christian,gospel,religious",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "87f61f56-11ef-40b2-be5c-730bcb7dc2b3",
   "name": "Liderança FM 105.9",
   "url": "http://stream.notoris.com.br:8472/stream?1785032475212=",
   "url_resolved": "http://stream.notoris.com.br:8472/stream?1785032475212=",
   "favicon": "",
   "tags": "",
-  "state": "Quixadá, Ceará",
+  "state": "Ceará",
   "bitrate": 64
  },
  {
@@ -246,7 +306,7 @@
   "url_resolved": "https://stm25.xcast.com.br:7082/",
   "favicon": "",
   "tags": "",
-  "state": "Ceará ",
+  "state": "Ceará",
   "bitrate": 64
  },
  {
@@ -266,18 +326,8 @@
   "url_resolved": "https://stm9.voxhd.com.br:13288/",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3b848cc8-e9d6-4cbd-a77e-2cc1984b3b4b-398c4f1f27.png",
   "tags": "dance,forró,sertanejo",
-  "state": "Fortaleza, Ceará",
-  "bitrate": 128
- },
- {
-  "stationuuid": "3336d71f-2f1c-4233-9336-bc3a1f82fd0e",
-  "name": "Radio RCK+",
-  "url": "https://stm1.colossocastpro.com.br:7064/stream",
-  "url_resolved": "https://stm1.colossocastpro.com.br:7064/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3336d71f-2f1c-4233-9336-bc3a1f82fd0e-a41ef6b9f5.png",
-  "tags": "",
   "state": "Ceará",
-  "bitrate": 64
+  "bitrate": 128
  },
  {
   "stationuuid": "1c1a5cbc-f4fb-4e14-8d5b-b1c2c1562148",
@@ -296,8 +346,78 @@
   "url_resolved": "https://webradio.amsolution.com.br/radio/8200/quixada",
   "favicon": "",
   "tags": "",
-  "state": "Quixadá, Ceará",
+  "state": "Ceará",
   "bitrate": 0
+ },
+ {
+  "stationuuid": "81ed5460-a0b0-4a25-b7bb-623bdb34110e",
+  "name": "Rádio Águia FM",
+  "url": "https://stream.zeno.fm/zg2qr00vrzzuv",
+  "url_resolved": "https://stream-178.surfernetwork.com/zg2qr00vrzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6ZzJxcjAwdnJ6enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkMwQUNZS0hIUWc2aWdHVzRPSTRFSXciLCJpYXQiOjE3OTcyMDE1NzksImV4cCI6MTc5NzIwMTYzOX0.J_Ef7d0xGhqbGtbg4JcQREIzZYvpE-57tGz_8DY5B4U",
+  "favicon": "",
+  "tags": "gospel",
+  "state": "Ceará",
+  "bitrate": 80
+ },
+ {
+  "stationuuid": "ee9b04d8-fa0c-4105-83ed-5dfac809e728",
+  "name": "Rádio Moto Web",
+  "url": "https://stream.zeno.fm/facr031wgtzuv",
+  "url_resolved": "https://stream.zeno.fm/facr031wgtzuv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ee9b04d8-fa0c-4105-83ed-5dfac809e728-da2c407f9b.png",
+  "tags": "flashback",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "a1409003-a681-49c4-b412-c6d2e453b2cf",
+  "name": "Rádio Campos Sales Gospel",
+  "url": "https://radiosnet.site/stream/radiocampossalesgospel",
+  "url_resolved": "https://radiosnet.site/stream/radiocampossalesgospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a1409003-a681-49c4-b412-c6d2e453b2cf-cc0e8eab47.png",
+  "tags": "christian,gospel,religious",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "d1a910a7-8eeb-4b8d-91a9-c2013e5f4735",
+  "name": "Rádio Fortaleza Gospel",
+  "url": "https://radiosnet.site/stream/radiofortalezagospel",
+  "url_resolved": "https://radiosnet.site/stream/radiofortalezagospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d1a910a7-8eeb-4b8d-91a9-c2013e5f4735-b9b6f6b45d.png",
+  "tags": "christian,gospel,religious",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "813d69af-6401-4e0a-a986-bddae501f386",
+  "name": "Rádio Juazeiro Gospel",
+  "url": "https://radiosnet.site/stream/radiojuazeirogospel",
+  "url_resolved": "https://radiosnet.site/stream/radiojuazeirogospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/813d69af-6401-4e0a-a986-bddae501f386-188a1462ed.png",
+  "tags": "christian,gospel,religious",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "35418edc-56f2-4022-bc57-86591a8fd04c",
+  "name": "Estação Missionária",
+  "url": "https://radiosnet.site/stream/radioestacaomissionaria",
+  "url_resolved": "https://radiosnet.site/stream/radioestacaomissionaria",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/35418edc-56f2-4022-bc57-86591a8fd04c-90c2202ba9.png",
+  "tags": "",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "6dd87820-0033-4558-8c89-d4ef26854302",
+  "name": "Rádio Bíblia NVT",
+  "url": "http://radiosnet.site/stream/biblianvt",
+  "url_resolved": "http://radiosnet.site/stream/biblianvt",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6dd87820-0033-4558-8c89-d4ef26854302-82f7c11056.png",
+  "tags": "christian,gospel,religious",
+  "state": "Ceará",
+  "bitrate": 128
  },
  {
   "stationuuid": "0c344785-4da8-4b5a-bd26-351008d59d44",
@@ -307,17 +427,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0c344785-4da8-4b5a-bd26-351008d59d44-bffd5bceff.png",
   "tags": "gospel evangélica,notícias",
   "state": "Ceará",
-  "bitrate": 52
- },
- {
-  "stationuuid": "13ddf741-6332-4b11-bed8-07e34774cb2f",
-  "name": "Rádio Bíblia NVT",
-  "url": "https://radiosnet.site/stream/biblianvt",
-  "url_resolved": "https://radiosnet.site/stream/biblianvt",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/13ddf741-6332-4b11-bed8-07e34774cb2f-3c0d7438cd.png",
-  "tags": "christian,gospel,religious",
-  "state": "Ceará",
-  "bitrate": 128
+  "bitrate": 48
  },
  {
   "stationuuid": "fbc200de-3de1-4a02-89c9-e2ddb3b42155",
@@ -336,7 +446,7 @@
   "url_resolved": "https://stream3.svrdedicado.org/8174/stream?1785033180115=",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a967ec4d-45cf-40af-8f5e-dc367fba74d6-c228924281.png",
   "tags": "",
-  "state": "Quixadá, Ceará",
+  "state": "Ceará",
   "bitrate": 128
  },
  {
@@ -347,7 +457,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2d7d7bf0-05de-4cb0-a3eb-227b94ed3ee3-8a47fec8b2.png",
   "tags": "am,ceará,fortaleza,news,talk",
   "state": "Ceará",
-  "bitrate": 64
+  "bitrate": 128
  },
  {
   "stationuuid": "91925735-aaf1-4b17-b093-2196883e8f66",

@@ -90,13 +90,23 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "832f1ac9-9774-4903-a8c0-b8f05c60384a",
+  "name": "Capital",
+  "url": "https://stream.radionanet.com/radio/8000/capital",
+  "url_resolved": "https://stream.radionanet.com/radio/8000/capital",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/832f1ac9-9774-4903-a8c0-b8f05c60384a-7392c08586.png",
+  "tags": "80,90 e 2000.,flash back anos 70,pop",
+  "state": "Espírito Santo",
+  "bitrate": 256
+ },
+ {
   "stationuuid": "70bedac5-8e8b-4a49-9bdf-9a4f75defb49",
   "name": "RÁDIO CIDADE  (SATÉLITE)",
   "url": "https://cp-1.owh.radio.br/listen/owh_s35226/radio-mp3",
   "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35226/radio-mp3",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/70bedac5-8e8b-4a49-9bdf-9a4f75defb49-6294c48531.png",
   "tags": "popular",
-  "state": "Espírito santo",
+  "state": "Espírito Santo",
   "bitrate": 96
  },
  {
@@ -120,6 +130,26 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "60091ec1-934d-4fd7-93a2-7f67d140482e",
+  "name": "Painel News",
+  "url": "https://stream.radionanet.com/radio/8700/stream",
+  "url_resolved": "https://stream.radionanet.com/radio/8700/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/60091ec1-934d-4fd7-93a2-7f67d140482e-92175124b5.png",
+  "tags": "adulto contemporâneo,jornalisto,musical",
+  "state": "Espírito Santo",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "adb7976e-c9e7-4a57-ad40-34f99e585c5f",
+  "name": "Rádio Interativa Gospel",
+  "url": "https://radiosnet.site/stream/radiointerativagospel",
+  "url_resolved": "https://radiosnet.site/stream/radiointerativagospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/adb7976e-c9e7-4a57-ad40-34f99e585c5f-dab576fc7e.png",
+  "tags": "christian,gospel,religious",
+  "state": "Espírito Santo",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "33b3e547-375e-4674-bcdf-f28968ac1111",
   "name": "Rádio Nova Onda 104.9 FM",
   "url": "https://virtues.live:8076/stream",
@@ -128,5 +158,15 @@
   "tags": "country music,linhares,religiosa",
   "state": "Espírito Santo",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "8115e9df-c30b-4124-aaf9-3b81b3c57bc9",
+  "name": "Rádio Conectados Gospel",
+  "url": "https://radiosnet.site/stream/radioconectadosgospel",
+  "url_resolved": "https://radiosnet.site/stream/radioconectadosgospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8115e9df-c30b-4124-aaf9-3b81b3c57bc9-0b030b9822.png",
+  "tags": "christian,gospel,religious",
+  "state": "Espírito Santo",
+  "bitrate": 128
  }
 ]

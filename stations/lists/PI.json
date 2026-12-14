@@ -26,7 +26,7 @@
   "url_resolved": "https://webradio.amsolution.com.br/radio/8290/boa",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d71cb707-6f1c-4ef5-92a4-8deab12b4334-62804ffa06.png",
   "tags": "",
-  "state": "Brasil ,Piaui ,Brasil",
+  "state": "Piauí",
   "bitrate": 128
  },
  {
@@ -36,17 +36,27 @@
   "url_resolved": "https://webradio.amsolution.com.br/radio/8080/mix",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4afd3392-e88a-4675-a10d-9e3c3a466cec-23e4e1b270.png",
   "tags": "",
-  "state": "Piauí ,Teresina",
+  "state": "Piauí",
   "bitrate": 128
  },
  {
   "stationuuid": "d649e7e1-d7a8-4790-a8d9-6a9f76a2a7cf",
   "name": "Rádio Nação Vitoriosa",
   "url": "http://stream.zeno.fm/2rsloyfvsy9tv",
-  "url_resolved": "http://stream-179.surfernetwork.com/2rsloyfvsy9tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIycnNsb3lmdnN5OXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImE3QzFXcnY1U2gyMzNTdFd5QzVEX3ciLCJpYXQiOjE3OTYxNzkxNzQsImV4cCI6MTc5NjE3OTIzNH0.c_AFmyexa24_wXMY6BzTjPtQeka_z2-y_dg10kC7nvs",
+  "url_resolved": "http://stream-179.surfernetwork.com/2rsloyfvsy9tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIycnNsb3lmdnN5OXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkRfMG9DMUNWVDkyMUp4emJvLUxXcEEiLCJpYXQiOjE3OTcxOTYwNTksImV4cCI6MTc5NzE5NjExOX0.XObOujKB4Db_MRz4PICCfzQh1PBg375DfD6EEqPH8m8",
   "favicon": "",
   "tags": "",
-  "state": "Piaui",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "bfa15e2b-d81b-4c8c-a17f-699a9f277176",
+  "name": "Radio Black FM ",
+  "url": "https://servidor35-5.brlogic.com:8470/live",
+  "url_resolved": "https://servidor35-5.brlogic.com:8470/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bfa15e2b-d81b-4c8c-a17f-699a9f277176-40e4fd2e33.png",
+  "tags": "",
+  "state": "Piauí",
   "bitrate": 128
  },
  {
@@ -56,7 +66,7 @@
   "url_resolved": "https://ssl1.transmissaodigital.com:20098/;?1771932556038",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a2a887c9-7249-4bbc-80e3-a13bc3c882cd-e504e2d479.png",
   "tags": "hits,popular",
-  "state": "Piauí ,Teresina",
+  "state": "Piauí",
   "bitrate": 128
  },
  {
@@ -76,8 +86,18 @@
   "url_resolved": "https://stream1.svrdedicado.org:7090/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/feaca9c8-663a-419a-95df-bd9df90d6e44-2ecbf9aef2.png",
   "tags": "",
-  "state": "São Raimundo Nonato, Piauí, Brasil",
+  "state": "Piauí",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "15aa7d91-8523-4416-acf5-009bec79ffe3",
+  "name": "Rádio Flashback Teresina",
+  "url": "https://stm26.xcast.com.br:11378/stream",
+  "url_resolved": "https://stm26.xcast.com.br:11378/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/15aa7d91-8523-4416-acf5-009bec79ffe3-bd8fe3b301.png",
+  "tags": "flashback",
+  "state": "Piauí",
+  "bitrate": 128
  },
  {
   "stationuuid": "fe8c679d-4a2b-460d-8721-c8501e52e258",
@@ -86,7 +106,7 @@
   "url_resolved": "https://wms5.webradios.com.br:19082/9082?1777496765798",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fe8c679d-4a2b-460d-8721-c8501e52e258-53d326ca9d.png",
   "tags": "",
-  "state": "São Raimundo Nonato, Piauí, Brasil",
+  "state": "Piauí",
   "bitrate": 128
  },
  {
@@ -106,7 +126,7 @@
   "url_resolved": "https://webradio.amsolution.com.br/radio/8230/cocais",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b06e5e01-1e64-44f3-a579-1f302639f135-bc7e347dd2.png",
   "tags": "",
-  "state": "Piaui",
+  "state": "Piauí",
   "bitrate": 128
  },
  {
@@ -117,17 +137,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b9e50f9f-420a-40c4-9a19-697030dc3fff-39d268927e.png",
   "tags": "forró",
   "state": "Piauí",
-  "bitrate": 128
- },
- {
-  "stationuuid": "15aa7d91-8523-4416-acf5-009bec79ffe3",
-  "name": "Rádio Flashback Teresina",
-  "url": "https://stm26.xcast.com.br:11378/stream",
-  "url_resolved": "https://stm26.xcast.com.br:11378/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/15aa7d91-8523-4416-acf5-009bec79ffe3-bd8fe3b301.png",
-  "tags": "flashback",
-  "state": "Piauí",
-  "bitrate": 128
+  "bitrate": 64
  },
  {
   "stationuuid": "fad2e203-1ee2-4fcf-8e6b-35a7934f8676",
@@ -140,11 +150,241 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "81f8e5a6-ee21-4f08-880e-6174e159acd6",
+  "name": "Rádio Gospel Kids",
+  "url": "https://radiosnet.site/stream/radiogospelkids",
+  "url_resolved": "https://radiosnet.site/stream/radiogospelkids",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/81f8e5a6-ee21-4f08-880e-6174e159acd6-16663723ce.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "f0a273b9-4be0-47d9-b233-866e3f54e2c1",
   "name": "Rádio Estação Gospel",
   "url": "https://radiosnet.site/stream/radioestacaogospeloficial",
   "url_resolved": "https://radiosnet.site/stream/radioestacaogospeloficial",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f0a273b9-4be0-47d9-b233-866e3f54e2c1-f0937aab65.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "3dd67138-8d9c-4ff4-98ee-f967cd38277c",
+  "name": "Rádio CEADEP",
+  "url": "https://radiosnet.site/stream/radioceadep",
+  "url_resolved": "https://radiosnet.site/stream/radioceadep",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3dd67138-8d9c-4ff4-98ee-f967cd38277c-6ea38754c1.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "a2adf2e5-a95f-4696-959e-ca443b51fba8",
+  "name": "Rádio União Gospel",
+  "url": "https://radiosnet.site/stream/radiouniaogospel",
+  "url_resolved": "https://radiosnet.site/stream/radiouniaogospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a2adf2e5-a95f-4696-959e-ca443b51fba8-4fcea4a6e7.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "de91b80e-939c-4954-8ef0-af26e5aeba1c",
+  "name": "Aspecto Gospel",
+  "url": "https://radiosnet.site/stream/radioaspectogospel",
+  "url_resolved": "https://radiosnet.site/stream/radioaspectogospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/de91b80e-939c-4954-8ef0-af26e5aeba1c-b564a21158.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "bc05a1aa-45a2-40b7-a66b-52f901082adf",
+  "name": "Centro Sul FM",
+  "url": "https://radiosnet.site/stream/centrosulfm",
+  "url_resolved": "https://radiosnet.site/stream/centrosulfm",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bc05a1aa-45a2-40b7-a66b-52f901082adf-2fb6f2f120.png",
+  "tags": "",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "e8f9e0c6-2231-4910-8e1d-0344aa6a0a95",
+  "name": "Nova Opção Gospel FM",
+  "url": "https://radiosnet.site/stream/radionovaopcaogospelfm",
+  "url_resolved": "https://radiosnet.site/stream/radionovaopcaogospelfm",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e8f9e0c6-2231-4910-8e1d-0344aa6a0a95-e7ba959229.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "8952d728-dff6-4cbd-bfce-ebc587fbddff",
+  "name": "Piauí Gospel",
+  "url": "https://radiosnet.site/stream/webradiopiauigospel",
+  "url_resolved": "https://radiosnet.site/stream/webradiopiauigospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8952d728-dff6-4cbd-bfce-ebc587fbddff-1a37b5efbf.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "19db1a4d-b386-4f46-86d8-9f642e805848",
+  "name": "Rádio Paquetá Gospel",
+  "url": "https://radiosnet.site/stream/radiopaquetagospel",
+  "url_resolved": "https://radiosnet.site/stream/radiopaquetagospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/19db1a4d-b386-4f46-86d8-9f642e805848-b64159f6e9.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "97766e1b-3898-4bf9-ac64-d68cfe1f513b",
+  "name": "Rádio AD Piauí",
+  "url": "https://radiosnet.site/stream/radioadpiaui",
+  "url_resolved": "https://radiosnet.site/stream/radioadpiaui",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/97766e1b-3898-4bf9-ac64-d68cfe1f513b-2a68560b9d.png",
+  "tags": "",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "cb6de649-a6fd-43f1-898f-2398d06974d0",
+  "name": "Rádio Canto Gospel",
+  "url": "https://radiosnet.site/stream/radiocantogospel",
+  "url_resolved": "https://radiosnet.site/stream/radiocantogospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cb6de649-a6fd-43f1-898f-2398d06974d0-2d5629e1f2.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "54e17ffe-6749-439b-8768-651fcebef36b",
+  "name": "Rádio Flores Gospel",
+  "url": "https://radiosnet.site/stream/radiofloresgospel",
+  "url_resolved": "https://radiosnet.site/stream/radiofloresgospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/54e17ffe-6749-439b-8768-651fcebef36b-ea011dbd56.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "882955e2-c5b4-4222-b531-5df8038f14f3",
+  "name": "Rádio Fronteiras Gospel",
+  "url": "https://radiosnet.site/stream/radiofronteirasgospel",
+  "url_resolved": "https://radiosnet.site/stream/radiofronteirasgospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/882955e2-c5b4-4222-b531-5df8038f14f3-a22ae43ce2.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "1fb0497e-871d-43d3-81ab-5e6f47e83185",
+  "name": "Rádio Itainópolis Gospel",
+  "url": "https://radiosnet.site/stream/radioitainopolisgospel",
+  "url_resolved": "https://radiosnet.site/stream/radioitainopolisgospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1fb0497e-871d-43d3-81ab-5e6f47e83185-690adbd577.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "ee927614-c36c-4836-ab8f-ced6558e0bac",
+  "name": "Rádio Itaueira Gospel",
+  "url": "https://radiosnet.site/stream/radioitaueiragospel",
+  "url_resolved": "https://radiosnet.site/stream/radioitaueiragospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ee927614-c36c-4836-ab8f-ced6558e0bac-0b095bf2f0.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "d4475463-8f6e-4489-a351-a199b2953254",
+  "name": "Rádio Jerumenha Gospel",
+  "url": "https://radiosnet.site/stream/radiojerumenhagospel",
+  "url_resolved": "https://radiosnet.site/stream/radiojerumenhagospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d4475463-8f6e-4489-a351-a199b2953254-8b10529dbf.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "ad4ccb7d-8ec8-4cd9-a93a-c69d0b26d407",
+  "name": "Rádio Maná do Céu",
+  "url": "https://radiosnet.site/stream/radiomanadoceu",
+  "url_resolved": "https://radiosnet.site/stream/radiomanadoceu",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ad4ccb7d-8ec8-4cd9-a93a-c69d0b26d407-dd3757c539.png",
+  "tags": "",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "8a4bfa29-c6de-4276-981b-da681c2a26f5",
+  "name": "Rádio Mão Amiga",
+  "url": "https://radiosnet.site/stream/radiomaoamiga",
+  "url_resolved": "https://radiosnet.site/stream/radiomaoamiga",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8a4bfa29-c6de-4276-981b-da681c2a26f5-92f339bfee.png",
+  "tags": "",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "44580f2d-616d-4da2-ae67-5dee431ac111",
+  "name": "Rádio Novo Dia",
+  "url": "https://radiosnet.site/stream/radionovodia",
+  "url_resolved": "https://radiosnet.site/stream/radionovodia",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/44580f2d-616d-4da2-ae67-5dee431ac111-bca4e57d94.png",
+  "tags": "",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "c573950c-4c5f-4660-ba61-c141e0e629cf",
+  "name": "Rádio Parnaíba Gospel",
+  "url": "https://radiosnet.site/stream/radioparnaibagospel",
+  "url_resolved": "https://radiosnet.site/stream/radioparnaibagospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c573950c-4c5f-4660-ba61-c141e0e629cf-191431fadc.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "4956c7ec-bfc6-4246-b881-24822b0234b2",
+  "name": "Rádio Pimenteiras Gospel",
+  "url": "https://radiosnet.site/stream/radiopimenteirasgospel",
+  "url_resolved": "https://radiosnet.site/stream/radiopimenteirasgospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4956c7ec-bfc6-4246-b881-24822b0234b2-cbc843b63b.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "9023e9ce-68a9-4705-9adc-71fb83f348d3",
+  "name": "Rádio Pop Gospel",
+  "url": "https://radiosnet.site/stream/radiopopgospel",
+  "url_resolved": "https://radiosnet.site/stream/radiopopgospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9023e9ce-68a9-4705-9adc-71fb83f348d3-d864ec94e4.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "4c9bdf33-a52b-420d-b885-c40f67f14df8",
+  "name": "Rádio Nova Dimensão",
+  "url": "https://radiosnet.site/stream/radionovadimensao",
+  "url_resolved": "https://radiosnet.site/stream/radionovadimensao",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4c9bdf33-a52b-420d-b885-c40f67f14df8-346dfae8c7.png",
+  "tags": "",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "45b5abff-58b4-4c17-a586-87fa29b9c3ab",
+  "name": "Rádio Uruçuí Gospel",
+  "url": "https://radiosnet.site/stream/radiourucuigospel",
+  "url_resolved": "https://radiosnet.site/stream/radiourucuigospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/45b5abff-58b4-4c17-a586-87fa29b9c3ab-c3bc37acf1.png",
   "tags": "christian,gospel,religious",
   "state": "Piauí",
   "bitrate": 128
@@ -160,21 +400,61 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "f6e87168-692f-4ca9-a567-add65088f4a4",
-  "name": "Rádio Som do Avivamento",
-  "url": "https://radiosnet.site/stream/radiosomdoavivamento",
-  "url_resolved": "https://radiosnet.site/stream/radiosomdoavivamento",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f6e87168-692f-4ca9-a567-add65088f4a4-637ea8ae78.png",
+  "stationuuid": "283068a3-c386-4fbf-98e5-1cc512963764",
+  "name": "Rádio Adora Top",
+  "url": "https://radiosnet.site/stream/radioadoratop",
+  "url_resolved": "https://radiosnet.site/stream/radioadoratop",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/283068a3-c386-4fbf-98e5-1cc512963764-380fb068e9.png",
+  "tags": "christian,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "d89c43c7-25d5-40fb-baf5-c0ba0d97c8a6",
+  "name": "Rádio Altos Louvores",
+  "url": "https://radiosnet.site/stream/radioaltoslouvores",
+  "url_resolved": "https://radiosnet.site/stream/radioaltoslouvores",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d89c43c7-25d5-40fb-baf5-c0ba0d97c8a6-bbc6a2739b.png",
+  "tags": "christian,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "2c4f3525-ece9-431b-9ce8-b315795a1bba",
+  "name": "Rádio Impacto Gospel",
+  "url": "https://radiosnet.site/stream/radioimpactogospel",
+  "url_resolved": "https://radiosnet.site/stream/radioimpactogospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2c4f3525-ece9-431b-9ce8-b315795a1bba-b705bced6d.png",
   "tags": "christian,gospel,religious",
   "state": "Piauí",
   "bitrate": 128
  },
  {
-  "stationuuid": "3dd67138-8d9c-4ff4-98ee-f967cd38277c",
-  "name": "Rádio CEADEP",
-  "url": "https://radiosnet.site/stream/radioceadep",
-  "url_resolved": "https://radiosnet.site/stream/radioceadep",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3dd67138-8d9c-4ff4-98ee-f967cd38277c-6ea38754c1.png",
+  "stationuuid": "d5916ffd-873f-4874-beb4-ce7858fb964a",
+  "name": "Rádio Liberdade Gospel",
+  "url": "https://radiosnet.site/stream/radioliberdadegospel",
+  "url_resolved": "https://radiosnet.site/stream/radioliberdadegospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d5916ffd-873f-4874-beb4-ce7858fb964a-9f5965a2d2.png",
+  "tags": "christian,gospel,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "f1d2aa31-1b36-495c-a906-e08e424ba72c",
+  "name": "Rádio Perfeita Adoração",
+  "url": "https://radiosnet.site/stream/radioperfeitaadoracao",
+  "url_resolved": "https://radiosnet.site/stream/radioperfeitaadoracao",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f1d2aa31-1b36-495c-a906-e08e424ba72c-21244a0584.png",
+  "tags": "christian,religious",
+  "state": "Piauí",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "f6e87168-692f-4ca9-a567-add65088f4a4",
+  "name": "Rádio Som do Avivamento",
+  "url": "https://radiosnet.site/stream/radiosomdoavivamento",
+  "url_resolved": "https://radiosnet.site/stream/radiosomdoavivamento",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f6e87168-692f-4ca9-a567-add65088f4a4-637ea8ae78.png",
   "tags": "christian,gospel,religious",
   "state": "Piauí",
   "bitrate": 128

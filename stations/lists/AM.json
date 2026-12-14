@@ -40,6 +40,16 @@
   "bitrate": 119
  },
  {
+  "stationuuid": "ce21de6e-7435-400a-a449-23c1aaf5f91a",
+  "name": "Jovem pan 104,1 FM",
+  "url": "https://shout25.crossradio.com.br:18022/stream",
+  "url_resolved": "https://shout25.crossradio.com.br:18022/stream",
+  "favicon": "",
+  "tags": "jovem,pop rock",
+  "state": "Amazonas",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "e78f0093-be57-4709-9bff-da876ab4841c",
   "name": "Rádio AM News",
   "url": "https://stm17.painelcast.com:7442/stream",
@@ -58,6 +68,16 @@
   "tags": "jazz,pagode,pop,rock",
   "state": "Amazonas",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "dbb02536-91dc-40b8-83a0-c3284105bf33",
+  "name": "Rádio Verde Oliva - Manaus (98.3 FM)",
+  "url": "https://ice.fabricahost.com.br/verdeolivama",
+  "url_resolved": "https://ice.fabricahost.com.br/verdeolivama",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dbb02536-91dc-40b8-83a0-c3284105bf33-3ad19e4e0b.png",
+  "tags": "adult contemporary,mpb,música popular brasileira,pop,soft adult contemporary",
+  "state": "Amazonas",
+  "bitrate": 48
  },
  {
   "stationuuid": "7152317d-bf6a-4be9-a7a7-9e8c57a89c45",
@@ -80,14 +100,14 @@
   "bitrate": 96
  },
  {
-  "stationuuid": "dbb02536-91dc-40b8-83a0-c3284105bf33",
-  "name": "Rádio Verde Oliva - Manaus (98.3 FM)",
-  "url": "https://ice.fabricahost.com.br/verdeolivama",
-  "url_resolved": "https://ice.fabricahost.com.br/verdeolivama",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dbb02536-91dc-40b8-83a0-c3284105bf33-3ad19e4e0b.png",
-  "tags": "adult contemporary,mpb,música popular brasileira,pop,soft adult contemporary",
+  "stationuuid": "4b72d2d8-53f5-4c88-a14d-8183f2ac75cd",
+  "name": "R�dio Luciano Kik�o",
+  "url": "https://lucianokikao.com.br/radio/kikao.mp3",
+  "url_resolved": "https://lucianokikao.com.br/radio/kikao.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4b72d2d8-53f5-4c88-a14d-8183f2ac75cd-f8d7a27a1b.png",
+  "tags": "brazilian music,forro,forr�,luciano kik�o,piseiro",
   "state": "Amazonas",
-  "bitrate": 48
+  "bitrate": 128
  },
  {
   "stationuuid": "b3a9cf30-7b88-436b-b5c7-ca92eac44091",
@@ -100,13 +120,13 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "4b72d2d8-53f5-4c88-a14d-8183f2ac75cd",
-  "name": "R�dio Luciano Kik�o",
-  "url": "https://lucianokikao.com.br/radio/kikao.mp3",
-  "url_resolved": "https://lucianokikao.com.br/radio/kikao.mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4b72d2d8-53f5-4c88-a14d-8183f2ac75cd-f8d7a27a1b.png",
-  "tags": "brazilian music,forro,forr�,luciano kik�o,piseiro",
+  "stationuuid": "0e5e6d2d-03d4-4011-80d5-e10c31520651",
+  "name": "Radio Mix MANAUS 100,7 FM",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_MANAUSAAC.aac?dist=RadiosNet",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_MANAUSAAC.aac?dist=RadiosNet",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0e5e6d2d-03d4-4011-80d5-e10c31520651-d99a1c6c6e.png",
+  "tags": "alternative",
   "state": "Amazonas",
-  "bitrate": 128
+  "bitrate": 64
  }
 ]

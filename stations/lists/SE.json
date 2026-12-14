@@ -3,7 +3,7 @@
   "stationuuid": "b8cb31b3-5a4b-11e9-a622-52543be04c81",
   "name": "Nova Brasil FM 93.5 Aracaju",
   "url": "http://playerservices.streamtheworld.com/pls/NOVABRASIL_ARACAJUAAC.pls",
-  "url_resolved": "http://27323.live.streamtheworld.com:3690/NOVABRASIL_ARACAJUAAC_SC",
+  "url_resolved": "http://24273.live.streamtheworld.com/NOVABRASIL_ARACAJUAAC_SC",
   "favicon": "",
   "tags": "aracaju,brazilian pop,mpb",
   "state": "Sergipe",
@@ -50,6 +50,16 @@
   "bitrate": 96
  },
  {
+  "stationuuid": "ed0b45a6-bd8f-4a31-8fe2-d13bfe4983d7",
+  "name": "Fan FM Aracaju",
+  "url": "http://08.stmip.net:7114/",
+  "url_resolved": "http://08.stmip.net:7114/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ed0b45a6-bd8f-4a31-8fe2-d13bfe4983d7-c57d4a5bf2.png",
+  "tags": "mpb,pop,rock",
+  "state": "Sergipe",
+  "bitrate": 64
+ },
+ {
   "stationuuid": "355e20ee-5e3e-4e0d-88e2-40950003ee86",
   "name": "Web Rádio Arauto da Imaculada",
   "url": "https://servidor34-1.brlogic.com:8090/live",
@@ -70,16 +80,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "3560e702-faaa-4b32-8193-d6ac5994649d",
-  "name": "LTS",
-  "url": "http://uk3freenew.listen2myradio.com:39449/;streamType=mp3;",
-  "url_resolved": "http://uk3freenew.listen2myradio.com:39449/;streamType=mp3;",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3560e702-faaa-4b32-8193-d6ac5994649d-e361c49713.png",
-  "tags": "",
-  "state": "Sergipe",
-  "bitrate": 96
- },
- {
   "stationuuid": "57b45695-ff27-49ae-8b94-6dead00e6bc8",
   "name": "Observatorio Radio Web",
   "url": "https://observatoriosergipe.com.br/radio/live.mp3",
@@ -88,5 +88,15 @@
   "tags": "various",
   "state": "Sergipe",
   "bitrate": 320
+ },
+ {
+  "stationuuid": "3560e702-faaa-4b32-8193-d6ac5994649d",
+  "name": "LTS",
+  "url": "http://uk3freenew.listen2myradio.com:39449/;streamType=mp3;",
+  "url_resolved": "http://uk3freenew.listen2myradio.com:39449/;streamType=mp3;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3560e702-faaa-4b32-8193-d6ac5994649d-e361c49713.png",
+  "tags": "",
+  "state": "Sergipe",
+  "bitrate": 96
  }
 ]

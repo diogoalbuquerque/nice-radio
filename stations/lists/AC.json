@@ -10,6 +10,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "aca7b513-4b10-4e7b-ab96-411cf8d6575f",
+  "name": "Rádio Play Mix FM",
+  "url": "https://tgaurl.com.br/playmixfm",
+  "url_resolved": "https://tgaurl.com.br/playmixfm",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/aca7b513-4b10-4e7b-ab96-411cf8d6575f-4f5464a414.png",
+  "tags": "eclética",
+  "state": "Acre",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "9e23e6b8-588b-4392-a45d-9d1fed4f0be7",
   "name": "P8 The Anthemz Rio Branco",
   "url": "https://mais-tuner-replay-production.up.railway.app/live/p8riobranco",
@@ -18,5 +28,15 @@
   "tags": "anos 2000,anos 2010,dance,hits,hits brasileiros,pop,throwbacks,top 40",
   "state": "Acre",
   "bitrate": 135
+ },
+ {
+  "stationuuid": "1e52205e-98ad-49c0-bd80-b41c7c02e04f",
+  "name": "Rádio Shekinah",
+  "url": "https://radiosnet.site/stream/radioshekinah",
+  "url_resolved": "https://radiosnet.site/stream/radioshekinah",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1e52205e-98ad-49c0-bd80-b41c7c02e04f-486e30cfe3.png",
+  "tags": "",
+  "state": "Acre",
+  "bitrate": 128
  }
 ]
