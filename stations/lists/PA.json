@@ -70,16 +70,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "cf3e7cdf-8b31-455f-8477-35d4b48ff9f8",
-  "name": "Nativa Web Rádio Marabá ",
-  "url": "https://america.jmservers.com.br:8040/radio",
-  "url_resolved": "https://america.jmservers.com.br:8040/radio",
-  "favicon": "",
-  "tags": "",
-  "state": "Pará",
-  "bitrate": 64
- },
- {
   "stationuuid": "066a87ef-8a32-4070-a713-182e5125113e",
   "name": "Rádio Voz da Esperança Gospel",
   "url": "https://stm.painelmegahost.com.br:7002/stream",
@@ -160,42 +150,32 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "c469b3d3-ec85-4e6b-b04f-3a463b34b170",
-  "name": "WebRadio RedexGospel",
-  "url": "https://cp-1.owh.radio.br/listen/owh_s35741/radio-mp3",
-  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35741/radio-mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c469b3d3-ec85-4e6b-b04f-3a463b34b170-e4dff1507a.png",
-  "tags": "popular",
-  "state": "Pará",
-  "bitrate": 96
- },
- {
-  "stationuuid": "4bbbeeb8-4ed9-4a25-b4ad-cc6f35f3efbc",
-  "name": "Rádio Pracuúba Gospel",
-  "url": "https://radiosnet.site/stream/radiopracuubagospel",
-  "url_resolved": "https://radiosnet.site/stream/radiopracuubagospel",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4bbbeeb8-4ed9-4a25-b4ad-cc6f35f3efbc-095b2f321a.png",
-  "tags": "christian,gospel,religious",
+  "stationuuid": "87af0d73-83a9-4716-bfcd-0afb56629527",
+  "name": "Criativa Web Rádio",
+  "url": "https://radiosnet.site/stream/radiocriativagospel",
+  "url_resolved": "https://radiosnet.site/stream/radiocriativagospel",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/87af0d73-83a9-4716-bfcd-0afb56629527-c84032bf36.png",
+  "tags": "cristao,gospel,religioso",
   "state": "Pará",
   "bitrate": 128
  },
  {
-  "stationuuid": "13363596-46b1-4b40-8dab-746e42448ca4",
-  "name": "Rádio Portel Gospel",
-  "url": "https://radiosnet.site/stream/radioportelgospel",
-  "url_resolved": "https://radiosnet.site/stream/radioportelgospel",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/13363596-46b1-4b40-8dab-746e42448ca4-5b26ce5268.png",
-  "tags": "christian,gospel,religious",
+  "stationuuid": "06287fc6-4268-419a-818a-42a8d0e52ec8",
+  "name": "Impacto Gospel Norte",
+  "url": "https://radiosnet.site/stream/redeimpactogospelnorte",
+  "url_resolved": "https://radiosnet.site/stream/redeimpactogospelnorte",
+  "favicon": "",
+  "tags": "cristao,gospel,religioso",
   "state": "Pará",
   "bitrate": 128
  },
  {
-  "stationuuid": "1c497fbf-54e6-4305-ae4c-2c760dd5cab1",
-  "name": "Rádio Tucupi 87.5 FM",
-  "url": "https://radiosnet.site/stream/radiotucupi",
-  "url_resolved": "https://radiosnet.site/stream/radiotucupi",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1c497fbf-54e6-4305-ae4c-2c760dd5cab1-c78bc39b69.png",
-  "tags": "",
+  "stationuuid": "c74687f1-9cb6-4fea-98a4-d00a1db259f6",
+  "name": "Rádio Jenipapo Gospel",
+  "url": "https://radiosnet.site/stream/radiojenipapogospel",
+  "url_resolved": "https://radiosnet.site/stream/radiojenipapogospel",
+  "favicon": "",
+  "tags": "cristao,gospel,religioso",
   "state": "Pará",
   "bitrate": 128
  }

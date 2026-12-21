@@ -60,16 +60,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "c3a7fe1d-c087-4ad1-8f9c-ec27a43e2545",
-  "name": "PLUS FM SOBRAL 105.1MHz",
-  "url": "http://webradio.amsolution.com.br/radio/8030/sobral",
-  "url_resolved": "http://webradio.amsolution.com.br/radio/8030/sobral",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c3a7fe1d-c087-4ad1-8f9c-ec27a43e2545-735e1c8328.png",
-  "tags": "",
-  "state": "Ceará",
-  "bitrate": 0
- },
- {
   "stationuuid": "17802543-f4c6-4657-a4b0-ad13ff900859",
   "name": "Novabrasil FM Fortaleza, CE",
   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_FORAAC.aac",
@@ -78,6 +68,16 @@
   "tags": "brasil,brasileira,brazilian,brazilian music,local news,mpb,música popular brasileira,notícias",
   "state": "Ceará",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "c3a7fe1d-c087-4ad1-8f9c-ec27a43e2545",
+  "name": "PLUS FM SOBRAL 105.1MHz",
+  "url": "http://webradio.amsolution.com.br/radio/8030/sobral",
+  "url_resolved": "http://webradio.amsolution.com.br/radio/8030/sobral",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c3a7fe1d-c087-4ad1-8f9c-ec27a43e2545-735e1c8328.png",
+  "tags": "",
+  "state": "Ceará",
+  "bitrate": 0
  },
  {
   "stationuuid": "c371db98-d7af-46ed-b9d5-e749ac4e3c93",
@@ -123,7 +123,7 @@
   "stationuuid": "98568cdf-2ef1-45ac-8db7-992cd781050c",
   "name": "RÁDIO WEB LUNA ",
   "url": "https://stream.zeno.fm/1qxe7gsah0hvv",
-  "url_resolved": "https://stream-178.surfernetwork.com/1qxe7gsah0hvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIxcXhlN2dzYWgwaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImNad2l6ZU1SUVl1a21VbTE0MXJSTXciLCJpYXQiOjE3OTcxOTgxNzcsImV4cCI6MTc5NzE5ODIzN30.CuFjtsKUzI_SDiN5Ftl_TXM4dpvkrqaRTflb4M9ipls",
+  "url_resolved": "https://stream.zeno.fm/1qxe7gsah0hvv",
   "favicon": "",
   "tags": "eclectic programming,popular music",
   "state": "Ceará",
@@ -150,6 +150,16 @@
   "bitrate": 96
  },
  {
+  "stationuuid": "52bc3543-ea10-4149-9e22-65831d92c4be",
+  "name": "Radio Jamaica Brasileira",
+  "url": "https://s03.transmissaodigital.com:6772/stream",
+  "url_resolved": "https://s03.transmissaodigital.com:6772/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/52bc3543-ea10-4149-9e22-65831d92c4be-f5dcf18860.png",
+  "tags": "reggea",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "6b3092d4-bbfc-4f72-98c9-bc70958def7f",
   "name": "Rádio 93 FM",
   "url": "http://zoeweb.net:8176/stream",
@@ -170,12 +180,12 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "52bc3543-ea10-4149-9e22-65831d92c4be",
-  "name": "Radio Jamaica Brasileira",
-  "url": "https://s03.transmissaodigital.com:6772/stream",
-  "url_resolved": "https://s03.transmissaodigital.com:6772/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/52bc3543-ea10-4149-9e22-65831d92c4be-f5dcf18860.png",
-  "tags": "reggea",
+  "stationuuid": "d8c71837-e70f-476e-97b9-e213009d5b3a",
+  "name": "Rádio Forró Brega",
+  "url": "https://stream.zeno.fm/38zc8xggntzuv",
+  "url_resolved": "https://stream.zeno.fm/38zc8xggntzuv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d8c71837-e70f-476e-97b9-e213009d5b3a-e7bfd470c4.png",
+  "tags": "folclore,regional",
   "state": "Ceará",
   "bitrate": 128
  },
@@ -183,19 +193,9 @@
   "stationuuid": "f028b48f-8b12-4b19-99b5-2f8e7000964b",
   "name": "Rádio 100 FM",
   "url": "https://stream-012.zeno.fm/3x2dtz84qzzuv?zs=3I6xOdjNTymq-ntfNuxrdg?dist=mix-web-player-radio-ao-vivo&803368.5984383549",
-  "url_resolved": "https://stream-282.surfernetwork.com/3x2dtz84qzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzeDJkdHo4NHF6enV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikh5YVJ1bk9hUkdXbEhfSE9iWTlKbkEiLCJpYXQiOjE3OTcyMDY1MDcsImV4cCI6MTc5NzIwNjU2N30.dMxLskDqDunizF3U5_8lEc3wcPYjV4G_8-6a47FGq9s&803368.5984383549",
+  "url_resolved": "https://stream-012.zeno.fm/3x2dtz84qzzuv?zs=3I6xOdjNTymq-ntfNuxrdg?dist=mix-web-player-radio-ao-vivo&803368.5984383549",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f028b48f-8b12-4b19-99b5-2f8e7000964b-7471591d80.png",
   "tags": "mix",
-  "state": "Ceará",
-  "bitrate": 128
- },
- {
-  "stationuuid": "d8c71837-e70f-476e-97b9-e213009d5b3a",
-  "name": "Rádio Forró Brega",
-  "url": "https://stream.zeno.fm/38zc8xggntzuv",
-  "url_resolved": "https://stream-177.surfernetwork.com/38zc8xggntzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzOHpjOHhnZ250enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InFSVXI3dm1jU2ZLdjl0RFlyTHo0NXciLCJpYXQiOjE3OTcxNzI5NDAsImV4cCI6MTc5NzE3MzAwMH0.iywcxQB8sYGQ_KBEM33pd7DK7BPlzxPwneDJYO9fu88",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d8c71837-e70f-476e-97b9-e213009d5b3a-e7bfd470c4.png",
-  "tags": "folclore,regional",
   "state": "Ceará",
   "bitrate": 128
  },
@@ -208,16 +208,6 @@
   "tags": "choro,electronica,experimental,jazz",
   "state": "Ceará",
   "bitrate": 32
- },
- {
-  "stationuuid": "c6e94ff2-ce2f-4ddf-be5f-25a2604c9395",
-  "name": "Radio Tropical Fm 98,7 Fortaleza",
-  "url": "http://centova2.svdns.com.br:8315/live",
-  "url_resolved": "http://centova2.svdns.com.br:8315/live",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c6e94ff2-ce2f-4ddf-be5f-25a2604c9395-30ef30c3e9.png",
-  "tags": "",
-  "state": "Ceará",
-  "bitrate": 128
  },
  {
   "stationuuid": "ac3e370d-c885-4173-87ed-068dc9c30088",
@@ -238,6 +228,16 @@
   "tags": "popular",
   "state": "Ceará",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "c6e94ff2-ce2f-4ddf-be5f-25a2604c9395",
+  "name": "Radio Tropical Fm 98,7 Fortaleza",
+  "url": "http://centova2.svdns.com.br:8315/live",
+  "url_resolved": "http://centova2.svdns.com.br:8315/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c6e94ff2-ce2f-4ddf-be5f-25a2604c9395-30ef30c3e9.png",
+  "tags": "",
+  "state": "Ceará",
+  "bitrate": 128
  },
  {
   "stationuuid": "5edff0bc-af5c-497f-b9f8-7c1b23b1af24",
@@ -350,14 +350,34 @@
   "bitrate": 0
  },
  {
+  "stationuuid": "91925735-aaf1-4b17-b093-2196883e8f66",
+  "name": "Jovem Pan FM Fortaleza",
+  "url": "https://streaming.livespanel.com:8060/stream",
+  "url_resolved": "https://streaming.livespanel.com:8060/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/91925735-aaf1-4b17-b093-2196883e8f66-6aa2d88713.png",
+  "tags": "ceará,fortaleza,hits,pop,top 40",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "81ed5460-a0b0-4a25-b7bb-623bdb34110e",
   "name": "Rádio Águia FM",
   "url": "https://stream.zeno.fm/zg2qr00vrzzuv",
-  "url_resolved": "https://stream-178.surfernetwork.com/zg2qr00vrzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6ZzJxcjAwdnJ6enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkMwQUNZS0hIUWc2aWdHVzRPSTRFSXciLCJpYXQiOjE3OTcyMDE1NzksImV4cCI6MTc5NzIwMTYzOX0.J_Ef7d0xGhqbGtbg4JcQREIzZYvpE-57tGz_8DY5B4U",
+  "url_resolved": "https://stream.zeno.fm/zg2qr00vrzzuv",
   "favicon": "",
   "tags": "gospel",
   "state": "Ceará",
   "bitrate": 80
+ },
+ {
+  "stationuuid": "439f6d06-e295-4bbe-a94b-d74f980265e5",
+  "name": "Rádio Forró Gospel Fortaleza",
+  "url": "https://radiosnet.site/stream/radioforrogospelfortaleza",
+  "url_resolved": "https://radiosnet.site/stream/radioforrogospelfortaleza",
+  "favicon": "",
+  "tags": "cristao,forro,gospel,religioso",
+  "state": "Ceará",
+  "bitrate": 128
  },
  {
   "stationuuid": "ee9b04d8-fa0c-4105-83ed-5dfac809e728",
@@ -400,12 +420,42 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "d6edb0ef-cf2e-44e3-abea-5620d5b8bfaa",
+  "name": "Rádio Avivamento Pentecostal",
+  "url": "https://radiosnet.site/stream/radioavivamentopentecostal",
+  "url_resolved": "https://radiosnet.site/stream/radioavivamentopentecostal",
+  "favicon": "",
+  "tags": "brasil,crista,evangelica,gospel,louvor",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "35418edc-56f2-4022-bc57-86591a8fd04c",
   "name": "Estação Missionária",
   "url": "https://radiosnet.site/stream/radioestacaomissionaria",
   "url_resolved": "https://radiosnet.site/stream/radioestacaomissionaria",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/35418edc-56f2-4022-bc57-86591a8fd04c-90c2202ba9.png",
   "tags": "",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "401e329a-3edd-41b3-9aeb-124e6f9a4d61",
+  "name": "Rádio Forró Gospel",
+  "url": "https://radiosnet.site/stream/radioforrogospelpop",
+  "url_resolved": "https://radiosnet.site/stream/radioforrogospelpop",
+  "favicon": "",
+  "tags": "brasil,crista,evangelica,gospel,louvor",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "f4c00da4-ab68-45cf-8ad9-d52e8061ea39",
+  "name": "Rádio Parambu Gospel",
+  "url": "https://radiosnet.site/stream/radioparambugospel",
+  "url_resolved": "https://radiosnet.site/stream/radioparambugospel",
+  "favicon": "",
+  "tags": "brasil,crista,evangelica,gospel,louvor",
   "state": "Ceará",
   "bitrate": 128
  },
@@ -418,6 +468,16 @@
   "tags": "christian,gospel,religious",
   "state": "Ceará",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "9e179139-c4d2-45cc-808a-4ef59c3c95d2",
+  "name": "Troço FM",
+  "url": "https://trocoradios.shop/listen/trocofm/radio.aac",
+  "url_resolved": "https://trocoradios.shop/listen/trocofm/radio.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9e179139-c4d2-45cc-808a-4ef59c3c95d2-2c3aac31b0.png",
+  "tags": "hits,pop,variedades",
+  "state": "Ceará",
+  "bitrate": 64
  },
  {
   "stationuuid": "0c344785-4da8-4b5a-bd26-351008d59d44",
@@ -456,16 +516,6 @@
   "url_resolved": "https://streaming.livespanel.com:8860/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2d7d7bf0-05de-4cb0-a3eb-227b94ed3ee3-8a47fec8b2.png",
   "tags": "am,ceará,fortaleza,news,talk",
-  "state": "Ceará",
-  "bitrate": 128
- },
- {
-  "stationuuid": "91925735-aaf1-4b17-b093-2196883e8f66",
-  "name": "Jovem Pan FM Fortaleza",
-  "url": "https://streaming.livespanel.com:8060/stream",
-  "url_resolved": "https://streaming.livespanel.com:8060/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/91925735-aaf1-4b17-b093-2196883e8f66-6aa2d88713.png",
-  "tags": "ceará,fortaleza,hits,pop,top 40",
   "state": "Ceará",
   "bitrate": 128
  }

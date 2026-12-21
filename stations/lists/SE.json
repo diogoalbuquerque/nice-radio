@@ -98,5 +98,25 @@
   "tags": "",
   "state": "Sergipe",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "1e8f928d-b7ef-45d7-8260-798cca0d75d8",
+  "name": "Rádio Aracaju Gospel",
+  "url": "https://radiosnet.site/stream/radioaracajugospel",
+  "url_resolved": "https://radiosnet.site/stream/radioaracajugospel",
+  "favicon": "",
+  "tags": "brasil,crista,evangelica,gospel,louvor",
+  "state": "Sergipe",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "88fff6f4-69ac-478d-9ea6-2c9813c8be64",
+  "name": "Rádio Pirambu Gospel",
+  "url": "https://radiosnet.site/stream/radiopirambugospel",
+  "url_resolved": "https://radiosnet.site/stream/radiopirambugospel",
+  "favicon": "",
+  "tags": "brasil,crista,evangelica,gospel,louvor",
+  "state": "Sergipe",
+  "bitrate": 128
  }
 ]

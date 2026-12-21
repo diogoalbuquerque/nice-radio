@@ -60,6 +60,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "9d5382ca-e6c0-4d4d-911d-7c3fd072f862",
+  "name": "Jovem Pan - São Luís",
+  "url": "https://radio02.zas.media/proxy/jovempansaoluis/stream",
+  "url_resolved": "https://radio02.zas.media/proxy/jovempansaoluis/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9d5382ca-e6c0-4d4d-911d-7c3fd072f862-44242b009e.png",
+  "tags": "eletronic,pop,rock",
+  "state": "Maranhão",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "efb11e94-09bd-4851-a67a-9139d85632fd",
   "name": "Rádio Reprise",
   "url": "https://usa10.fastcast4u.com:1890/;?type=http&nocache=1791042940",
@@ -96,6 +106,16 @@
   "url_resolved": "https://radiosnet.site/stream/radiopetrus",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2b0d05e0-5f8f-4cd0-8ec2-5211057eb052-a1c5a547f1.png",
   "tags": "",
+  "state": "Maranhão",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "efcb0bdf-951a-4e1b-b452-ec6870b4fced",
+  "name": "Rádio Recordações Gospel",
+  "url": "https://radiosnet.site/stream/radiorecordacoesgospel",
+  "url_resolved": "https://radiosnet.site/stream/radiorecordacoesgospel",
+  "favicon": "",
+  "tags": "brasil,crista,evangelica,gospel,louvor",
   "state": "Maranhão",
   "bitrate": 128
  },

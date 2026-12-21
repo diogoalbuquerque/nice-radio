@@ -10,6 +10,16 @@
   "bitrate": 96
  },
  {
+  "stationuuid": "1d29549e-b10e-4cd5-8937-ab5687d66ace",
+  "name": "Conexão FM 98,1",
+  "url": "https://ssl1.transmissaodigital.com:20441/stream",
+  "url_resolved": "https://ssl1.transmissaodigital.com:20441/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1d29549e-b10e-4cd5-8937-ab5687d66ace-1df4c2e1ba.png",
+  "tags": "entreterimento,musicas,noticias",
+  "state": "Tocantins",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "657b7033-e4fb-47f3-8c43-629244f5f3da",
   "name": "Unitins FM",
   "url": "https://live.unitins.br/",
@@ -30,16 +40,6 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "1d29549e-b10e-4cd5-8937-ab5687d66ace",
-  "name": "Conexão FM 98,1",
-  "url": "https://ssl1.transmissaodigital.com:20441/stream",
-  "url_resolved": "https://ssl1.transmissaodigital.com:20441/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1d29549e-b10e-4cd5-8937-ab5687d66ace-1df4c2e1ba.png",
-  "tags": "entreterimento,musicas,noticias",
-  "state": "Tocantins",
-  "bitrate": 128
- },
- {
   "stationuuid": "8502b446-a0b2-4d7e-a418-f305dfb14235",
   "name": "Rádio Meio Norte 91.1 FM",
   "url": "http://webradio.amsolution.com.br:8300/live?1782849020576",
@@ -57,7 +57,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4fd16b48-c059-48c9-9460-661e89b515b3-8a648820a8.png",
   "tags": "",
   "state": "Tocantins",
-  "bitrate": 88
+  "bitrate": 130
  },
  {
   "stationuuid": "c991c916-fd25-4748-b2a0-a418c70dacb5",
@@ -77,6 +77,16 @@
   "favicon": "",
   "tags": "",
   "state": "Tocantins",
-  "bitrate": 88
+  "bitrate": 130
+ },
+ {
+  "stationuuid": "0f6cc1f0-30ba-404b-a902-df219b32b5d6",
+  "name": "Dunas 87 fm",
+  "url": "https://sonicpanel.oficialserver.com/8154/stream",
+  "url_resolved": "https://sonicpanel.oficialserver.com/8154/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Tocantins",
+  "bitrate": 64
  }
 ]

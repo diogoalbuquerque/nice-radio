@@ -13,7 +13,7 @@
   "stationuuid": "964704f6-0601-11e8-ae97-52543be04c81",
   "name": "Nova Brasil FM Brasília, DF (ZYC476, 97,5 MHz)",
   "url": "http://provisioning.streamtheworld.com/pls/NOVABRASIL_BSBAAC.pls",
-  "url_resolved": "http://24233.live.streamtheworld.com/NOVABRASIL_BSBAAC_SC",
+  "url_resolved": "http://27443.live.streamtheworld.com/NOVABRASIL_BSBAAC_SC",
   "favicon": "",
   "tags": "brasilia,brazilian music,brazilian pop,mpb",
   "state": "Distrito Federal",
@@ -203,7 +203,7 @@
   "stationuuid": "62fc7998-c591-4d3f-a715-7a14ceef80e8",
   "name": "Rádio Verde Oliva - Brasília (98.7 FM)",
   "url": "https://ice.fabricahost.com.br/verdeolivabsb",
-  "url_resolved": "https://f108.fabricahost.com.br/verdeolivabsb?f=1797158899N01M9QG945CAGQ5C33XYSC79NVY&tid=01M9QG945CRND5JR8SWWVY3GX6",
+  "url_resolved": "https://ice.fabricahost.com.br/verdeolivabsb",
   "favicon": "",
   "tags": "brazilian music,mpb,música popular brasileira",
   "state": "Distrito Federal",
@@ -223,7 +223,7 @@
   "stationuuid": "0e3c61c0-3980-4848-8ae6-ff68d550a5f6",
   "name": "ÚNICA - Gospel Music",
   "url": "https://stream.zeno.fm/dw99giyhtnauv",
-  "url_resolved": "https://stream-177.surfernetwork.com/dw99giyhtnauv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkdzk5Z2l5aHRuYXV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im93U1ZJS09hU1FxbFMwM2o3RkNZenciLCJpYXQiOjE3OTcyMTQ5NjUsImV4cCI6MTc5NzIxNTAyNX0.Hs7tv_aKfft-MeuLmoOIkEbbpdrKSbg-w0w_kA0gN7U",
+  "url_resolved": "https://stream.zeno.fm/dw99giyhtnauv",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0e3c61c0-3980-4848-8ae6-ff68d550a5f6-977b480447.png",
   "tags": "gospel dance,hits sertanejo pagode,reggae gospel,samba pagode",
   "state": "Distrito Federal",
@@ -253,7 +253,7 @@
   "stationuuid": "11f394ba-a852-4036-9378-6c3ec2d46033",
   "name": "Rádio Verde Oliva - Brasília",
   "url": "https://e-spo-106.fabricahost.com.br/verdeolivabsb?f=1787572727N01M0ST6BAZJKS4H70RRJ44H20H",
-  "url_resolved": "https://f100.fabricahost.com.br/verdeolivabsb?f=1797167008N01M9QR0K1JV9GSRGP43Z1TWGE5&tid=01M9QR0K1J3BZ67G9FAP7C5ZDQ",
+  "url_resolved": "https://e-spo-106.fabricahost.com.br/verdeolivabsb?f=1787572727N01M0ST6BAZJKS4H70RRJ44H20H",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/11f394ba-a852-4036-9378-6c3ec2d46033-ef5c357cb3.png",
   "tags": "",
   "state": "Distrito Federal",
@@ -268,5 +268,25 @@
   "tags": "dance,hits,pop",
   "state": "Distrito Federal",
   "bitrate": 135
+ },
+ {
+  "stationuuid": "94a46a1a-bc2b-4364-ae3d-326bff86f4f6",
+  "name": "Rádio Vicente Pires Católica",
+  "url": "https://stm16.srvvox.com.br:7404/stream",
+  "url_resolved": "https://stm16.srvvox.com.br:7404/stream",
+  "favicon": "",
+  "tags": "catholic,católica,música católica,religiosa,religious",
+  "state": "Distrito Federal",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "11ef0848-6180-4730-ba20-962cca7550f6",
+  "name": "Rádio Meu Alvo é Cristo",
+  "url": "https://radiosnet.site/stream/radiomeualvoecristo",
+  "url_resolved": "https://radiosnet.site/stream/radiomeualvoecristo",
+  "favicon": "",
+  "tags": "brasil,crista,evangelica,gospel,louvor",
+  "state": "Distrito Federal",
+  "bitrate": 128
  }
 ]

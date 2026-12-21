@@ -40,16 +40,6 @@
   "bitrate": 119
  },
  {
-  "stationuuid": "ce21de6e-7435-400a-a449-23c1aaf5f91a",
-  "name": "Jovem pan 104,1 FM",
-  "url": "https://shout25.crossradio.com.br:18022/stream",
-  "url_resolved": "https://shout25.crossradio.com.br:18022/stream",
-  "favicon": "",
-  "tags": "jovem,pop rock",
-  "state": "Amazonas",
-  "bitrate": 128
- },
- {
   "stationuuid": "e78f0093-be57-4709-9bff-da876ab4841c",
   "name": "Rádio AM News",
   "url": "https://stm17.painelcast.com:7442/stream",
@@ -58,6 +48,16 @@
   "tags": "amazonas,brazil,information,journalism,manaus,news,portuguese,talk,variety",
   "state": "Amazonas",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "ce21de6e-7435-400a-a449-23c1aaf5f91a",
+  "name": "Jovem pan 104,1 FM",
+  "url": "https://shout25.crossradio.com.br:18022/stream",
+  "url_resolved": "https://shout25.crossradio.com.br:18022/stream",
+  "favicon": "",
+  "tags": "jovem,pop rock",
+  "state": "Amazonas",
+  "bitrate": 128
  },
  {
   "stationuuid": "1711620a-b6bd-4b9b-bc07-297e0f0649d7",
@@ -110,6 +110,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "0e5e6d2d-03d4-4011-80d5-e10c31520651",
+  "name": "Radio Mix MANAUS 100,7 FM",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_MANAUSAAC.aac?dist=RadiosNet",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_MANAUSAAC.aac?dist=RadiosNet",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0e5e6d2d-03d4-4011-80d5-e10c31520651-d99a1c6c6e.png",
+  "tags": "alternative",
+  "state": "Amazonas",
+  "bitrate": 64
+ },
+ {
   "stationuuid": "b3a9cf30-7b88-436b-b5c7-ca92eac44091",
   "name": "Radio Web Coopnews",
   "url": "https://painel.streamcasthost.com/listen/radio_web_coopnews/radio",
@@ -120,13 +130,13 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "0e5e6d2d-03d4-4011-80d5-e10c31520651",
-  "name": "Radio Mix MANAUS 100,7 FM",
-  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_MANAUSAAC.aac?dist=RadiosNet",
-  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_MANAUSAAC.aac?dist=RadiosNet",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0e5e6d2d-03d4-4011-80d5-e10c31520651-d99a1c6c6e.png",
-  "tags": "alternative",
+  "stationuuid": "014102d5-56ca-43d8-8898-339de3e0dab7",
+  "name": "Rádio Som Gospel",
+  "url": "https://radiosnet.site/stream/radiosomgospel",
+  "url_resolved": "https://radiosnet.site/stream/radiosomgospel",
+  "favicon": "",
+  "tags": "brasil,crista,evangelica,gospel,louvor",
   "state": "Amazonas",
-  "bitrate": 64
+  "bitrate": 128
  }
 ]

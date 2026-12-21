@@ -50,16 +50,6 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "696d7b85-d8ca-45a3-8fa6-7ec5ff7e905c",
-  "name": "Rádio Maanaim",
-  "url": "https://65492b4a9e231.streamlock.net/liverm/rmaac/playlist.m3u8",
-  "url_resolved": "https://65492b4a9e231.streamlock.net/liverm/rmaac/playlist.m3u8",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/696d7b85-d8ca-45a3-8fa6-7ec5ff7e905c-b284a1c0bb.png",
-  "tags": "evangélica,gospel",
-  "state": "Espírito Santo",
-  "bitrate": 49
- },
- {
   "stationuuid": "31fa0dbf-da4b-4b5b-b5e1-dd4f76723c2f",
   "name": "SpaceSex 93.1",
   "url": "https://8846.brasilstream.com.br/stream",
@@ -70,14 +60,14 @@
   "bitrate": 96
  },
  {
-  "stationuuid": "8aa8eeac-b0f5-4eed-b601-974ec0309762",
-  "name": "Rádio Serrana Mix",
-  "url": "https://stream03.dghost.com.br:8260/stream?1725121241607",
-  "url_resolved": "https://stream03.dghost.com.br:8260/stream?1725121241607",
-  "favicon": "",
-  "tags": "ecletic,ecletica",
+  "stationuuid": "696d7b85-d8ca-45a3-8fa6-7ec5ff7e905c",
+  "name": "Rádio Maanaim",
+  "url": "https://65492b4a9e231.streamlock.net/liverm/rmaac/playlist.m3u8",
+  "url_resolved": "https://65492b4a9e231.streamlock.net/liverm/rmaac/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/696d7b85-d8ca-45a3-8fa6-7ec5ff7e905c-b284a1c0bb.png",
+  "tags": "evangélica,gospel",
   "state": "Espírito Santo",
-  "bitrate": 128
+  "bitrate": 49
  },
  {
   "stationuuid": "4239e6f5-3046-407f-9b53-ac811664e9cd",
@@ -158,6 +148,16 @@
   "tags": "country music,linhares,religiosa",
   "state": "Espírito Santo",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "34b538d7-c12e-4eee-a4f8-f216bb65a818",
+  "name": "Rádio Coutinho",
+  "url": "https://srv24.ipstm.net:1886/;stream",
+  "url_resolved": "https://srv24.ipstm.net:1886/;stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/34b538d7-c12e-4eee-a4f8-f216bb65a818-9a6d64a24e.png",
+  "tags": "cariacica,grande vitoria,noticias,pop,romantica,sucessos,variedades",
+  "state": "Espírito Santo",
+  "bitrate": 128
  },
  {
   "stationuuid": "8115e9df-c30b-4124-aaf9-3b81b3c57bc9",

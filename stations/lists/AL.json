@@ -70,6 +70,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "0c598d60-f9f3-4813-86c6-92cbd81ac864",
+  "name": "CBN 104,5 FM Maceió",
+  "url": "http://v3.directradios.com:8229/stream",
+  "url_resolved": "http://v3.directradios.com:8229/stream",
+  "favicon": "",
+  "tags": "esportes,jornalismo(all news),popular",
+  "state": "Alagoas",
+  "bitrate": 32
+ },
+ {
   "stationuuid": "a5c615ac-7cf2-47a7-89a6-b84a302fb9fc",
   "name": "Rede aleluia 100,3 FM Maceió",
   "url": "https://station.azrmcsoftbroadcast.com.br/listen/radio_alagoas/Alagoas",
@@ -98,16 +108,6 @@
   "tags": "eclética",
   "state": "Alagoas",
   "bitrate": 128
- },
- {
-  "stationuuid": "0c598d60-f9f3-4813-86c6-92cbd81ac864",
-  "name": "CBN 104,5 FM Maceió",
-  "url": "http://v3.directradios.com:8229/stream",
-  "url_resolved": "http://v3.directradios.com:8229/stream",
-  "favicon": "",
-  "tags": "esportes,jornalismo(all news),popular",
-  "state": "Alagoas",
-  "bitrate": 32
  },
  {
   "stationuuid": "e9fce72c-61dc-44a0-a6cd-11e5fd297ebd",
@@ -180,22 +180,22 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "552e5477-0986-494e-af5c-33724580a1bd",
-  "name": "Mix FM 98,3 Maceió",
-  "url": "https://virtues.live:8184/stream",
-  "url_resolved": "https://virtues.live:8184/stream",
-  "favicon": "",
-  "tags": "jovem,pop rock",
-  "state": "Alagoas",
-  "bitrate": 128
- },
- {
   "stationuuid": "0c7b22e4-b262-4f98-80e7-e4bdc097cc35",
   "name": "Maragogi Fm 97.3",
   "url": "https://04.painelstreaming.com.br:27124/;",
   "url_resolved": "https://04.painelstreaming.com.br:27124/;",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0c7b22e4-b262-4f98-80e7-e4bdc097cc35-78b637d7e5.png",
   "tags": "contemporary music,forró,local news,mpb",
+  "state": "Alagoas",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "552e5477-0986-494e-af5c-33724580a1bd",
+  "name": "Mix FM 98,3 Maceió",
+  "url": "https://virtues.live:8184/stream",
+  "url_resolved": "https://virtues.live:8184/stream",
+  "favicon": "",
+  "tags": "jovem,pop rock",
   "state": "Alagoas",
   "bitrate": 128
  },
@@ -228,6 +228,16 @@
   "tags": "eclética,esportes",
   "state": "Alagoas",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "39249d32-40e6-4b5f-81c0-b1d88d98ab41",
+  "name": "Impacto Gospel Nordeste",
+  "url": "https://radiosnet.site/stream/redeimpactogospelnordeste",
+  "url_resolved": "https://radiosnet.site/stream/redeimpactogospelnordeste",
+  "favicon": "",
+  "tags": "cristao,gospel,religioso",
+  "state": "Alagoas",
+  "bitrate": 128
  },
  {
   "stationuuid": "ea53eebf-6fb8-49a4-be61-9b834678b222",

@@ -40,22 +40,22 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "7874dd3f-76a4-4efb-ac08-bb8e66c1f939",
-  "name": "Rádio Zé Ramalho",
-  "url": "https://stream.zeno.fm/qnx6k0pfmxhvv",
-  "url_resolved": "https://stream.zeno.fm/qnx6k0pfmxhvv",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7874dd3f-76a4-4efb-ac08-bb8e66c1f939-8f4c2b602f.png",
-  "tags": "forro,mpb",
-  "state": "Paraíba",
-  "bitrate": 128
- },
- {
   "stationuuid": "823e517b-82e0-447c-a8ca-2f6454e9d852",
   "name": "Rádio Arapuan 98.9 FM",
   "url": "https://streaming.engelhosting.com.br:10036/stream",
   "url_resolved": "https://streaming.engelhosting.com.br:10036/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/823e517b-82e0-447c-a8ca-2f6454e9d852-70ded1398d.png",
   "tags": "eclética,hits",
+  "state": "Paraíba",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "7874dd3f-76a4-4efb-ac08-bb8e66c1f939",
+  "name": "Rádio Zé Ramalho",
+  "url": "https://stream.zeno.fm/qnx6k0pfmxhvv",
+  "url_resolved": "https://stream.zeno.fm/qnx6k0pfmxhvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7874dd3f-76a4-4efb-ac08-bb8e66c1f939-8f4c2b602f.png",
+  "tags": "forro,mpb",
   "state": "Paraíba",
   "bitrate": 128
  },
@@ -97,7 +97,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f98b7623-b31d-452d-a496-4b35e7e88ca2-e3c127ef57.png",
   "tags": "popular",
   "state": "Paraíba",
-  "bitrate": 72
+  "bitrate": 64
  },
  {
   "stationuuid": "cecfa9de-c3ae-44a5-b111-bad4c1d68425",
@@ -128,6 +128,36 @@
   "tags": "",
   "state": "Paraíba",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "6421775a-11af-4bc0-86e2-00efca219bbb",
+  "name": "Rádio Estação 6972",
+  "url": "https://usa14.fastcast4u.com/proxy/vfa?mp=/1",
+  "url_resolved": "https://usa14.fastcast4u.com/proxy/vfa?mp=/1",
+  "favicon": "",
+  "tags": "music,pop,variety",
+  "state": "Paraíba",
+  "bitrate": 96
+ },
+ {
+  "stationuuid": "0a13be1b-1c70-46a2-8905-52acff02bbc6",
+  "name": "Rádio Alvorada do Sertão",
+  "url": "https://stm25.xcast.com.br:9524/stream",
+  "url_resolved": "https://stm25.xcast.com.br:9524/stream",
+  "favicon": "",
+  "tags": "forro,news,patos,pop,variety",
+  "state": "Paraíba",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "e570c6a8-2fca-473d-b73f-0a2f22b42544",
+  "name": "Rádio Play Sertão",
+  "url": "https://stm1.voxpainel.com.br:7322/stream",
+  "url_resolved": "https://stm1.voxpainel.com.br:7322/stream",
+  "favicon": "",
+  "tags": "forro,patos,pop,variety",
+  "state": "Paraíba",
+  "bitrate": 64
  },
  {
   "stationuuid": "722f6b0d-0bdd-42d7-9c85-61fa474f6e0d",
@@ -166,6 +196,16 @@
   "url_resolved": "https://radiosnet.site/stream/radioliderancagospel",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/90e717cf-c7f6-4fa0-a76e-3124026b9366-0259408cda.png",
   "tags": "christian,gospel,religious",
+  "state": "Paraíba",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "20423815-8eb6-48ad-a42c-7f683b20c37f",
+  "name": "Rádio Seridó Web",
+  "url": "https://stream.zeno.fm/n891bdp5dkhvv",
+  "url_resolved": "https://stream.zeno.fm/n891bdp5dkhvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/20423815-8eb6-48ad-a42c-7f683b20c37f-9ea7660394.png",
+  "tags": "brasil,musica,paraiba,variedades,webradio",
   "state": "Paraíba",
   "bitrate": 128
  },

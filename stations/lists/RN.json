@@ -63,7 +63,7 @@
   "stationuuid": "61b9176a-a6b2-4d41-b6d7-3462d643c968",
   "name": "Rádio Grafith",
   "url": "https://stream-152.zeno.fm/qxabz8qwfzzuv?zs=gmU4MKWKQPeTDQAQsYjKiw",
-  "url_resolved": "https://stream-177.surfernetwork.com/qxabz8qwfzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxeGFiejhxd2Z6enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjlYd0RwTmJVVGEyLTNzcjMyUnB0akEiLCJpYXQiOjE3OTcxNTc4NDYsImV4cCI6MTc5NzE1NzkwNn0.9qbm98ZWY0V9Hz9_gMN43CVXbZEj16zXO-wGBtPSgG4",
+  "url_resolved": "https://stream-152.zeno.fm/qxabz8qwfzzuv?zs=gmU4MKWKQPeTDQAQsYjKiw",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/61b9176a-a6b2-4d41-b6d7-3462d643c968-917e935469.png",
   "tags": "eclectic",
   "state": "Rio Grande do Norte",
@@ -110,6 +110,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "23d39cb6-6341-4576-b532-f303f63669e9",
+  "name": "Estação Pop",
+  "url": "https://stream1.servidor-at1.cloud/classicfm",
+  "url_resolved": "https://stream1.servidor-at1.cloud/classicfm",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/23d39cb6-6341-4576-b532-f303f63669e9-9d2971801b.png",
+  "tags": "música brasileira,pagode,pop,rock clássico,sertanejo",
+  "state": "Rio Grande do Norte",
+  "bitrate": 96
+ },
+ {
   "stationuuid": "d7c7b5b8-e132-4fa9-a71a-38d1342b6662",
   "name": "OWH_S35718",
   "url": "https://cp-1.owh.radio.br/listen/owh_s35718/radio-mp3",
@@ -118,5 +128,15 @@
   "tags": "popular",
   "state": "Rio Grande do Norte",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "8e4ff369-a477-44e0-a96b-7c748e52e34c",
+  "name": "Web Rádio Nossa Terra FM",
+  "url": "https://radiosnet.site/stream/webradionossaterrafm",
+  "url_resolved": "https://radiosnet.site/stream/webradionossaterrafm",
+  "favicon": "",
+  "tags": "brasil,crista,evangelica,gospel,louvor",
+  "state": "Rio Grande do Norte",
+  "bitrate": 128
  }
 ]

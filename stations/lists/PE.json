@@ -23,7 +23,7 @@
   "stationuuid": "9643e575-0601-11e8-ae97-52543be04c81",
   "name": "Nova Brasil FM Recife (ZYD241, 94,3 MHz FM)",
   "url": "http://provisioning.streamtheworld.com/pls/NOVABRASIL_RECAAC.pls",
-  "url_resolved": "http://26663.live.streamtheworld.com/NOVABRASIL_RECAAC_SC",
+  "url_resolved": "http://27323.live.streamtheworld.com/NOVABRASIL_RECAAC_SC",
   "favicon": "",
   "tags": "brazilian music,local news,mpb,news,recife",
   "state": "Pernambuco",
@@ -57,7 +57,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c9b3e557-2215-49d0-9997-2b5ba6f1deab-501aeca5a6.png",
   "tags": "",
   "state": "Pernambuco",
-  "bitrate": 319
+  "bitrate": 314
  },
  {
   "stationuuid": "70d46b47-0f0e-4f37-a14a-310e5a06e23b",
@@ -170,6 +170,26 @@
   "bitrate": 192
  },
  {
+  "stationuuid": "bdf9c69c-d858-4e73-b172-1a91bcaeb878",
+  "name": "Rádio Clube FM 99.1 - Recife (Oficial)",
+  "url": "https://radio.saopaulo01.com.br/8016/stream",
+  "url_resolved": "https://radio.saopaulo01.com.br/8016/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bdf9c69c-d858-4e73-b172-1a91bcaeb878-0ecb8aee70.png",
+  "tags": "forró,pernambuco,piseiro,pop,recife",
+  "state": "Pernambuco",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "541f6bfb-961a-4453-a22b-7cc27e596355",
+  "name": "Frei Caneca FM",
+  "url": "https://centova3.transmissaodigital.com/proxy/freicaneca/stream",
+  "url_resolved": "https://centova3.transmissaodigital.com/proxy/freicaneca/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/541f6bfb-961a-4453-a22b-7cc27e596355-46c09bfb5e.png",
+  "tags": "",
+  "state": "Pernambuco",
+  "bitrate": 64
+ },
+ {
   "stationuuid": "84336e3e-a093-4259-841f-cb94d29b0b3e",
   "name": "Capitania",
   "url": "https://sv15.hdradios.net:9140/stream",
@@ -190,16 +210,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "541f6bfb-961a-4453-a22b-7cc27e596355",
-  "name": "Frei Caneca FM",
-  "url": "https://centova3.transmissaodigital.com/proxy/freicaneca/stream",
-  "url_resolved": "https://centova3.transmissaodigital.com/proxy/freicaneca/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/541f6bfb-961a-4453-a22b-7cc27e596355-46c09bfb5e.png",
-  "tags": "",
-  "state": "Pernambuco",
-  "bitrate": 64
- },
- {
   "stationuuid": "3cc0b126-effc-4bfb-810e-785859101e46",
   "name": "Rádio Local SIVB",
   "url": "https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6&port=4825&type=s1",
@@ -210,16 +220,6 @@
   "bitrate": 0
  },
  {
-  "stationuuid": "bdf9c69c-d858-4e73-b172-1a91bcaeb878",
-  "name": "Rádio Clube FM 99.1 - Recife (Oficial)",
-  "url": "https://radio.saopaulo01.com.br/8016/stream",
-  "url_resolved": "https://radio.saopaulo01.com.br/8016/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bdf9c69c-d858-4e73-b172-1a91bcaeb878-0ecb8aee70.png",
-  "tags": "forró,pernambuco,piseiro,pop,recife",
-  "state": "Pernambuco",
-  "bitrate": 128
- },
- {
   "stationuuid": "65b4e046-721d-4000-8803-e597f55ecfbc",
   "name": "RÁDIO POSITIVA FM RECIFE ",
   "url": "https://stm5.voxhd.com.br:9726/",
@@ -227,17 +227,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/65b4e046-721d-4000-8803-e597f55ecfbc-f12b54c681.png",
   "tags": "",
   "state": "Pernambuco",
-  "bitrate": 96
- },
- {
-  "stationuuid": "670827c3-b66b-4d60-a4ea-5d4b993e79a0",
-  "name": "Rádio Local SIVB",
-  "url": "https://s19.maxcast.com.br:8966/live",
-  "url_resolved": "https://s19.maxcast.com.br:8966/live",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/670827c3-b66b-4d60-a4ea-5d4b993e79a0-441b7380eb.png",
-  "tags": "",
-  "state": "Pernambuco",
-  "bitrate": 96
+  "bitrate": 104
  },
  {
   "stationuuid": "85b7aaec-e1b3-4dc1-a5e7-9572521c6c8b",
@@ -248,6 +238,16 @@
   "tags": "jovem,pop rock",
   "state": "Pernambuco",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "670827c3-b66b-4d60-a4ea-5d4b993e79a0",
+  "name": "Rádio Local SIVB",
+  "url": "https://s19.maxcast.com.br:8966/live",
+  "url_resolved": "https://s19.maxcast.com.br:8966/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/670827c3-b66b-4d60-a4ea-5d4b993e79a0-441b7380eb.png",
+  "tags": "",
+  "state": "Pernambuco",
+  "bitrate": 96
  },
  {
   "stationuuid": "8abb513c-baf3-40b6-bb56-dd824ee71ee7",
@@ -300,26 +300,6 @@
   "bitrate": 96
  },
  {
-  "stationuuid": "567d7262-e75c-4d3c-b2a0-4e5b1b60b53c",
-  "name": "Rádio Vilabela 94.3 FM",
-  "url": "https://audio01.stmserver.com/radio/8010/radio",
-  "url_resolved": "https://audio01.stmserver.com/radio/8010/radio",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/567d7262-e75c-4d3c-b2a0-4e5b1b60b53c-e846aa09d4.png",
-  "tags": "",
-  "state": "Pernambuco",
-  "bitrate": 0
- },
- {
-  "stationuuid": "e89504a6-ab60-4501-8d7b-b10e92243200",
-  "name": "Rádio Líder FM 93.5",
-  "url": "http://ice.stmserver.com/radio/8020/radio",
-  "url_resolved": "http://ice.stmserver.com/radio/8020/radio",
-  "favicon": "",
-  "tags": "",
-  "state": "Pernambuco",
-  "bitrate": 128
- },
- {
   "stationuuid": "152f7ab0-8ff8-41ff-995e-1373ec4f4dc0",
   "name": "Rádio cruzes fm",
   "url": "https://stm.voxhd.com.br:11564/",
@@ -348,6 +328,16 @@
   "tags": "",
   "state": "Pernambuco",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "57ec1cd3-f7b0-431d-89ae-7eacff3fd294",
+  "name": "Web Rádio Juac",
+  "url": "https://hts01.brascast.com:9048/live",
+  "url_resolved": "https://hts01.brascast.com:9048/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/57ec1cd3-f7b0-431d-89ae-7eacff3fd294-73b7d47d80.png",
+  "tags": "catholic,gospel",
+  "state": "Pernambuco",
+  "bitrate": 48
  },
  {
   "stationuuid": "f0ea08b6-6702-4ac9-82ab-745e12908d33",
@@ -380,6 +370,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "6d8bb204-4905-4d34-b135-e0ff4b71e922",
+  "name": "Rádio Central Gospel",
+  "url": "https://radiosnet.site/stream/radiocentralgospel",
+  "url_resolved": "https://radiosnet.site/stream/radiocentralgospel",
+  "favicon": "",
+  "tags": "brasil,crista,evangelica,gospel,louvor",
+  "state": "Pernambuco",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "9a79de76-dada-4563-9fad-36ce7d5adebc",
   "name": "Fundo Musical",
   "url": "https://radiosnet.site/stream/radiofundomusical",
@@ -398,6 +398,26 @@
   "tags": "christian,gospel,religious",
   "state": "Pernambuco",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "19e5a28a-bbb1-4255-b5e8-c8db8b6eb7f6",
+  "name": "Rádio Top Araripina",
+  "url": "https://radiosnet.site/stream/radiotopararipina",
+  "url_resolved": "https://radiosnet.site/stream/radiotopararipina",
+  "favicon": "",
+  "tags": "brasil,crista,evangelica,gospel,louvor",
+  "state": "Pernambuco",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "6b3f3e8a-d12d-42a9-8029-e23a2967967e",
+  "name": "Rádio Pernambucanidade",
+  "url": "https://stm1.pousadavirtual.com.br:7064/",
+  "url_resolved": "https://stm1.pousadavirtual.com.br:7064/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6b3f3e8a-d12d-42a9-8029-e23a2967967e-787d490be7.png",
+  "tags": "forró,frevo,mpb",
+  "state": "Pernambuco",
+  "bitrate": 64
  },
  {
   "stationuuid": "e0a970b9-5dc5-4017-8ace-3db1f5172599",
