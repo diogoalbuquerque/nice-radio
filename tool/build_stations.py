@@ -62,6 +62,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STATIONS = ROOT / "stations"
 OVERRIDES = STATIONS / "overrides.json"
+VERIFIED = STATIONS / "verified.json"
 LOGOS = STATIONS / "logos"
 CUSTOM_LOGOS = STATIONS / "custom_logos"
 LISTS = STATIONS / "lists"
@@ -255,6 +256,17 @@ def validate_overrides(o):
     return errors
 
 
+def validate_verified(verified):
+    """Problems with stations/verified.json: {id: {"region": list code of a state abroad, "logo": false, ...}}."""
+    if not isinstance(verified, dict) or not all(isinstance(v, dict) for v in verified.values()):
+        return ["it must map station ids to objects"]
+    codes = {c for c in LIST_CODES.values() if "-" in c}
+    errors = [f"{i}: 'region' must be a state code like 'UY-MO', not {v['region']!r}"
+              for i, v in verified.items() if "region" in v and v["region"] not in codes]
+    return errors + [f"{i}: 'logo' can only be false (drops a wrong logo)"
+                     for i, v in verified.items() if v.get("logo", False) is not False]
+
+
 def apply_overrides(state, stations, o):
     """One state's station list with the overrides applied (input untouched)."""
     hide = set(o.get("hide", []))
@@ -360,9 +372,9 @@ def _uk_nation(label):
     return "SCT" if _words("scotland") in _words(label) else "ENG"
 
 
-def region_finder(code, stations):
-    """A function giving a station's region code (or None): from its label, else from the one city
-    its name mentions, else from the city nearest to its coordinates.
+def region_finder(code, stations, verified={}):
+    """A function giving a station's region code (or None): checked by hand
+    ([verified]), else from its label, else from the one city its name mentions, else from the city nearest to its coordinates.
 
     Coordinates shared by 3+ stations are ignored: they are the middle of the country, typed in by
     people who didn't know the place (316 Venezuelan stations sit on one spot of the Amazon)."""
@@ -371,6 +383,9 @@ def region_finder(code, stations):
     spots = Counter((s.get("geo_lat"), s.get("geo_long")) for s in stations)
 
     def find(s):
+        checked = verified.get(s.get("stationuuid"), {}).get("region", "")
+        if checked.startswith(f"{code}-"):
+            return checked.partition("-")[2]
         label = (s.get("state") or "").strip()
         if label:
             return _uk_nation(label) if code == "GB" else labels.get(_words(label))
@@ -388,11 +403,11 @@ def region_finder(code, stations):
     return find
 
 
-def split_country(code, stations):
+def split_country(code, stations, verified={}):
     """{list code: stations} for a country: its country-wide list (most voted first) and one per
     region. A station whose region is known can be in both."""
     lists = {code: [], **{f"{code}-{r}": [] for r in REGIONS[code].values()}}
-    find = region_finder(code, stations)
+    find = region_finder(code, stations, verified)
     for s in stations:
         lists[code].append(s)
         region = find(s)
@@ -485,10 +500,10 @@ def fetch_state(name):
     return None if found is None else keep_in_state(found, name)
 
 
-def fetch_country(code):
+def fetch_country(code, verified):
     # The whole country in one request (the US is ~15 MB): cheaper than one per region.
     found = _search(COUNTRIES[code], 60_000_000, countrycode=code, limit=30000)
-    return None if found is None else split_country(code, found)
+    return None if found is None else split_country(code, found, verified)
 
 
 def to_png(raw):
@@ -563,8 +578,9 @@ def _host(url):
     return urllib.parse.urlparse(url or "").netloc.lower().removeprefix("www.")
 
 
-def update_logos(stations, complete, retry):
-    """Fills stations/logos/ for [stations]; returns the set of ids without a logo."""
+def update_logos(stations, complete, retry, wrong=()):
+    """Fills stations/logos/ for [stations]; returns the set of ids without a logo. The ones in
+    [wrong] publish some other brand's logo: they get none (the app shows initials)."""
     LOGOS.mkdir(parents=True, exist_ok=True)
     hosts = Counter(h for h in (_host(s.get("homepage")) for s in stations) if h)
     known_missing = set() if retry or not MISSING.exists() else set(json.loads(MISSING.read_text(encoding="utf-8")))
@@ -574,6 +590,9 @@ def update_logos(stations, complete, retry):
         if (CUSTOM_LOGOS / f"{uid}.png").exists():
             return uid, "custom"
         dest = LOGOS / f"{uid}.png"
+        if uid in wrong:
+            dest.unlink(missing_ok=True)
+            return uid, "miss"
         if dest.exists():
             return uid, "have"
         if uid in known_missing:
@@ -650,11 +669,15 @@ def main():
     errors = validate_overrides(overrides)
     if errors:
         sys.exit("stations/overrides.json is invalid:\n  - " + "\n  - ".join(errors))
+    verified = json.loads(VERIFIED.read_text(encoding="utf-8")) if VERIFIED.exists() else {}
+    errors = validate_verified(verified)
+    if errors:
+        sys.exit("stations/verified.json is invalid:\n  - " + "\n  - ".join(errors))
 
     with ThreadPoolExecutor(6) as ex:
         fresh = dict(zip(STATES, ex.map(fetch_state, STATES)))
         fresh = {k: v if v is None else dedupe_by_frequency(v) for k, v in fresh.items()}
-        for code, found in zip(COUNTRIES, ex.map(fetch_country, COUNTRIES)):
+        for code, found in zip(COUNTRIES, ex.map(lambda c: fetch_country(c, verified), COUNTRIES)):
             fresh.update({k: None for k in LIST_CODES if k.split("-")[0] == code} if found is None else found)
 
     lists = {}
@@ -685,7 +708,7 @@ def main():
                            | {s["stationuuid"] for stations in fresh.values() for s in stations or []}):
         print(f"::warning::overrides.json mentions {sid}, which no longer exists in Radio Browser")
 
-    update_logos(every, complete, args.retry)
+    update_logos(every, complete, args.retry, {i for i, v in verified.items() if v.get("logo") is False})
 
     LISTS.mkdir(parents=True, exist_ok=True)
     site_logos = None

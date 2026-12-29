@@ -10,6 +10,7 @@ para ele.
 | Arquivo | Quem mexe | Para quê |
 |---|---|---|
 | `overrides.json` | **você** | esconder, renomear, trocar stream, adicionar rádio |
+| `verified.json` | **você** | estado conferido à mão das rádios de outros países |
 | `custom_logos/<id>.png` | **você** | logo escolhido por você (ganha do automático) |
 | `lists/<código>.json` | pipeline | a lista publicada de cada lugar (ver abaixo) |
 | `lists/regions.json` | pipeline | quantas rádios cada estado de fora do Brasil tem (o app esconde os vazios) |
@@ -33,6 +34,21 @@ rótulo, depois pela cidade no nome da rádio e, por último, pelas coordenadas
 
 Abra `lists/<código>.json` (ex.: `lists/SP.json`), procure pelo nome e copie o
 valor de `"stationuuid"`.
+
+## `verified.json`
+
+Rádios de outros países conferidas uma a uma, pelo id. Vale mais do que o
+cadastro da Radio Browser:
+
+```json
+"<id>": {"name": "Fm San Ramón", "region": "UY-CA", "city": "San Ramón", "source": "https://…"}
+```
+
+- **region**: o código da lista do estado (`UY-CA`). Sem prova, não coloque: a
+  rádio continua em "Todo o país".
+- **logo**: `false` tira um logo errado; o app mostra as iniciais.
+- **name**, **city** e **source** são só para você saber de onde veio.
+- Redes nacionais (BBC, RFM, ADN) ficam sem estado de propósito.
 
 ## `overrides.json`
 

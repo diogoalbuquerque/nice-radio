@@ -1,8 +1,40 @@
 {
  "hide": [
-  "4317dca3-9e67-4226-82a8-8f650ba50219"
+  "4317dca3-9e67-4226-82a8-8f650ba50219",
+  "762a67f4-1654-4d7c-ba89-4552ae6531d8",
+  "01d98b3e-b86d-40b9-abfd-0635d51baa23",
+  "ba2c3174-2c85-45c4-8c67-bbe22720f496",
+  "e99eae03-97db-45b5-9c37-1970ec7a6698",
+  "4466dc5a-78e6-49da-98e3-09522d8aacb4",
+  "7aca71a5-3748-48df-84b1-e7fcbb5d53dc",
+  "16584bf8-e3e5-447e-8fe1-dee16cc17268",
+  "39c07f86-2d14-469a-994b-968de965e75a",
+  "34e22e2e-bf26-4314-b9b5-93fb33d25e72",
+  "0a675d12-9cb9-49fd-8bee-4c8767750350",
+  "b804ec29-0790-44dc-bcdb-166ce44c5fde",
+  "2e0dc72a-7adf-49f5-aa7d-d6212175e6c5",
+  "3e740653-47e5-48a4-896c-453de49c69a8",
+  "9ff6e5f6-9257-4b82-8997-58f54bebe814",
+  "a1c12682-93d0-4fd8-9f3b-a6c3265f0234",
+  "b074ff52-ccdb-4580-bd57-9d6170220774",
+  "a78122bc-669b-4c2e-b128-21e58e552c2c",
+  "6f740615-39ea-4ac8-957b-b69119bf734b",
+  "ef65c41c-fabc-49ae-b0cd-48b9c7a3db8e",
+  "20f1210c-674e-46b5-aeed-1b0c2be7b853",
+  "70012ddb-d075-441a-996c-c9ed1341b146",
+  "08755ab8-e454-49b5-9423-a9274e559c65",
+  "f83eacb7-ea9e-4be1-a896-05ce37f2b8dd"
  ],
- "rename": {},
+ "rename": {
+  "4df982e0-a83e-403e-98ae-709302848de1": "Cauces FM 89.1",
+  "bda4a100-8427-4d13-b2b6-4a41be452417": "Cadena del Mar 106.5 FM Barra de Portezuelo",
+  "7edc2b2a-656f-409b-bf88-7328ebb67a9d": "CX 4 Radio Rural 610 AM",
+  "4324525e-7cd0-4f02-bb03-947f5a23f0ce": "Alba Ciudad 96.3 FM",
+  "78b8f13c-623f-48d0-b7df-9c8e7ecacca1": "Radio Splendid AM 990",
+  "08c17bdc-a7ef-4910-a4ce-eda30d201a5a": "Radio Expresión 102.9 FM",
+  "ec26df8a-42ab-497f-bea7-0461fd657adc": "Radio Cruceña 93.3",
+  "3c0b37c0-644b-4178-b63c-1a3b3e31b01f": "Naim Jazz"
+ },
  "stream": {},
  "add": []
 }

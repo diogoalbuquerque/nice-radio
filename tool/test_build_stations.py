@@ -1,10 +1,11 @@
 """Self-checks for tool/build_stations.py: `python3 -m unittest discover -s tool`."""
 import io
+import json
 import re
 import unittest
 from unittest import mock
 
-from build_stations import CITIES, COUNTRIES, LIST_CODES, MAX_ICONS, REGIONS, ROOT, STATES, _check_public, _read, apply_overrides, choose_base, dedupe_by_frequency, from_homepage, keep_in_state, split_country, state_of, unknown_ids, validate_overrides
+from build_stations import CITIES, COUNTRIES, LIST_CODES, MAX_ICONS, REGIONS, ROOT, STATES, VERIFIED, _check_public, _read, apply_overrides, choose_base, dedupe_by_frequency, from_homepage, keep_in_state, split_country, state_of, unknown_ids, validate_overrides, validate_verified
 
 
 def station(uid, name="Rádio", url="https://a/stream"):
@@ -92,6 +93,14 @@ class CountryTest(unittest.TestCase):
         self.assertEqual(self.regions(
             "UY", {"state": "Salto", "name": "Radio Rivera"}, {"name": "Radio Paysandú 1240 AM"},
             {"geo_lat": -34.9, "geo_long": -56.17}, {"name": "Radio Uno"}), [["UY-SA"], ["UY-PA"], ["UY-MO"], []])
+
+    def test_verified_region_beats_every_clue(self):
+        lists = split_country("UY", [dict(station("a", name="Radio Rivera"), state="Salto")], {"a": {"region": "UY-MO"}})
+        self.assertEqual([k for k, v in lists.items() if v], ["UY", "UY-MO"])
+
+    def test_verified_file_is_valid(self):
+        self.assertEqual(validate_verified(json.loads(VERIFIED.read_text(encoding="utf-8")) if VERIFIED.exists() else {}), [])
+        self.assertEqual(len(validate_verified({"a": {"region": "Montevideo"}, "b": {"logo": True}})), 2)
 
     def test_middle_of_the_country_coordinates_say_nothing(self):
         spot = {"geo_lat": 6.4238, "geo_long": -66.5897}
