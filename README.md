@@ -924,18 +924,18 @@ Diferente de muitos projetos, o build **não** roda a cada envio para a
 gerar um build a cada commit do dia a dia. Para lançar uma versão nova:
 
 ```bash
-# 1. Atualize a versão em pubspec.yaml (linha "version: 1.1.1+12"); o número
+# 1. Atualize a versão em pubspec.yaml (linha "version: 1.2.0+13"); o número
 #    depois do "+" precisa mudar a cada envio para as lojas
 # 2. Envie o código normalmente
 git push origin main
 # 3. Crie e envie a tag com o mesmo número da versão
-git tag 1.1.1
-git push origin 1.1.1
+git tag 1.2.0
+git push origin 1.2.0
 ```
 
 Isso dispara o workflow, que builda Android e iOS e nomeia os arquivos
-com a própria tag — a tag `1.1.1` gera `nice-radio-1.1.1.apk` e
-`nice-radio-1.1.1-ios-unsigned.zip`, não importa o que `pubspec.yaml`
+com a própria tag — a tag `1.2.0` gera `nice-radio-1.2.0.apk` e
+`nice-radio-1.2.0-ios-unsigned.zip`, não importa o que `pubspec.yaml`
 diga (por isso o passo 1 acima é manual: a tag é que manda no nome do
 arquivo, então vale a pena manter os dois números iguais).
 
