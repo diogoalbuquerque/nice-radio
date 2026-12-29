@@ -112,13 +112,13 @@ abstract class AppLocalizations {
   /// No description provided for @stateLabel.
   ///
   /// In pt, this message translates to:
-  /// **'Estado'**
+  /// **'Localização'**
   String get stateLabel;
 
   /// No description provided for @noStateChosen.
   ///
   /// In pt, this message translates to:
-  /// **'Nenhum escolhido'**
+  /// **'Nenhuma escolhida'**
   String get noStateChosen;
 
   /// No description provided for @change.

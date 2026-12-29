@@ -2,7 +2,7 @@
   "@@locale": "en",
   "back": "Back",
   "settingsTitle": "Settings",
-  "stateLabel": "State",
+  "stateLabel": "Location",
   "noStateChosen": "None selected",
   "change": "Change",
   "settingsLoadError": "Could not load the settings.",

@@ -16,10 +16,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get settingsTitle => 'Ajustes';
 
   @override
-  String get stateLabel => 'Estado';
+  String get stateLabel => 'Ubicación';
 
   @override
-  String get noStateChosen => 'Ninguno elegido';
+  String get noStateChosen => 'Ninguna elegida';
 
   @override
   String get change => 'Cambiar';

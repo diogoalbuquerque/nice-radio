@@ -16,10 +16,10 @@ class AppLocalizationsPt extends AppLocalizations {
   String get settingsTitle => 'Configurações';
 
   @override
-  String get stateLabel => 'Estado';
+  String get stateLabel => 'Localização';
 
   @override
-  String get noStateChosen => 'Nenhum escolhido';
+  String get noStateChosen => 'Nenhuma escolhida';
 
   @override
   String get change => 'Trocar';

@@ -16,7 +16,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsTitle => 'Settings';
 
   @override
-  String get stateLabel => 'State';
+  String get stateLabel => 'Location';
 
   @override
   String get noStateChosen => 'None selected';
