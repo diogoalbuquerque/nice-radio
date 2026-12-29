@@ -1,7 +1,9 @@
 """Self-checks for tool/build_stations.py: `python3 -m unittest discover -s tool`."""
+import io
+import re
 import unittest
 
-from build_stations import _check_public, apply_overrides, choose_base, dedupe_by_frequency, keep_in_state, state_of, unknown_ids, validate_overrides
+from build_stations import CITIES, COUNTRIES, LIST_CODES, REGIONS, ROOT, STATES, _check_public, _read, apply_overrides, choose_base, dedupe_by_frequency, keep_in_state, split_country, state_of, unknown_ids, validate_overrides
 
 
 def station(uid, name="Rádio", url="https://a/stream"):
@@ -63,6 +65,69 @@ class StateTest(unittest.TestCase):
         self.assertEqual([s["stationuuid"] for s in keep_in_state(stations, "Pará")], ["0", "3"])
 
 
+class CountryTest(unittest.TestCase):
+    def test_list_files_never_collide(self):
+        # A country code equal to a UF (ES, PE) would overwrite that state's file.
+        self.assertEqual(len(set(LIST_CODES.values())), len(LIST_CODES))
+        self.assertFalse(set(COUNTRIES) & set(STATES.values()))
+
+    def test_regions_split_and_unlabelled_stay_country_wide(self):
+        stations = [dict(station(str(i), name=f"R{i}"), state=label) for i, label in
+                    enumerate(["California", "", "West Virginia", "Virginia", None])]
+        lists = split_country("US", stations)
+        self.assertEqual(len(lists["US"]), 5)
+        self.assertEqual([s["stationuuid"] for s in lists["US-CA"]], ["0"])
+        self.assertEqual([s["stationuuid"] for s in lists["US-VA"]], ["3"])  # not West Virginia
+        self.assertEqual(lists["US-TX"], [])
+
+    def regions(self, code, *stations):
+        """Which region lists each station landed in, by position."""
+        lists = split_country(code, [{**station(str(i)), "name": f"R{i}", **s} for i, s in enumerate(stations)])
+        return [[k for k, v in lists.items() if k != code and any(s["stationuuid"] == str(i) for s in v)]
+                for i in range(len(stations))]
+
+    def test_region_from_label_then_city_in_the_name_then_coordinates(self):
+        self.assertEqual(self.regions(
+            "UY", {"state": "Salto", "name": "Radio Rivera"}, {"name": "Radio Paysandú 1240 AM"},
+            {"geo_lat": -34.9, "geo_long": -56.17}, {"name": "Radio Uno"}), [["UY-SA"], ["UY-PA"], ["UY-MO"], []])
+
+    def test_middle_of_the_country_coordinates_say_nothing(self):
+        spot = {"geo_lat": 6.4238, "geo_long": -66.5897}
+        self.assertEqual(self.regions("VE", spot, spot, spot), [[], [], []])
+
+    def test_uk_counties_become_nations(self):
+        self.assertEqual(self.regions("GB", {"state": "Kent"}, {"state": "Glasgow City"}, {"state": "Belfast"},
+                                      {"state": "Swansea [Abertawe GB-ATA]"}),
+                         [["GB-ENG"], ["GB-SCT"], ["GB-NIR"], ["GB-WLS"]])
+
+    def test_app_knows_exactly_the_published_lists(self):
+        dart = (ROOT / "lib" / "utils" / "places.dart").read_text(encoding="utf-8")
+        app = set(re.findall(r"Region\('([^']+)'", dart)) | set(re.findall(r"Country\('([^']+)'", dart)) - {"BR"}
+        self.assertEqual(app, set(LIST_CODES.values()))
+
+    def test_every_city_points_to_a_known_region(self):
+        for code, cities in CITIES.items():
+            self.assertLessEqual({c[3] for c in cities}, set(REGIONS[code].values()))
+
+    def test_manual_station_can_target_a_country(self):
+        o = {"add": [{"id": "manual-uy-x", "state": "UY", "name": "X", "stream": "https://x/s"}]}
+        self.assertEqual(validate_overrides(o), [])
+        self.assertEqual([s["stationuuid"] for s in apply_overrides("UY", [], o)], ["manual-uy-x"])
+
+
+class ReadTest(unittest.TestCase):
+    def test_stops_at_the_limit_and_at_the_end(self):
+        self.assertEqual(_read(io.BytesIO(b"abcdef"), 4, 9), b"abcd")
+        self.assertEqual(_read(io.BytesIO(b"abc"), 9, 9), b"abc")
+
+    def test_gives_up_on_an_endless_trickle(self):
+        class Trickle:
+            def read1(self, _):
+                return b"."
+        with self.assertRaises(TimeoutError):
+            _read(Trickle(), 10**9, 0.01)
+
+
 class DedupeByFrequencyTest(unittest.TestCase):
     def names(self, *names):
         return [s["name"] for s in dedupe_by_frequency([{"name": n} for n in names])]
@@ -74,6 +139,12 @@ class DedupeByFrequencyTest(unittest.TestCase):
         names = ("Rádio Seabra FM 104.9", "Rádio Novo Amanhecer 104.9 FM",
                  "Clube FM 96,5 MHz (Belo Horizonte - MG)", "Radio Boa Vista 96.5 Paracatu, MG")
         self.assertEqual(self.names(*names), list(names))
+
+    def test_abroad_ignores_the_owner_suffix(self):
+        stations = [{"name": "EXA FM 97.3 (MTY) - 97.3 FM - XHSR-FM - MVS Radio"},
+                    {"name": "La Mejor Cuernavaca - 97.3 FM - XHVZ-FM - MVS Radio"},
+                    {"name": "La Mejor 97.3 - Online"}]
+        self.assertEqual(dedupe_by_frequency(stations, abroad=True), stations[:2])
 
     def test_same_name_other_frequency_or_none_stays(self):
         names = ("FM O DIA 100.5", "Rádio FM O Dia 99.7 FM", "Rádio Cidade", "Rádio Cidade - drop80")

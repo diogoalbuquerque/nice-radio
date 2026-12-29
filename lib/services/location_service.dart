@@ -1,4 +1,4 @@
-// Resolves "what Brazilian state is the user in" from the device's GPS
+// Resolves "what country and state is the user in" from the device's GPS
 // position, so the app can show only local stations without the user
 // ever typing anything.
 //
@@ -13,15 +13,16 @@ import 'dart:ui' show Locale;
 import 'package:geocoding/geocoding.dart';
 import 'package:geolocator/geolocator.dart';
 
-import '../utils/brazilian_states.dart';
+import '../utils/places.dart';
 
 class LocationService {
-  /// Returns one of [BrazilianStates.all]'s canonical names, or `null` if
-  /// it could not be determined for any reason.
-  Future<String?> resolveBrazilianState() async {
-    if (!await _hasLocationPermission()) return null;
-
+  /// The supported country the phone is in and, when the geocoder's answer
+  /// matches one, the code of its state. `null` if it could not be determined
+  /// for any reason, or the country has no stations here.
+  Future<({Country country, String? region})?> resolvePlace() async {
     try {
+      if (!await _hasLocationPermission()) return null;
+
       final position = await Geolocator.getCurrentPosition(
         locationSettings: const LocationSettings(
           accuracy: LocationAccuracy.low, // we only need state-level precision
@@ -33,16 +34,21 @@ class LocationService {
       // native geocoder, and browsers do not expose one) — on Flutter Web
       // this throws, which we treat the same as "could not resolve" and
       // fall back to manual selection, exactly per the documented design.
-      final placemarks = await Geocoding().placemarkFromCoordinates(
-        position.latitude,
-        position.longitude,
-        // The result is matched against Portuguese state names; without this
-        // an English phone gets "Federal District" and detection fails.
-        locale: const Locale('pt', 'BR'),
-      );
-      if (placemarks.isEmpty) return null;
+      Future<Placemark?> lookUp(Locale locale) async => (await Geocoding().placemarkFromCoordinates(
+            position.latitude,
+            position.longitude,
+            locale: locale,
+          ))
+              .firstOrNull;
 
-      return BrazilianStates.normalize(placemarks.first.administrativeArea);
+      // State names are matched in the country's own language: an English
+      // phone would otherwise get "Federal District". Portuguese first because
+      // most people are in Brazil and need no second lookup.
+      final first = await lookUp(const Locale('pt', 'BR'));
+      final country = Places.country(first?.isoCountryCode);
+      if (country == null) return null;
+      final place = country.code == 'BR' ? first : await lookUp(Locale(country.language, country.code));
+      return (country: country, region: Places.regionFor(country, place?.administrativeArea));
     } catch (_) {
       return null;
     }

@@ -22,9 +22,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get noStateChosen => 'None selected';
 
   @override
-  String get close => 'Close';
-
-  @override
   String get change => 'Change';
 
   @override
@@ -55,13 +52,37 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get onboardingMessage =>
-      'Listen to Brazilian local radio in just a few taps. Turn on your location so we can find the stations in your state, then save your favorites.';
+      'Listen to your local radio in just a few taps. Turn on your location so we can find the stations near you, then save your favorites.';
 
   @override
   String get allowLocation => 'Allow location';
 
   @override
-  String get chooseLater => 'Not now, choose later';
+  String get chooseFromList => 'Choose from a list';
+
+  @override
+  String get areYouHere => 'Are you here?';
+
+  @override
+  String get yesHere => 'Yes';
+
+  @override
+  String get noOtherPlace => 'No, choose another place';
+
+  @override
+  String get whichCountry => 'Which country are you in?';
+
+  @override
+  String get whichState => 'Which state are you in?';
+
+  @override
+  String get whichRegion => 'Which region are you in?';
+
+  @override
+  String get wholeCountry => 'Whole country';
+
+  @override
+  String get changeCountry => 'Change country';
 
   @override
   String get lightModeOn => 'Turn on light mode';
@@ -253,7 +274,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get unknownStateMessage =>
-      'Choose your Brazilian state to see the stations in that region.';
+      'Choose your country and state to see the stations in that region.';
 
   @override
   String get chooseMyState => 'Choose my state';

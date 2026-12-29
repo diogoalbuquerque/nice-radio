@@ -10,6 +10,7 @@ import 'package:flutter/foundation.dart' show ValueChanged;
 import 'package:just_audio/just_audio.dart';
 
 import '../models/radio_station.dart';
+import '../utils/places.dart';
 import '../utils/station_lists.dart';
 import 'station_artwork_service.dart';
 import '../l10n/l10n.dart';
@@ -24,7 +25,7 @@ class RadioAudioHandler extends BaseAudioHandler {
   /// folder the car last played from.
   List<RadioStation> _browsableStations = const [];
 
-  /// The selected state's list (what its folder shows) and that state's name.
+  /// The selected state's list (what its folder shows) and that state's code.
   List<RadioStation> _homeStations = const [];
   String? _homeState;
 
@@ -32,7 +33,10 @@ class RadioAudioHandler extends BaseAudioHandler {
   final _otherStates = <String, List<RadioStation>>{};
 
   /// Set by `PlayerNotifier`: fetches (sorted, deduped) stations of any state.
-  Future<List<RadioStation>> Function(String stateName)? fetchStateStations;
+  Future<List<RadioStation>> Function(String code)? fetchStateStations;
+
+  /// Set by `PlayerNotifier`: codes of the states abroad that have stations.
+  Future<Set<String>?> Function()? fetchAvailableRegions;
 
   /// Set by `PlayerNotifier`: called when a station is chosen from Android
   /// Auto or the lock-screen skip buttons.
@@ -142,9 +146,9 @@ class RadioAudioHandler extends BaseAudioHandler {
   /// skip/queue. Deliberately the *unfiltered* per-state list, not the
   /// Favoritas/Todas view: a passenger or someone at the lock screen cannot see
   /// which tab was selected.
-  void updateBrowsableStations(List<RadioStation> stations, {String? stateName}) {
+  void updateBrowsableStations(List<RadioStation> stations, {String? stateCode}) {
     _homeStations = stations;
-    _homeState = stateName ?? _homeState;
+    _homeState = stateCode ?? _homeState;
     _browsableStations = stations;
     queue.add(stations.map(_stationToMediaItem).toList());
   }
@@ -157,27 +161,31 @@ class RadioAudioHandler extends BaseAudioHandler {
   @override
   Future<List<MediaItem>> getChildren(String parentMediaId, [Map<String, dynamic>? options]) async {
     if (parentMediaId == AudioService.browsableRootId) {
+      final l10n = deviceL10n();
+      final abroad = Places.countryOf(_homeState)?.wholeCode != null;
       return [
-        for (final name in browseStateOrder(_homeState))
+        for (final code in browseStateOrder(_homeState, available: abroad ? await fetchAvailableRegions?.call() : null))
           MediaItem(
-            id: '$_stateFolderPrefix$name',
-            title: name == _homeState ? deviceL10n().yourStateFolder(name) : name,
+            id: '$_stateFolderPrefix$code',
+            title: code == _homeState
+                ? l10n.yourStateFolder(Places.label(code, l10n.localeName))
+                : Places.label(code, l10n.localeName),
             playable: false,
           ),
       ];
     }
     if (!parentMediaId.startsWith(_stateFolderPrefix)) return const [];
-    final name = parentMediaId.substring(_stateFolderPrefix.length);
-    if (name == _homeState) return _homeStations.map(_stationToMediaItem).toList();
-    var stations = _otherStates[name];
+    final code = parentMediaId.substring(_stateFolderPrefix.length);
+    if (code == _homeState) return _homeStations.map(_stationToMediaItem).toList();
+    var stations = _otherStates[code];
     if (stations == null) {
       try {
-        stations = await fetchStateStations?.call(name) ?? const [];
+        stations = await fetchStateStations?.call(code) ?? const [];
       } catch (_) {
         stations = const [];
       }
       // Empty (offline) is not cached, so the next open retries.
-      if (stations.isNotEmpty) _otherStates[name] = stations;
+      if (stations.isNotEmpty) _otherStates[code] = stations;
     }
     return stations.map(_stationToMediaItem).toList();
   }

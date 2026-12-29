@@ -46,6 +46,12 @@ final stationListServiceProvider = Provider<StationListService>((ref) {
   return StationListService();
 });
 
+/// States outside Brazil with something to play; a null value means unknown.
+/// Auto-disposed so an offline miss is retried the next time the picker opens.
+final availableRegionsProvider = FutureProvider.autoDispose<Set<String>?>(
+  (ref) => ref.read(stationListServiceProvider).fetchAvailableRegions(),
+);
+
 /// The raw station list for the selected state, sorted like a radio dial and
 /// de-duplicated by stream. When the CDN can't be reached it falls back to the
 /// list saved on the device for this state (`StorageService.getBrowsableStations`,
@@ -57,13 +63,13 @@ final stationListServiceProvider = Provider<StationListService>((ref) {
 /// watching all of it re-fetched the entire list every 5s (it made the
 /// "Buscando rádios..." footer flicker during normal playback).
 final stationsProvider = FutureProvider<List<RadioStation>>((ref) async {
-  final stateName = ref.watch(settingsProvider.select((s) => s.value?.selectedState));
-  if (stateName == null) return const [];
+  final code = ref.watch(settingsProvider.select((s) => s.value?.selectedState));
+  if (code == null) return const [];
 
-  final fetched = await ref.read(stationListServiceProvider).fetchStationsByState(stateName);
+  final fetched = await ref.read(stationListServiceProvider).fetchStationsByState(code);
   final stations = fetched.isNotEmpty
       ? fetched
-      : await ref.read(storageServiceProvider).getBrowsableStations(stateName) ?? const <RadioStation>[];
+      : await ref.read(storageServiceProvider).getBrowsableStations(code) ?? const <RadioStation>[];
   return sortStationsByFrequency(dedupeStationsByStream(stations));
 });
 

@@ -22,9 +22,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get noStateChosen => 'Nenhum escolhido';
 
   @override
-  String get close => 'Fechar';
-
-  @override
   String get change => 'Trocar';
 
   @override
@@ -62,7 +59,31 @@ class AppLocalizationsPt extends AppLocalizations {
   String get allowLocation => 'Permitir localização';
 
   @override
-  String get chooseLater => 'Agora não, escolher depois';
+  String get chooseFromList => 'Escolher na lista';
+
+  @override
+  String get areYouHere => 'Você está aqui?';
+
+  @override
+  String get yesHere => 'Sim';
+
+  @override
+  String get noOtherPlace => 'Não, escolher outro lugar';
+
+  @override
+  String get whichCountry => 'Em que país você está?';
+
+  @override
+  String get whichState => 'Qual é o seu estado?';
+
+  @override
+  String get whichRegion => 'Qual é a sua região?';
+
+  @override
+  String get wholeCountry => 'Todo o país';
+
+  @override
+  String get changeCountry => 'Trocar país';
 
   @override
   String get lightModeOn => 'Ativar modo claro';
@@ -254,7 +275,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get unknownStateMessage =>
-      'Escolha o seu estado para vermos as rádios da sua região.';
+      'Escolha o seu país e o seu estado para vermos as rádios da sua região.';
 
   @override
   String get chooseMyState => 'Escolher meu estado';

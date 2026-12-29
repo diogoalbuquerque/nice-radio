@@ -14,6 +14,7 @@ import '../providers/stations_provider.dart';
 import '../services/analytics_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/station_lists.dart';
+import '../utils/places.dart';
 import '../widgets/segmented_toggle.dart';
 import '../widgets/station_avatar.dart';
 
@@ -40,7 +41,7 @@ class _StationListScreenState extends ConsumerState<StationListScreen> {
     final visibleStations = ref.watch(visibleStationsProvider);
     final currentStationId = ref.watch(playerProvider.select((player) => player.currentStation?.id));
     final favoriteIds = ref.watch(favoritesProviderOrEmpty);
-    final stateName = ref.watch(settingsProvider.select((async) => async.value?.selectedState)) ?? '';
+    final place = ref.watch(settingsProvider.select((async) => async.value?.selectedState));
 
     return Scaffold(
       body: SafeArea(
@@ -63,7 +64,7 @@ class _StationListScreenState extends ConsumerState<StationListScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(context.l10n.stationsTitle, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
-                      Text(stateName, style: TextStyle(fontSize: 14, color: AppColors.textSecondary)),
+                      Text(place == null ? '' : Places.label(place, context.l10n.localeName), style: TextStyle(fontSize: 14, color: AppColors.textSecondary)),
                     ],
                   ),
                 ],

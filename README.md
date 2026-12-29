@@ -36,9 +36,11 @@ de detalhe (em inglês); este README fica no nível "o que é e como faço".
 
 Quando a pessoa abre o Nice Radio pela primeira vez:
 
-1. O app pede permissão de localização e descobre em qual **estado do
-   Brasil** ela está (só uma vez, nunca fica guardado nem é enviado a
-   lugar nenhum além dessa consulta).
+1. O app pede permissão de localização, descobre em qual **país e
+   estado** ela está e pergunta "Você está aqui?". Quem prefere não
+   permitir escolhe em uma lista. São 11 países: Brasil, Argentina,
+   Bolívia, Chile, Equador, Estados Unidos, México, Portugal, Reino
+   Unido, Uruguai e Venezuela.
 2. Ele baixa as rádios daquele estado do servidor do próprio Nice
    Radio, montado toda semana a partir de uma base aberta e gratuita (a
    [Radio Browser](https://www.radio-browser.info/); veja
@@ -67,7 +69,7 @@ Quando a pessoa abre o Nice Radio pela primeira vez:
    áudio curto (ex.: um áudio de WhatsApp), a rádio pausa sozinha e
    volta a tocar quando o áudio termina, em vez de continuar tocando
    por cima.
-6. Em Configurações, dá para trocar o estado manualmente e ver/zerar
+6. Em Configurações, dá para trocar o país e o estado e ver/zerar
    uma estimativa de dados usados.
 7. Segurando o dedo no ícone do app na tela inicial do celular, aparece
    um atalho "Tocar rádio atual" que já religa a última rádio ouvida.
@@ -594,7 +596,7 @@ pode ser necessário adicionar um padrão semelhante para o novo ícone.
 
 | Permissão | Onde está declarada | Para que serve |
 |---|---|---|
-| **Localização aproximada** | Android: `ACCESS_COARSE_LOCATION` em `AndroidManifest.xml`. iOS: `NSLocationWhenInUseUsageDescription` em `Info.plist` | Descobrir **só o estado** do Brasil onde a pessoa está, uma única vez, para filtrar as rádios. Nunca é a localização exata, nunca fica salva, nunca é enviada para nenhum servidor além dessa consulta única — só usada no próprio celular. Se a pessoa negar, ela escolhe o estado manualmente nas Configurações (veja `lib/services/location_service.dart`). |
+| **Localização aproximada** | Android: `ACCESS_COARSE_LOCATION` em `AndroidManifest.xml`. iOS: `NSLocationWhenInUseUsageDescription` em `Info.plist` | Descobrir **só o país e o estado** onde a pessoa está, uma única vez, para filtrar as rádios. Nunca é a localização exata, nunca fica salva, nunca é enviada para nenhum servidor além dessa consulta única — só usada no próprio celular. Se a pessoa negar, ela escolhe o país e o estado em uma lista (veja `lib/services/location_service.dart`). |
 | **Internet** | Android: `INTERNET` em `AndroidManifest.xml`. iOS não precisa de uma permissão explícita para isso | Buscar a lista de rádios e tocar o áudio de fato (o app é 100% sobre streams de internet). |
 | **Tocar em segundo plano** | iOS: `UIBackgroundModes: audio` em `Info.plist`. Android: `FOREGROUND_SERVICE` + `FOREGROUND_SERVICE_MEDIA_PLAYBACK` + `WAKE_LOCK` em `AndroidManifest.xml` | Deixar a rádio continuar tocando com a tela bloqueada ou com o app minimizado — do contrário o sistema operacional pausaria o som assim que a pessoa saísse do app. |
 | **Ajustar o áudio do sistema** | Android: `MODIFY_AUDIO_SETTINGS` em `AndroidManifest.xml` (concedida automaticamente na instalação, sem aviso na tela) | Permite que o app force a saída de som pelo alto-falante do aparelho quando decide, sozinho, que não há nenhum fone/caixa Bluetooth conectado no momento — veja `lib/services/audio_routing_service.dart`. |
@@ -713,7 +715,7 @@ implementa:
 | Mudar como/onde os dados ficam salvos no celular | [`lib/services/storage_service.dart`](lib/services/storage_service.dart) — é o único lugar que fala com o armazenamento do aparelho |
 | Mudar de onde o app baixa a lista de rádios | [`lib/services/station_list_service.dart`](lib/services/station_list_service.dart); a lista é montada por [`tool/build_stations.py`](tool/build_stations.py) (veja [`stations/README.md`](stations/README.md)) |
 | Mudar como o estado (São Paulo, Bahia, etc.) é descoberto pelo GPS | [`lib/services/location_service.dart`](lib/services/location_service.dart) |
-| Mudar a lista/normalização dos 27 estados | [`lib/utils/brazilian_states.dart`](lib/utils/brazilian_states.dart) |
+| Mudar a lista de países e estados | [`lib/utils/places.dart`](lib/utils/places.dart) (os códigos precisam bater com `tool/build_stations.py`) |
 | Mudar o atalho "Tocar rádio atual" no ícone do app | [`lib/services/quick_actions_service.dart`](lib/services/quick_actions_service.dart) |
 | Mudar os controles da tela de bloqueio/notificação ou o Android Auto | [`lib/services/audio_player_handler.dart`](lib/services/audio_player_handler.dart) |
 | Mudar o logo gerado (iniciais) das rádios sem imagem própria | [`lib/services/station_artwork_service.dart`](lib/services/station_artwork_service.dart) |
@@ -797,7 +799,7 @@ nice-radio/
 │   ├── theme/
 │   │   └── app_theme.dart        # todas as cores e estilos, num só lugar
 │   ├── utils/
-│   │   ├── brazilian_states.dart # os 27 estados + reconhecimento de nomes
+│   │   ├── places.dart           # os 11 países e seus estados + reconhecimento de nomes
 │   │   ├── review_policy.dart    # quando pedir avaliação na loja
 │   │   ├── icy_title.dart        # evita mostrar a música da rádio anterior
 │   │   ├── large_text.dart       # letra muito grande: tela principal centralizada
@@ -809,7 +811,7 @@ nice-radio/
 │   │   ├── station_list_service.dart   # baixa a lista de rádios
 │   │   ├── voice_command_service.dart  # recebe pedidos da Siri, atalhos e Assistente
 │   │   ├── review_service.dart         # avaliação na loja
-│   │   ├── location_service.dart       # GPS → estado do Brasil
+│   │   ├── location_service.dart       # GPS → país e estado
 │   │   ├── storage_service.dart        # tudo que é salvo no celular
 │   │   ├── system_volume_service.dart  # volume real do aparelho
 │   │   ├── quick_actions_service.dart  # atalho no ícone do app

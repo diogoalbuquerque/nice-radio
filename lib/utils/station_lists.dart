@@ -2,7 +2,7 @@
 // the cold-start pick and voice search. No providers or I/O, so they are
 // unit-tested directly (`test/utils/station_lists_test.dart`).
 import '../models/radio_station.dart';
-import 'brazilian_states.dart';
+import 'places.dart';
 
 /// Orders [stations] like a real radio dial — ascending by
 /// [RadioStation.frequencySortKey] — instead of leaving them in Radio
@@ -151,12 +151,19 @@ List<RadioStation>? nextBrowsableList({
   return fresh;
 }
 
-/// State names for Android Auto's root folder list: [homeState] first (when it
-/// is a known state), the rest in the canonical order.
-List<String> browseStateOrder(String? homeState) {
-  final names = BrazilianStates.all.map((s) => s.name).toList();
-  if (homeState != null && names.remove(homeState)) names.insert(0, homeState);
-  return names;
+/// Place codes for Android Auto's root folders: [home] first, then the rest of
+/// its country in the canonical order. Only that country (Brazil when unknown):
+/// 200+ folders are unusable while driving. [available] leaves out the states
+/// with no stations; null means unknown, so all are kept.
+List<String> browseStateOrder(String? home, {Set<String>? available}) {
+  final country = Places.countryOf(home) ?? Places.countries.first;
+  final whole = country.wholeCode;
+  return {
+    if (Places.countryOf(home) != null) home!,
+    ?whole,
+    for (final region in country.regions)
+      if (whole == null || available == null || available.contains(region.code)) region.code,
+  }.toList();
 }
 
 /// Which station to select when entering a Favoritas/Todas tab whose stations

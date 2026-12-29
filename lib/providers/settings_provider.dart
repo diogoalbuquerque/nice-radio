@@ -12,6 +12,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../services/analytics_service.dart';
 import '../services/storage_service.dart';
+import '../utils/places.dart';
 
 /// Shared instance of [StorageService]. WHY a provider for a plain class
 /// with no state of its own: so tests can override it with a fake/mock
@@ -21,6 +22,7 @@ final storageServiceProvider = Provider<StorageService>((ref) {
 });
 
 class AppSettings {
+  /// Code of the chosen place: a state, or a whole country (`utils/places.dart`).
   final String? selectedState;
   final int dataUsedBytes;
   final DateTime dataUsedSince;
@@ -74,17 +76,17 @@ class SettingsNotifier extends AsyncNotifier<AppSettings> {
     );
   }
 
-  Future<void> selectState(String stateName) async {
-    await _storage.setSelectedState(stateName);
+  Future<void> selectState(String code) async {
+    await _storage.setSelectedState(code);
     final current = state.value;
     if (current != null) {
-      state = AsyncData(current.copyWith(selectedState: stateName));
+      state = AsyncData(current.copyWith(selectedState: code));
     }
     // Single choke point both the automatic GPS-resolved guess
-    // (OnboardingScreen) and a manual pick (SettingsScreen) already go
+    // (OnboardingScreen) and a manual pick (PlaceScreen) already go
     // through — one call here covers "which state is most selected" for
     // both, without either screen needing to know about analytics.
-    ref.read(analyticsServiceProvider).logStateSelected(stateName);
+    ref.read(analyticsServiceProvider).logStateSelected(Places.reportName(code));
   }
 
   /// Adds [bytes] to the running data-usage counter. Called by

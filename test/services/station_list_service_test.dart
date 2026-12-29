@@ -20,7 +20,7 @@ void main() {
           headers: {'content-type': 'application/json'});
     });
 
-    final stations = await StationListService(client: client).fetchStationsByState('São Paulo');
+    final stations = await StationListService(client: client).fetchStationsByState('SP');
 
     expect(asked.toString(), '${StationListService.baseUrl}/SP.json');
     expect(stations.single.name, 'Rádio São João 98,1 FM');
@@ -31,7 +31,7 @@ void main() {
     final client = MockClient((_) async => http.Response.bytes(
         utf8.encode(jsonEncode([entry('a', 'Boa'), entry('b', 'Ruim', url: 'javascript:x'), 'lixo', {'name': 'sem id'}])), 200));
 
-    final stations = await StationListService(client: client).fetchStationsByState('São Paulo');
+    final stations = await StationListService(client: client).fetchStationsByState('SP');
 
     expect(stations.map((s) => s.id), ['a']);
   });
@@ -42,18 +42,30 @@ void main() {
       MockClient((_) async => http.Response('{not json', 200)),
       MockClient((_) async => throw http.ClientException('offline')),
     ]) {
-      expect(await StationListService(client: client).fetchStationsByState('Bahia'), isEmpty);
+      expect(await StationListService(client: client).fetchStationsByState('BA'), isEmpty);
     }
   });
 
-  test('an unknown state name makes no request', () async {
+  test('an unknown place code makes no request', () async {
     var calls = 0;
     final client = MockClient((_) async {
       calls++;
       return http.Response('[]', 200);
     });
 
-    expect(await StationListService(client: client).fetchStationsByState('Atlântida'), isEmpty);
+    expect(await StationListService(client: client).fetchStationsByState('ZZ'), isEmpty);
     expect(calls, 0);
+  });
+
+  test('lists the states that have stations; unknown (null) when it fails', () async {
+    final ok = MockClient((_) async => http.Response('{"UY":{"UY-MO":27},"BO":{"BO-L":3},"CL":{}}', 200));
+    expect(await StationListService(client: ok).fetchAvailableRegions(), {'UY-MO', 'BO-L'});
+
+    for (final client in [
+      MockClient((_) async => http.Response('', 404)),
+      MockClient((_) async => throw http.ClientException('offline')),
+    ]) {
+      expect(await StationListService(client: client).fetchAvailableRegions(), isNull);
+    }
   });
 }

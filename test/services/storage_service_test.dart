@@ -35,8 +35,8 @@ void main() {
     });
 
     test('round-trips', () async {
-      await storage.setSelectedState('São Paulo');
-      expect(await storage.getSelectedState(), 'São Paulo');
+      await storage.setSelectedState('SP');
+      expect(await storage.getSelectedState(), 'SP');
     });
   });
 
@@ -122,36 +122,44 @@ void main() {
         );
 
     test('nothing saved reads as null', () async {
-      expect(await storage.getBrowsableStations('Rio de Janeiro'), isNull);
+      expect(await storage.getBrowsableStations('RJ'), isNull);
     });
 
     test('round-trips the list in order for the same state', () async {
-      await storage.setBrowsableStations('Rio de Janeiro', [station('b'), station('a')]);
+      await storage.setBrowsableStations('RJ', [station('b'), station('a')]);
 
-      final restored = await storage.getBrowsableStations('Rio de Janeiro');
+      final restored = await storage.getBrowsableStations('RJ');
 
       expect(restored!.map((s) => s.id), ['b', 'a']);
       expect(restored.first.streamUrl, 'https://example.com/b');
     });
 
     test('never returns the list saved for another state', () async {
+      await storage.setBrowsableStations('RJ', [station('a')]);
+
+      expect(await storage.getBrowsableStations('SP'), isNull);
+    });
+
+    test('state and list saved by name (up to 1.1.1) survive the update', () async {
+      await storage.setSelectedState('Rio de Janeiro');
       await storage.setBrowsableStations('Rio de Janeiro', [station('a')]);
 
-      expect(await storage.getBrowsableStations('São Paulo'), isNull);
+      expect(await storage.getSelectedState(), 'RJ');
+      expect((await storage.getBrowsableStations('RJ'))!.single.id, 'a');
     });
 
     test('a newer save replaces the older one', () async {
-      await storage.setBrowsableStations('Rio de Janeiro', [station('a')]);
-      await storage.setBrowsableStations('São Paulo', [station('z')]);
+      await storage.setBrowsableStations('RJ', [station('a')]);
+      await storage.setBrowsableStations('SP', [station('z')]);
 
-      expect(await storage.getBrowsableStations('Rio de Janeiro'), isNull);
-      expect((await storage.getBrowsableStations('São Paulo'))!.single.id, 'z');
+      expect(await storage.getBrowsableStations('RJ'), isNull);
+      expect((await storage.getBrowsableStations('SP'))!.single.id, 'z');
     });
 
     test('corrupt stored data reads as null instead of throwing', () async {
       SharedPreferences.setMockInitialValues({'browsable_stations_json': '{not json'});
 
-      expect(await storage.getBrowsableStations('Rio de Janeiro'), isNull);
+      expect(await storage.getBrowsableStations('RJ'), isNull);
     });
 
     test('skips unusable entries and returns null if none survive', () async {
@@ -159,12 +167,12 @@ void main() {
         'browsable_stations_json':
             '{"state":"Rio de Janeiro","stations":[{"id":"a"},{"id":"b","name":"B","streamUrl":"https://e.com/b"}]}',
       });
-      expect((await storage.getBrowsableStations('Rio de Janeiro'))!.map((s) => s.id), ['b']);
+      expect((await storage.getBrowsableStations('RJ'))!.map((s) => s.id), ['b']);
 
       SharedPreferences.setMockInitialValues({
         'browsable_stations_json': '{"state":"Rio de Janeiro","stations":[{"id":"a"}]}',
       });
-      expect(await storage.getBrowsableStations('Rio de Janeiro'), isNull);
+      expect(await storage.getBrowsableStations('RJ'), isNull);
     });
   });
 

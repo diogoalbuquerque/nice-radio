@@ -1,5 +1,4 @@
-// App version, manual state picker (the fallback path when automatic
-// location detection was skipped or failed), and the data usage counter
+// App version, the chosen place (changed in `PlaceScreen`), and the data usage counter
 // with its reset button.
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -8,28 +7,20 @@ import 'package:package_info_plus/package_info_plus.dart';
 
 import '../l10n/l10n.dart';
 import '../providers/platform_services_provider.dart';
-import '../providers/player_provider.dart';
 import '../providers/settings_provider.dart';
 import '../services/analytics_service.dart';
 import '../services/review_service.dart';
 import '../theme/app_theme.dart';
-import '../utils/brazilian_states.dart';
+import '../utils/places.dart';
 import '../widgets/about_sheet.dart';
-import '../widgets/choice_pill.dart';
 import '../widgets/section_card.dart';
+import 'place_screen.dart';
 
-class SettingsScreen extends ConsumerStatefulWidget {
+class SettingsScreen extends ConsumerWidget {
   const SettingsScreen({super.key});
 
   @override
-  ConsumerState<SettingsScreen> createState() => _SettingsScreenState();
-}
-
-class _SettingsScreenState extends ConsumerState<SettingsScreen> {
-  bool _statePickerOpen = false;
-
-  @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final settingsAsync = ref.watch(settingsProvider);
     final notifier = ref.read(settingsProvider.notifier);
 
@@ -58,68 +49,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                 data: (settings) => ListView(
                   padding: const EdgeInsets.fromLTRB(22, 18, 22, 28),
                   children: [
-                    _SettingsCard(
-                      label: context.l10n.stateLabel,
-                      children: [
-                        Row(
-                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                          children: [
-                            Expanded(
-                              child: Text(
-                                settings.selectedState ?? context.l10n.noStateChosen,
-                                style: const TextStyle(fontSize: 19, fontWeight: FontWeight.bold),
-                              ),
-                            ),
-                            const SizedBox(width: 8),
-                            TextButton(
-                              onPressed: () {
-                                ref.trackTap('state_picker_toggle');
-                                setState(() => _statePickerOpen = !_statePickerOpen);
-                              },
-                              style: TextButton.styleFrom(
-                                backgroundColor: AppColors.subtleBackground,
-                                foregroundColor: AppColors.primary,
-                                padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-                              ),
-                              child: Text(_statePickerOpen ? context.l10n.close : context.l10n.change, style: const TextStyle(fontWeight: FontWeight.bold)),
-                            ),
-                          ],
-                        ),
-                        if (_statePickerOpen) ...[
-                          const SizedBox(height: 10),
-                          ...BrazilianStates.all.map((uf) {
-                            final selected = uf.name == settings.selectedState;
-                            return Padding(
-                              padding: const EdgeInsets.only(bottom: 8),
-                              // Without this, each pill would shrink-wrap
-                              // to its own label's width (short names like
-                              // "Acre" ending up tiny, "Mato Grosso do Sul"
-                              // huge) — forcing full width keeps every
-                              // state pill the same size.
-                              child: SizedBox(
-                                width: double.infinity,
-                                child: ChoicePill(
-                                  label: uf.name,
-                                  selected: selected,
-                                  trailing: selected ? const Icon(Icons.check, color: Colors.white, size: 18) : null,
-                                  onTap: () {
-                                    notifier.selectState(uf.name);
-                                    // A stale "Rádio não disponível" banner
-                                    // belongs to the previous state's
-                                    // station — see PlayerNotifier
-                                    // .clearError's own doc for why picking
-                                    // a new state clears it, reported
-                                    // directly.
-                                    ref.read(playerProvider.notifier).clearError();
-                                    setState(() => _statePickerOpen = false);
-                                  },
-                                ),
-                              ),
-                            );
-                          }),
-                        ],
-                      ],
-                    ),
+                    _PlaceCard(code: settings.selectedState),
                     const SizedBox(height: 16),
                     _DataUsageCard(
                       dataUsedBytes: settings.dataUsedBytes,
@@ -140,6 +70,51 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
           ],
         ),
       ),
+    );
+  }
+}
+
+/// The chosen place and the way to change it.
+class _PlaceCard extends ConsumerWidget {
+  final String? code;
+
+  const _PlaceCard({required this.code});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final code = this.code;
+    final flag = Places.countryOf(code)?.flag;
+    return _SettingsCard(
+      label: context.l10n.stateLabel,
+      children: [
+        Row(
+          children: [
+            if (flag != null) ...[
+              ExcludeSemantics(child: Text(flag, style: const TextStyle(fontSize: 28))),
+              const SizedBox(width: 12),
+            ],
+            Expanded(
+              child: Text(
+                code == null ? context.l10n.noStateChosen : Places.fullLabel(code, context.l10n.localeName),
+                style: const TextStyle(fontSize: 19, fontWeight: FontWeight.bold),
+              ),
+            ),
+            const SizedBox(width: 8),
+            TextButton(
+              onPressed: () {
+                ref.trackTap('state_picker_open');
+                Navigator.of(context).push(PlaceScreen.route());
+              },
+              style: TextButton.styleFrom(
+                backgroundColor: AppColors.subtleBackground,
+                foregroundColor: AppColors.primary,
+                padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+              ),
+              child: Text(context.l10n.change, style: const TextStyle(fontWeight: FontWeight.bold)),
+            ),
+          ],
+        ),
+      ],
     );
   }
 }

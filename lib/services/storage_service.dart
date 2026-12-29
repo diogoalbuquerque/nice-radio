@@ -22,6 +22,7 @@ import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/radio_station.dart';
+import '../utils/places.dart';
 
 class StorageService {
   static const _keyFavoriteIds = 'favorite_station_ids';
@@ -56,9 +57,11 @@ class StorageService {
     await prefs.setStringList(_keyFavoriteIds, ids.toList());
   }
 
+  /// Code of the chosen place (see `utils/places.dart`). Versions up to 1.1.1
+  /// saved the state's name, hence `fromSaved` here and in [getBrowsableStations].
   Future<String?> getSelectedState() async {
     final prefs = await _prefs;
-    return prefs.getString(_keySelectedState);
+    return Places.fromSaved(prefs.getString(_keySelectedState));
   }
 
   Future<void> setSelectedState(String state) async {
@@ -141,7 +144,7 @@ class StorageService {
     if (raw == null) return null;
     try {
       final map = jsonDecode(raw) as Map<String, dynamic>;
-      if (map['state'] != state) return null;
+      if (Places.fromSaved(map['state'] as String?) != state) return null;
       final stations = <RadioStation>[
         for (final item in map['stations'] as List)
           ?RadioStation.fromCache(item as Map<String, dynamic>),

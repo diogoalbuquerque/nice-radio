@@ -1,6 +1,6 @@
 # Lista de estações
 
-O app baixa a lista de rádios do Brasil e os logos daqui (publicados na
+O app baixa a lista de rádios dos 11 países e os logos daqui (publicados na
 Cloudflare), não direto da Radio Browser. A pipeline
 `.github/workflows/stations.yml` atualiza tudo **toda segunda-feira** e também
 **na hora** em que você muda `overrides.json` ou `custom_logos/`. No celular, a
@@ -11,13 +11,27 @@ para ele.
 |---|---|---|
 | `overrides.json` | **você** | esconder, renomear, trocar stream, adicionar rádio |
 | `custom_logos/<id>.png` | **você** | logo escolhido por você (ganha do automático) |
-| `lists/<UF>.json` | pipeline | a lista publicada de cada estado |
+| `lists/<código>.json` | pipeline | a lista publicada de cada lugar (ver abaixo) |
+| `lists/regions.json` | pipeline | quantas rádios cada estado de fora do Brasil tem (o app esconde os vazios) |
 | `logos/<id>.png` | pipeline | logos achados automaticamente |
 | `logos_missing.json` | pipeline | rádios sem logo (o app mostra as iniciais) |
 
+## Códigos dos lugares
+
+| Código | O que é |
+|---|---|
+| `SP` | estado do Brasil |
+| `UY` | país inteiro (até 150 rádios, as mais votadas) |
+| `UY-MO`, `US-CA` | estado de outro país (até 50 rádios) |
+
+Fora do Brasil, muita rádio não informa o estado. A pipeline descobre pelo
+rótulo, depois pela cidade no nome da rádio e, por último, pelas coordenadas
+(tabela `tool/cities.json`, dados do [GeoNames](https://www.geonames.org), CC BY
+4.0). As que ficam sem pista aparecem só na lista do país inteiro.
+
 ## Como achar o id de uma rádio
 
-Abra `lists/<UF>.json` (ex.: `lists/SP.json`), procure pelo nome e copie o
+Abra `lists/<código>.json` (ex.: `lists/SP.json`), procure pelo nome e copie o
 valor de `"stationuuid"`.
 
 ## `overrides.json`
@@ -48,7 +62,9 @@ valor de `"stationuuid"`.
 - **stream**: troca o endereço do áudio.
 - **add**: rádio que não existe na Radio Browser. O `id` precisa começar com
   `manual-` e **nunca deve mudar** depois de publicado (as favoritas das
-  pessoas usam o id). `state` é o nome do estado com acento, como na lista acima.
+  pessoas usam o id). `state` é o nome do estado com acento no Brasil
+  (`São Paulo`) ou o código em outros países (`UY`, `US-CA`). Para aparecer no
+  país e no estado, adicione duas vezes, com ids diferentes.
 
 Se o arquivo tiver erro, a pipeline falha e **nada é publicado** — o app segue
 com a lista anterior. O erro aparece em *Actions → Stations* no GitHub.

@@ -12,7 +12,7 @@ class _FakeStationListService extends StationListService {
   _FakeStationListService(this.result);
 
   @override
-  Future<List<RadioStation>> fetchStationsByState(String stateName) async => result;
+  Future<List<RadioStation>> fetchStationsByState(String code) async => result;
 }
 
 RadioStation _station(String id, String name) => RadioStation(
@@ -37,7 +37,7 @@ void main() {
   });
 
   test('falls back to the list saved on the device when the CDN fails', () async {
-    await StorageService().setBrowsableStations('Bahia', [_station('saved', 'Salva 90,1 FM')]);
+    await StorageService().setBrowsableStations('BA', [_station('saved', 'Salva 90,1 FM')]);
 
     expect((await _stations(const [])).map((s) => s.id), ['saved']);
   });

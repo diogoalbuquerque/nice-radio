@@ -20,7 +20,7 @@ import '../providers/settings_provider.dart';
 import '../providers/stations_provider.dart';
 import '../providers/voice_commands_provider.dart';
 import '../services/home_widget_service.dart';
-import '../utils/brazilian_states.dart';
+import '../utils/places.dart';
 import '../utils/station_lists.dart';
 import '../l10n/l10n.dart';
 
@@ -196,8 +196,7 @@ class _QuickActionsSyncState extends ConsumerState<QuickActionsSync> {
     ref.listen<AsyncValue<List<RadioStation>>>(stationsProvider, (previous, next) {
       final stations = next.value;
       if (stations != null && stations.isNotEmpty) {
-        final stateName = ref.read(settingsProvider).value?.selectedState;
-        final abbreviation = BrazilianStates.all.where((uf) => uf.name == stateName).firstOrNull?.abbreviation;
+        final abbreviation = Places.abbreviation(ref.read(settingsProvider).value?.selectedState);
         ref.read(voiceCommandServiceProvider).cacheStations(stations, stateAbbreviation: abbreviation);
       }
     });

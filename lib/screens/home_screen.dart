@@ -33,6 +33,7 @@ import '../providers/settings_provider.dart';
 import '../providers/stations_provider.dart';
 import '../services/analytics_service.dart';
 import '../theme/app_theme.dart';
+import '../utils/places.dart';
 import '../widgets/choose_station_button.dart';
 import '../widgets/empty_station_card.dart';
 import '../widgets/error_banner.dart';
@@ -46,6 +47,7 @@ import '../widgets/sleep_button.dart';
 import '../widgets/station_card.dart';
 import '../widgets/stations_offline_dialog.dart';
 import '../widgets/volume_card.dart';
+import 'place_screen.dart';
 import 'settings_screen.dart';
 import 'sleep_screen.dart';
 import 'station_list_screen.dart';
@@ -147,9 +149,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> with WidgetsBindingObse
                 isLoading: settingsLoading,
                 onChooseState: () {
                   ref.trackTap('choose_state_open');
-                  Navigator.of(context).push(
-                    MaterialPageRoute(settings: const RouteSettings(name: 'settings'), builder: (_) => const SettingsScreen()),
-                  );
+                  Navigator.of(context).push(PlaceScreen.route());
                 },
               )
             : _HomeContent(
@@ -357,7 +357,7 @@ class _HomeContent extends ConsumerWidget {
               viewMode == StationViewMode.favorites
                   ? context.l10n.foundFavorites(list.length)
                   : (selectedState != null && selectedState.isNotEmpty)
-                      ? context.l10n.foundForState(list.length, selectedState)
+                      ? context.l10n.foundForState(list.length, Places.label(selectedState, context.l10n.localeName))
                       : context.l10n.foundStations(list.length),
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 14, color: AppColors.textSecondary),

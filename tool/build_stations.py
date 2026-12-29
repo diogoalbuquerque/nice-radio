@@ -7,16 +7,21 @@ touches stations/overrides.json or stations/custom_logos/). Locally:
 
 Steps:
   1. validate stations/overrides.json (fails before any network call);
-  2. list each state's stations from Radio Browser (same query the app used),
-     dropping the ones its substring search pulls in from other states;
+  2. list each Brazilian state's stations from Radio Browser (same query the app
+     used), dropping the ones its substring search pulls in from other states,
+     then each other country's (one request per country, split into regions here);
   3. apply the overrides (hide / rename / stream / add);
   4. find a logo for every station, into stations/logos/<id>.png (incremental;
      stations/custom_logos/<id>.png always wins);
-  5. write stations/lists/<UF>.json (committed: the weekly diff) and, with
-     --site, the folder that gets deployed: v1/<UF>.json + v1/logos/<id>-<hash>.png,
+  5. write stations/lists/<code>.json (committed: the weekly diff) and, with
+     --site, the folder that gets deployed: v1/<code>.json + v1/logos/<id>-<hash>.png,
      plus robots.txt (blocks search engines) and favicon.ico (the app icon).
 
-Safety: a state whose listing failed, or shrank below half of what is
+List codes: a Brazilian state is its bare UF ("SP", what installed apps ask for),
+a country is its ISO code ("UY") and a region is "<country>-<region>" ("US-CA"),
+prefixed because bare US codes (PA, SC, MA, AL...) are also Brazilian UFs.
+
+Safety: a list whose listing failed, or shrank below half of what is
 published, keeps its published stations (overrides still apply), so one bad
 Radio Browser day never empties the app. Logos are only deleted after a
 complete listing.
@@ -38,11 +43,13 @@ import hashlib
 import io
 import ipaddress
 import json
+import math
 import os
 import shutil
 import socket
 import ssl
 import sys
+import time
 import unicodedata
 import urllib.parse
 import urllib.request
@@ -70,7 +77,7 @@ MANUAL_PREFIX = "manual-"
 # Fields the app reads (`RadioStation.fromJson`); order is Radio Browser's votes ranking,
 # which the app's dedupe relies on ("keep the first = most voted").
 FIELDS = ("stationuuid", "name", "url", "url_resolved", "favicon", "tags", "state", "bitrate")
-# Same names and UFs as lib/utils/brazilian_states.dart.
+# Same names and UFs as lib/utils/places.dart.
 STATES = {
     "Acre": "AC", "Alagoas": "AL", "Amapá": "AP", "Amazonas": "AM", "Bahia": "BA", "Ceará": "CE",
     "Distrito Federal": "DF", "Espírito Santo": "ES", "Goiás": "GO", "Maranhão": "MA",
@@ -79,6 +86,106 @@ STATES = {
     "Rio Grande do Norte": "RN", "Rio Grande do Sul": "RS", "Rondônia": "RO", "Roraima": "RR",
     "Santa Catarina": "SC", "São Paulo": "SP", "Sergipe": "SE", "Tocantins": "TO",
 }
+# Countries other than Brazil, one country-wide list each. ISO code -> name.
+# Same codes as lib/utils/places.dart. Careful when adding one: Spain (ES) and Peru (PE)
+# are also Brazilian UFs and would overwrite those files.
+COUNTRIES = {
+    "AR": "Argentina", "BO": "Bolivia", "CL": "Chile", "EC": "Ecuador", "US": "United States",
+    "MX": "Mexico", "PT": "Portugal", "GB": "United Kingdom", "UY": "Uruguay", "VE": "Venezuela",
+}
+# Region names as Radio Browser labels them -> ISO 3166-2 code. Same codes as lib/utils/places.dart.
+# Outside the US and Mexico most stations carry no label, hence [region_of]'s other clues; the ones
+# with no clue at all are only in the country-wide list.
+REGIONS = {
+    "US": {
+        "Alabama": "AL", "Alaska": "AK", "Arizona": "AZ", "Arkansas": "AR", "California": "CA",
+        "Colorado": "CO", "Connecticut": "CT", "Delaware": "DE", "District of Columbia": "DC",
+        "Florida": "FL", "Georgia": "GA", "Hawaii": "HI", "Idaho": "ID", "Illinois": "IL",
+        "Indiana": "IN", "Iowa": "IA", "Kansas": "KS", "Kentucky": "KY", "Louisiana": "LA",
+        "Maine": "ME", "Maryland": "MD", "Massachusetts": "MA", "Michigan": "MI", "Minnesota": "MN",
+        "Mississippi": "MS", "Missouri": "MO", "Montana": "MT", "Nebraska": "NE", "Nevada": "NV",
+        "New Hampshire": "NH", "New Jersey": "NJ", "New Mexico": "NM", "New York": "NY",
+        "North Carolina": "NC", "North Dakota": "ND", "Ohio": "OH", "Oklahoma": "OK", "Oregon": "OR",
+        "Pennsylvania": "PA", "Rhode Island": "RI", "South Carolina": "SC", "South Dakota": "SD",
+        "Tennessee": "TN", "Texas": "TX", "Utah": "UT", "Vermont": "VT", "Virginia": "VA",
+        "Washington": "WA", "West Virginia": "WV", "Wisconsin": "WI", "Wyoming": "WY",
+    },
+    # Radio Browser's official names.
+    "MX": {
+        "Aguascalientes": "AGU", "Baja California": "BCN", "Baja California Sur": "BCS",
+        "Campeche": "CAM", "Chiapas": "CHP", "Chihuahua": "CHH", "Ciudad de México": "CMX",
+        "Coahuila de Zaragoza": "COA", "Colima": "COL", "Durango": "DUR", "Guanajuato": "GUA",
+        "Guerrero": "GRO", "Hidalgo": "HID", "Jalisco": "JAL", "México": "MEX",
+        "Michoacán de Ocampo": "MIC", "Morelos": "MOR", "Nayarit": "NAY", "Nuevo León": "NLE",
+        "Oaxaca": "OAX", "Puebla": "PUE", "Querétaro": "QUE", "Quintana Roo": "ROO",
+        "San Luis Potosí": "SLP", "Sinaloa": "SIN", "Sonora": "SON", "Tabasco": "TAB",
+        "Tamaulipas": "TAM", "Tlaxcala": "TLA", "Veracruz de Ignacio de la Llave": "VER",
+        "Yucatán": "YUC", "Zacatecas": "ZAC",
+    },
+    "AR": {
+        "Salta": "A", "Buenos Aires": "B", "Ciudad Autónoma de Buenos Aires": "C", "San Luis": "D",
+        "Entre Ríos": "E", "La Rioja": "F", "Santiago del Estero": "G", "Chaco": "H",
+        "San Juan": "J", "Catamarca": "K", "La Pampa": "L", "Mendoza": "M", "Misiones": "N",
+        "Formosa": "P", "Neuquén": "Q", "Río Negro": "R", "Santa Fe": "S", "Tucumán": "T",
+        "Chubut": "U", "Tierra del Fuego": "V", "Corrientes": "W", "Córdoba": "X", "Jujuy": "Y",
+        "Santa Cruz": "Z",
+    },
+    "BO": {
+        "El Beni": "B", "Cochabamba": "C", "Chuquisaca": "H", "La Paz": "L", "Pando": "N",
+        "Oruro": "O", "Potosí": "P", "Santa Cruz": "S", "Tarija": "T",
+    },
+    "CL": {
+        "Aisén del General Carlos Ibañez del Campo": "AI", "Antofagasta": "AN",
+        "Arica y Parinacota": "AP", "La Araucanía": "AR", "Atacama": "AT", "Biobío": "BI",
+        "Coquimbo": "CO", "Libertador General Bernardo O'Higgins": "LI", "Los Lagos": "LL",
+        "Los Ríos": "LR", "Magallanes": "MA", "Maule": "ML", "Ñuble": "NB",
+        "Región Metropolitana de Santiago": "RM", "Tarapacá": "TA", "Valparaíso": "VS",
+    },
+    "EC": {
+        "Azuay": "A", "Bolívar": "B", "Carchi": "C", "Orellana": "D", "Esmeraldas": "E",
+        "Cañar": "F", "Guayas": "G", "Chimborazo": "H", "Imbabura": "I", "Loja": "L", "Manabí": "M",
+        "Napo": "N", "El Oro": "O", "Pichincha": "P", "Los Ríos": "R", "Morona Santiago": "S",
+        "Santo Domingo de los Tsáchilas": "SD", "Santa Elena": "SE", "Tungurahua": "T",
+        "Sucumbíos": "U", "Galápagos": "W", "Cotopaxi": "X", "Pastaza": "Y",
+        "Zamora Chinchipe": "Z",
+    },
+    "PT": {
+        "Aveiro": "01", "Beja": "02", "Braga": "03", "Bragança": "04", "Castelo Branco": "05",
+        "Coimbra": "06", "Évora": "07", "Faro": "08", "Guarda": "09", "Leiria": "10",
+        "Lisboa": "11", "Portalegre": "12", "Porto": "13", "Santarém": "14", "Setúbal": "15",
+        "Viana do Castelo": "16", "Vila Real": "17", "Viseu": "18",
+        "Região Autónoma dos Açores": "20", "Região Autónoma da Madeira": "30",
+    },
+    "GB": {
+        "England": "ENG", "Scotland": "SCT", "Wales": "WLS", "Northern Ireland": "NIR",
+    },
+    "UY": {
+        "Artigas": "AR", "Canelones": "CA", "Cerro Largo": "CL", "Colonia": "CO", "Durazno": "DU",
+        "Florida": "FD", "Flores": "FS", "Lavalleja": "LA", "Maldonado": "MA", "Montevideo": "MO",
+        "Paysandú": "PA", "Río Negro": "RN", "Rocha": "RO", "Rivera": "RV", "Salto": "SA",
+        "San José": "SJ", "Soriano": "SO", "Tacuarembó": "TA", "Treinta y Tres": "TT",
+    },
+    "VE": {
+        "Distrito Capital": "A", "Anzoátegui": "B", "Apure": "C", "Aragua": "D", "Barinas": "E",
+        "Bolívar": "F", "Carabobo": "G", "Cojedes": "H", "Falcón": "I", "Guárico": "J", "Lara": "K",
+        "Mérida": "L", "Miranda": "M", "Monagas": "N", "Nueva Esparta": "O", "Portuguesa": "P",
+        "Sucre": "R", "Táchira": "S", "Trujillo": "T", "Yaracuy": "U", "Zulia": "V",
+        "La Guaira": "X", "Delta Amacuro": "Y", "Amazonas": "Z",
+    },
+}
+# Radio Browser labels UK stations by county or council area. Welsh ones carry a "[... GB-XXX]"
+# suffix; these are the Scottish and Northern Irish ones, and anything else is England.
+UK_AREAS = {
+    "SCT": """aberdeen|aberdeenshire|angus|argyll and bute|clackmannanshire|dumfries and galloway|dundee|
+        ayrshire|dunbartonshire|lothian|midlothian|edinburgh|eilean siar|falkirk|fife|glasgow|highland|
+        inverclyde|moray|lanarkshire|orkney|perth and kinross|renfrewshire|scottish borders|shetland|stirling""",
+    "NIR": "antrim|armagh|belfast|causeway|derry|fermanagh|lisburn|mid ulster|newry|ards and north down",
+}
+# City -> region, for stations without a label. From GeoNames (geonames.org, CC BY 4.0), cities over
+# 15,000 people: [name, latitude, longitude, region code].
+CITIES = json.loads((ROOT / "tool" / "cities.json").read_text(encoding="utf-8"))
+MAX_COUNTRY = 150  # stations in a country-wide list: small download, still scrollable
+MAX_REGION = 50
 APP_ICON = ROOT / "assets" / "icon" / "icon.png"
 # The data is for the app, not for search engines.
 ROBOTS = "User-agent: *\nDisallow: /\n"
@@ -90,6 +197,11 @@ HEADERS = """\
 /v1/logos/*
   Cache-Control: public, max-age=31536000, immutable
 """
+
+
+# What `add` entries name in 'state' -> list file: Brazilian states by name, the rest by code.
+LIST_CODES = {**STATES, **{c: c for c in COUNTRIES},
+              **{f"{c}-{r}": f"{c}-{r}" for c, regions in REGIONS.items() for r in regions.values()}}
 
 
 def is_http(url):
@@ -129,8 +241,9 @@ def validate_overrides(o):
         elif sid in seen:
             errors.append(f"{where}: id '{sid}' is repeated")
         seen.add(sid)
-        if entry.get("state") not in STATES:
-            errors.append(f"{where}: 'state' must be one of the state names, e.g. 'São Paulo'")
+        if entry.get("state") not in LIST_CODES:
+            errors.append(f"{where}: 'state' must be a Brazilian state name ('São Paulo') "
+                          "or a list code of another country ('UY', 'US-CA')")
         if not isinstance(entry.get("name"), str) or not entry["name"].strip():
             errors.append(f"{where}: 'name' is required")
         if not is_http(entry.get("stream")):
@@ -190,6 +303,12 @@ def keep_in_state(stations, state):
 # Words that say nothing about which station it is.
 GENERIC = set("radio fm am mhz khz web brasil brazil rio sao santa nova novo de da do das dos e "
               "the aac mp3 hd live ao vivo".split()) | {uf.lower() for uf in STATES.values()}
+# The same for the other countries. Kept apart so Brazil's lists don't change.
+GENERIC_ABROAD = GENERIC | set(
+    "la el los las del y en san vivo online estacion emisora stereo of and in new city station music "
+    "argentina buenos aires bolivia chile santiago ecuador quito guayaquil mexico portugal lisboa porto "
+    "uk london uruguay montevideo venezuela caracas usa".split()) | {
+    code.lower() for regions in REGIONS.values() for code in regions.values()}
 
 
 def _fm_frequency(name):
@@ -201,14 +320,18 @@ def _fm_frequency(name):
     return None
 
 
-def dedupe_by_frequency(stations):
+def dedupe_by_frequency(stations, abroad=False):
     """Drops a station when an earlier (more voted) one in the same state has the same FM frequency
     and shares a meaningful name word: "Melodia FM 97.5" and "Rádio Melodia 97.5 FM" are one station,
-    while "Rádio Seabra FM 104.9" and "Rádio Novo Amanhecer 104.9 FM" (two cities) stay apart."""
+    while "Rádio Seabra FM 104.9" and "Rádio Novo Amanhecer 104.9 FM" (two cities) stay apart.
+
+    [abroad] compares only the text before " - ": Mexican names end in the owner ("La Mejor
+    Cuernavaca - 97.3 FM - XHVZ-FM - MVS Radio"), which merged unrelated cities."""
     kept, seen = [], {}
     for s in stations:
         freq = _fm_frequency(s.get("name"))
-        words = {w for w in _words(s.get("name")).split() if not w.isdigit() and w not in GENERIC}
+        name = (s.get("name") or "").split(" - ")[0] if abroad else s.get("name")
+        words = {w for w in _words(name).split() if not w.isdigit() and w not in (GENERIC_ABROAD if abroad else GENERIC)}
         if freq and any(words & other for other in seen.get(freq, [])):
             continue
         if freq:
@@ -217,10 +340,71 @@ def dedupe_by_frequency(stations):
     return kept
 
 
-def choose_base(fresh, published):
+def _city_regions(code):
+    """Normalized city name -> region. A name found in two regions says nothing, so it is left out."""
+    found = {}
+    for name, _, _, region in CITIES.get(code, []):
+        found.setdefault(_words(name), set()).add(region)
+    return {name: regions.pop() for name, regions in found.items() if len(regions) == 1 and len(name) > 6}
+
+
+def _uk_nation(label):
+    if "[" in label or _words("wales") in _words(label):
+        return "WLS"
+    if _words("northern ireland") in _words(label):
+        return "NIR"
+    for nation, areas in UK_AREAS.items():
+        if any(_words(area) in _words(label) for area in areas.split("|")):
+            return nation
+    return "SCT" if _words("scotland") in _words(label) else "ENG"
+
+
+def region_finder(code, stations):
+    """A function giving a station's region code (or None): from its label, else from the one city
+    its name mentions, else from the city nearest to its coordinates.
+
+    Coordinates shared by 3+ stations are ignored: they are the middle of the country, typed in by
+    people who didn't know the place (316 Venezuelan stations sit on one spot of the Amazon)."""
+    labels = {_words(name): r for name, r in REGIONS[code].items()}
+    cities = _city_regions(code)
+    spots = Counter((s.get("geo_lat"), s.get("geo_long")) for s in stations)
+
+    def find(s):
+        label = (s.get("state") or "").strip()
+        if label:
+            return _uk_nation(label) if code == "GB" else labels.get(_words(label))
+        name = _words(s.get("name"))
+        named = {region for city, region in cities.items() if city in name}
+        if len(named) == 1:
+            return named.pop()
+        lat, lon = s.get("geo_lat"), s.get("geo_long")
+        if lat is None or lon is None or spots[lat, lon] > 2 or not CITIES.get(code):
+            return None
+        shrink = math.cos(math.radians(lat))  # a degree of longitude is shorter away from the equator
+        distance, region = min((math.hypot(la - lat, (lo - lon) * shrink), r) for _, la, lo, r in CITIES[code])
+        return region if distance < 1 else None  # ~110 km: farther than that it is not in the country
+
+    return find
+
+
+def split_country(code, stations):
+    """{list code: stations} for a country: its country-wide list (most voted first) and one per
+    region. A station whose region is known can be in both."""
+    lists = {code: [], **{f"{code}-{r}": [] for r in REGIONS[code].values()}}
+    find = region_finder(code, stations)
+    for s in stations:
+        lists[code].append(s)
+        region = find(s)
+        if region:
+            lists[f"{code}-{region}"].append(s)
+    return {k: dedupe_by_frequency(v, abroad=True)[:MAX_COUNTRY if k == code else MAX_REGION]
+            for k, v in lists.items()}
+
+
+def choose_base(fresh, published, min_keep=MIN_KEEP):
     """Fresh Radio Browser list, or the published one when the fetch failed or shrank a lot."""
     published = [s for s in published if not s["stationuuid"].startswith(MANUAL_PREFIX)]
-    if fresh is None or len(fresh) < MIN_KEEP * len(published):
+    if fresh is None or len(fresh) < min_keep * len(published):
         return published, False
     return fresh, True
 
@@ -266,20 +450,43 @@ def get(url, limit=3_000_000, timeout=8):
     _check_public(url)
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with _OPENER.open(req, timeout=timeout) as r:
-        return r.read(limit), r.headers.get("content-type", "")
+        return _read(r, limit, timeout * 4), r.headers.get("content-type", "")
+
+
+def _read(response, limit, seconds):
+    """Up to [limit] bytes within [seconds] in total. The socket timeout only covers each read: a
+    "logo" that is really a live stream, or a trickling server, would hold the build for good."""
+    deadline = time.monotonic() + seconds
+    data = b""
+    while len(data) < limit and (chunk := response.read1(min(65536, limit - len(data)))):
+        data += chunk
+        if time.monotonic() > deadline:
+            raise TimeoutError("too slow")
+    return data
+
+
+def _search(label, max_bytes, **query):
+    """Radio Browser's working stations matching [query], most voted first; None when every mirror failed."""
+    qs = urllib.parse.urlencode({**query, "order": "votes", "reverse": "true", "hidebroken": "true"})
+    for host in MIRRORS:
+        try:
+            data, _ = get(f"https://{host}/json/stations/search?{qs}", limit=max_bytes, timeout=30)
+            return [s for s in json.loads(data) if s.get("stationuuid")]
+        except Exception:
+            continue
+    print(f"::warning::could not list {label}; keeping its published stations", file=sys.stderr)
+    return None
 
 
 def fetch_state(name):
-    qs = urllib.parse.urlencode({"country": "Brazil", "state": name, "limit": 100, "order": "votes",
-                                 "reverse": "true", "hidebroken": "true"})
-    for host in MIRRORS:
-        try:
-            data, _ = get(f"https://{host}/json/stations/search?{qs}", limit=20_000_000, timeout=30)
-            return keep_in_state([s for s in json.loads(data) if s.get("stationuuid")], name)
-        except Exception:
-            continue
-    print(f"::warning::could not list {name}; keeping its published stations", file=sys.stderr)
-    return None
+    found = _search(name, 20_000_000, country="Brazil", state=name, limit=100)
+    return None if found is None else keep_in_state(found, name)
+
+
+def fetch_country(code):
+    # The whole country in one request (the US is ~15 MB): cheaper than one per region.
+    found = _search(COUNTRIES[code], 60_000_000, countrycode=code, limit=30000)
+    return None if found is None else split_country(code, found)
 
 
 def to_png(raw):
@@ -295,6 +502,8 @@ def to_png(raw):
             img.draft("RGB", (SIZE, SIZE))  # JPEG: decode straight at a reduced scale
             img = img.convert("RGBA")
             img.thumbnail((SIZE, SIZE), Image.LANCZOS)
+            # 256 colours: about a third of the bytes, no visible difference at this size.
+            img = img.quantize(256, method=Image.Quantize.FASTOCTREE)
         out = io.BytesIO()
         img.save(out, "PNG", optimize=True)
         return out.getvalue()
@@ -380,7 +589,7 @@ def update_logos(stations, complete, retry):
 
     stats = Counter()
     missing = set()
-    with ThreadPoolExecutor(16) as ex:
+    with ThreadPoolExecutor(32) as ex:
         for uid, status in ex.map(work, stations):
             stats[status] += 1
             if status == "miss":
@@ -442,20 +651,32 @@ def main():
 
     with ThreadPoolExecutor(6) as ex:
         fresh = dict(zip(STATES, ex.map(fetch_state, STATES)))
+        fresh = {k: v if v is None else dedupe_by_frequency(v) for k, v in fresh.items()}
+        for code, found in zip(COUNTRIES, ex.map(fetch_country, COUNTRIES)):
+            fresh.update({k: None for k in LIST_CODES if k.split("-")[0] == code} if found is None else found)
 
     lists = {}
     complete = True
-    for state, uf in STATES.items():
-        path = LISTS / f"{uf}.json"
+    kept = set()  # countries whose published lists stay, regions included
+    for state, code in LIST_CODES.items():
+        path = LISTS / f"{code}.json"
         published = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
-        base, ok = choose_base(fresh[state], published)
-        if not ok and fresh[state] is not None:
-            print(f"::warning::{state}: Radio Browser returned {len(fresh[state])} stations, "
-                  f"published has {len(published)}; keeping the published ones")
+        country, _, region = code.partition("-")
+        if region:
+            # The country's verdict: a region with 2 stations "halves" when one of them leaves.
+            base, ok = choose_base(None if country in kept else fresh[state], published, min_keep=0)
+        else:
+            base, ok = choose_base(fresh[state], published)
+        if not ok and not region:
+            kept.add(code)
+            if fresh[state] is not None:
+                print(f"::warning::{state}: Radio Browser returned {len(fresh[state])} stations, "
+                      f"published has {len(published)}; keeping the published ones")
         complete &= ok
-        lists[state] = apply_overrides(state, dedupe_by_frequency(base), overrides)
+        lists[state] = apply_overrides(state, base, overrides)
 
-    every = [s for stations in lists.values() for s in stations]
+    # By id: a US/Mexican station is in its region's list and maybe in the country's too.
+    every = list({s["stationuuid"]: s for stations in lists.values() for s in stations}.values())
     if not every:
         sys.exit("no stations at all (offline?); nothing changed")
     for sid in unknown_ids(overrides, {s["stationuuid"] for s in every}
@@ -473,7 +694,7 @@ def main():
         (args.site / "_headers").write_text(HEADERS, encoding="utf-8")
         (args.site / "robots.txt").write_text(ROBOTS, encoding="utf-8")
         write_favicon(args.site / "favicon.ico")
-    for state, uf in STATES.items():
+    for state, code in LIST_CODES.items():
         published = []
         for s in lists[state]:
             entry = {k: s.get(k, "") for k in FIELDS}
@@ -486,10 +707,17 @@ def main():
                     shutil.copyfile(logo, site_logos / name)
             published.append(entry)
         text = json.dumps(published, ensure_ascii=False, indent=1) + "\n"
-        (LISTS / f"{uf}.json").write_text(text, encoding="utf-8")
+        (LISTS / f"{code}.json").write_text(text, encoding="utf-8")
         if args.site:
-            (args.site / "v1" / f"{uf}.json").write_text(text, encoding="utf-8")
-    print(f"{len(every)} stations in {len(STATES)} states")
+            (args.site / "v1" / f"{code}.json").write_text(text, encoding="utf-8")
+    # How many stations each region has, so the app only offers the ones with something to play.
+    counts = {c: {code: len(lists[code]) for code in LIST_CODES.values() if code.startswith(f"{c}-") and lists[code]}
+              for c in COUNTRIES}
+    text = json.dumps(counts, indent=1) + "\n"
+    (LISTS / "regions.json").write_text(text, encoding="utf-8")
+    if args.site:
+        (args.site / "v1" / "regions.json").write_text(text, encoding="utf-8")
+    print(f"{len(every)} stations in {len(lists)} lists")
 
 
 if __name__ == "__main__":

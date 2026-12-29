@@ -79,8 +79,7 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
-  /// and GlobalWidgetsLocalizations.delegate.
+  /// GlobalMaterialLocalizations.delegates.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
@@ -88,9 +87,7 @@ abstract class AppLocalizations {
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
         delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegates,
       ];
 
   /// A list of this localizations delegate's supported locales.
@@ -123,12 +120,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Nenhum escolhido'**
   String get noStateChosen;
-
-  /// No description provided for @close.
-  ///
-  /// In pt, this message translates to:
-  /// **'Fechar'**
-  String get close;
 
   /// No description provided for @change.
   ///
@@ -196,11 +187,59 @@ abstract class AppLocalizations {
   /// **'Permitir localização'**
   String get allowLocation;
 
-  /// No description provided for @chooseLater.
+  /// No description provided for @chooseFromList.
   ///
   /// In pt, this message translates to:
-  /// **'Agora não, escolher depois'**
-  String get chooseLater;
+  /// **'Escolher na lista'**
+  String get chooseFromList;
+
+  /// No description provided for @areYouHere.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você está aqui?'**
+  String get areYouHere;
+
+  /// No description provided for @yesHere.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sim'**
+  String get yesHere;
+
+  /// No description provided for @noOtherPlace.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não, escolher outro lugar'**
+  String get noOtherPlace;
+
+  /// No description provided for @whichCountry.
+  ///
+  /// In pt, this message translates to:
+  /// **'Em que país você está?'**
+  String get whichCountry;
+
+  /// No description provided for @whichState.
+  ///
+  /// In pt, this message translates to:
+  /// **'Qual é o seu estado?'**
+  String get whichState;
+
+  /// No description provided for @whichRegion.
+  ///
+  /// In pt, this message translates to:
+  /// **'Qual é a sua região?'**
+  String get whichRegion;
+
+  /// No description provided for @wholeCountry.
+  ///
+  /// In pt, this message translates to:
+  /// **'Todo o país'**
+  String get wholeCountry;
+
+  /// No description provided for @changeCountry.
+  ///
+  /// In pt, this message translates to:
+  /// **'Trocar país'**
+  String get changeCountry;
 
   /// No description provided for @lightModeOn.
   ///
@@ -463,7 +502,7 @@ abstract class AppLocalizations {
   /// No description provided for @unknownStateMessage.
   ///
   /// In pt, this message translates to:
-  /// **'Escolha o seu estado para vermos as rádios da sua região.'**
+  /// **'Escolha o seu país e o seu estado para vermos as rádios da sua região.'**
   String get unknownStateMessage;
 
   /// No description provided for @chooseMyState.

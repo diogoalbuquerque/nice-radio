@@ -226,7 +226,7 @@
         <strong>Sem cadastro</strong><span>Nada de login, nome, e-mail ou telefone.</span></a></li>
       <li><a class="preset" href="#o-que-usamos">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-        <strong>Localização, uma vez</strong><span>Só para achar seu estado. Não é gravada.</span></a></li>
+        <strong>Localização, uma vez</strong><span>Só para achar seu país e estado. Não é gravada.</span></a></li>
       <li><a class="preset" href="#nao-fazemos">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 3l18 18"/></svg>
         <strong>Sem anúncios</strong><span>Seus dados nunca são vendidos.</span></a></li>
@@ -261,15 +261,15 @@
           <span class="tag opt">Opcional</span>
           <h3>Localização aproximada</h3>
           <p>Na primeira abertura, o app pede permissão de localização aproximada e a usa <strong>uma única
-          vez</strong> para descobrir seu estado. As coordenadas ficam só na memória do aparelho: não são
-          gravadas nem enviadas por nós a nenhum servidor. O estado encontrado fica salvo no aparelho, e o nome dele
+          vez</strong> para descobrir seu país e estado. As coordenadas ficam só na memória do aparelho: não são
+          gravadas nem enviadas por nós a nenhum servidor. O lugar que você confirma fica salvo no aparelho e
           entra nas estatísticas de uso (seção 4).</p>
         </article>
         <article class="card">
           <span class="tag">Sempre</span>
           <h3>Lista de rádios</h3>
           <p>O app baixa a lista de rádios e os logos do servidor do próprio Nice Radio (hospedado na
-          Cloudflare), pedindo apenas a <strong>sigla do estado</strong> (por exemplo, SP). A lista é montada
+          Cloudflare), pedindo apenas a <strong>sigla do lugar</strong> (por exemplo, SP para São Paulo ou UY para o Uruguai). A lista é montada
           toda semana a partir do catálogo público Radio Browser, sem nenhum dado seu.</p>
         </article>
         <article class="card">
@@ -287,8 +287,8 @@
       </div>
 
       <div class="callout">
-        <p><strong>Você pode recusar a localização.</strong> Basta escolher seu estado manualmente em
-        Configurações. O aplicativo funciona normalmente nos dois casos.</p>
+        <p><strong>Você pode recusar a localização.</strong> Basta escolher seu país e estado em uma
+        lista, na primeira abertura ou em Configurações. O aplicativo funciona normalmente nos dois casos.</p>
       </div>
 
       <h3>Como a localização vira um estado</h3>
@@ -327,7 +327,7 @@
       <h2>Serviços de terceiros</h2>
 
       <h3>Cloudflare</h3>
-      <p>Hospeda a lista de rádios e os logos que o app baixa. Recebe a sigla do estado e, como em qualquer
+      <p>Hospeda a lista de rádios e os logos que o app baixa. Recebe a sigla do lugar escolhido e, como em qualquer
       conexão com a internet, pode ver o endereço IP do aparelho. Nós não registramos esses acessos. Saiba mais em
       <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a>.</p>
 

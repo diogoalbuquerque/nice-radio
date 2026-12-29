@@ -203,16 +203,20 @@ void main() {
 
   group('browseStateOrder', () {
     test('puts the home state first and keeps every state once', () {
-      final order = browseStateOrder('São Paulo');
-      expect(order.first, 'São Paulo');
+      final order = browseStateOrder('SP');
+      expect(order.first, 'SP');
       expect(order.length, 27);
       expect(order.toSet().length, 27);
     });
 
-    test('keeps the canonical order with no (or an unknown) home state', () {
-      expect(browseStateOrder(null).first, 'Acre');
-      expect(browseStateOrder('Atlântida').length, 27);
-      expect(browseStateOrder('Atlântida').first, 'Acre');
+    test('lists Brazil in the canonical order with no (or an unknown) home', () {
+      expect(browseStateOrder(null).first, 'AC');
+      expect(browseStateOrder('ZZ').length, 27);
+    });
+
+    test('abroad: home, whole country, then only states with stations', () {
+      expect(browseStateOrder('UY-SA', available: {'UY-MO', 'UY-SA', 'AR-X'}), ['UY-SA', 'UY', 'UY-MO']);
+      expect(browseStateOrder('UY').length, 20); // unknown availability keeps all 19
     });
   });
 }
