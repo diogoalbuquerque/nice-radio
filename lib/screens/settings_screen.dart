@@ -83,19 +83,24 @@ class _PlaceCard extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final code = this.code;
-    final flag = Places.countryOf(code)?.flag;
+    final country = Places.countryOf(code);
     return _SettingsCard(
       label: context.l10n.stateLabel,
       children: [
         Row(
           children: [
-            if (flag != null) ...[
-              ExcludeSemantics(child: Text(flag, style: const TextStyle(fontSize: 28))),
+            if (country != null) ...[
+              // The flag alone says the country, so screen readers get its name.
+              Text(
+                country.flag,
+                semanticsLabel: country.name(context.l10n.localeName),
+                style: const TextStyle(fontSize: 28),
+              ),
               const SizedBox(width: 12),
             ],
             Expanded(
               child: Text(
-                code == null ? context.l10n.noStateChosen : Places.fullLabel(code, context.l10n.localeName),
+                code == null ? context.l10n.noStateChosen : Places.label(code, context.l10n.localeName),
                 style: const TextStyle(fontSize: 19, fontWeight: FontWeight.bold),
               ),
             ),
