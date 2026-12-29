@@ -1,23 +1,23 @@
 [
  {
-  "stationuuid": "964704f6-0601-11e8-ae97-52543be04c81",
-  "name": "Nova Brasil FM Brasília, DF (ZYC476, 97,5 MHz)",
-  "url": "http://provisioning.streamtheworld.com/pls/NOVABRASIL_BSBAAC.pls",
-  "url_resolved": "http://27323.live.streamtheworld.com:3690/NOVABRASIL_BSBAAC_SC",
-  "favicon": "",
-  "tags": "brasilia,brazilian music,brazilian pop,mpb",
+  "stationuuid": "4c66701a-2486-421e-87c7-a53879b069c1",
+  "name": "80 Hits Brasil",
+  "url": "https://stm5.painelcast.com:7662/stream",
+  "url_resolved": "https://stm5.painelcast.com:7662/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4c66701a-2486-421e-87c7-a53879b069c1-0ff6cacae7.png",
+  "tags": "1980s,mpb,musica brasileira,oldies",
   "state": "Distrito Federal",
-  "bitrate": 48
+  "bitrate": 64
  },
  {
-  "stationuuid": "2ecd468b-523e-4f35-8f5b-251390b642f0",
-  "name": "Hunter FM - Hits Brasil",
-  "url": "https://live.hunter.fm/hitsbrasil_normal",
-  "url_resolved": "https://live.hunter.fm/hitsbrasil_normal",
-  "favicon": "",
-  "tags": "sertaneja,sertanejo",
+  "stationuuid": "31d064a7-5452-4f7d-8d78-1f5784778f20",
+  "name": "Clube FM 99.1",
+  "url": "https://radio.saopaulo01.com.br:10913/stream",
+  "url_resolved": "https://radio.saopaulo01.com.br:10913/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/31d064a7-5452-4f7d-8d78-1f5784778f20-85c57f7f8d.png",
+  "tags": "hits,pop,popular",
   "state": "Distrito Federal",
-  "bitrate": 0
+  "bitrate": 128
  },
  {
   "stationuuid": "f39f6d0e-a534-4d21-9352-e35e3bdddd48",
@@ -30,14 +30,74 @@
   "bitrate": 0
  },
  {
+  "stationuuid": "dc8c5a9f-8765-4ad3-bb83-f3c52d91b9d8",
+  "name": "Rádio Eixo",
+  "url": "https://hts02.brascast.com:9758/live",
+  "url_resolved": "https://hts02.brascast.com:9758/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dc8c5a9f-8765-4ad3-bb83-f3c52d91b9d8-7a8be9b2a0.png",
+  "tags": "brasília,df,latin,mpb,world",
+  "state": "Distrito Federal",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "2ecd468b-523e-4f35-8f5b-251390b642f0",
+  "name": "Hunter FM - Hits Brasil",
+  "url": "https://live.hunter.fm/hitsbrasil_normal",
+  "url_resolved": "https://live.hunter.fm/hitsbrasil_normal",
+  "favicon": "",
+  "tags": "sertaneja,sertanejo",
+  "state": "Distrito Federal",
+  "bitrate": 0
+ },
+ {
+  "stationuuid": "33629782-ab5b-4654-8012-3e80311b79ab",
+  "name": "Rádio MEC FM",
+  "url": "https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8",
+  "url_resolved": "https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8",
+  "favicon": "",
+  "tags": "",
+  "state": "Distrito Federal",
+  "bitrate": 0
+ },
+ {
+  "stationuuid": "7b1ec735-443e-449a-a9b0-eb144f8deed9",
+  "name": "Hunter.FM - O Canal Pop2K",
+  "url": "https://live.hunter.fm/pop2k_normal",
+  "url_resolved": "https://live.hunter.fm/pop2k_normal",
+  "favicon": "",
+  "tags": "2000s,flashback,pop",
+  "state": "Distrito Federal",
+  "bitrate": 0
+ },
+ {
   "stationuuid": "4f374f52-6938-4954-a10b-4a70f6048ae9",
   "name": "PorDeus.fm",
   "url": "https://stream.zenolive.com/92ptm8uua2zuv.aac",
   "url_resolved": "https://stream.zenolive.com/92ptm8uua2zuv.aac",
   "favicon": "",
-  "tags": "antena 1,band,band news,batista,brasil,brazil,brazilian music,cbn,christian,christian praise&worship,church,cnn,crente,cristão,deus,devotion,evangelica,fiel,fox,gospel,gospel eletronica,gospel music,hillsong,igreja,jesus,jovem pan,louvor,nethel,planetshakers,pop gospel,pordeus,pordeus.fm,prayer,reggae gospel,us,worship",
+  "tags": "antena 1,band,band news,batista,brazilian music,cbn,christian,christian praise&worship,church,cnn,crente,cristão,deus,devotion,evangelica,fiel,fox,gospel,gospel eletronica,gospel music,hillsong,igreja,jesus,jovem pan,louvor,nethel,planetshakers,pop gospel,pordeus,pordeus.fm,prayer,reggae gospel,worship",
   "state": "Distrito Federal",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "962a954d-0601-11e8-ae97-52543be04c81",
+  "name": "Radio Maria Brazil",
+  "url": "http://dreamsiteradiocp.com:8064/stream",
+  "url_resolved": "http://dreamsiteradiocp.com:8064/stream",
+  "favicon": "",
+  "tags": "catholic,christian,talk",
+  "state": "Distrito Federal",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "62fc7998-c591-4d3f-a715-7a14ceef80e8",
+  "name": "Rádio Verde Oliva - Brasília (98.7 FM)",
+  "url": "https://ice.fabricahost.com.br/verdeolivabsb",
+  "url_resolved": "https://ice.fabricahost.com.br/verdeolivabsb",
+  "favicon": "",
+  "tags": "brazilian music,mpb,música popular brasileira",
+  "state": "Distrito Federal",
+  "bitrate": 48
  },
  {
   "stationuuid": "4ac3c8ce-bdfd-4e5b-84e9-f527012dd80b",
@@ -50,12 +110,92 @@
   "bitrate": 0
  },
  {
-  "stationuuid": "95610d19-0cfb-4a98-b2dc-faa27fbec3ec",
-  "name": "Rádio Justiça 104.7 FM",
-  "url": "https://server01.ouvir.radio.br:8036/stream",
-  "url_resolved": "https://server01.ouvir.radio.br:8036/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/95610d19-0cfb-4a98-b2dc-faa27fbec3ec-93e7d42d27.png",
-  "tags": "jornalismo,news,news talk,noticias",
+  "stationuuid": "1485fb07-7889-4bba-bb37-c7f1e576b7da",
+  "name": "ÚNICA - Gospel Music",
+  "url": "https://stm8.painelcast.com:7024/stream",
+  "url_resolved": "https://stm8.painelcast.com:7024/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1485fb07-7889-4bba-bb37-c7f1e576b7da-977b480447.png",
+  "tags": "",
+  "state": "Distrito Federal",
+  "bitrate": 96
+ },
+ {
+  "stationuuid": "7caa8012-4b97-4c34-a4a5-b0e81780546c",
+  "name": "P8 The Anthemz",
+  "url": "https://mais-tuner-replay-production.up.railway.app/live/p8anthemz",
+  "url_resolved": "https://mais-tuner-replay-production.up.railway.app/live/p8anthemz",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7caa8012-4b97-4c34-a4a5-b0e81780546c-b56cd85901.png",
+  "tags": "dance,hits,pop",
+  "state": "Distrito Federal",
+  "bitrate": 135
+ },
+ {
+  "stationuuid": "94a46a1a-bc2b-4364-ae3d-326bff86f4f6",
+  "name": "Rádio Vicente Pires Católica",
+  "url": "https://stm16.srvvox.com.br:7404/stream",
+  "url_resolved": "https://stm16.srvvox.com.br:7404/stream",
+  "favicon": "",
+  "tags": "catholic,católica,música católica,religiosa,religious",
+  "state": "Distrito Federal",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "15a061c6-e985-44ca-aca2-6e5dbb783849",
+  "name": "Rádio GOV",
+  "url": "https://redenacionalderadio-stream.ebc.com.br/ebc/redenacionalderadio/RADIO_GOV-mp4a_212000_eng=20000.m3u8",
+  "url_resolved": "https://redenacionalderadio-stream.ebc.com.br/ebc/redenacionalderadio/RADIO_GOV-mp4a_212000_eng=20000.m3u8",
+  "favicon": "",
+  "tags": "",
+  "state": "Distrito Federal",
+  "bitrate": 0
+ },
+ {
+  "stationuuid": "cd81675a-e51e-4016-8ae8-71c82be9e789",
+  "name": "Rádio Cultura FM 100.9 Brasília DF",
+  "url": "https://ssl1.transmissaodigital.com:20028/live",
+  "url_resolved": "https://ssl1.transmissaodigital.com:20028/live",
+  "favicon": "",
+  "tags": "regional",
+  "state": "Distrito Federal",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "964704f6-0601-11e8-ae97-52543be04c81",
+  "name": "Nova Brasil FM Brasília, DF (ZYC476, 97,5 MHz)",
+  "url": "http://provisioning.streamtheworld.com/pls/NOVABRASIL_BSBAAC.pls",
+  "url_resolved": "http://24493.live.streamtheworld.com/NOVABRASIL_BSBAAC_SC",
+  "favicon": "",
+  "tags": "brasilia,brazilian music,brazilian pop,mpb",
+  "state": "Distrito Federal",
+  "bitrate": 48
+ },
+ {
+  "stationuuid": "3f56258a-731f-4134-85ed-39ba411e74c7",
+  "name": "Rádio Nordeste FM Brasília",
+  "url": "https://centova3.transmissaodigital.com:20018/stream?1771934399261",
+  "url_resolved": "https://centova3.transmissaodigital.com:20018/stream?1771934399261",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3f56258a-731f-4134-85ed-39ba411e74c7-c25d7f2670.png",
+  "tags": "eclética,flashback,forró",
+  "state": "Distrito Federal",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "a3f7425f-da3c-4169-90b4-c63b298ee799",
+  "name": "Sara Brasil FM 99.7 Brasília",
+  "url": "https://hts07.brascast.com:13482/live",
+  "url_resolved": "https://hts07.brascast.com:13482/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a3f7425f-da3c-4169-90b4-c63b298ee799-45ad3d67fa.png",
+  "tags": "",
+  "state": "Distrito Federal",
+  "bitrate": 32
+ },
+ {
+  "stationuuid": "11f394ba-a852-4036-9378-6c3ec2d46033",
+  "name": "Rádio Verde Oliva - Brasília",
+  "url": "https://e-spo-106.fabricahost.com.br/verdeolivabsb?f=1787572727N01M0ST6BAZJKS4H70RRJ44H20H",
+  "url_resolved": "https://e-spo-106.fabricahost.com.br/verdeolivabsb?f=1787572727N01M0ST6BAZJKS4H70RRJ44H20H",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/11f394ba-a852-4036-9378-6c3ec2d46033-ef5c357cb3.png",
+  "tags": "",
   "state": "Distrito Federal",
   "bitrate": 48
  },
@@ -80,34 +220,14 @@
   "bitrate": 235
  },
  {
-  "stationuuid": "dc8c5a9f-8765-4ad3-bb83-f3c52d91b9d8",
-  "name": "Rádio Eixo",
-  "url": "https://hts02.brascast.com:9758/live",
-  "url_resolved": "https://hts02.brascast.com:9758/live",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dc8c5a9f-8765-4ad3-bb83-f3c52d91b9d8-7a8be9b2a0.png",
-  "tags": "brasília,df,latin,mpb,world",
+  "stationuuid": "63a58962-2491-46b3-a813-c7751510e4d0",
+  "name": "Rádio Senado (Brasília)",
+  "url": "https://www12.senado.leg.br/radiosenado/fmaac/chunklist_w490874864.m3u8",
+  "url_resolved": "https://www12.senado.leg.br/radiosenado/fmaac/chunklist_w490874864.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/63a58962-2491-46b3-a813-c7751510e4d0-ad89154259.png",
+  "tags": "local government,mpb,news,samba",
   "state": "Distrito Federal",
-  "bitrate": 128
- },
- {
-  "stationuuid": "2d2955df-3e64-49cc-a275-203ca4defee0",
-  "name": "Rádio Nacional Amazônia",
-  "url": "https://radionacionalamazonia-stream.ebc.com.br/ebc/radionacionalamazonia/playlist.m3u8",
-  "url_resolved": "https://radionacionalamazonia-stream.ebc.com.br/ebc/radionacionalamazonia/playlist.m3u8",
-  "favicon": "",
-  "tags": "brazilian,mpb,news,public radio,talk",
-  "state": "Distrito Federal",
-  "bitrate": 235
- },
- {
-  "stationuuid": "1485fb07-7889-4bba-bb37-c7f1e576b7da",
-  "name": "ÚNICA - Gospel Music",
-  "url": "https://stm8.painelcast.com:7024/stream",
-  "url_resolved": "https://stm8.painelcast.com:7024/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1485fb07-7889-4bba-bb37-c7f1e576b7da-977b480447.png",
-  "tags": "",
-  "state": "Distrito Federal",
-  "bitrate": 96
+  "bitrate": 0
  },
  {
   "stationuuid": "452c8c70-4a49-4a2b-a586-66e57d8353c2",
@@ -123,11 +243,21 @@
   "stationuuid": "0e3c61c0-3980-4848-8ae6-ff68d550a5f6",
   "name": "ÚNICA - Gospel Music",
   "url": "https://stream.zeno.fm/dw99giyhtnauv",
-  "url_resolved": "https://stream-177.surfernetwork.com/dw99giyhtnauv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkdzk5Z2l5aHRuYXV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlFERGVDQ01DUjJtWExObTMyQWdJZkEiLCJpYXQiOjE3OTUzMDY5MzEsImV4cCI6MTc5NTMwNjk5MX0.cZG8PLKwXQ55JJq1sBNcno-3ZyzK3Vu5Z6Wbhkpx1Ek",
+  "url_resolved": "https://stream.zeno.fm/dw99giyhtnauv",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0e3c61c0-3980-4848-8ae6-ff68d550a5f6-977b480447.png",
   "tags": "gospel dance,hits sertanejo pagode,reggae gospel,samba pagode",
   "state": "Distrito Federal",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "11ef0848-6180-4730-ba20-962cca7550f6",
+  "name": "Rádio Meu Alvo é Cristo",
+  "url": "https://radiosnet.site/stream/radiomeualvoecristo",
+  "url_resolved": "https://radiosnet.site/stream/radiomeualvoecristo",
+  "favicon": "",
+  "tags": "crista,evangelica,gospel,louvor",
+  "state": "Distrito Federal",
+  "bitrate": 128
  },
  {
   "stationuuid": "ada8b5ce-f118-4815-a5dd-ecbd47e13427",
@@ -140,23 +270,13 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "a3f7425f-da3c-4169-90b4-c63b298ee799",
-  "name": "Sara Brasil FM 99.7 Brasília",
-  "url": "https://hts07.brascast.com:13482/live",
-  "url_resolved": "https://hts07.brascast.com:13482/live",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a3f7425f-da3c-4169-90b4-c63b298ee799-45ad3d67fa.png",
-  "tags": "",
+  "stationuuid": "2d2955df-3e64-49cc-a275-203ca4defee0",
+  "name": "Rádio Nacional Amazônia",
+  "url": "https://radionacionalamazonia-stream.ebc.com.br/ebc/radionacionalamazonia/playlist.m3u8",
+  "url_resolved": "https://radionacionalamazonia-stream.ebc.com.br/ebc/radionacionalamazonia/playlist.m3u8",
+  "favicon": "",
+  "tags": "brazilian,mpb,news,public radio,talk",
   "state": "Distrito Federal",
-  "bitrate": 32
- },
- {
-  "stationuuid": "11f394ba-a852-4036-9378-6c3ec2d46033",
-  "name": "Rádio Verde Oliva - Brasília",
-  "url": "https://e-spo-106.fabricahost.com.br/verdeolivabsb?f=1787572727N01M0ST6BAZJKS4H70RRJ44H20H",
-  "url_resolved": "https://f100.fabricahost.com.br/verdeolivabsb?f=1795319696N01M80P92MVPGV055602BBPPQ5W&tid=01M80P92MV938B5P8SBK6WCEW2",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/11f394ba-a852-4036-9378-6c3ec2d46033-ef5c357cb3.png",
-  "tags": "",
-  "state": "Distrito Federal",
-  "bitrate": 48
+  "bitrate": 235
  }
 ]

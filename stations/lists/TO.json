@@ -1,5 +1,25 @@
 [
  {
+  "stationuuid": "6cb336e1-3f19-43f0-9e17-e1de50b3ad99",
+  "name": "Radio Capital 87.9 FM",
+  "url": "https://sv11.hdradios.net:6928/stream",
+  "url_resolved": "https://sv11.hdradios.net:6928/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6cb336e1-3f19-43f0-9e17-e1de50b3ad99-f14f8669a2.png",
+  "tags": "",
+  "state": "Tocantins",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "8502b446-a0b2-4d7e-a418-f305dfb14235",
+  "name": "Rádio Meio Norte 91.1 FM",
+  "url": "http://webradio.amsolution.com.br:8300/live?1782849020576",
+  "url_resolved": "http://webradio.amsolution.com.br:8300/live?1782849020576",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8502b446-a0b2-4d7e-a418-f305dfb14235-46bcad0cf5.png",
+  "tags": "",
+  "state": "Tocantins",
+  "bitrate": 64
+ },
+ {
   "stationuuid": "48045353-18f1-11e8-9a35-52543be04c81",
   "name": "Jovem Fm",
   "url": "http://wz3.dnip.com.br/aycomau1/aycomau1.stream/playlist.m3u8",
@@ -8,6 +28,26 @@
   "tags": "pop rock,popular",
   "state": "Tocantins",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "4fd16b48-c059-48c9-9460-661e89b515b3",
+  "name": "Rádio Wording  76.3 FM ",
+  "url": "http://radio02.zas.media:8156/stream",
+  "url_resolved": "http://radio02.zas.media:8156/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4fd16b48-c059-48c9-9460-661e89b515b3-8a648820a8.png",
+  "tags": "",
+  "state": "Tocantins",
+  "bitrate": 130
+ },
+ {
+  "stationuuid": "9f881211-dde0-4edb-a4ea-a3e4daa7d172",
+  "name": "Rádio Wording 76,3 FM",
+  "url": "https://radio02.zas.media/proxy/wordday/stream",
+  "url_resolved": "https://radio02.zas.media/proxy/wordday/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Tocantins",
+  "bitrate": 130
  },
  {
   "stationuuid": "657b7033-e4fb-47f3-8c43-629244f5f3da",
@@ -20,14 +60,14 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "6cb336e1-3f19-43f0-9e17-e1de50b3ad99",
-  "name": "Radio Capital 87.9 FM",
-  "url": "https://sv11.hdradios.net:6928/stream",
-  "url_resolved": "https://sv11.hdradios.net:6928/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6cb336e1-3f19-43f0-9e17-e1de50b3ad99-f14f8669a2.png",
+  "stationuuid": "c991c916-fd25-4748-b2a0-a418c70dacb5",
+  "name": "Rádio Som do Secreto",
+  "url": "https://radiosnet.site/stream/radiosomdosecreto",
+  "url_resolved": "https://radiosnet.site/stream/radiosomdosecreto",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c991c916-fd25-4748-b2a0-a418c70dacb5-ab6b2281b2.png",
   "tags": "",
   "state": "Tocantins",
-  "bitrate": 64
+  "bitrate": 128
  },
  {
   "stationuuid": "1d29549e-b10e-4cd5-8937-ab5687d66ace",
@@ -40,11 +80,11 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "8502b446-a0b2-4d7e-a418-f305dfb14235",
-  "name": "Rádio Meio Norte 91.1 FM",
-  "url": "http://webradio.amsolution.com.br:8300/live?1782849020576",
-  "url_resolved": "http://webradio.amsolution.com.br:8300/live?1782849020576",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8502b446-a0b2-4d7e-a418-f305dfb14235-46bcad0cf5.png",
+  "stationuuid": "0f6cc1f0-30ba-404b-a902-df219b32b5d6",
+  "name": "Dunas 87 fm",
+  "url": "https://sonicpanel.oficialserver.com/8154/stream",
+  "url_resolved": "https://sonicpanel.oficialserver.com/8154/stream",
+  "favicon": "",
   "tags": "",
   "state": "Tocantins",
   "bitrate": 64
