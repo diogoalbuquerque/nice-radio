@@ -454,7 +454,7 @@ abstract class AppLocalizations {
   /// No description provided for @aboutSafe.
   ///
   /// In pt, this message translates to:
-  /// **'Sem anúncios, sem cadastro e sem senha. Sua localização é usada uma única vez, só para descobrir o seu estado, e não é guardada nem enviada.'**
+  /// **'Sem anúncios, sem cadastro e sem senha. Sua localização é usada uma única vez, só para descobrir o seu estado, e nós não a recebemos nem guardamos.'**
   String get aboutSafe;
 
   /// No description provided for @tapStationToStart.

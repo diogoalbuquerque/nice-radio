@@ -247,7 +247,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get aboutSafe =>
-      'Sem anúncios, sem cadastro e sem senha. Sua localização é usada uma única vez, só para descobrir o seu estado, e não é guardada nem enviada.';
+      'Sem anúncios, sem cadastro e sem senha. Sua localização é usada uma única vez, só para descobrir o seu estado, e nós não a recebemos nem guardamos.';
 
   @override
   String get tapStationToStart => 'Toque em uma rádio para começar a ouvir.';

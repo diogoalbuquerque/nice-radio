@@ -777,8 +777,9 @@ pessoa vê)  memória)             com o         armazenamento,
   armazenamento do celular, o volume do sistema, a notificação. Cada
   serviço faz uma coisa só (ex.: `storage_service.dart` só lida com
   dados salvos, `location_service.dart` só lida com localização).
-- **Fora do app**: tudo que não é código deste projeto — a API de
-  rádios, o sistema operacional do celular, etc.
+- **Fora do app**: tudo que não é código deste projeto — o servidor
+  com as listas de rádios, as emissoras, o sistema operacional do
+  celular, etc.
 
 O diagrama abaixo mostra essas camadas com os arquivos reais de cada
 uma:
@@ -924,18 +925,18 @@ Diferente de muitos projetos, o build **não** roda a cada envio para a
 gerar um build a cada commit do dia a dia. Para lançar uma versão nova:
 
 ```bash
-# 1. Atualize a versão em pubspec.yaml (linha "version: 1.2.0+13"); o número
+# 1. Atualize a versão em pubspec.yaml (linha "version: 1.2.1+14"); o número
 #    depois do "+" precisa mudar a cada envio para as lojas
 # 2. Envie o código normalmente
 git push origin main
 # 3. Crie e envie a tag com o mesmo número da versão
-git tag 1.2.0
-git push origin 1.2.0
+git tag 1.2.1
+git push origin 1.2.1
 ```
 
 Isso dispara o workflow, que builda Android e iOS e nomeia os arquivos
-com a própria tag — a tag `1.2.0` gera `nice-radio-1.2.0.apk` e
-`nice-radio-1.2.0-ios-unsigned.zip`, não importa o que `pubspec.yaml`
+com a própria tag — a tag `1.2.1` gera `nice-radio-1.2.1.apk` e
+`nice-radio-1.2.1-ios-unsigned.zip`, não importa o que `pubspec.yaml`
 diga (por isso o passo 1 acima é manual: a tag é que manda no nome do
 arquivo, então vale a pena manter os dois números iguais).
 

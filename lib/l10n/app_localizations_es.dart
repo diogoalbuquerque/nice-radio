@@ -247,7 +247,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get aboutSafe =>
-      'Sin anuncios, sin registro y sin contraseña. Tu ubicación se usa una sola vez, solo para saber en qué estado estás, y no se guarda ni se envía.';
+      'Sin anuncios, sin registro y sin contraseña. Tu ubicación se usa una sola vez, solo para saber en qué estado estás, y nosotros no la recibimos ni la guardamos.';
 
   @override
   String get tapStationToStart => 'Toca una radio para empezar a escuchar.';

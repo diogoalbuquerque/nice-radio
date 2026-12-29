@@ -246,7 +246,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutSafe =>
-      'No ads, no sign-up and no password. Your location is used only once, just to find your state, and it is never stored or sent.';
+      'No ads, no sign-up and no password. Your location is used only once, just to find your state, and we never receive or store it.';
 
   @override
   String get tapStationToStart => 'Tap a station to start listening.';
