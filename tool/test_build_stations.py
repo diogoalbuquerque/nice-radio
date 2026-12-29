@@ -98,6 +98,10 @@ class CountryTest(unittest.TestCase):
         lists = split_country("UY", [dict(station("a", name="Radio Rivera"), state="Salto")], {"a": {"region": "UY-MO"}})
         self.assertEqual([k for k, v in lists.items() if v], ["UY", "UY-MO"])
 
+    def test_country_favorites_survive_the_state_limit(self):
+        many = [dict(station(str(n), name=f"R{n}"), state="England") for n in range(200)]
+        self.assertEqual([len(split_country("GB", many)[k]) for k in ("GB", "GB-ENG")], [150, 150])
+
     def test_verified_file_is_valid(self):
         self.assertEqual(validate_verified(json.loads(VERIFIED.read_text(encoding="utf-8")) if VERIFIED.exists() else {}), [])
         self.assertEqual(len(validate_verified({"a": {"region": "Montevideo"}, "b": {"logo": True}})), 2)

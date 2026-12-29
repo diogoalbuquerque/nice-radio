@@ -1,9 +1,84 @@
 {
+ "30f4e78d-3937-4dd2-96b7-9b482991ba71": {
+  "name": "La Cacharpaya",
+  "region": "AR-A",
+  "city": "Salta",
+  "source": "https://lacacharpaya.com.ar/"
+ },
+ "67272100-a026-49c3-8c5f-434183756e70": {
+  "name": "Classic Hits",
+  "region": "AR-B",
+  "source": "https://thenonstopradio.com/radio/classic_hits_ar",
+  "weak": true
+ },
+ "aea1886a-66d3-415c-be0e-42ef248507d8": {
+  "name": "Cumbias A Pleno",
+  "region": "AR-B",
+  "source": "https://thenonstopradio.com/radio/cumbias_a_pleno_ar",
+  "weak": true
+ },
+ "0865980c-a23e-49b9-a0fa-db82f895fba5": {
+  "name": "D Sports Radio",
+  "region": "AR-B",
+  "city": "Munro",
+  "source": "https://streema.com/radios/D_Sports_FM"
+ },
  "4d8083f7-cfed-4753-a5b2-18dbe824b259": {
   "name": "Fm urbana",
   "region": "AR-B",
   "city": "Chivilcoy",
   "source": "https://fmurbana.com.ar/"
+ },
+ "473eda80-b9a7-4209-adc8-40ed5fb0e8d6": {
+  "name": "Radio Long Play",
+  "region": "AR-B",
+  "source": "https://thenonstopradio.com/radio/radio_long_play_ar",
+  "weak": true
+ },
+ "f690e35b-b4a3-43d8-8ae3-9dae08804790": {
+  "name": "Viejas Románticas",
+  "region": "AR-B",
+  "city": "Morón",
+  "source": "https://streema.com/radios/Viejas_Romanticas"
+ },
+ "53e6a8e9-4e69-4719-bdee-37a9c954b41b": {
+  "name": "Aspen80s",
+  "region": "AR-C",
+  "city": "Buenos Aires",
+  "source": "https://thenonstopradio.com/radio/aspen80s_ar",
+  "weak": true
+ },
+ "a7b9ffd1-7a0b-4047-8d22-0f81c1dfff98": {
+  "name": "Blackie 89.1",
+  "region": "AR-C",
+  "city": "Buenos Aires",
+  "source": "https://radiospinner.com/ar/fm-blackie-891-55238/tracklist"
+ },
+ "cdb0adec-a1c3-4f0b-9a1a-e8752b76702e": {
+  "name": "Con Alma de Blues",
+  "region": "AR-C",
+  "city": "Buenos Aires",
+  "source": "https://thenonstopradio.com/radio/con_alma_de_blues_ar",
+  "weak": true
+ },
+ "5c483903-2b9e-48b6-b551-35424aa25328": {
+  "name": "Dubstep",
+  "region": "AR-C",
+  "city": "Buenos Aires",
+  "source": "https://thenonstopradio.com/radio/dubstep_ar",
+  "weak": true
+ },
+ "7bd0ea49-28c3-49d1-bf75-cbfa8a38fa2d": {
+  "name": "FM Horizonte (historica 94.3)",
+  "region": "AR-C",
+  "city": "Buenos Aires",
+  "source": "https://tuningaradio.com/en/stations/argentina/buenos-aires/horizonte-fm-94-3/"
+ },
+ "40751514-01bf-4862-b54e-26fe8fe32981": {
+  "name": "La Radio De Los Lentos",
+  "region": "AR-C",
+  "city": "Buenos Aires",
+  "source": "https://streema.com/radios/La_Radio_de_los_Lentos"
  },
  "9c7ea959-9006-4176-8bfa-7b392dea84f2": {
   "name": "Radio 10",
@@ -11,11 +86,30 @@
   "city": "Buenos Aires",
   "source": "https://www.radio10.com.ar/"
  },
+ "aab01e08-94ed-4515-ba9d-e17def0ad57e": {
+  "name": "Radio 5: Mitre AM790",
+  "region": "AR-C",
+  "city": "Buenos Aires",
+  "source": "https://radio.eduneu.eu/public/radio5"
+ },
  "1f2a68db-b6eb-45d1-b254-d96795adbfbb": {
   "name": "Radio Amadeus - Cultura Musical",
   "region": "AR-C",
   "city": "Buenos Aires",
   "source": "https://amadeusradio.com.ar/"
+ },
+ "cf47a863-e00e-47dd-9ade-0ed5386c0975": {
+  "name": "Radio El Mundo",
+  "region": "AR-C",
+  "city": "Buenos Aires",
+  "source": "https://streema.com/radios/Radio_El_Mundo"
+ },
+ "42a1f72e-17eb-4e77-82ab-b4fa0129d31f": {
+  "name": "Radio La Mega Estacion",
+  "region": "AR-C",
+  "city": "Buenos Aires",
+  "source": "https://thenonstopradio.com/radio/radio_la_mega_estacion_ar",
+  "weak": true
  },
  "7474d1b7-4994-46e1-92a7-10497c0e9ffe": {
   "name": "Radio La Red",
@@ -35,6 +129,12 @@
   "city": "Buenos Aires",
   "source": "https://EN.wikipedia.com/wiki/LRA_Radio_Nacional"
  },
+ "208977ef-5c3e-4797-928e-43a2847fc210": {
+  "name": "Radio Rebelde AM 740",
+  "region": "AR-C",
+  "city": "Buenos Aires",
+  "source": "https://www.iprofesional.com/tecnologia/370449-otorgan-emisora-legal-de-am-a-cooperativa-de-luis-delia"
+ },
  "78b8f13c-623f-48d0-b7df-9c8e7ecacca1": {
   "name": "Radio Splendid AM 990",
   "region": "AR-C",
@@ -46,6 +146,12 @@
   "region": "AR-C",
   "city": "Buenos Aires",
   "source": "https://rivadavia.com.ar/"
+ },
+ "9640349e-0601-11e8-ae97-52543be04c81": {
+  "name": "The Musical Box Radio",
+  "region": "AR-C",
+  "city": "Buenos Aires",
+  "source": "https://streema.com/radios/The_Musical_Box_Radio"
  },
  "c30bbbf9-b1a8-4a27-b880-4c0c4c8b81a5": {
   "name": "radio Gráfica",
@@ -65,6 +171,11 @@
   "city": "Neuquén",
   "source": "http://www.radiolaspalmas.com.ar/"
  },
+ "e615c2c8-606e-403c-abca-b8fa7d3df76f": {
+  "name": "Radio Mitre Patagonia - FM 90.5",
+  "region": "AR-Q",
+  "source": "https://radiomitrepatagonia.com/"
+ },
  "569b07db-ab49-4dfd-899f-337715854686": {
   "name": "FM LA CIMA 94.5",
   "region": "AR-R",
@@ -82,6 +193,12 @@
   "region": "AR-S",
   "city": "Santa Fe",
   "source": "https://airedesantafe.com/"
+ },
+ "19263696-fcd7-416b-af02-db2bb7e10eb8": {
+  "name": "Cumbia Ya!",
+  "region": "AR-S",
+  "city": "Rosario",
+  "source": "https://www.streema.com/radios/Cumbia_Ya"
  },
  "06831c5a-aaf8-429f-b71b-28ad9158120f": {
   "name": "FM DEL VALLE 99.9",
@@ -106,6 +223,12 @@
   "region": "AR-W",
   "city": "Ituzaingó",
   "source": "https://radioarg.net/activa-965"
+ },
+ "e2fe4cfd-f5c0-40d3-870f-55372b7167c2": {
+  "name": "Cadena 3",
+  "region": "AR-X",
+  "city": "Córdoba",
+  "source": "https://www.cadena3.com/comercial/quienes-somos.asp"
  },
  "e11cdfb6-32c2-48df-973a-6176e463658d": {
   "name": "Estacion 95 91.5 FM",
@@ -136,6 +259,18 @@
   "city": "Córdoba",
   "source": "https://onlineradiobox.com/ar/pobrejohnnyfm/"
  },
+ "959a63c3-57e3-40f3-95db-1ecf2956a07c": {
+  "name": "Bolivia Radio: Bolivia Deportiva",
+  "region": "BO-B",
+  "source": "https://thenonstopradio.com/radio/bolivia_radio_bolivia_deportiva_bo",
+  "weak": true
+ },
+ "b70ed91a-a0c3-40b9-abe1-d5a5c856bc5f": {
+  "name": "Onda Latina",
+  "region": "BO-B",
+  "source": "https://thenonstopradio.com/radio/onda_latina_bo",
+  "weak": true
+ },
  "c7a0ea30-245c-4369-9f40-ece49d0fd245": {
   "name": "Radio Mega Rurrenabaque",
   "region": "BO-B",
@@ -148,11 +283,43 @@
   "city": "Riberalta",
   "source": "station name or stream title"
  },
+ "20946309-05cd-4710-bba9-57b0987617b6": {
+  "name": "CESAR Radio Rock",
+  "region": "BO-C",
+  "city": "Cochabamba",
+  "source": "https://mytuner-radio.com/radio/cesar-the-classic-458496/"
+ },
+ "15b218ca-03c6-42ac-87df-d6b736c08a94": {
+  "name": "CESAR the Classic",
+  "region": "BO-C",
+  "city": "Cochabamba",
+  "source": "https://mytuner-radio.com/radio/cesar-the-classic-458496/"
+ },
  "a9f830b8-06bc-4d6a-b255-44878f8ba874": {
   "name": "Mega DJ 89.9",
   "region": "BO-C",
   "city": "Cochabamba",
   "source": "https://streema.com/radios/Cochabamba"
+ },
+ "c5703c6b-2d90-4f22-af1a-d33d3cac8d97": {
+  "name": "NEX Radio Studio",
+  "region": "BO-C",
+  "city": "Cochabamba",
+  "source": "https://thenonstopradio.com/radio/nex_radio_studio_bo",
+  "weak": true
+ },
+ "1e2dccde-5a8a-11e9-a622-52543be04c81": {
+  "name": "RADIO MARIA BOLIVIA",
+  "region": "BO-C",
+  "city": "Cochabamba",
+  "source": "https://www.radiomaria.org.bo/"
+ },
+ "98fe94d1-c5d4-49e1-b83e-63c7d22ec60b": {
+  "name": "Radio Buena Onda 90.3",
+  "region": "BO-C",
+  "city": "Cochabamba",
+  "source": "https://radiostay.com/station/77409",
+  "weak": true
  },
  "0bf04a6e-74d9-494f-895b-17c1a8b883b4": {
   "name": "Radio Centro FM 96.1",
@@ -166,6 +333,90 @@
   "city": "Cochabamba",
   "source": "station name or stream title"
  },
+ "6a2e245b-524f-449d-a849-a4b49afb7c67": {
+  "name": "Radio El Sonido De Vida",
+  "region": "BO-C",
+  "city": "Cochabamba",
+  "source": "https://streema.com/radios/Cochabamba"
+ },
+ "220f2a3b-8bbf-4939-b9eb-9104258c4ad5": {
+  "name": "Radio Mago Mix",
+  "region": "BO-C",
+  "city": "Cochabamba",
+  "source": "https://radiostay.com/station/77409",
+  "weak": true
+ },
+ "b3c5443e-9cad-43be-87a5-d2d9603b47c6": {
+  "name": "Radio Maria",
+  "region": "BO-C",
+  "city": "Cochabamba",
+  "source": "https://www.radiomaria.org.bo/"
+ },
+ "cf886773-a75f-4df4-9265-94bb23dff7ca": {
+  "name": "Radio Morena FM",
+  "region": "BO-C",
+  "city": "Cochabamba",
+  "source": "https://streema.com/radios/Rado_Morena"
+ },
+ "db442657-a03a-4120-9dc0-627f97d68faf": {
+  "name": "Radio Oxigeno",
+  "region": "BO-C",
+  "city": "Cochabamba",
+  "source": "https://streema.com/radios/Cochabamba",
+  "weak": true
+ },
+ "84ee924b-dde7-4842-afcf-6c4879d4af24": {
+  "name": "Retro Hits Bolivia",
+  "region": "BO-C",
+  "city": "Cochabamba",
+  "source": "https://thenonstopradio.com/radio/retro_hits_bolivia_bo",
+  "weak": true
+ },
+ "2549fa31-ee00-4082-9e34-65ccaf4db92d": {
+  "name": "Radio Antena 2000",
+  "region": "BO-H",
+  "city": "Sucre",
+  "source": "https://streema.com/radios/Sucre_3"
+ },
+ "e3c6e013-0019-40cd-aade-c6dbefef8575": {
+  "name": "ANN Radio",
+  "region": "BO-L",
+  "city": "La Paz",
+  "source": "https://onlineradiobox.com/bo/ann/?lang=en"
+ },
+ "998b830a-6203-415f-98d5-f70610d2a1d3": {
+  "name": "Antena3 Bolivia",
+  "region": "BO-L",
+  "city": "La Paz",
+  "source": "https://thenonstopradio.com/radio/antena3_bolivia_bo",
+  "weak": true
+ },
+ "0b5f05a5-2ba4-4dd8-a605-c6fcb1851bb6": {
+  "name": "Cabina 365",
+  "region": "BO-L",
+  "city": "La Paz",
+  "source": "https://tuningaradio.com/en/stations/bolivia/la-paz/radio-cabina365"
+ },
+ "743d7547-be32-479c-ad11-508f9c19d3a6": {
+  "name": "Cristo Viene La Red",
+  "region": "BO-L",
+  "city": "La Paz",
+  "source": "https://streema.com/radios/La_Paz_4",
+  "weak": true
+ },
+ "0c80eb6e-140e-4b4e-bf7a-62cb6c224511": {
+  "name": "Dosis Diaria online",
+  "region": "BO-L",
+  "city": "La Paz",
+  "source": "https://thenonstopradio.com/radio/dosis_diaria_online_bo",
+  "weak": true
+ },
+ "d89b1354-3ae1-4cfe-9a61-f5dcca80b8f6": {
+  "name": "RA Bolivia",
+  "region": "BO-L",
+  "city": "El Alto",
+  "source": "https://mytuner-radio.com/radio/ra-bolivia-487187/"
+ },
  "b82efaec-e099-4823-adb8-23fd5eeee229": {
   "name": "Radio Alta Energia",
   "region": "BO-L",
@@ -178,17 +429,44 @@
   "city": "Ancoraimes",
   "source": "station name or stream title"
  },
+ "b1ac8464-f63b-41c8-be00-db7ecf37b189": {
+  "name": "Radio Candela Bolivia",
+  "region": "BO-L",
+  "city": "La Paz",
+  "source": "https://thenonstopradio.com/radio/radio_candela_bolivia_bo",
+  "weak": true
+ },
  "6d65c14d-65a8-4084-a7d4-ed92dbb4b2bc": {
   "name": "Radio Ciudad",
   "region": "BO-L",
   "city": "La Paz",
   "source": "https://mytuner-radio.com/es/emisora/radio-ciudad-464582/"
  },
+ "a7616ac6-e2a6-40b2-bea0-461ee72fb369": {
+  "name": "Radio Erbol",
+  "region": "BO-L",
+  "city": "La Paz",
+  "source": "https://streema.com/radios/Radio_Erbol"
+ },
  "64f6ed52-8277-4630-8d72-74f546617885": {
   "name": "Radio Exito Bolivia",
   "region": "BO-L",
   "city": "La Paz",
   "source": "https://exitonoticias.com.bo/"
+ },
+ "3b0f4a70-c789-4c64-aaa9-66bf7c688afb": {
+  "name": "Radio Fiesta Bolivia",
+  "region": "BO-L",
+  "city": "La Paz",
+  "source": "https://thenonstopradio.com/radio/radio_fiesta_bolivia_bo",
+  "weak": true
+ },
+ "d59a6534-38a6-4626-ac01-e952b6f398ac": {
+  "name": "Radio La Onda Bonita",
+  "region": "BO-L",
+  "city": "La Paz",
+  "source": "https://thenonstopradio.com/radio/radio_la_onda_bonita_bo",
+  "weak": true
  },
  "57991834-7198-4212-af40-ad83e7daa87b": {
   "name": "Radio Letanias 102.3 Fm \"La Mas Popular\" HD",
@@ -207,11 +485,25 @@
   "city": "Ambaná",
   "source": "https://streema.com/radios/La_Paz_4"
  },
+ "9f1ae022-59e1-4dcc-a5d4-af9bae2750a6": {
+  "name": "www.LaPaz.Fm",
+  "logo": false,
+  "region": "BO-L",
+  "city": "La Paz",
+  "source": "https://tunein.com/radio/Stream-La-Paz-r100556/",
+  "weak": true
+ },
  "7cde0a5e-c94b-4280-b8df-96261e720b1f": {
   "name": "Caravana Deportiva",
   "region": "BO-O",
   "city": "La Joya",
   "source": "https://thenonstopradio.com/radio/caravana_deportiva_bo"
+ },
+ "e5e6d25d-a622-480e-9bf1-68b280607782": {
+  "name": "Oxigeno/Radio",
+  "region": "BO-O",
+  "city": "Oruro",
+  "source": "https://mytuner-radio.com/radio/oxigenoradio-bolivia-484401/"
  },
  "4cca9544-5925-41e2-b4cd-235dac57abd2": {
   "name": "VoxRadio ElSajama.com",
@@ -249,6 +541,12 @@
   "city": "Potosí",
   "source": "https://tuningaradio.com/en/stations/bolivia/potosi/stereo-hits-radio/"
  },
+ "8c63d1b1-78fe-4d9c-9210-0c82ff270129": {
+  "name": "Adictiva",
+  "region": "BO-S",
+  "city": "Santa Cruz de la Sierra",
+  "source": "https://streema.com/radios/AdictivaMusica"
+ },
  "cceef6a0-aded-4300-8ec6-3dce9ac5a291": {
   "name": "As Contenidos",
   "region": "BO-S",
@@ -260,6 +558,26 @@
   "region": "BO-S",
   "city": "Santa Cruz de la Sierra",
   "source": "https://mytuner-radio.com/es/emisora/radio-maritima-fm-437676/"
+ },
+ "f19ed716-60a1-45c0-ab79-c3b13181fd1d": {
+  "name": "Mix FM",
+  "region": "BO-S",
+  "city": "Santa Cruz de la Sierra",
+  "source": "https://onlineradiobox.com/bo/mixfm/?lang=en"
+ },
+ "4b6831d7-c28a-4210-94b3-f2197ca71044": {
+  "name": "Mosoj Folk",
+  "region": "BO-S",
+  "city": "Santa Cruz de la Sierra",
+  "source": "https://radiostay.com/station/101395",
+  "weak": true
+ },
+ "4647f586-14d1-45ce-9c0e-16e009b10b14": {
+  "name": "Power Hit Radio",
+  "region": "BO-S",
+  "city": "Santa Cruz de la Sierra",
+  "source": "https://thenonstopradio.com/radio/power_hit_radio_bo",
+  "weak": true
  },
  "65523a12-8427-4e09-ae7b-c71d0bddd10a": {
   "name": "Radio Acer",
@@ -279,6 +597,13 @@
   "city": "Santa Cruz de la Sierra",
   "source": "https://www.caliente.com.bo/"
  },
+ "bbd5e5ab-8f41-41ac-8750-e9fa30dbaf6d": {
+  "name": "Radio Cristiana Bolivia",
+  "logo": false,
+  "region": "BO-S",
+  "city": "Santa Cruz de la Sierra",
+  "source": "https://streema.com/radios/Radio_Cristiana_Bolivia"
+ },
  "ef19b711-37b6-4dbb-9820-cb8c3f7a5bc3": {
   "name": "Radio El Deber",
   "region": "BO-S",
@@ -291,6 +616,18 @@
   "city": "Santa Cruz de la Sierra",
   "source": "https://fama.com.bo/"
  },
+ "ffece55e-4507-4ce8-9cc3-cc5482570ed4": {
+  "name": "Radio Fiesta",
+  "region": "BO-S",
+  "city": "Santa Cruz de la Sierra",
+  "source": "https://onlineradiobox.com/bo/fiesta975/"
+ },
+ "78d8ee76-f939-4673-82d9-90ed64a73ce7": {
+  "name": "Radio Grigota 90.1 FM",
+  "region": "BO-S",
+  "city": "Santa Cruz de la Sierra",
+  "source": "https://eju.tv/?p=4378746"
+ },
  "e18c60e4-da3c-4f87-8c5f-f20961ee4112": {
   "name": "Radio Manantial",
   "region": "BO-S",
@@ -302,6 +639,18 @@
   "region": "BO-S",
   "city": "El Torno",
   "source": "station name or stream title"
+ },
+ "ec26df8a-42ab-497f-bea7-0461fd657adc": {
+  "name": "Radio Сruceña 93.3",
+  "region": "BO-S",
+  "source": "station name"
+ },
+ "23e60d4a-8a80-4513-b4dc-8531ec2e8a00": {
+  "name": "La Sabrosita",
+  "region": "BO-T",
+  "city": "Tarija",
+  "source": "https://radiostay.com/station/128576",
+  "weak": true
  },
  "f63dde06-33c7-45d2-94f4-ad87e352a6a0": {
   "name": "RADIO 24 DE JULIO 97.1 FM VILLA MONTES - TRAIJA",
@@ -320,6 +669,13 @@
   "region": "CL-AN",
   "source": "https://streema.com/radios/Radio_Charanga_Latina_Chile"
  },
+ "f5cd7ceb-a126-4e85-a4b8-74519c0aa42b": {
+  "name": "RADIO 24-7 CHILE",
+  "region": "CL-AN",
+  "city": "Antofagasta",
+  "source": "https://thenonstopradio.com/radio/radio_24_7_cl",
+  "weak": true
+ },
  "f6aac32a-c146-45db-8823-19027537c34a": {
   "name": "RADIO EL LOA 101.1 FM",
   "region": "CL-AN",
@@ -332,10 +688,34 @@
   "city": "Antofagasta",
   "source": "https://radiosol.cl/"
  },
+ "fe9116aa-b4c9-43ab-8c91-6463007e3dbb": {
+  "name": "Distorsion FM FLAC",
+  "region": "CL-AR",
+  "city": "Victoria",
+  "source": "https://streema.com/radios/Radio_Distorsion"
+ },
+ "ccf085f4-8016-45c6-bf55-85ff2cd7129b": {
+  "name": "CLUB DANCE CHILE",
+  "region": "CL-AT",
+  "source": "https://radiohear.com/station/club-dance-chile-cl",
+  "weak": true
+ },
+ "72fa03ee-5b40-4fee-88a7-048a9944e9bf": {
+  "name": "Club Dance Chile",
+  "region": "CL-AT",
+  "source": "https://radiohear.com/station/club-dance-chile-cl",
+  "weak": true
+ },
  "ad2a0213-fe4d-433f-be33-489bb6e6993b": {
   "name": "Radio Tecno",
   "region": "CL-BI",
   "source": "https://www.radios-chilenas.com/radio-tecno"
+ },
+ "4460b427-5bf0-4395-89b2-5bf98b6a2eab": {
+  "name": "CLANONE RADIO",
+  "region": "CL-CO",
+  "city": "La Serena",
+  "source": "https://tunein.com/radio/CLANONE-s340969"
  },
  "62a71062-0660-4325-b1a0-6154d16509ac": {
   "name": "Mi Radio",
@@ -379,11 +759,60 @@
   "city": "Panguipulli",
   "source": "https://emisora.cl/acustica-panguipulli/"
  },
+ "8f40e6d6-fe3d-427e-8dcb-1e66bf69a7a6": {
+  "name": "Radio Presidente Ibanez",
+  "region": "CL-MA",
+  "city": "Punta Arenas",
+  "source": "https://onlineradiobox.com/cl/radiopresidenteibanez/"
+ },
  "4e003f36-f905-4b0b-8f4d-4c2a6141d6ea": {
   "name": "Radio Chilena del Maule",
   "region": "CL-ML",
   "city": "Talca",
   "source": "https://onlineradiobox.com/cl/chilenademaule/"
+ },
+ "ba5abf32-4b01-4dab-addd-a33ed4e290ca": {
+  "name": "Radio Club 80",
+  "logo": false,
+  "region": "CL-ML",
+  "city": "Talca",
+  "source": "https://streema.com/radios/Radio_Club_80_Espanol_Hits"
+ },
+ "69c95e05-882e-4e2e-ae6b-bf7b4bcfb450": {
+  "name": "Radio Club 80",
+  "region": "CL-ML",
+  "city": "Talca",
+  "source": "https://streema.com/radios/Radio_Club_80_Espanol_Hits"
+ },
+ "7fe09d61-8883-4335-93e2-aac14fda5808": {
+  "name": "Radio Club 80 Trance FLAC",
+  "region": "CL-ML",
+  "city": "Talca",
+  "source": "https://streema.com/radios/Radio_Club_80_Espanol_Hits"
+ },
+ "05c5b4c6-9077-4ea4-aa2b-b75f11e64dea": {
+  "name": "Radio Club Instrumental/Jazz",
+  "region": "CL-ML",
+  "city": "Talca",
+  "source": "https://streema.com/radios/Radio_Club_80_Espanol_Hits"
+ },
+ "51b3870b-8403-44ed-8f95-cecaa8032fb6": {
+  "name": "Radio Club Retro — Chile",
+  "region": "CL-ML",
+  "city": "Talca",
+  "source": "https://streema.com/radios/Radio_Club_80_Espanol_Hits"
+ },
+ "61b32295-6423-4aae-aba1-3434d920561f": {
+  "name": "Radio Club80 Rock Hits",
+  "region": "CL-ML",
+  "city": "Talca",
+  "source": "https://streema.com/radios/Radio_Club_80_Espanol_Hits"
+ },
+ "5c2a107b-84eb-4385-856f-f3d578444c2c": {
+  "name": "Radio80 Club",
+  "region": "CL-ML",
+  "city": "Talca",
+  "source": "https://streema.com/radios/Radio_Club_80_Espanol_Hits"
  },
  "207369e2-1dcf-497e-8c9d-54d25ee9bf17": {
   "name": "VLN Radio",
@@ -391,11 +820,71 @@
   "city": "Curicó",
   "source": "https://www.vlnradio.cl/"
  },
+ "760eca49-938f-4cee-b8bb-410c47560952": {
+  "name": "City Radio POP",
+  "region": "CL-NB",
+  "city": "Chillán",
+  "source": "https://mytuner-radio.com/da/radio/cityradio-488259/"
+ },
+ "c67066ca-dcf8-4f9c-b498-450a91313a93": {
+  "name": "ADN",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://www.adnradio.cl/"
+ },
+ "2b3e3298-f129-440a-853e-0b3876be1d68": {
+  "name": "ADN Radio",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://www.adnradio.cl/"
+ },
+ "5b1387f3-2991-4d8e-9518-981c210fbbe4": {
+  "name": "Activa",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "station name"
+ },
  "b2aa99d2-e1f7-4c4a-bd77-74f256463b86": {
   "name": "BioBio Chile",
   "region": "CL-RM",
   "city": "Santiago",
   "source": "station name or stream title"
+ },
+ "96c533d3-aa63-4de7-bef1-aa3d2b82468b": {
+  "name": "Corazón",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://www.corazon.cl/"
+ },
+ "6edd2670-7808-40a5-a167-706317f38ee8": {
+  "name": "El Conquistador FM",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://streema.com/radios/El_Conquistador_FM"
+ },
+ "f4a13e10-36fa-4281-a708-41ac8df7b0de": {
+  "name": "EnerGeek Radio",
+  "region": "CL-RM",
+  "city": "Buin",
+  "source": "https://www.energeek.cl/quienes-somos/"
+ },
+ "77784ae6-89b4-4a4a-8ea5-6bdc1d85d446": {
+  "name": "Enigma Radio",
+  "region": "CL-RM",
+  "source": "https://thenonstopradio.com/radio/enigma_radio_cl",
+  "weak": true
+ },
+ "9b246252-1fa0-4fc9-b5f2-fb120587ad51": {
+  "name": "FM Dos",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://www.fmdos.cl/"
+ },
+ "e1118396-4467-49a1-920c-a65a2d53c024": {
+  "name": "Imagina 88.1",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "http://www.radioimagina.cl/"
  },
  "b669063c-05f3-4386-91f4-cb9ffc722be9": {
   "name": "La Retro 80s Chile",
@@ -403,17 +892,79 @@
   "city": "Santiago",
   "source": "https://tuningaradio.com/en/stations/chile/santiago/laretro-cl/"
  },
+ "af9c4607-b2fd-4409-898b-a1df44cff065": {
+  "name": "Positiva FM",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://radio.dubbeh.net/stations/digital-fm-21231",
+  "weak": true
+ },
+ "8bc8f710-0d16-4df5-8878-cfaedee7d4c5": {
+  "name": "RADIO COOPERATIVA",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "station name"
+ },
+ "b5694bc1-41d6-4e6a-bd7b-e6f19fc2a27d": {
+  "name": "Radio Carabineros",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "http://www.radiocarabineros.cl/"
+ },
  "60d6c9c7-7cf2-4cb0-a789-bcffd691a479": {
   "name": "Radio Chocolate fm",
   "region": "CL-RM",
   "city": "Santiago",
   "source": "https://tuningaradio.com/en/stations/chile/santiago/radio-chocolate-fm-879/"
  },
+ "858aab2b-0717-4deb-b44f-61bd4ec12a6b": {
+  "name": "Radio Concierto Chile",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://www.concierto.cl/"
+ },
+ "977da5e4-2fa8-42a4-b3cd-bda5a400e2fc": {
+  "name": "Radio Duna",
+  "logo": false,
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://duna.cl/"
+ },
+ "9090914a-9457-48cc-889c-2ae33a982432": {
+  "name": "Radio Exclusiva FM",
+  "region": "CL-RM",
+  "city": "Puente Alto",
+  "source": "https://onlineradiobox.com/cl/exclusiva/"
+ },
  "9ce9c087-8a93-41eb-8c1a-92e30f7c2a29": {
   "name": "Radio FM Latina 89.1",
   "region": "CL-RM",
   "city": "Santiago",
   "source": "https://tuningaradio.com/en/stations/chile/santiago/fm-latina-89-1/"
+ },
+ "e916d74b-c5b0-4dc5-9a10-f9281fcd7ba5": {
+  "name": "Radio FM Latina Chile",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://tuningaradio.com/en/stations/chile/santiago/fm-latina-89-1/"
+ },
+ "594bc93f-6d8d-46ac-af20-ecd428bf31b8": {
+  "name": "Radio Fernanda",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://streema.com/radios/Santiago"
+ },
+ "c172caf0-b02d-4126-9c8a-f240056b13f5": {
+  "name": "Radio Imagina",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "http://www.radioimagina.cl/"
+ },
+ "700af025-21f0-4425-8855-4bd485a20d5f": {
+  "name": "Radio Infinita",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://www.infinita.cl/"
  },
  "5daaf990-38b0-4869-bdd4-629c89370595": {
   "name": "Radio Lado B Classic Dance",
@@ -427,11 +978,41 @@
   "city": "La Cisterna",
   "source": "https://tuningaradio.com/en/stations/chile/la-cisterna/radio-fm-palabra-1063-fm/"
  },
+ "2597a8f8-16a9-4acc-a6e2-bef5827d7577": {
+  "name": "Rdmusic Chile",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://onlineradiobox.com/cl/rdmusic/"
+ },
  "299039f4-5a31-4e07-bfbd-e6a905cc69ce": {
   "name": "Recuerdos Retro",
   "region": "CL-RM",
   "city": "Santiago",
   "source": "https://mytuner-radio.com/radio/recuerdos-retro-463761/"
+ },
+ "df1f43d4-86c2-4ae0-953b-4545a41322ef": {
+  "name": "Rock En Español Chile",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://mytuner-radio.com/fi/radio/rock-en-espanol-chile-497116/"
+ },
+ "a1a21a7a-edbe-4c8f-bb65-c3f60199835d": {
+  "name": "Rock&Pop Chile",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "station name"
+ },
+ "ba9fac17-5541-4791-aa91-145b7d18aac9": {
+  "name": "Romántica FM",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "http://romantica.cl/"
+ },
+ "de04e00e-51c3-4f65-96ce-7d6aab2c55fd": {
+  "name": "Sonar 105.3 FM",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://sonarfm.cl/"
  },
  "a66555ad-8a94-4c89-ae8d-a5545c1a33bc": {
   "name": "SuperStereo Network",
@@ -445,10 +1026,35 @@
   "city": "Santiago",
   "source": "station name or stream title"
  },
+ "94261032-e148-4411-bae6-d7d53508b960": {
+  "name": "World Hits Radio",
+  "region": "CL-RM",
+  "city": "Santiago",
+  "source": "https://streema.com/radios/World_Hits_Radio"
+ },
  "4aac3cdf-29de-4b1c-826b-682645cc3137": {
   "name": "Altura FM",
   "region": "CL-TA",
   "source": "https://alturafm.cl/"
+ },
+ "6e365beb-6e13-4af5-8b06-d1ed6fb193ed": {
+  "name": "RaX-Dio",
+  "region": "CL-TA",
+  "city": "Iquique",
+  "source": "https://streema.com/radios/RaX_Dio"
+ },
+ "017dbad1-b741-4cb4-ba7d-d599615536fc": {
+  "name": "Radio Invasión",
+  "region": "CL-TA",
+  "city": "Iquique",
+  "source": "https://tuningaradio.com/en/stations/chile/iquique/radio-invasion-chile",
+  "weak": true
+ },
+ "a0282d74-0fae-4399-afc9-54b07a266c0e": {
+  "name": "Puerto Salsa Radio",
+  "region": "CL-VS",
+  "city": "Villa Alemana",
+  "source": "https://mytuner-radio.com/es/emisora/puerto-salsa-radio-454275/"
  },
  "cf49f127-eaf1-41b4-a56c-8323be81e051": {
   "name": "Radio Festival",
@@ -510,17 +1116,65 @@
   "city": "Cuenca",
   "source": "https://mytuner-radio.com/es/emisora/construye-radio-501421/"
  },
+ "60f81e35-3336-45e8-b679-fd1de9caf23d": {
+  "name": "LV Radio Satelital FM",
+  "region": "EC-A",
+  "city": "Cuenca",
+  "source": "https://mytuner-radio.com/es/emisora/rcs-monterrey-487965/",
+  "weak": true
+ },
+ "0d01aca0-6509-4b61-8ef4-2d9f2810c5c2": {
+  "name": "La Competencia Radio",
+  "region": "EC-A",
+  "source": "https://lacompetenciaradio.com/wp-content/uploads/2020/06/CODIGO-DE-ETICA-La-Competencia-Radio.pdf"
+ },
+ "4f9ddd68-287f-48a4-9f23-60b7b5754600": {
+  "name": "La Intrusa Radio",
+  "region": "EC-A",
+  "city": "Cuenca",
+  "source": "https://www.laintrusaradio.com/"
+ },
+ "357ab1c3-2ebd-4e8e-b24f-17d8b9e98cb6": {
+  "name": "Oro Estereo",
+  "region": "EC-A",
+  "source": "https://thenonstopradio.com/radio/oro_estereo_ec",
+  "weak": true
+ },
+ "82569677-0bc2-40a0-a41d-6998a29beffc": {
+  "name": "Panamericana FM",
+  "region": "EC-A",
+  "city": "Oña",
+  "source": "https://cne.gob.ec/wp-content/uploads/2025/03/Listado-final-proveedores-EG25.pdf"
+ },
  "abef12e9-260a-4993-9192-78fe92fa83c4": {
   "name": "Radio Cadena Stereo 107.1",
   "region": "EC-A",
   "city": "Cuenca",
   "source": "https://mytuner-radio.com/es/emisora/tambo-stereo-478099/"
  },
+ "b0cecf38-437c-4837-8da9-30486759a04a": {
+  "name": "Radio Cadena Stereo Country",
+  "region": "EC-A",
+  "city": "Cuenca",
+  "source": "https://mytuner-radio.com/es/emisora/rcs-monterrey-487965/"
+ },
  "0ffc502d-fb9b-4651-854f-02d18295649d": {
   "name": "Radio Ciudad 101.7",
   "region": "EC-A",
   "city": "Cuenca",
   "source": "https://www.arcotel.gob.ec/wp-content/uploads/downloads/2023/02/proyecto-de-CTDE-004-resolucion-titulo-habilitante0857342001674855756-signed-signed-1.pdf"
+ },
+ "8f5d80fd-f903-44dd-a9fb-e1c901ae2896": {
+  "name": "Radio La Barca 997",
+  "region": "EC-A",
+  "city": "Nabón",
+  "source": "https://onlineradiobox.com/ec/labarca997/"
+ },
+ "1fa75670-166d-428c-ab89-a886fc5b8ec9": {
+  "name": "Radio La Chicherita Del Austro",
+  "region": "EC-A",
+  "city": "Cuenca",
+  "source": "https://streema.com/radios/Radio_La_Chicherita_del_Austro"
  },
  "7da5dc99-7252-4620-a2ba-b6fa1d1275f0": {
   "name": "San Fernando Radio 94.5 FM",
@@ -533,6 +1187,12 @@
   "region": "EC-F",
   "city": "Cañar",
   "source": "https://www.canarstereo.com/"
+ },
+ "b7b88347-bf77-4b91-90b7-55d4bb4cf235": {
+  "name": "Ondas del Volante",
+  "region": "EC-F",
+  "source": "https://thenonstopradio.com/radio/ondas_del_volante_ec",
+  "weak": true
  },
  "19f9d279-9b98-4418-a21c-adfe489c5f26": {
   "name": "Radio La Reina De Biblián Internacional",
@@ -552,11 +1212,28 @@
   "city": "Guayaquil",
   "source": "https://streema.com/radios/Diblu_FM_88.9"
  },
+ "cb2a5528-2aa5-4ce1-a6f3-9f70a58d83e6": {
+  "name": "Ecuador En Directo",
+  "region": "EC-G",
+  "source": "https://thenonstopradio.com/radio/ecuador_en_directo_ec",
+  "weak": true
+ },
+ "cf296b40-1b33-40bc-88e2-608f25295026": {
+  "name": "La Buenota Radio",
+  "region": "EC-G",
+  "city": "Guayaquil",
+  "source": "https://labuenota.com/"
+ },
  "3f058251-ddfa-4f60-ad9f-8a719574ef01": {
   "name": "Play FM 95.3",
   "region": "EC-G",
   "city": "Guayaquil",
   "source": "https://streema.com/radios/Radio_Sucre_2"
+ },
+ "d3d875ea-8179-4092-b091-e0b6042c7af9": {
+  "name": "RCS. Guayas Stereo",
+  "region": "EC-G",
+  "source": "station name"
  },
  "9a4189c2-600f-46b2-bd51-cac1abfad285": {
   "name": "RTP 96.5 FM",
@@ -564,11 +1241,35 @@
   "city": "Guayaquil",
   "source": "https://tuningaradio.com/en/stations/ecuador/guayaquil/radio-tropicana-96-5-fm/"
  },
+ "6e08ed8f-9838-49cd-949b-0db0ca166679": {
+  "name": "Radio Deejay Ec",
+  "region": "EC-G",
+  "city": "Guayaquil",
+  "source": "https://mytuner-radio.com/radio/radio-deejay-ecuador-471259/"
+ },
+ "b6caf69f-74c3-4359-99a3-91415cbd62d2": {
+  "name": "Radio Digital Ecuador",
+  "region": "EC-G",
+  "city": "Guayaquil",
+  "source": "https://mytuner-radio.com/es/emisora/radio-digital-ecuador-475460/"
+ },
  "db7e167f-9ef5-4b79-b4fb-ce63304c757d": {
   "name": "Radio Elite 99.7 FM",
   "region": "EC-G",
   "city": "Guayaquil",
   "source": "https://radioelite997.com/"
+ },
+ "09d72f14-2b5a-4f45-ac44-29baf5889c3c": {
+  "name": "Radio Jesús Fuente de Vida",
+  "region": "EC-G",
+  "city": "Guayaquil",
+  "source": "https://tuningaradio.com/en/stations/ecuador/guayaquil/radio-jesus-fuente-de-vida/"
+ },
+ "4e7c3bc3-d42d-4ea6-ac55-d5c8c5c28ca2": {
+  "name": "Radio Luz",
+  "region": "EC-G",
+  "source": "https://thenonstopradio.com/radio/radio_luz_ec",
+  "weak": true
  },
  "eccc2afb-931b-4f3c-bc96-08d61d180150": {
   "name": "Radio Rumba 107.3 FM",
@@ -582,11 +1283,39 @@
   "city": "Guayaquil",
   "source": "https://onlineradiobox.com/ec/11q/"
  },
+ "dbd80755-f9dc-44a2-bb90-3be2335e75c0": {
+  "name": "RCS. Chimborazo Stereo",
+  "region": "EC-H",
+  "source": "station name"
+ },
+ "54bdc37b-2525-4369-b981-b34909baec91": {
+  "name": "RG RADIO DONDE SEA",
+  "region": "EC-H",
+  "city": "Riobamba",
+  "source": "https://onlineradiobox.com/ec/rgdondesea/"
+ },
+ "ee9c9ef1-f56a-4403-af5c-36a6d397ef24": {
+  "name": "RCS. Imbabura Stereo",
+  "region": "EC-I",
+  "source": "station name"
+ },
  "8450d2c4-97be-490a-9d22-eb18f41493aa": {
   "name": "VibraFM Ecuador",
   "region": "EC-I",
   "city": "Ibarra",
   "source": "https://streema.com/radios/Vibra_FM"
+ },
+ "668a69fc-9d22-4d52-8780-fbd7e70b0a10": {
+  "name": "Volcano Radio",
+  "region": "EC-I",
+  "city": "Ibarra",
+  "source": "https://streema.com/radios/Volcano"
+ },
+ "2b27ffb4-5601-42f4-8445-7a0b2aa6bc78": {
+  "name": "Colambo Radio",
+  "region": "EC-L",
+  "source": "https://thenonstopradio.com/radio/colambo_radio_ec",
+  "weak": true
  },
  "dc14ce3c-bcc0-4ed5-9d8d-bcdb09d92724": {
   "name": "Kipa Radio 91.3 Fm Saraguro",
@@ -606,10 +1335,28 @@
   "city": "Catamayo",
   "source": "station name or stream title"
  },
+ "27c44b7d-8053-475c-bed0-067ecb2ed58b": {
+  "name": "RCS.  Manabi Stereo",
+  "region": "EC-M",
+  "source": "station name"
+ },
+ "c70b848c-91ba-4fa3-8ed2-90a79f552104": {
+  "name": "Radio Cristo del consuelo",
+  "region": "EC-M",
+  "city": "Bahía de Caráquez",
+  "source": "https://onlineradiobox.com/ec/cristodelconsuelo/"
+ },
  "862ae8ba-cf41-403d-b1ff-97f0b1c9de46": {
   "name": "Radio Las Chacras Manabi",
   "region": "EC-M",
   "source": "station name or stream title"
+ },
+ "e3d14fc3-7101-43e4-9edf-c61fe2726e8a": {
+  "name": "Radio Selva",
+  "region": "EC-N",
+  "city": "Baeza",
+  "source": "https://thenonstopradio.com/radio/radio_selva_ec",
+  "weak": true
  },
  "78219ccf-7c1c-4721-a447-8dac5dd8bd07": {
   "name": "Brisa Azul FM",
@@ -617,11 +1364,40 @@
   "city": "Machala",
   "source": "https://radiobrisaazul.com/inicio/"
  },
+ "6a24be7c-15e0-4571-bfb1-6656e33cfdd6": {
+  "name": "RCS. El Oro Stereo",
+  "region": "EC-O",
+  "source": "station name"
+ },
+ "5c1f3120-a550-41be-affa-79c2d5135262": {
+  "name": "Radio Costa Mar 96.7 FM",
+  "region": "EC-O",
+  "city": "Machala",
+  "source": "https://costamar967fm.com/CODIGO%20DE%20%C3%89TICA%20COSTA%20MAR%20FM.pdf"
+ },
  "904e9890-fb58-4381-bc2d-7de38177e355": {
   "name": "Radio Super Sol - 96.3 FM",
   "region": "EC-O",
   "city": "Machala",
   "source": "https://www.radiosupersolfm.com/la-radio/"
+ },
+ "31aa4931-0a22-4488-9b60-248c2f77817b": {
+  "name": "Activate Radio Ec",
+  "region": "EC-P",
+  "city": "Quito",
+  "source": "https://mytuner-radio.com/es/emisora/activate-radio-ec-482729/"
+ },
+ "cc33d94b-7801-4c99-b78a-c8592f0eb0b9": {
+  "name": "Armonica FM",
+  "region": "EC-P",
+  "city": "Quito",
+  "source": "https://streema.com/radios/Radio_Armonica_FM"
+ },
+ "038e0b93-5b94-47b9-beb9-57c19e12c1f9": {
+  "name": "Circuito En Linea",
+  "region": "EC-P",
+  "source": "https://thenonstopradio.com/radio/circuito_en_linea_ec",
+  "weak": true
  },
  "337e7203-23dd-4e85-8c94-443f0b0c7162": {
   "name": "FB Radio 105.7 FM",
@@ -629,11 +1405,29 @@
   "city": "Quito",
   "source": "https://fbradio.ec/"
  },
+ "87fb2355-2d63-4e1e-a1d0-d50e4b84cd79": {
+  "name": "MEGA-RADIO",
+  "region": "EC-P",
+  "city": "Quito",
+  "source": "https://streema.com/radios/MEG_RADIO"
+ },
+ "30634435-5a8f-11e9-a622-52543be04c81": {
+  "name": "RADIO MARIA ECUADOR",
+  "region": "EC-P",
+  "city": "Quito",
+  "source": "https://tunein.com/radio/Radio-Maria-Ecuador-1001-s49992/"
+ },
  "e046653f-0b37-42b8-a52d-e8ae6ed6ab5f": {
   "name": "Radio América 104.5 FM",
   "region": "EC-P",
   "city": "Quito",
   "source": "https://americaestereo.com/radio-america-quito.html"
+ },
+ "5f744263-6e4c-4467-af5e-9eaceeee62d3": {
+  "name": "Radio DJ Ecuador",
+  "region": "EC-P",
+  "source": "https://thenonstopradio.com/radio/radio_dj_ecuador_ec",
+  "weak": true
  },
  "a028e4dc-9347-43c7-9aaf-0d3cef3d7ff3": {
   "name": "Radio La Poderosa",
@@ -653,11 +1447,30 @@
   "city": "Quito",
   "source": "https://streema.com/radios/Radio_La_Vida"
  },
+ "19a093c5-f1f3-4479-b7eb-000a5d3d3f9c": {
+  "name": "Radio recuerdos plus",
+  "region": "EC-P",
+  "city": "Quito",
+  "source": "https://onlineradiobox.com/ec/recuerdos/",
+  "weak": true
+ },
+ "67dda6db-2b2c-4e8a-b4e0-345613aac84c": {
+  "name": "Retroscratch Radio",
+  "region": "EC-P",
+  "source": "https://thenonstopradio.com/radio/retroscratch_radio_ec",
+  "weak": true
+ },
  "d6c1f593-0b37-4319-ad19-96c66c5ffed7": {
   "name": "Salzuca Radio",
   "region": "EC-P",
   "city": "Quito",
   "source": "https://streema.com/radios/Salzuca_Radio"
+ },
+ "43afc359-3ec3-4c7d-ac1a-0fdf6f184159": {
+  "name": "Sanga04 Stereo",
+  "region": "EC-P",
+  "source": "https://thenonstopradio.com/radio/sanga04_stereo_ec",
+  "weak": true
  },
  "21e551ba-2a9c-45c3-ad1c-317c3326009b": {
   "name": "Sonorama",
@@ -665,11 +1478,28 @@
   "city": "Quito",
   "source": "https://streema.com/radios/Sonorama_FM"
  },
+ "55c0027b-bcc8-4793-a3e3-7e674705ef65": {
+  "name": "RCS. Morona Santiago Stereo",
+  "region": "EC-S",
+  "source": "station name"
+ },
  "4d0b47e8-2460-4081-9963-781360b51615": {
   "name": "Radio Reloj",
   "region": "EC-S",
   "city": "Macas",
   "source": "https://radio.kapchosting.com/"
+ },
+ "41ce5cc6-f518-4dfe-9ab2-0970942c57d5": {
+  "name": "Sentimientos",
+  "region": "EC-S",
+  "source": "https://thenonstopradio.com/radio/sentimientos_ec",
+  "weak": true
+ },
+ "08c17bdc-a7ef-4910-a4ce-eda30d201a5a": {
+  "name": "Expresiun FM 102.9",
+  "region": "EC-SD",
+  "city": "Santo Domingo",
+  "source": "https://radioexpresionfm.com/wp-content/uploads/2026/04/INFORME-DE-RENDICION-DE-CUENTAS-PERIODO-2025.pdf"
  },
  "82c36292-b1a7-43ee-a4fc-3a86d0e7ff1d": {
   "name": "Radio Colorado 91.7",
@@ -689,11 +1519,197 @@
   "city": "Ambato",
   "source": "https://tuningaradio.com/en/stations/ecuador/ambato/colosal-1040-am/"
  },
+ "0f757c29-f223-49c3-b1c1-c313f98153d4": {
+  "name": "Retro 66",
+  "region": "EC-T",
+  "city": "Pelileo",
+  "source": "https://onlineradiobox.com/ec/retro66/"
+ },
  "df44f5c5-5f39-4261-80b3-a5ad904fe379": {
   "name": "TURBO FM - 93.3 FM TUNGURAHUA",
   "region": "EC-T",
   "city": "Ambato",
   "source": "https://laturbofm.com/"
+ },
+ "a0be6d17-c517-44f7-bc04-0c15bd56e63e": {
+  "name": "24-7 Reggae",
+  "region": "GB-ENG",
+  "city": "Nottingham",
+  "source": "https://streema.com/radios/24_7_Reggae"
+ },
+ "6dde2d92-4f47-46f1-a7c6-3b3abec3806f": {
+  "name": "Absolute Classic Rock",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.hellorayo.co.uk/absolute-classic-rock"
+ },
+ "942218e4-32f2-4131-8a73-e3432a8cf4d0": {
+  "name": "Absolute Radio",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.hellorayo.co.uk/absolute-radio"
+ },
+ "ada17d23-f592-4aa8-8b0e-0604c2597b72": {
+  "name": "Absolute Radio 80s",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.hellorayo.co.uk/absolute-80s"
+ },
+ "7f7e3c30-08f0-4f52-a0a0-653d5a184800": {
+  "name": "Absolute Radio 90s",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.hellorayo.co.uk/absolute-radio-90s"
+ },
+ "3e052e40-99dc-4c75-9a73-43180ae3c970": {
+  "name": "BBC 6 Music",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "7e64ec2c-d22b-4691-b88a-69456fe02d7c": {
+  "name": "BBC Arabic",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "add1c37e-717e-4746-8a30-e47f791b1231": {
+  "name": "BBC Arabic",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://stream.live.vc.bbcmedia.co.uk/"
+ },
+ "df59a041-0f80-466b-b257-4f551229a771": {
+  "name": "BBC Asian Network (128k)",
+  "region": "GB-ENG",
+  "city": "Birmingham",
+  "source": "https://www.bbc.co.uk/asiannetwork"
+ },
+ "3f98c448-d139-46ad-9a8c-f820ec004414": {
+  "name": "BBC Live News (48k)",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "f30d2b8b-7206-48ae-a83d-d0145ae18468": {
+  "name": "BBC Radio 1",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "a740cc4c-9563-4fbe-a13f-e7f9e89b7441": {
+  "name": "BBC Radio 1 (128k)",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "c78f16b7-2e96-4560-912c-0fd2313e3d2f": {
+  "name": "BBC Radio 1 Anthems (128k)",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "308d38c6-e8a4-41e9-8ffe-9be2623826a4": {
+  "name": "BBC Radio 1Xtra (128k)",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "ace1f44f-51b8-4e1d-9492-819436044f60": {
+  "name": "BBC Radio 2",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "3606ef8c-cd58-4440-8c47-dbf1e0cacdac": {
+  "name": "BBC Radio 2 (128k)",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "03e68f6d-1ca3-459f-891a-c55d84711646": {
+  "name": "BBC Radio 3 (128k)",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "35773c40-a6d0-4316-bc39-18477a8c63d0": {
+  "name": "BBC Radio 3 Unwind (128k)",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "2a4b836f-5744-4005-8ba3-147d05057d86": {
+  "name": "BBC Radio 3 Unwind (320k)",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "19621204-3051-48ea-ba58-1de4e02d034f": {
+  "name": "BBC Radio 4",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_fourfm"
+ },
+ "7050ec65-0f86-4600-be8c-d88399f4e2cd": {
+  "name": "BBC Radio 4",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_fourfm"
+ },
+ "db96f588-dddc-4f05-8c4c-169de1ba33b7": {
+  "name": "BBC Radio 4 (128k)",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.bbc.co.uk/radio4"
+ },
+ "ccd9d009-b369-4451-9ebb-a2138bed734f": {
+  "name": "BBC Radio 4 Extra (128k)",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "cae35448-1285-4f12-b3e0-2f4fdde00002": {
+  "name": "BBC Radio 5 Live (128k)",
+  "region": "GB-ENG",
+  "city": "Salford",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "1c6dcd6f-88c6-4fd4-8191-078435168e85": {
+  "name": "BBC Radio 6 Music",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "eec6dc9b-79de-4609-8c6d-88f2bfeb8110": {
+  "name": "BBC Radio 6 Music (128k)",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "a1b40e7a-94fe-4199-bd8f-31a7ed074a53": {
+  "name": "BBC Radio One",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "598c4d0e-6b06-43fb-bff4-717c591213a9": {
+  "name": "BBC World Service",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "d1dd8875-3a1f-479a-ab5f-8bf37cf3d26b": {
+  "name": "BBC World Service (128k)",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "0ed17db2-9a46-4769-90ab-66a9764c2348": {
+  "name": "BBC World Service (320k)",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
  },
  "def842a8-e3aa-11e8-a9cc-52543be04c81": {
   "name": "BEST SMOOTH JAZZ - UK",
@@ -701,11 +1717,167 @@
   "city": "London",
   "source": "http://bestsmoothjazz.com/"
  },
+ "5ed77642-9f68-484a-8bbc-af00a4acc629": {
+  "name": "Boom Radio UK",
+  "region": "GB-ENG",
+  "city": "Leamington Spa",
+  "source": "https://boomradiouk.com/about-us"
+ },
+ "dfaf9dd9-6705-494d-bf96-ce7fbdbba021": {
+  "name": "Capital Chill",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://capitalchill.co.uk/"
+ },
+ "bee4aa5e-e55c-499d-9bbd-75ad1b9c76b9": {
+  "name": "Capital Dance",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.capitaldance.com/"
+ },
+ "9618f5ba-0601-11e8-ae97-52543be04c81": {
+  "name": "Chill",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "http://www.helpmechill.com/"
+ },
  "8baffd06-3933-4e49-b77d-2baf1d54ca37": {
   "name": "Christmas Radio (MP3)",
   "region": "GB-ENG",
   "city": "Portsmouth",
   "source": "https://www.christmasradio.uk/"
+ },
+ "32da2113-229c-11e9-a80b-52543be04c81": {
+  "name": "Classic FM",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.classicfm.com/"
+ },
+ "2babf29a-811c-4a51-93c3-9f3531ef2e97": {
+  "name": "Classic FM Calm",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.classicfm.com/calm/"
+ },
+ "e847f0b7-4694-4d96-a56a-3bc9543c5705": {
+  "name": "Classic FM Essential Classical",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.classicfm.com/"
+ },
+ "bd1c441c-132a-4d48-a3f3-bdb386f4b09a": {
+  "name": "Classic FM HD",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.classicfm.com/"
+ },
+ "7cc0c486-92cb-4509-9b93-775e41950ed3": {
+  "name": "Classic FM Movies",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.classicfm.com/movies/"
+ },
+ "3485c69f-fc47-4081-aafd-ab77a24fdd7d": {
+  "name": "Classic FM Music For Pets",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.classicfm.com/lifestyle/pets/"
+ },
+ "a7bc90ad-bec7-4a57-b235-e21644d33047": {
+  "name": "Classic FM UK",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "http://www.classicfm.com/"
+ },
+ "1cedf594-9460-47c9-ad66-1c3bda41901b": {
+  "name": "Classic FM Video Game Music",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.classicfm.com/"
+ },
+ "9f1574b3-b2c1-11e9-acb2-52543be04c81": {
+  "name": "Classic FM at the Movies",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "http://classicfm.com/"
+ },
+ "0dc3dc2d-04a1-4d53-9995-e1104fc637f6": {
+  "name": "Dance UK Radio danceradiouk",
+  "region": "GB-ENG",
+  "source": "https://liveradiouk.com/1077-dance-uk-radio.html",
+  "weak": true
+ },
+ "962a93da-0601-11e8-ae97-52543be04c81": {
+  "name": "DanceRadioUK - Dance UK",
+  "region": "GB-ENG",
+  "source": "https://liveradiouk.com/1077-dance-uk-radio.html",
+  "weak": true
+ },
+ "5efbf78b-7543-4405-9ade-f2561735f807": {
+  "name": "Fishnet Radio",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://streema.com/radios/Fishnet_Radio"
+ },
+ "642c23a8-e7b4-4ca4-abd6-ce09c4729ba7": {
+  "name": "GB News (UK) 48k eAAC+",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.gbnews.com/"
+ },
+ "0a1e0bb0-dc37-11e9-a8ba-52543be04c81": {
+  "name": "Gold",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.mygoldmusic.co.uk/"
+ },
+ "691d0dd3-c50a-479e-87b0-d0347f6413fc": {
+  "name": "Greatest Hits Radio",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.hellorayo.co.uk/greatest-hits"
+ },
+ "e14aeb0b-4203-4710-b0dd-020cf99c2726": {
+  "name": "HearMe.fm - Mellow Piano Jazz Radio",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://streema.com/radios/HearMe.FM_Mellow_Piano_Jazz"
+ },
+ "c4077677-dc2f-11e9-a8ba-52543be04c81": {
+  "name": "Heart 80s",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "http://www.lbc.co.uk/"
+ },
+ "52bb00fe-dc31-11e9-a8ba-52543be04c81": {
+  "name": "Heart 90s",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.heart.co.uk/90s"
+ },
+ "fa76f16f-dc31-11e9-a8ba-52543be04c81": {
+  "name": "Heart Dance",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.heart.co.uk/dance"
+ },
+ "283402b5-dc2e-11e9-a8ba-52543be04c81": {
+  "name": "Heart UK",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "http://www.lbc.co.uk/"
+ },
+ "6beb8be7-c4ec-40fb-99be-b27d03f43d24": {
+  "name": "Heart Xmas",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.globalplayer.com/live/heartxmas/uk/"
+ },
+ "c6486607-cf60-4f47-8696-5e98ee2f5f36": {
+  "name": "Heart Xmas",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.heart.co.uk/christmas/"
  },
  "c58c0009-ad0d-4ed5-a208-a8e797885a75": {
   "name": "House Music Radio",
@@ -713,11 +1885,58 @@
   "city": "Brighton",
   "source": "https://www.housemusicradio.co.uk/"
  },
+ "8c78482a-17db-4057-a7c7-8fa14b3c3ce9": {
+  "name": "House Nation UK",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://streema.com/radios/House_Nation_UK"
+ },
+ "ac80d266-8184-48bd-b227-4cff08c72886": {
+  "name": "Jazz FM",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.hellorayo.co.uk/jazz-fm"
+ },
+ "0b7938b0-230f-4e3b-aea7-d5c3439969b9": {
+  "name": "KAOS Sound  - Pink Floyd Radio",
+  "region": "GB-ENG",
+  "source": "https://mytuner-radio.com/radio/kaos-sound-501627/"
+ },
+ "6498b905-d629-40b3-89f0-6561c1129f99": {
+  "name": "KISSTORY",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.hellorayo.co.uk/kisstory"
+ },
+ "8e32c763-b926-4e57-9b8f-d60f1c5b48e3": {
+  "name": "LBC News",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.globalplayer.com/live/lbcnews/uk/"
+ },
+ "9614bbb6-0601-11e8-ae97-52543be04c81": {
+  "name": "LBC Radio",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "http://www.lbc.co.uk/"
+ },
  "dcad0c3e-347d-41fb-b10a-3a37eae6dfed": {
   "name": "Lite Radio",
   "region": "GB-ENG",
   "city": "Guildford",
   "source": "https://www.literadio.co.uk/"
+ },
+ "c3c197cd-4aef-41b4-a987-cb251259a7a5": {
+  "name": "Magic Christmas UK",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://radiotoday.co.uk/2024/05/inside-bauers-new-hq-at-the-lantern-building-in-london/"
+ },
+ "172d8c95-fecd-40b7-af6f-9cdf4e8829e4": {
+  "name": "Magic Radio UK",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://hellorayo.co.uk/magic/play/"
  },
  "02da1082-5c2b-4db7-9465-a6f7ba25813b": {
   "name": "Mystery Train Radio",
@@ -725,11 +1944,136 @@
   "city": "Cheltenham",
   "source": "https://www.mixcloud.com/MTrainRadio/"
  },
+ "af518728-8669-440a-ab6a-b103dec0144c": {
+  "name": "Naim Classical",
+  "region": "GB-ENG",
+  "city": "Salisbury",
+  "source": "https://find-and-update.company-information.service.gov.uk/company/01116428"
+ },
+ "3c0b37c0-644b-4178-b63c-1a3b3e31b01f": {
+  "name": "Naim Jazz",
+  "logo": false,
+  "region": "GB-ENG",
+  "city": "Salisbury",
+  "source": "https://find-and-update.company-information.service.gov.uk/company/01116428"
+ },
+ "fe6cd053-2fef-43e3-88af-8fac82591868": {
+  "name": "Naim Jazz [flac]",
+  "region": "GB-ENG",
+  "city": "Salisbury",
+  "source": "https://find-and-update.company-information.service.gov.uk/company/01116428"
+ },
+ "4d2047f0-faea-4b03-90dc-bb27a55fbf02": {
+  "name": "Naim Radio [320k aac]",
+  "region": "GB-ENG",
+  "city": "Salisbury",
+  "source": "https://find-and-update.company-information.service.gov.uk/company/01116428"
+ },
+ "a0d298f1-ecfb-4faf-9fe0-5c59d9824131": {
+  "name": "News Radio UK",
+  "region": "GB-ENG",
+  "city": "Leeds",
+  "source": "https://static.ofcom.org.uk/static/radiolicensing/html/radio-stations/localdigital/dp102909ba1newsradiouk.htm"
+ },
  "da0ae3e2-1770-11ea-a620-52543be04c81": {
   "name": "NonStopPlay Dance Radio",
   "region": "GB-ENG",
   "city": "London",
   "source": "https://liveradiouk.com/559-nonstopplay-uk.html"
+ },
+ "6925c7e9-116b-42ab-9126-4c13c1b65baf": {
+  "name": "Now 70s",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://static.ofcom.org.uk/static/radiolicensing/html/tv/cs/dtps101605ba2now80s.htm"
+ },
+ "e55150cf-f6bd-44ea-9f66-0a00dc88c8f0": {
+  "name": "Persian Vibe Radio",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://streema.com/radios/Persian_Vibe_Radio"
+ },
+ "9605a234-0601-11e8-ae97-52543be04c81": {
+  "name": "Radio Caroline",
+  "region": "GB-ENG",
+  "source": "https://media.info/radio/stations/radio-caroline"
+ },
+ "9606ceae-0601-11e8-ae97-52543be04c81": {
+  "name": "Radio Caroline",
+  "region": "GB-ENG",
+  "source": "https://media.info/radio/stations/radio-caroline"
+ },
+ "9617bbd8-0601-11e8-ae97-52543be04c81": {
+  "name": "Radio X",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "http://www.radiox.co.uk/"
+ },
+ "03387f8e-4a8b-4b2b-8740-5d35a5cc8c48": {
+  "name": "RadioX UK",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.radiox.co.uk/"
+ },
+ "93b6eecb-d160-4fc6-8edc-e1c3d1f0613a": {
+  "name": "Real roots radio",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://soundcloud.com/realrootsradio"
+ },
+ "504b8f37-25b7-4fc2-b2ec-c15a16c8e897": {
+  "name": "Smooth 70s",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.smoothradio.com/70s/"
+ },
+ "96568036-4928-44ba-a54e-c4db0b5463f2": {
+  "name": "Smooth 80s",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.smoothradio.com/80s/"
+ },
+ "478fd7f4-dc36-11e9-a8ba-52543be04c81": {
+  "name": "Smooth Chill",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.smoothradio.com/chill/"
+ },
+ "052ee406-0369-44be-939d-a35d24f376c4": {
+  "name": "Smooth Christmas",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.smoothradio.com/news/christmas/"
+ },
+ "15a7162c-45a3-4bde-b864-aa7731c6dd87": {
+  "name": "Smooth Relax",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.smoothradio.com/relax/"
+ },
+ "822b1291-d6c9-4493-a008-6e87c2e943da": {
+  "name": "Sonatica Classical Radio",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://streema.com/radios/sonaticaTM_classical_radio_online"
+ },
+ "ac233e42-27af-4c7a-a067-ed54da3808c7": {
+  "name": "Times Radio 127kbps",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://www.thetimes.co.uk/radio"
+ },
+ "6584463c-7cc8-44b9-b7d4-cb80cc9ce08d": {
+  "name": "bbc 2",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://en.wikipedia.com/wiki/Broadcasting_House"
+ },
+ "9f5d0645-ae1e-4e9f-9b2f-91fa63d5b1fa": {
+  "name": "talkSPORT",
+  "region": "GB-ENG",
+  "city": "London",
+  "source": "https://talksport.com/"
  },
  "686a0847-a519-460d-b351-831e1a80d516": {
   "name": "Linn Classical",
@@ -743,6 +2087,48 @@
   "city": "Glasgow",
   "source": "https://www.linn.co.uk/linn-radio"
  },
+ "13ab3663-c66b-48a2-b7b6-025c48aaa5ef": {
+  "name": "Cumbias Peladas",
+  "region": "MX-CHH",
+  "city": "Chihuahua",
+  "source": "https://djcorsanmexico.blogspot.com/",
+  "weak": true
+ },
+ "fc7d22f6-aab3-4187-96c7-744115f6b812": {
+  "name": "Disco Exitos Clasicos 70s 80s 90s Minimix",
+  "region": "MX-CHH",
+  "city": "Chihuahua",
+  "source": "https://djcorsanmexico.blogspot.com/",
+  "weak": true
+ },
+ "b5aa6e55-d8ed-4442-aa7b-67b589e83ed1": {
+  "name": "Norteña vs Banda",
+  "region": "MX-CHH",
+  "city": "Chihuahua",
+  "source": "https://djcorsanmexico.blogspot.com/",
+  "weak": true
+ },
+ "4fd51b63-54dd-4b6b-8b5b-7c56100f0df0": {
+  "name": "Salsa Clásica",
+  "region": "MX-CHH",
+  "city": "Chihuahua",
+  "source": "https://djcorsanmexico.blogspot.com/",
+  "weak": true
+ },
+ "ccdc3144-2608-4a87-ae82-4bf95bb98624": {
+  "name": "Navidad Con Santa",
+  "region": "MX-CMX",
+  "city": "Ciudad de México",
+  "source": "https://es.wikipedia.org/wiki/Grupo_ACIR"
+ },
+ "b8a3cdbd-3e3f-48fb-8769-9983db2f4be1": {
+  "name": "Radio Habana Son Cuba",
+  "logo": false,
+  "region": "MX-CMX",
+  "city": "Ciudad de México",
+  "source": "https://onlineradiobox.com/mx/habanasoncuba/",
+  "weak": true
+ },
  "7e501601-1134-476b-8ea9-3f84429bc3a9": {
   "name": "Ultra FM",
   "region": "MX-GUA",
@@ -755,11 +2141,61 @@
   "city": "Toluca",
   "source": "https://en.wikipedia.org/wiki/XHEDT-FM"
  },
+ "e4594d43-75dc-11ea-b1cf-52543be04c81": {
+  "name": "BEAUTIFUL Instrumentals",
+  "region": "MX-NLE",
+  "city": "San Pedro Garza García",
+  "source": "https://beautifulmusicstation.blogspot.com/"
+ },
+ "a1631eea-8669-4e21-beef-d92aea471265": {
+  "name": "Barak Radio Cristiana",
+  "region": "MX-NLE",
+  "city": "Monterrey",
+  "source": "https://streema.com/radios/Barak_Radio_Cristiana"
+ },
+ "0e7c5813-57df-47a3-a070-3dd269fb3ebf": {
+  "name": "Cafe Romantico Radio",
+  "region": "MX-NLE",
+  "city": "Monterrey",
+  "source": "https://tuningaradio.com/en/stations/mexico/monterrey/cafe-romantico-radio/"
+ },
+ "c09038d2-d712-478f-9aca-f01377fa00b9": {
+  "name": "Cumbias Inmortales",
+  "region": "MX-NLE",
+  "city": "Monterrey",
+  "source": "https://mytuner-radio.com/es/emisora/cumbias-inmortales-radio-437334/"
+ },
+ "41efc5c8-5365-485d-b756-7c8a4d340bc7": {
+  "name": "Mega St☆r Mexico",
+  "region": "MX-NLE",
+  "city": "Monterrey",
+  "source": "https://mytuner-radio.com/es/emisora/rcs-monterrey-487965/",
+  "weak": true
+ },
+ "09669200-2711-4c54-87e7-205ec84f929c": {
+  "name": "Oldies Internet Radio",
+  "region": "MX-NLE",
+  "city": "Monterrey",
+  "source": "https://streema.com/radios/Oldies_Internet_Radio"
+ },
+ "80d4af82-d206-4b34-9928-52b4a5514131": {
+  "name": "Cumbia Sonidera Radio",
+  "region": "MX-PUE",
+  "city": "Puebla de Zaragoza",
+  "source": "https://onlineradiobox.com/mx/cumbiasonidera/",
+  "weak": true
+ },
  "f4903c8c-dc54-4914-922f-e92f582d59a7": {
   "name": "Solo Hits",
   "region": "MX-VER",
   "city": "Martínez de la Torre",
   "source": "https://Www.wikipedia.org/wiki/XHGMS-FM"
+ },
+ "d3f5efa9-3238-49e7-b574-a38f3243f435": {
+  "name": "La Reverenda",
+  "region": "MX-YUC",
+  "city": "Valladolid",
+  "source": "https://onlineradiobox.com/mx/lareverenda919/"
  },
  "c442af33-d018-41b6-a755-3b16928f303f": {
   "name": "RCP - Rádio Clube da Pampilhosa",
@@ -767,17 +2203,157 @@
   "city": "Pampilhosa",
   "source": "http://rcpfm.com/"
  },
+ "fb7cedc5-8b83-4d59-a818-74a82c66f2cd": {
+  "name": "RDS Aveiro Coimbra 92.6",
+  "region": "PT-01",
+  "city": "Mealhada",
+  "source": "https://streema.com/radios/Mealhada"
+ },
  "067115b1-af60-40cb-b937-043a2f69235f": {
   "name": "Antena Minho",
   "region": "PT-03",
   "city": "Braga",
   "source": "https://streema.com/radios/Braga"
  },
+ "021c60ad-a699-443d-bfcb-0e30bc4b8047": {
+  "name": "Radio EnterMedia",
+  "region": "PT-03",
+  "city": "Guimarães",
+  "source": "https://streema.com/radios/Radio_Enter_Media"
+ },
  "4b323f8e-cb0b-4db6-8c28-21269186e25a": {
   "name": "Antena Livre de Gouveia",
   "region": "PT-09",
   "city": "Gouveia",
   "source": "https://896fm.pt/"
+ },
+ "481282ec-88c1-4636-8b50-11455052a152": {
+  "name": "Classic Rock Portugal",
+  "region": "PT-10",
+  "city": "Pombal",
+  "source": "https://mytuner-radio.com/radio/classic-rock-portugal-portugal-509561/"
+ },
+ "5e1ddf7e-8bbd-11e9-ad01-52543be04c81": {
+  "name": "Rádio Miudos",
+  "region": "PT-10",
+  "city": "Bombarral",
+  "source": "https://radiomiudos.pt/contactos/"
+ },
+ "8da7dfb2-bd88-4ab1-9d71-93f841cc32b6": {
+  "name": "Rádio de São Miguel 93.4",
+  "region": "PT-10",
+  "city": "Castanheira de Pêra",
+  "source": "https://streema.com/radios/Castanheira_de_Pera"
+ },
+ "fb943379-925b-4428-a84c-92f2dc8e2da8": {
+  "name": "80ROCK",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://streema.com/radios/80ROCK"
+ },
+ "8267a9f9-e776-4b59-90e5-1179dfe1ad40": {
+  "name": "Antena 1 (Portugal)",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://media.rtp.pt/rgpd/wp-content/uploads/sites/144/2024/05/termos-e-condicoes.pdf"
+ },
+ "bf4e9e0e-6b72-46c3-aafe-b57eb8fcfe23": {
+  "name": "Antena 1 Fado",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://media.rtp.pt/rgpd/wp-content/uploads/sites/144/2024/05/termos-e-condicoes.pdf"
+ },
+ "20f7728c-1d68-47ba-8f5a-b3627f8354b7": {
+  "name": "Antena 2 (AAC)",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://media.rtp.pt/rgpd/wp-content/uploads/sites/144/2024/05/termos-e-condicoes.pdf"
+ },
+ "60f9ae91-af89-4a97-980d-5ead2a654c3e": {
+  "name": "Antena 2 (AAC)",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://media.rtp.pt/rgpd/wp-content/uploads/sites/144/2024/05/termos-e-condicoes.pdf"
+ },
+ "0b5ba280-1823-4b72-bd01-10e3efb2ac20": {
+  "name": "Antena 2 Jazzin (Portugal)",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://media.rtp.pt/rgpd/wp-content/uploads/sites/144/2024/05/termos-e-condicoes.pdf"
+ },
+ "4793cb1d-3628-49d8-b71f-77eb59ec4158": {
+  "name": "Antena 2 Ópera",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://media.rtp.pt/rgpd/wp-content/uploads/sites/144/2024/05/termos-e-condicoes.pdf"
+ },
+ "282ac845-f97c-401b-a5ba-2e2c2a2e0d15": {
+  "name": "Antena 3",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://media.rtp.pt/rgpd/wp-content/uploads/sites/144/2024/05/termos-e-condicoes.pdf"
+ },
+ "6ee0cdcf-5d4c-4c29-9372-94a853110dec": {
+  "name": "Antena 3 (AAC)",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://media.rtp.pt/rgpd/wp-content/uploads/sites/144/2024/05/termos-e-condicoes.pdf"
+ },
+ "ba4a59be-3ba1-4461-b9de-f489d605c7ac": {
+  "name": "Antena 3 (Portugal)",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://media.rtp.pt/rgpd/wp-content/uploads/sites/144/2024/05/termos-e-condicoes.pdf"
+ },
+ "d1c00267-9915-4854-8f28-3e486f1c0591": {
+  "name": "Cidade FM",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
+ },
+ "f892effa-69e0-4e29-9ab4-1d2a53130d14": {
+  "name": "Cidade FM",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
+ },
+ "be802b5d-d62c-4ca7-ad17-7115ad12b81b": {
+  "name": "Deep Mix Radio",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://onlineradiobox.com/pt/deepmix/",
+  "weak": true
+ },
+ "8c98cd6c-1066-451a-801e-3cb7ad908dfb": {
+  "name": "JOVEMBSK MIX",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://onlineradiobox.com/pt/jovembsk/",
+  "weak": true
+ },
+ "644f28f1-928a-4fc8-8f69-789476f9fafa": {
+  "name": "La French Radio  Portugal",
+  "region": "PT-11",
+  "city": "Estoril",
+  "source": "https://www.lafrenchradio.pt/sobre-nos"
+ },
+ "0602f873-4a47-4536-9039-bbbdee1ecc1d": {
+  "name": "M80 Rádio (AAC)",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
+ },
+ "6a8706ad-3ef1-4c02-9d21-d4eb8645ad2c": {
+  "name": "M80 Rádio – 90s",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
+ },
+ "c7bb2b3b-7ccd-47bf-9a0e-93dae59af272": {
+  "name": "M80 Rádio – Natal",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
  },
  "23533638-2a48-44ad-abe3-d7d931fe6232": {
   "name": "Orbital",
@@ -791,11 +2367,60 @@
   "city": "Loures",
   "source": "https://streema.com/radios/Loures"
  },
+ "3debf7a7-1032-4bc0-b200-929aba93a2c8": {
+  "name": "Portugal Star",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://onlineradiobox.com/pt/portugalstar/",
+  "weak": true
+ },
+ "856155ee-f434-4a45-9225-391c0e618b8b": {
+  "name": "RFM",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://rfm.pt/ficha-tecnica"
+ },
+ "10df8eab-7994-4f3d-a615-05eb77e105bc": {
+  "name": "RFM",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://rfm.pt/ficha-tecnica"
+ },
+ "ac9f5e68-34fd-4f5f-a7b5-bcb1579f709b": {
+  "name": "RFM - Oceano Pacífico",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://rfm.pt/ficha-tecnica"
+ },
+ "9f0765ed-8700-4ea9-a340-4dc7d050466b": {
+  "name": "RFM DANCE IT",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://rfm.pt/ficha-tecnica"
+ },
+ "34760786-80a0-4057-99a1-85f2d8fd2338": {
+  "name": "RFM Oceano Pacifico",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://rfm.pt/ficha-tecnica"
+ },
+ "a1259280-4e93-47f9-b524-d491e9b622be": {
+  "name": "Radio Comercial Rock",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
+ },
  "65b0683c-6952-4ded-b542-439abaddddaf": {
   "name": "Radio Marginal 98.1 FM",
   "region": "PT-11",
   "city": "Cascais",
   "source": "https://www.erc.pt/ (deliberação ERC2017140)"
+ },
+ "31691688-2a1a-4fea-b67c-ac94980c4c74": {
+  "name": "Radio Renascença",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://rfm.pt/ficha-tecnica"
  },
  "1b7e5f98-48e2-45f6-b641-c2145719fb77": {
   "name": "Rádio Amália",
@@ -809,17 +2434,95 @@
   "city": "Mafra",
   "source": "https://www.rcmafra.pt/"
  },
+ "b6c0e61a-8186-4350-8b63-5c35971e93fe": {
+  "name": "Rádio Comercial 90",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
+ },
+ "bbc96605-5fa7-4fb8-86f7-c0f4920bec64": {
+  "name": "Rádio Comercial Natal",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
+ },
+ "08af5623-d8c6-4299-a572-6fe8af7cfe49": {
+  "name": "Rádio Comercial Santos Populares",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
+ },
+ "59dc2b8e-d6e6-4d89-b1c8-c652d0d88513": {
+  "name": "Smooth FM",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
+ },
+ "2dfb25e0-c2e9-4895-a2e5-14d237680b71": {
+  "name": "Smooth FM",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
+ },
+ "d28ba52d-faf7-41ae-8896-92bae178cbd2": {
+  "name": "Smooth FM Blues",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
+ },
+ "28890af2-d6d5-4dc7-bcf5-7c533308e436": {
+  "name": "Smooth FM Cool",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
+ },
+ "ada47ec6-ab30-4b0d-b9d6-cae13410d911": {
+  "name": "Smooth FM Vocal Jazz",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
+ },
+ "cff465ef-869b-4270-9839-b37708e13561": {
+  "name": "SmoothFM Soul",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://bauermedia.pt/contactos"
+ },
+ "89bd8b04-11c9-42bf-a374-e5eb3b7b8f22": {
+  "name": "TOP 80 - Todos Os Exitos De 80 A 2000",
+  "region": "PT-11",
+  "city": "Lisboa",
+  "source": "https://onlineradiobox.com/pt/top80/"
+ },
  "cea4c68f-aa55-4760-b65c-530ee5b89bd7": {
   "name": "radio orbital",
   "region": "PT-11",
   "city": "Loures",
   "source": "https://streema.com/radios/Loures"
  },
+ "7b56337d-048b-4545-ba70-704e37cdba7a": {
+  "name": "GoloFM",
+  "region": "PT-13",
+  "city": "Porto",
+  "source": "https://golo.fm/ficha-tecnica/"
+ },
+ "ea9307a6-42d4-43b6-b22d-ecc3cb3ec4c0": {
+  "name": "Radio Metal On: The Heavy",
+  "region": "PT-13",
+  "city": "Marco de Canaveses",
+  "source": "https://metalon.org/"
+ },
  "668bc1d4-f8a3-4555-81b8-337185338ea0": {
   "name": "Rádio Nova",
   "region": "PT-13",
   "city": "Porto",
   "source": "http://www.radionova.fm/"
+ },
+ "f85575d6-16c9-48de-85c2-c32f41847634": {
+  "name": "Rádio XL FM",
+  "region": "PT-13",
+  "city": "Vila do Conde",
+  "source": "https://onlineradiobox.com/pt/xlromantica/"
  },
  "c5fb7fec-8dac-41b6-8cbf-5d319130bafe": {
   "name": "Iris Fm",
@@ -838,6 +2541,30 @@
   "region": "PT-14",
   "city": "Tomar",
   "source": "https://radiohertz.pt/"
+ },
+ "cc7cb099-20e5-441d-9de5-5d056e131bb7": {
+  "name": "Alternativa Rádio Pt",
+  "region": "PT-15",
+  "city": "Setúbal",
+  "source": "https://streema.com/radios/Setubal"
+ },
+ "d0a160ab-3031-43b3-a093-03b702148116": {
+  "name": "Hip Hop Rádio",
+  "region": "PT-15",
+  "city": "Sines",
+  "source": "https://hiphopradio.pt/ficha-tecnica/"
+ },
+ "2a0fb11e-f91a-4553-bfff-3861a1de8fb9": {
+  "name": "Rap/Hip Hop",
+  "region": "PT-15",
+  "city": "Sines",
+  "source": "https://hiphopradio.pt/ficha-tecnica/"
+ },
+ "ffd8655e-d172-441d-b362-1752b67b31e2": {
+  "name": "TugaFm",
+  "region": "PT-15",
+  "city": "Barreiro",
+  "source": "https://onlineradiobox.com/pt/tuga/"
  },
  "d7864112-a8d4-4d17-8f56-bf97d5be439e": {
   "name": "Alto Tamega FM",
@@ -858,16 +2585,132 @@
   "source": "https://radiofreephoenix.com/",
   "logo": false
  },
+ "d0cad744-b631-49db-94e8-f8469f798cb1": {
+  "name": "100hitz - Indie Rock",
+  "region": "US-CA",
+  "city": "Antelope",
+  "source": "https://mytuner-radio.com/radio/100hitz-hot-hitz-397530"
+ },
+ "9648c0ba-0601-11e8-ae97-52543be04c81": {
+  "name": "Best Net Radio - Classic RnB",
+  "region": "US-CA",
+  "city": "Torrance",
+  "source": "https://streema.com/radios/BestNetRadio_Classic_RnB"
+ },
+ "318e5292-4dbf-4045-9d90-a86f2cfe9ff1": {
+  "name": "GotRadio - Soft Rock Café",
+  "region": "US-CA",
+  "city": "Antelope",
+  "source": "https://streema.com/radios/GotRadio_Indie_Underground"
+ },
+ "4d0e856c-3766-41a3-9c89-fc947611ff11": {
+  "name": "GotRadio - Top 40",
+  "region": "US-CA",
+  "city": "Antelope",
+  "source": "https://streema.com/radios/GotRadio_Indie_Underground"
+ },
+ "e8f9ffdc-22a8-4c8b-82dd-ec63685feee6": {
+  "name": "Radio Paradise Serenity - FLAC",
+  "region": "US-CA",
+  "city": "Eureka",
+  "source": "https://kymkemp.com/2022/09/21/radio-paradise-relocates-to-eureka/"
+ },
+ "dc5b2464-f1c5-402f-af4a-e39a6d063d00": {
+  "name": "The Jazz Groove (West)",
+  "logo": false,
+  "region": "US-CA",
+  "city": "San Francisco",
+  "source": "https://www.wikipedia.org/wiki/Draft:The_Jazz_Groove"
+ },
  "8ca28b1f-8f5d-4039-a322-52a13630159d": {
   "name": "美国中文电台-旧金山",
   "region": "US-CA",
   "city": "San Francisco",
   "source": "station name or stream title"
  },
+ "7ba4c184-fc2b-11e9-bbf2-52543be04c81": {
+  "name": "NPR 24 Hour Program Stream",
+  "region": "US-DC",
+  "city": "Washington",
+  "source": "https://www.npr.org/2013/04/13/176969041/in-nprs-new-building-everything-will-be-better-again"
+ },
+ "7eb9e8ed-47f6-4cae-889a-774f6462db5f": {
+  "name": ".100 Hip hop and RNB FM",
+  "region": "US-FL",
+  "city": "Davie",
+  "source": "https://mytuner-radio.com/radio/100-hip-hop-and-rnbfm-462591/"
+ },
+ "964071af-0601-11e8-ae97-52543be04c81": {
+  "name": "Soft Classic Rock Radio",
+  "region": "US-FL",
+  "city": "Palm Beach",
+  "source": "https://onlineradiobox.com/us/softclassicrock/"
+ },
+ "904df09f-2412-11e8-91bf-52543be04c81": {
+  "name": "Thegooshradio Deep House",
+  "region": "US-FL",
+  "city": "Miami",
+  "source": "https://m.soundcloud.com/pazlevy",
+  "weak": true
+ },
+ "d74c4cd0-5e3a-4ee4-b298-e681347db9f6": {
+  "name": "CNN International",
+  "region": "US-GA",
+  "city": "Atlanta",
+  "source": "https://www.adweek.com/tvnewser/cnns-permanent-move-from-cnn-center-to-techwood-campus-will-conclude-this-year/521567/"
+ },
+ "c46731e7-4163-4175-8b0d-4c512de020ef": {
+  "name": "Old School Hip Hop - Urbanradio.com",
+  "region": "US-GA",
+  "city": "Atlanta",
+  "source": "https://www.zoominfo.com/c/urbanradiocom/348499503"
+ },
  "46945ed3-8866-4736-9083-eb6e9ecf418d": {
   "name": "KSLO 105.3 The Home Of Zydeco",
   "region": "US-LA",
   "source": "https://kslo1053.com/"
+ },
+ "7dc9e615-d213-4e62-bc6e-5a22e7ad1aff": {
+  "name": "Comedy Old Time Radio channel - MPIR",
+  "region": "US-MD",
+  "city": "Ocean City",
+  "source": "https://streema.com/radios/Mystery_Play_Internet_Radio"
+ },
+ "ceb6b3af-3bfb-4135-bace-9fa6fac9e8ac": {
+  "name": "metal rock radio",
+  "region": "US-MD",
+  "city": "Baltimore",
+  "source": "https://tuningaradio.com/en/stations/united-states/baltimore-md/metalrock-fm"
+ },
+ "f4562879-908f-4dc8-8908-d6c78b238e69": {
+  "name": "Your Classical - Peaceful Piano",
+  "region": "US-MN",
+  "city": "Saint Paul",
+  "source": "https://www.legacy.mn.gov/node/10030145"
+ },
+ "f4896119-5e73-42be-8c07-bc1e7e79e815": {
+  "name": "HPR1: Traditional Classic Country",
+  "region": "US-MO",
+  "city": "Branson",
+  "source": "https://onlineradiobox.com/us/hpr1/"
+ },
+ "961aeb3b-0601-11e8-ae97-52543be04c81": {
+  "name": "Ambient Modern",
+  "region": "US-NJ",
+  "city": "South Plainfield",
+  "source": "https://streema.com/radios/Ambient_Modern"
+ },
+ "510aeeac-e7a0-41c2-aea2-e572e811ffe7": {
+  "name": "Fox News Radio",
+  "region": "US-NY",
+  "city": "New York",
+  "source": "https://en.wikipedia.com/wiki/Celanese_Building"
+ },
+ "c550de06-48be-11e8-b1b0-52543be04c81": {
+  "name": "Hot 108 JAMZ",
+  "region": "US-NY",
+  "city": "New York",
+  "source": "https://streema.com/radios/Hot_108_Jamz"
  },
  "0ea3de36-41ff-4049-a8e9-24c6e024490e": {
   "name": "La Mega 97.9",
@@ -875,11 +2718,75 @@
   "city": "New York",
   "source": "https://www.lamusica.com/en/stations/wskq"
  },
+ "0b2c57db-885d-46d8-bbee-0651449759f1": {
+  "name": "MSNBC",
+  "region": "US-NY",
+  "city": "New York",
+  "source": "https://pressroom.versantmedia.com/ms-now/press-releases/first-look-ms-nows-new-studios-times-square"
+ },
+ "b147ddc0-4b02-4279-b2c1-8f28891c36df": {
+  "name": "PowerHitz Power1",
+  "region": "US-NY",
+  "city": "New York",
+  "source": "https://mytuner-radio.com/da/radio/powerhitz-ny-411267/"
+ },
+ "87d3bd83-0546-438d-9758-7b80a6bd17e9": {
+  "name": "Classic American Top 40",
+  "region": "US-TX",
+  "city": "San Antonio",
+  "source": "https://ca.finance.yahoo.com/quote/IHRT/profile"
+ },
+ "8f6646dc-222a-4cbf-9f48-4bd60fea4493": {
+  "name": "NBC News Radio",
+  "region": "US-TX",
+  "city": "San Antonio",
+  "source": "https://ca.finance.yahoo.com/quote/IHRT/profile"
+ },
+ "e74ee3ed-a0cd-4211-bcb5-06c7b528e5cf": {
+  "name": "NBC News Radio (https) (works on 2024-01-14)",
+  "region": "US-TX",
+  "city": "San Antonio",
+  "source": "https://ca.finance.yahoo.com/quote/IHRT/profile"
+ },
+ "0de271e3-7a23-4641-9b91-c93dffeede41": {
+  "name": "Nu Metal Radio",
+  "region": "US-TX",
+  "city": "San Antonio",
+  "source": "https://ca.finance.yahoo.com/quote/IHRT/profile"
+ },
+ "0398e4b0-9073-404f-8e0c-899ccecd2122": {
+  "name": "iHeartRadio Christmas",
+  "region": "US-TX",
+  "city": "San Antonio",
+  "source": "https://ca.finance.yahoo.com/quote/IHRT/profile"
+ },
+ "9fd1acea-3fcb-4e44-914a-116990ba0e96": {
+  "name": "181.FM - Old School HipHop/RnB",
+  "region": "US-VA",
+  "city": "Waynesboro",
+  "source": "https://onlineradiobox.com/us/181fm/"
+ },
+ "a2bdf19f-b5b8-4ab6-b12b-591d415897d6": {
+  "name": "Classical King FM - Evergreen Channel",
+  "region": "US-WA",
+  "city": "Seattle",
+  "source": "https://classicalking.org/contact-us"
+ },
  "0af543e7-f8a6-4f0e-afde-bd5fe4420520": {
   "name": "Outlaw Country Radio",
   "region": "US-WA",
   "city": "Camas",
   "source": "https://outlaw.fm/about-us"
+ },
+ "7fad4733-280c-4ed7-b92a-5558fee04f42": {
+  "name": "HD Radio - The Blues",
+  "region": "US-WI",
+  "source": "https://mytuner-radio.com/it/radio/hd-radio-classic-rock-467043/"
+ },
+ "9582fa91-6aa7-49ef-bdf0-c1c2831f2003": {
+  "name": "hd radio - classic rock",
+  "region": "US-WI",
+  "source": "https://mytuner-radio.com/it/radio/hd-radio-classic-rock-467043/"
  },
  "26c4870c-a92f-494c-be1e-09a0a05dba7c": {
   "name": "FM Universo 103.7 Bella Union",
@@ -935,6 +2842,12 @@
   "city": "Ciudad de la Costa",
   "source": "https://streema.com/radios/Ciudad_de_la_Costa"
  },
+ "b1131a1f-1d57-4245-a2ef-cc99eed25845": {
+  "name": "Ecos Musicales",
+  "region": "UY-CA",
+  "city": "Ciudad de la Costa",
+  "source": "https://streema.com/radios/Ecos_Musicales_Radio"
+ },
  "d4d2839f-3282-41b5-b9c5-0383e247a60b": {
   "name": "Emisora Logos",
   "region": "UY-CA",
@@ -958,6 +2871,18 @@
   "region": "UY-CA",
   "city": "Las Piedras",
   "source": "https://tuningaradio.com/en/stations/uruguay/las-piedras/inolvidable-fm-93-1/"
+ },
+ "41493b3e-977e-414c-8ea3-0555f72ca6f7": {
+  "name": "Radio Cien Web",
+  "region": "UY-CA",
+  "city": "Santa Lucía",
+  "source": "https://onlineradiobox.com/uy/ciensantaluca/"
+ },
+ "be8c6ef6-7a00-4f9e-8cd5-60b864fe6957": {
+  "name": "Radio Objetivo",
+  "region": "UY-CA",
+  "city": "Progreso",
+  "source": "https://mytuner-radio.com/radio/radio-objetivo-509108/"
  },
  "49c72af7-96d6-4165-a184-fb8dffaa4cdc": {
   "name": "La Bruja Fm 89.9 Melo",
@@ -1007,6 +2932,12 @@
   "city": "Nueva Palmira",
   "source": "https://fmrio.com/"
  },
+ "eddf73a6-104a-4629-9fc7-743605137962": {
+  "name": "Radio Punto Centro",
+  "region": "UY-CO",
+  "city": "Tarariras",
+  "source": "https://onlineradiobox.com/uy/puntocentro/"
+ },
  "3bd5987b-917f-4ed1-bc1c-6c5dca42411e": {
   "name": "Radio Reflejos 90.7 Nueva Helvecia",
   "region": "UY-CO",
@@ -1052,6 +2983,12 @@
   "city": "Fray Marcos",
   "source": "station name or stream title"
  },
+ "06e820d5-b635-4056-9001-79e00639865f": {
+  "name": "96.5 FM Cerro de Nico Perez",
+  "region": "UY-LA",
+  "city": "José Batlle y Ordóñez",
+  "source": "https://impo.com.uy/bases/resoluciones/75-2013/1"
+ },
  "903dd94b-5fa7-41b5-9d6a-21e144b98786": {
   "name": "Federal FM 99.1",
   "region": "UY-LA",
@@ -1081,6 +3018,12 @@
   "region": "UY-MA",
   "city": "Punta del Este",
   "source": "station name or stream title"
+ },
+ "1b2cc65c-554f-4ed7-995e-0e8fae7f63ea": {
+  "name": "FM Buenos Aires",
+  "region": "UY-MA",
+  "city": "Balneario Buenos Aires",
+  "source": "https://onlineradiobox.com/uy/buenosaires/"
  },
  "3aff2cfd-9728-427a-8aa4-596518c3c73b": {
   "name": "Fm Punta Cumbia",
@@ -1175,11 +3118,24 @@
   "city": "Montevideo",
   "source": "https://www.cx46.com.uy/"
  },
+ "2345ebbd-5c0b-41a2-b3bf-8a8ab98de74d": {
+  "name": "Carnaval del Futuro",
+  "region": "UY-MO",
+  "city": "Montevideo",
+  "source": "https://streema.com/radios/Carnaval_del_Futuro"
+ },
  "6f1973f7-a271-421e-86de-5b1afe7a7b01": {
   "name": "Carve Deportiva",
   "region": "UY-MO",
   "city": "Montevideo",
   "source": "https://streema.com/radios/Radio_Carve"
+ },
+ "d034ca5f-02ff-4c7e-8d2b-d4b8592f385c": {
+  "name": "Celeste Corazón",
+  "logo": false,
+  "region": "UY-MO",
+  "city": "Montevideo",
+  "source": "https://www.radios-uruguay.com/celeste-corazon"
  },
  "8ba8a34b-ec02-4463-b5f8-7400ed48e6c4": {
   "name": "Celestial Fm 90.7",
@@ -1217,6 +3173,38 @@
   "city": "Montevideo",
   "source": "https://streema.com/radios/La_Costa"
  },
+ "ebe6213e-8aaa-4776-a248-861046ee762c": {
+  "name": "Flash FM Radio",
+  "region": "UY-MO",
+  "city": "Montevideo",
+  "source": "https://musicstations.wixsite.com/flashfm-radio"
+ },
+ "a974b0af-bd2b-4437-a0c6-e5c7fafa1111": {
+  "name": "La Bottega Radio Online",
+  "region": "UY-MO",
+  "city": "Montevideo",
+  "source": "https://streema.com/radios/Montevideo"
+ },
+ "d465188b-0b53-4b81-9f43-a9a05210fba4": {
+  "name": "La Clave Uruguay 92.9 FM",
+  "region": "UY-MO",
+  "city": "Montevideo",
+  "source": "https://mytuner-radio.com/es/emisora/la-clave-929-fm-466048/"
+ },
+ "b24300d1-d9b1-4b04-9bf3-c9ea6e92a016": {
+  "name": "Los de afuera no son de palo",
+  "region": "UY-MO",
+  "city": "Montevideo",
+  "source": "https://tuningaradio.com/en/stations/uruguay/montevideo/los-de-afuera-no-son-de-palo-98-9-fm",
+  "weak": true
+ },
+ "9440e47c-bf86-4d0e-a643-1c53a666435a": {
+  "name": "Nemesis",
+  "region": "UY-MO",
+  "city": "Montevideo",
+  "source": "https://thenonstopradio.com/radio/némesis_radio_uy",
+  "weak": true
+ },
  "92b09dc8-3f1b-4575-b2b4-dd8343b86dcd": {
   "name": "OCEANO",
   "region": "UY-MO",
@@ -1229,11 +3217,29 @@
   "city": "Montevideo",
   "source": "https://streema.com/radios/Oceano_FM"
  },
+ "66396482-2d61-4cf8-a85a-36b92ebb64d9": {
+  "name": "Pasion Tricolor",
+  "region": "UY-MO",
+  "city": "Montevideo",
+  "source": "https://www.pasiontricolor.com.uy/contacto/"
+ },
+ "5c5cfa58-e4fb-4289-bf30-458656407a98": {
+  "name": "Radio Atalaias Rou",
+  "region": "UY-MO",
+  "city": "Montevideo",
+  "source": "https://onlineradiobox.com/uy/atalaiasrou/"
+ },
  "64297026-ae46-457b-88e8-70a210421465": {
   "name": "Radio El Espectador",
   "region": "UY-MO",
   "city": "Montevideo",
   "source": "https://en.wikipedia.org/wiki/El_Espectador_810"
+ },
+ "a7da73fb-2f2e-4311-a531-b421907b4b9d": {
+  "name": "Radio María Uruguay",
+  "region": "UY-MO",
+  "city": "Montevideo",
+  "source": "https://en.wikipedia.org/wiki/Radio_Mar%C3%ADa_Uruguay"
  },
  "4122a7e8-0843-429e-89da-03170248f4d4": {
   "name": "Radio Señales",
@@ -1253,6 +3259,26 @@
   "city": "Montevideo",
   "source": "https://www.radiocero.uy/"
  },
+ "9881f908-62fa-48e0-9bb8-fbaacf6e6a39": {
+  "name": "Recital Radio",
+  "region": "UY-MO",
+  "city": "Montevideo",
+  "source": "https://onlineradiobox.com/uy/recitalradio/",
+  "weak": true
+ },
+ "12699418-3537-4688-b39b-992718e43645": {
+  "name": "Retro Music Uruguay",
+  "region": "UY-MO",
+  "city": "Montevideo",
+  "source": "https://retromusic.com.uy/"
+ },
+ "9dddfc75-9ed0-41f3-b3b4-b2bc46d440ec": {
+  "name": "Sao Radio",
+  "region": "UY-MO",
+  "city": "Montevideo",
+  "source": "https://onlineradiobox.com/uy/sao/",
+  "weak": true
+ },
  "4dc3cedb-ff17-46ce-86d6-65f874532d5c": {
   "name": "Sarandi 690",
   "region": "UY-MO",
@@ -1264,6 +3290,13 @@
   "region": "UY-MO",
   "city": "Montevideo",
   "source": "https://streema.com/radios/Zoe"
+ },
+ "ca0c7dca-b1f4-42c3-ba76-03fe6cce9eee": {
+  "name": "Tu lugar de encuentro",
+  "region": "UY-MO",
+  "city": "Montevideo",
+  "source": "https://streema.com/radios/Montevideo",
+  "weak": true
  },
  "915e77b1-9539-4363-9139-6b01f92c77d0": {
   "name": "Mas FM 101.3",
@@ -1282,6 +3315,12 @@
   "region": "UY-PA",
   "city": "Paysandú",
   "source": "https://radio.dubbeh.net/stations/la-voz-de-paysandu-am-1320-20390"
+ },
+ "c6687b02-dd3e-4d5d-b0b5-c0e702ed5ca3": {
+  "name": "Al Rojo Vivo",
+  "region": "UY-RN",
+  "city": "Fray Bentos",
+  "source": "https://onlineradiobox.com/uy/alrojovivo/"
  },
  "b3ff3e18-878a-483c-86b8-c048abd0d095": {
   "name": "Acuario FM 94.9",
@@ -1361,6 +3400,13 @@
   "city": "Caracas",
   "source": "https://streema.com/radios/Estrella_91.9FM_Candela_Pura"
  },
+ "450ee92c-ee87-4456-a80d-61cfcfeccc40": {
+  "name": "Cercado Online",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://onlineradiobox.com/ve/cercado/",
+  "weak": true
+ },
  "767731b5-afd9-4ba1-8b5b-684644fd302b": {
   "name": "Exitos 99.9 FM",
   "region": "VE-A",
@@ -1373,11 +3419,24 @@
   "city": "Caracas",
   "source": "https://www.streema.com/radios/Fiesta_106.5_FM_2"
  },
+ "4ba2a99d-50bb-40fd-8068-f96b29ca3c16": {
+  "name": "Fiesta Latina 106.1 FM",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://onlineradiobox.com/ve/latina1061/",
+  "weak": true
+ },
  "07519454-a3c2-4355-875d-e6001b6791f2": {
   "name": "La Romantica 88.9 FM",
   "region": "VE-A",
   "city": "Caracas",
   "source": "https://streema.com/radios/La_Romantica_88.9"
+ },
+ "4fa927ee-2b91-4675-acf3-749a7067b0f6": {
+  "name": "Las Minitecas Originales",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://onlineradiobox.com/ve/lasminitecasoriginales/"
  },
  "ff8f048b-5a23-4ab5-b2e0-18898e606cdc": {
   "name": "Lider 94.9 FM",
@@ -1385,11 +3444,97 @@
   "city": "Caracas",
   "source": "station name or stream title"
  },
+ "3e1cd6bb-ff03-433a-9762-c9bd3f6a2771": {
+  "name": "Mastermix Eurodance 90s",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://onlineradiobox.com/ve/mastermixeurodance90s/"
+ },
  "413357d6-11d4-4bf0-acd5-6f10cb7e75e4": {
   "name": "Melodia Stereo 93.5 FM",
   "region": "VE-A",
   "city": "Caracas",
   "source": "https://streema.com/radios/Distrito_Federal"
+ },
+ "7cda756e-d0b1-4d95-ba6c-ca577b808ef3": {
+  "name": "Opcion Fm Radio",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://opcionfmradio.blogspot.com/"
+ },
+ "bf142fb1-c905-47fa-8ca6-20a2d3040b16": {
+  "name": "Pacífica FM",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://onlineradiobox.com/ve/pacfica/"
+ },
+ "2ce51f4d-bcde-4b92-aced-c31423ce4887": {
+  "name": "RDN Radio",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://streema.com/radios/RDN_Radio_Venezuela"
+ },
+ "afe0e996-1d3a-4f11-9633-f1395f6e0018": {
+  "name": "Radio Cristiana Venezuela",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://streema.com/radios/Radio_Cristiana_Venezuela"
+ },
+ "72d32669-7018-4ba8-ad62-116fa91b833d": {
+  "name": "Radio La Lokomotora",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://lalokomotora.top/"
+ },
+ "4a1fe6b2-bf16-4396-a80d-5ca42ed89e13": {
+  "name": "Radio Nacional de Venezuela - Informativa",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://rnv.gob.ve/"
+ },
+ "3417da7b-415b-4df8-bae4-66887ac7f54f": {
+  "name": "Radio Poli Salsa",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://onlineradiobox.com/ve/polisalsa/"
+ },
+ "a4b33266-1e6f-4d1b-9278-66fc437ec2ef": {
+  "name": "Radio Raggart",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://onlineradiobox.com/ve/radioraggart/",
+  "weak": true
+ },
+ "80c33553-4d99-45e5-be7e-8909ad190e68": {
+  "name": "Radio Tropical 990 AM",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://radiotropical990.com/"
+ },
+ "d3b214b7-af73-4de2-8ecd-c16bc9a9c796": {
+  "name": "Ranking",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://onlineradiobox.com/ve/ranking/"
+ },
+ "831a74b3-70b0-4e53-9c39-850850acaac2": {
+  "name": "TeleSur",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://www.telesurenglish.net/"
+ },
+ "3a3f7c32-dccd-41cd-a3c2-959eb98fd350": {
+  "name": "Tutmonda Radio",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://onlineradiobox.com/ve/tutmonda/",
+  "weak": true
+ },
+ "67f98422-c9e3-4860-95b8-a8c7d6fed3c8": {
+  "name": "YVKE Mundial",
+  "region": "VE-A",
+  "city": "Caracas",
+  "source": "https://radiomundial.com.ve/"
  },
  "0a75ef13-0846-44e7-ac19-85f0d52d0d22": {
   "name": "Bella FM 96.9",
@@ -1398,11 +3543,29 @@
   "source": "https://onlineradiobox.com/ve/bella/",
   "logo": false
  },
+ "1c850754-35c8-4825-b206-335d53e80c56": {
+  "name": "Chronos iRadio",
+  "region": "VE-B",
+  "city": "Guanta",
+  "source": "https://onlineradiobox.com/ve/chronos/"
+ },
  "92eb2b8b-5d30-4a81-b723-c22d5a11edc0": {
   "name": "ESPLENDIDA 91.9 FM",
   "region": "VE-B",
   "city": "Puerto La Cruz",
   "source": "https://zeno.fm/radio/esplendidasemueve/"
+ },
+ "62714448-9209-4538-bdac-f14c23baa136": {
+  "name": "JorgeRadio",
+  "region": "VE-B",
+  "city": "El Tigre",
+  "source": "https://onlineradiobox.com/ve/jorgeonline/"
+ },
+ "f3cc2c32-4bc4-4370-8c08-08d5c75941c9": {
+  "name": "Km Studio",
+  "region": "VE-B",
+  "city": "Guanta",
+  "source": "https://onlineradiobox.com/ve/kmstudio/"
  },
  "f0f0b9df-13b1-4b63-829f-a105a1bdeb03": {
   "name": "LA CIUDAD DE LOS CLÁSICOS RADIO",
@@ -1410,11 +3573,24 @@
   "city": "El Tigre",
   "source": "https://sidneyaaron.wixsite.com/laciudaddelosclsic-1"
  },
+ "950bc382-8fcb-40f3-96db-b26b0f5f30e2": {
+  "name": "Marabina en Mi Vieja Discoteca",
+  "region": "VE-B",
+  "city": "Barcelona",
+  "source": "https://onlineradiobox.com/ve/marabinaenmiviejadiscoteca/"
+ },
  "bd10ec86-4b9f-4bf9-bb83-2d6d328da14c": {
   "name": "Audaz FM 94.5",
   "region": "VE-C",
   "city": "San Fernando de Apure",
   "source": "https://streema.com/radios/Audaz_FM"
+ },
+ "ce366c8b-1a21-45c2-bcbf-a503b7ac777e": {
+  "name": "Vinotinto Radio Venezuela",
+  "region": "VE-C",
+  "city": "La Argentina",
+  "source": "https://onlineradiobox.com/ve/vinotinto/",
+  "weak": true
  },
  "5fc2ae8a-667d-4df5-b4e3-32c25dd89822": {
   "name": "Energía 99.9 FM",
@@ -1428,17 +3604,54 @@
   "city": "Cagua",
   "source": "https://streema.com/radios/Cagua"
  },
+ "7f403f72-f042-4fc8-8a0a-adace646fd51": {
+  "name": "Llaneros Por Venezuela",
+  "region": "VE-D",
+  "city": "Maracay",
+  "source": "https://onlineradiobox.com/ve/llanerosporvenezuela/"
+ },
  "59697c9d-cf39-47e8-9f48-15fadc63a9f6": {
   "name": "Magnetica 90.1 FM",
   "region": "VE-D",
   "city": "Maracay",
   "source": "station name or stream title"
  },
+ "1db4bcdb-300b-496e-bebe-289e420b210d": {
+  "name": "RCI. Radio Cristo Internacional",
+  "region": "VE-D",
+  "city": "Maracay",
+  "source": "https://onlineradiobox.com/ve/cristointernacional/"
+ },
+ "4770fe1e-30cf-4602-a9ac-5ac867226103": {
+  "name": "Clasicos Del Vallenato",
+  "region": "VE-E",
+  "city": "Socopó",
+  "source": "https://onlineradiobox.com/ve/clasicosdelvallenato/"
+ },
  "4165a018-b6bb-473d-8643-de4e1b86f7d1": {
   "name": "El Portal del amor 96.5 FM",
   "region": "VE-E",
   "city": "Barinas",
   "source": "https://zeno.fm/radio/el-portal-del-amor/"
+ },
+ "edfd57c6-37f6-4e6e-a7f5-3dd6b02b3ebb": {
+  "name": "Onlineentrepanas.com",
+  "region": "VE-E",
+  "city": "Barinas",
+  "source": "https://onlineentrepanas.com/"
+ },
+ "73fc2a69-f1a0-41c0-a2ea-fc5405e4476d": {
+  "name": "Radio La Romantica",
+  "region": "VE-E",
+  "city": "Socopó",
+  "source": "https://onlineradiobox.com/ve/radiolaromantica/"
+ },
+ "db55d207-3c09-49df-bbe4-f5a483ca5bde": {
+  "name": "Radio Retro",
+  "region": "VE-E",
+  "city": "Socopó",
+  "source": "https://zeno.fm/radio/radio-retro-tpce/",
+  "weak": true
  },
  "f1f053fc-b355-48a8-9cbf-c436051400ef": {
   "name": "CUYUNI FM 106.5",
@@ -1452,6 +3665,24 @@
   "city": "Puerto Ordaz",
   "source": "station name or stream title"
  },
+ "0ea209d2-ec84-4e76-a680-04050d9895c6": {
+  "name": "Tu Zona V.I.P Radio",
+  "region": "VE-F",
+  "city": "Santa Elena",
+  "source": "https://onlineradiobox.com/ve/tuzonavip/"
+ },
+ "7772b485-121a-40c8-ab13-661a38020cba": {
+  "name": "JULIANS STEREO 90.1 FM",
+  "region": "VE-G",
+  "city": "Guacara",
+  "source": "https://onlineradiobox.com/ve/juliansstereo/"
+ },
+ "8cc8b185-324b-4fd0-836c-1396b11fb971": {
+  "name": "Salsa 106.5 FM",
+  "region": "VE-G",
+  "city": "Puerto Cabello",
+  "source": "https://onlineradiobox.com/ve/salsa1065/"
+ },
  "fe64c24d-c976-4dce-b86b-636b82a648d9": {
   "name": "WOAO 88.1 FM",
   "region": "VE-G",
@@ -1463,6 +3694,25 @@
   "region": "VE-H",
   "city": "San Carlos",
   "source": "https://onlineradiobox.com/ve/pastorena/"
+ },
+ "f371c313-1c6e-4781-a19a-ceb01f4813c7": {
+  "name": "Pop Rock Venezuela",
+  "region": "VE-H",
+  "city": "San Carlos",
+  "source": "https://onlineradiobox.com/ve/poprockvenezuela/"
+ },
+ "5406b296-ab7d-42aa-aa56-a9cb1c3db021": {
+  "name": "Classica 107.3 FM",
+  "region": "VE-I",
+  "city": "Coro",
+  "source": "https://onlineradiobox.com/ve/classica1073/",
+  "weak": true
+ },
+ "3240629d-1852-41b5-882c-ace15afead79": {
+  "name": "Radio baladas y algo mas",
+  "region": "VE-I",
+  "city": "Coro",
+  "source": "https://onlineradiobox.com/ve/baladasyalgomas/"
  },
  "d4785f98-d9f8-43fa-917e-a0b968853908": {
   "name": "Lo mejor de mi llano",
@@ -1476,11 +3726,53 @@
   "city": "Zaraza",
   "source": "station name or stream title"
  },
+ "29f27302-3772-4b97-be1e-4405d22a6f7e": {
+  "name": "DJ Shaggy Venezuela Radio",
+  "region": "VE-K",
+  "city": "Barquisimeto",
+  "source": "https://streema.com/radios/Barquisimeto"
+ },
+ "34485d63-8615-42d7-8cb4-8661c7472f44": {
+  "name": "FrecuenciaLatina",
+  "region": "VE-K",
+  "city": "Barquisimeto",
+  "source": "https://onlineradiobox.com/ve/frecuencialatinaazez/"
+ },
+ "bc0a4fb0-cab5-433d-93a7-db7a9ca95a1a": {
+  "name": "Kontacto 99.3 FM",
+  "region": "VE-K",
+  "city": "Tocuyo",
+  "source": "https://onlineradiobox.com/ve/kontacto/"
+ },
  "862062db-4b53-4575-a9f6-096646b319d5": {
   "name": "Cordillera 104.7 FM",
   "region": "VE-L",
   "city": "Ejido",
   "source": "https://tuningaradio.com/en/stations/venezuela/ejido/cordillera-104-7-fm/"
+ },
+ "112f280d-8e03-4a60-929f-170613bc9d82": {
+  "name": "Esplendido",
+  "region": "VE-L",
+  "city": "Nuestra Señora",
+  "source": "https://onlineradiobox.com/ve/esplendido/"
+ },
+ "d4a6219f-74a6-419f-94a0-44c1a5f08940": {
+  "name": "WRadio 88.3 FM",
+  "region": "VE-L",
+  "city": "Mérida",
+  "source": "https://onlineradiobox.com/ve/w883/"
+ },
+ "e47646bd-1937-46d4-86cc-58d6842d792f": {
+  "name": "Circuito X",
+  "region": "VE-M",
+  "city": "Chacao",
+  "source": "https://www.circuitox.com/"
+ },
+ "b98a2c52-e2c5-4d30-8b2a-72257dc92585": {
+  "name": "FIESTA VALLENATA",
+  "region": "VE-M",
+  "city": "Guatire",
+  "source": "https://onlineradiobox.com/ve/salsacollection/"
  },
  "a8efa3f2-349a-4a39-a823-0af0e968abf5": {
   "name": "Lider 104.7 FM",
@@ -1500,11 +3792,23 @@
   "city": "Maturín",
   "source": "https://tuningaradio.com/en/stations/venezuela/maturin/caribena-103-7-fm"
  },
+ "91b71121-4966-4192-9d31-3b53b14d6129": {
+  "name": "Orescal Dj Radio",
+  "region": "VE-N",
+  "city": "Maturín",
+  "source": "https://onlineradiobox.com/ve/orescaldj/"
+ },
  "72a1bc0e-aa28-4742-8813-9764c4a07c79": {
   "name": "Tu Preferida",
   "region": "VE-N",
   "city": "Maturín",
   "source": "https://onlineradiobox.com/ve/tupreferida/"
+ },
+ "44518364-9ccd-493d-bcfd-7eb0d3a2ce38": {
+  "name": "Isla Gaitera Radio",
+  "region": "VE-O",
+  "city": "Porlamar",
+  "source": "https://onlineradiobox.com/ve/islagaitera/"
  },
  "99fe6b21-dbfc-4a72-b2fa-92ea3f5c309f": {
   "name": "Guanareña 98.3 FM",
@@ -1512,6 +3816,12 @@
   "city": "Guanare",
   "source": "https://circuitoradialrmt.com/",
   "logo": false
+ },
+ "67edb494-bb08-4d73-82ba-f5b0c3949b56": {
+  "name": "Radio Abba Padre",
+  "region": "VE-P",
+  "city": "Guanare",
+  "source": "https://onlineradiobox.com/ve/radioavivamiento/"
  },
  "f3d2d0f4-f868-488c-907e-d20eaed831ad": {
   "name": "Andes 89.3 FM",
@@ -1525,17 +3835,83 @@
   "city": "Valera",
   "source": "https://zeno.fm/radio/ebenezer-94-5-fm/"
  },
+ "838c155d-6d7e-430f-bed7-0eb69aa2b438": {
+  "name": "Remix Music Radio Web",
+  "region": "VE-T",
+  "city": "Trujillo",
+  "source": "https://remixmusicweb.blogspot.com/"
+ },
  "cfa5557f-20a8-4085-8ead-072ae98f0eb0": {
   "name": "Trujillana 104.5 FM",
   "region": "VE-T",
   "city": "Valera",
   "source": "https://streema.com/radios/Valera"
  },
+ "5a8ce776-13e3-4853-afa3-9ec944498393": {
+  "name": "EL SHOW DE PIÑA MIX",
+  "region": "VE-U",
+  "city": "Urachiche",
+  "source": "https://onlineradiobox.com/ve/arrozconmangoenvivo/"
+ },
+ "9296c1fd-8acd-4d13-9340-08a9c29461b6": {
+  "name": "100% Música",
+  "region": "VE-V",
+  "city": "Los Puertos de Altagracia",
+  "source": "https://onlineradiobox.com/ve/100musica/"
+ },
+ "9c9a7cee-43e8-42bd-9443-636969878f9f": {
+  "name": "Baladas Románticas De Ayer Y Hoy",
+  "region": "VE-V",
+  "city": "Maracaibo",
+  "source": "https://onlineradiobox.com/ve/baladasromanticasdeayeryhoy/"
+ },
+ "8b241248-658b-4d53-aa87-cf8ba7dc6482": {
+  "name": "Blue Radio Web",
+  "region": "VE-V",
+  "city": "Maracaibo",
+  "source": "https://onlineradiobox.com/ve/blueweb/"
+ },
  "d9e07ac1-774b-4033-8d96-f74ea91a696f": {
   "name": "Circuito Radial Totalmente Fm",
   "region": "VE-V",
   "city": "Maracaibo",
   "source": "https://mytuner-radio.com/radio/circuito-radial-totalmente-fm-500039/"
+ },
+ "1c921c31-a64d-48d0-bdf5-29c45db627da": {
+  "name": "Circuito Tropicana",
+  "region": "VE-V",
+  "city": "Maracaibo",
+  "source": "https://onlineradiobox.com/ve/circuitotropicana/"
+ },
+ "177f3768-0da4-4f49-903d-d1b62511b430": {
+  "name": "Especial De Guaco",
+  "region": "VE-V",
+  "city": "Maracaibo",
+  "source": "https://onlineradiobox.com/ve/especialdeguaco/"
+ },
+ "fbd47c14-67c8-44af-ad06-28071c7f7a0f": {
+  "name": "Estupendo",
+  "region": "VE-V",
+  "city": "Maracaibo",
+  "source": "https://onlineradiobox.com/ve/estupendo/"
+ },
+ "253558b2-f883-488e-b20e-e19aeea467ba": {
+  "name": "Free Cover",
+  "region": "VE-V",
+  "city": "Maracaibo",
+  "source": "https://onlineradiobox.com/ve/freecover/"
+ },
+ "f0cc7925-c005-465b-bfb8-20c17ccca2a6": {
+  "name": "Free Cover Radio",
+  "region": "VE-V",
+  "city": "Maracaibo",
+  "source": "https://onlineradiobox.com/ve/freecoverradio/"
+ },
+ "ac033a3a-aa45-4745-add2-7469e453c2ee": {
+  "name": "Gaitas Zulianas",
+  "region": "VE-V",
+  "source": "https://onlineradiobox.com/ve/gaitaszulianas/",
+  "weak": true
  },
  "53a4e1b8-d11a-4c72-9738-997643ff07cf": {
   "name": "Gaiterísima 94.7 FM",
@@ -1561,52 +3937,95 @@
   "city": "Maracaibo",
   "source": "https://streema.com/radios/Mara_Ritmo"
  },
- "d034ca5f-02ff-4c7e-8d2b-d4b8592f385c": {
-  "name": "Celeste Corazón",
-  "logo": false
+ "6ab01fcc-a141-4b65-9bbe-d4321ae7b0d7": {
+  "name": "Melodica 92.3 FM",
+  "region": "VE-V",
+  "city": "Ciudad Ojeda",
+  "source": "https://onlineradiobox.com/ve/melodica923/"
+ },
+ "5a8de081-cfd7-45fb-895d-8cd3c940751f": {
+  "name": "Navidad Venezuela",
+  "region": "VE-V",
+  "city": "Maracaibo",
+  "source": "https://onlineradiobox.com/ve/navidadvenezuela/"
+ },
+ "a24b2c07-b9f7-4e66-ad8f-aee9193ff000": {
+  "name": "Orgullosa 107.7 FM",
+  "region": "VE-V",
+  "city": "Maracaibo",
+  "source": "https://onlineradiobox.com/ve/orgullosa/"
+ },
+ "5177f7ff-1d6b-45a2-aa7e-2556308a7138": {
+  "name": "Oso",
+  "region": "VE-V",
+  "city": "Maracaibo",
+  "source": "https://onlineradiobox.com/ve/oso/"
+ },
+ "9f23a923-5abd-4461-ad97-edc56e61ec4e": {
+  "name": "Radio Guaco",
+  "region": "VE-V",
+  "city": "Maracaibo",
+  "source": "https://onlineradiobox.com/ve/guaco/"
+ },
+ "753e4c3f-d42b-41a8-aa37-39d19496dae1": {
+  "name": "Radio Popular 700 Am",
+  "region": "VE-V",
+  "city": "Maracaibo",
+  "source": "https://onlineradiobox.com/ve/popular700/"
+ },
+ "f8e81478-d51d-468e-b712-c56dd2ad7476": {
+  "name": "Regeton",
+  "region": "VE-V",
+  "source": "https://onlineradiobox.com/ve/regeton/",
+  "weak": true
+ },
+ "56436632-6818-4c40-9033-ca5e8127886c": {
+  "name": "TU VOZ stereo",
+  "region": "VE-V",
+  "source": "https://onlineradiobox.com/ve/tuvoz/",
+  "weak": true
+ },
+ "1e7e89d0-d61c-4aca-b837-1de3c906273d": {
+  "name": "Tu Radio Punta De Leiva FM Online",
+  "region": "VE-V",
+  "city": "Los Puertos de Altagracia",
+  "source": "https://onlineradiobox.com/ve/tupuntadeleiva/"
+ },
+ "4427f3bd-a7c1-4b8e-a676-27c9830c28a6": {
+  "name": "Tus Gaitas 2022 Y Mas",
+  "region": "VE-V",
+  "city": "Maracaibo",
+  "source": "https://onlineradiobox.com/ve/tusgaitas/"
+ },
+ "bf0c199b-fa4f-4107-b8ad-a09e1bc329f0": {
+  "name": "Venezuela En Navidad",
+  "region": "VE-V",
+  "source": "https://onlineradiobox.com/ve/venezuelaennavidad/",
+  "weak": true
+ },
+ "2a272d12-91b4-4492-ad79-649bcd76beb7": {
+  "name": "Youtube Music",
+  "region": "VE-V",
+  "city": "Maracaibo",
+  "source": "https://onlineradiobox.com/ve/youtubemusic/",
+  "weak": true
+ },
+ "30e059ae-3773-4098-a9d4-2f60e23ea9af": {
+  "name": "Orinoco 92.9 Fm",
+  "region": "VE-Y",
+  "city": "Tucupita",
+  "source": "https://onlineradiobox.com/ve/orinoco929/"
  },
  "70ce5567-4d1e-4a07-baa5-f5f08ca4b2f6": {
   "name": "Exclusively Dire Straits",
-  "logo": false
- },
- "3c0b37c0-644b-4178-b63c-1a3b3e31b01f": {
-  "name": "Naim Jazz",
   "logo": false
  },
  "493284f5-8607-4cf8-b202-372c28902371": {
   "name": "R.S.N. La Indestructible",
   "logo": false
  },
- "dc7e3511-79b2-41f5-8b1f-a6e8098fcda4": {
-  "name": "ROCK FM Classic Rock",
-  "logo": false
- },
- "ba5abf32-4b01-4dab-addd-a33ed4e290ca": {
-  "name": "Radio Club 80",
-  "logo": false
- },
- "bbd5e5ab-8f41-41ac-8750-e9fa30dbaf6d": {
-  "name": "Radio Cristiana Bolivia",
-  "logo": false
- },
  "c5102905-1175-43ec-8095-187c5dd556f0": {
   "name": "Radio Cristiana Chile",
-  "logo": false
- },
- "977da5e4-2fa8-42a4-b3cd-bda5a400e2fc": {
-  "name": "Radio Duna",
-  "logo": false
- },
- "b8a3cdbd-3e3f-48fb-8769-9983db2f4be1": {
-  "name": "Radio Habana Son Cuba",
-  "logo": false
- },
- "dc5b2464-f1c5-402f-af4a-e39a6d063d00": {
-  "name": "The Jazz Groove (West)",
-  "logo": false
- },
- "9f1ae022-59e1-4dcc-a5d4-af9bae2750a6": {
-  "name": "www.LaPaz.Fm",
   "logo": false
  }
 }

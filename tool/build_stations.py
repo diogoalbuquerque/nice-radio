@@ -414,7 +414,12 @@ def split_country(code, stations, verified={}):
         if region:
             s["region"] = f"{code}-{region}"  # kept in stations/lists/<country>.json: shows who still lacks one
             lists[s["region"]].append(s)
-    return {k: dedupe_by_frequency(v, abroad=True)[:MAX_COUNTRY if k == code else MAX_REGION]
+    lists = {k: dedupe_by_frequency(v, abroad=True) for k, v in lists.items()}
+    lists[code] = lists[code][:MAX_COUNTRY]
+    # A national network counts for its headquarters' state: the country's favorites stay even past
+    # the state's limit, or England would lose half of them.
+    top = {s["stationuuid"] for s in lists[code]}
+    return {k: v if k == code else [s for n, s in enumerate(v) if n < MAX_REGION or s["stationuuid"] in top]
             for k, v in lists.items()}
 
 

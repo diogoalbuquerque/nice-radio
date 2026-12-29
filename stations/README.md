@@ -47,6 +47,8 @@ cadastro da Radio Browser:
 - **region**: o código da lista do estado (`UY-CA`). Sem prova, não coloque: a
   rádio não aparece no app.
 - **logo**: `false` tira um logo errado; o app mostra as iniciais.
+- **weak**: `true` marca prova fraca (um só diretório pouco confiável): confira
+  quando puder.
 - **name**, **city** e **source** são só para você saber de onde veio.
 - Redes nacionais (BBC, RFM, ADN) ficam no estado da sede.
 
