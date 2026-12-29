@@ -201,6 +201,19 @@ void main() {
     });
   });
 
+  test('stationPlaceLabel names the state only in a whole-country list', () {
+    RadioStation at(String? region) => RadioStation.fromJson(
+        {'stationuuid': 'a', 'name': 'X', 'url': 'https://s.example/a', 'region': region})!;
+    String? label(String? region, String? selected) =>
+        stationPlaceLabel(at(region), selected: selected, localeName: 'pt');
+
+    expect(label('UY-CL', 'UY'), 'Cerro Largo');
+    expect(label('UY-CL', 'UY-CL'), isNull);
+    expect(label(null, 'UY'), isNull);
+    expect(label('ZZ-9', 'UY'), isNull);
+    expect(RadioStation.fromCache(at('UY-CL').toJson())!.regionCode, 'UY-CL'); // offline list too
+  });
+
   group('browseStateOrder', () {
     test('puts the home state first and keeps every state once', () {
       final order = browseStateOrder('SP');

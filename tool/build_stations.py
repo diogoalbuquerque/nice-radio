@@ -397,7 +397,8 @@ def split_country(code, stations):
         lists[code].append(s)
         region = find(s)
         if region:
-            lists[f"{code}-{region}"].append(s)
+            s["region"] = f"{code}-{region}"  # published: the app shows it in the country-wide list
+            lists[s["region"]].append(s)
     return {k: dedupe_by_frequency(v, abroad=True)[:MAX_COUNTRY if k == code else MAX_REGION]
             for k, v in lists.items()}
 
@@ -699,6 +700,9 @@ def main():
         published = []
         for s in lists[state]:
             entry = {k: s.get(k, "") for k in FIELDS}
+            region = code if "-" in code else s.get("region")
+            if region:
+                entry["region"] = region
             logo = logo_file(s["stationuuid"])
             entry["favicon"] = ""
             if logo:

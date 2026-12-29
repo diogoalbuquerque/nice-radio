@@ -151,6 +151,7 @@ class _StationListScreenState extends ConsumerState<StationListScreen> {
                       final station = stations[index];
                       return _StationRow(
                         station: station,
+                        place: stationPlaceLabel(station, selected: place, localeName: context.l10n.localeName),
                         isSelected: station.id == currentStationId,
                         isFavorite: favoriteIds.contains(station.id),
                         onTap: () {
@@ -188,6 +189,9 @@ class _StationListScreenState extends ConsumerState<StationListScreen> {
 
 class _StationRow extends StatelessWidget {
   final RadioStation station;
+
+  /// Where it is from, when the list mixes states.
+  final String? place;
   final bool isSelected;
   final bool isFavorite;
   final VoidCallback onTap;
@@ -195,6 +199,7 @@ class _StationRow extends StatelessWidget {
 
   const _StationRow({
     required this.station,
+    required this.place,
     required this.isSelected,
     required this.isFavorite,
     required this.onTap,
@@ -225,10 +230,13 @@ class _StationRow extends StatelessWidget {
                     Text(
                       station.displayName,
                       style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold),
-                      maxLines: 1,
+                      // The city is often at the end of the name.
+                      maxLines: 2,
                       overflow: TextOverflow.ellipsis,
                     ),
                     const SizedBox(height: 2),
+                    if (place != null)
+                      Text(place!, style: TextStyle(fontSize: 16, color: AppColors.textPrimary)),
                     Text(
                       station.genreLabel(context.l10n.genericGenre),
                       style: TextStyle(fontSize: 13, color: AppColors.textSecondary),

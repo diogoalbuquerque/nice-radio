@@ -80,6 +80,7 @@ class CountryTest(unittest.TestCase):
         self.assertEqual([s["stationuuid"] for s in lists["US-CA"]], ["0"])
         self.assertEqual([s["stationuuid"] for s in lists["US-VA"]], ["3"])  # not West Virginia
         self.assertEqual(lists["US-TX"], [])
+        self.assertEqual([s.get("region") for s in lists["US"]], ["US-CA", None, "US-WV", "US-VA", None])
 
     def regions(self, code, *stations):
         """Which region lists each station landed in, by position."""

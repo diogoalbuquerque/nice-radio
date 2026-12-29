@@ -30,6 +30,10 @@ class RadioStation {
   final String genre;
 
   final String state;
+
+  /// Code of its state outside Brazil (`utils/places.dart`), worked out by the
+  /// pipeline; null when nobody knows. [state] is the raw, often empty, label.
+  final String? regionCode;
   final int bitrateKbps;
 
   const RadioStation({
@@ -40,6 +44,7 @@ class RadioStation {
     required this.genre,
     required this.state,
     required this.bitrateKbps,
+    this.regionCode,
   });
 
   /// Builds a station from one entry of Radio Browser's `/stations/search`
@@ -71,6 +76,7 @@ class RadioStation {
       faviconUrl: _cleanUrl(json['favicon'] as String?),
       genre: _firstTag(json['tags'] as String?),
       state: (json['state'] as String?)?.trim() ?? '',
+      regionCode: json['region'] as String?,
       bitrateKbps: (json['bitrate'] as num?)?.toInt() ?? 0,
     );
   }
@@ -95,6 +101,7 @@ class RadioStation {
         'faviconUrl': faviconUrl,
         'genre': genre,
         'state': state,
+        'regionCode': regionCode,
         'bitrateKbps': bitrateKbps,
       };
 
@@ -115,6 +122,7 @@ class RadioStation {
       faviconUrl: json['faviconUrl'] as String?,
       genre: json['genre'] as String? ?? 'Rádio',
       state: json['state'] as String? ?? '',
+      regionCode: json['regionCode'] as String?,
       bitrateKbps: (json['bitrateKbps'] as num?)?.toInt() ?? 0,
     );
   }

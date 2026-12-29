@@ -166,6 +166,15 @@ List<String> browseStateOrder(String? home, {Set<String>? available}) {
   }.toList();
 }
 
+/// The state to show beside [station] in the list of [selected]: only in a
+/// whole-country list, where the same frequency repeats in different cities.
+/// Null inside a single state, or when the station's state is unknown.
+String? stationPlaceLabel(RadioStation station, {required String? selected, required String localeName}) {
+  final region = station.regionCode;
+  if (region == null || selected == null || Places.countryOf(region)?.wholeCode != selected) return null;
+  return Places.label(region, localeName);
+}
+
 /// Which station to select when entering a Favoritas/Todas tab whose stations
 /// are [tabList]: the one the person last had in that tab ([remembered], matched
 /// by id, if it is still listed), else the playing/selected one ([current], if
