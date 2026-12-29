@@ -186,6 +186,7 @@ UK_AREAS = {
 CITIES = json.loads((ROOT / "tool" / "cities.json").read_text(encoding="utf-8"))
 MAX_COUNTRY = 150  # stations in a country-wide list: small download, still scrollable
 MAX_REGION = 50
+MAX_ICONS = 5  # tried per homepage: each may take the full download time, and a page can list thousands
 APP_ICON = ROOT / "assets" / "icon" / "icon.png"
 # The data is for the app, not for search engines.
 ROBOTS = "User-agent: *\nDisallow: /\n"
@@ -544,7 +545,7 @@ def from_homepage(homepage):
         raw, _ = get(homepage, limit=400_000)
         parser = IconLinks()
         parser.feed(raw.decode("utf-8", "ignore"))
-        candidates = [urllib.parse.urljoin(homepage, h) for _, h in sorted(parser.found)]
+        candidates = [urllib.parse.urljoin(homepage, h) for _, h in sorted(parser.found)[:MAX_ICONS]]
     except Exception:
         pass
     candidates.append(urllib.parse.urljoin(homepage, "/favicon.ico"))

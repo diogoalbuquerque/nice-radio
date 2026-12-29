@@ -2,8 +2,9 @@
 import io
 import re
 import unittest
+from unittest import mock
 
-from build_stations import CITIES, COUNTRIES, LIST_CODES, REGIONS, ROOT, STATES, _check_public, _read, apply_overrides, choose_base, dedupe_by_frequency, keep_in_state, split_country, state_of, unknown_ids, validate_overrides
+from build_stations import CITIES, COUNTRIES, LIST_CODES, MAX_ICONS, REGIONS, ROOT, STATES, _check_public, _read, apply_overrides, choose_base, dedupe_by_frequency, from_homepage, keep_in_state, split_country, state_of, unknown_ids, validate_overrides
 
 
 def station(uid, name="Rádio", url="https://a/stream"):
@@ -126,6 +127,15 @@ class ReadTest(unittest.TestCase):
                 return b"."
         with self.assertRaises(TimeoutError):
             _read(Trickle(), 10**9, 0.01)
+
+
+class HomepageTest(unittest.TestCase):
+    def test_a_page_with_endless_icons_gets_a_few_tries(self):
+        page = b'<link rel="icon" href="/i.png">' * 1000
+        with mock.patch("build_stations.get", return_value=(page, "")), \
+                mock.patch("build_stations.try_url", return_value=None) as tried:
+            self.assertIsNone(from_homepage("https://a.example/"))
+        self.assertEqual(tried.call_count, MAX_ICONS + 1)  # + /favicon.ico
 
 
 class DedupeByFrequencyTest(unittest.TestCase):
