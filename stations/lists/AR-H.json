@@ -1,0 +1,178 @@
+[
+ {
+  "stationuuid": "597c2e47-cb0d-4dd2-a6de-c5914c96cb1c",
+  "name": "Radio 10 Resistencia FM 92.9",
+  "url": "https://01.solumedia.com.ar:9066/stream",
+  "url_resolved": "https://01.solumedia.com.ar:9066/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/597c2e47-cb0d-4dd2-a6de-c5914c96cb1c-48575cd79e.png",
+  "tags": "",
+  "state": "Chaco",
+  "bitrate": 64,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "650de8f6-53a0-4696-ad9d-48482169ae14",
+  "name": "RCK La Rocka 89.5",
+  "url": "https://live-ar1.cdnrad.com/hls/la-rocka-fm/live.m3u8",
+  "url_resolved": "https://live-ar1.cdnrad.com/hls/la-rocka-fm/live.m3u8",
+  "favicon": "",
+  "tags": "",
+  "state": "Chaco",
+  "bitrate": 0,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "0ae89ee6-6fcd-4e87-bdde-918462fc4961",
+  "name": "Radio Top Resistencia",
+  "url": "https://live-ar1.cdnrad.com/hls/radio-2075/live.m3u8",
+  "url_resolved": "https://live-ar1.cdnrad.com/hls/radio-2075/live.m3u8",
+  "favicon": "",
+  "tags": "resistencia chaco",
+  "state": "Chaco",
+  "bitrate": 0,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "f262a00b-2b7b-4f27-bf19-ba308a1e2125",
+  "name": "LRA 26 Radio Nacional Resistencia",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad26",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad26",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f262a00b-2b7b-4f27-bf19-ba308a1e2125-a5515d65ef.png",
+  "tags": "",
+  "state": "Chaco",
+  "bitrate": 39,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "1e07ba27-b3b6-48cd-b533-211d25cbd940",
+  "name": "Radio Mitre Resistencia 90.7 FM",
+  "url": "https://01.solumedia.com.ar:9068/stream",
+  "url_resolved": "https://01.solumedia.com.ar:9068/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1e07ba27-b3b6-48cd-b533-211d25cbd940-545eb55d4d.png",
+  "tags": "",
+  "state": "Chaco",
+  "bitrate": 64,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "1f05770a-493d-49ad-bb26-0c9cd74ab453",
+  "name": "Radio Nordeste FM 102.7. Resistencia. Chaco",
+  "url": "http://turadioenvivo.com:11027/stream",
+  "url_resolved": "http://turadioenvivo.com:11027/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1f05770a-493d-49ad-bb26-0c9cd74ab453-bf5e0be8d6.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "afb0b70e-cece-4dd7-a92a-12cb57038768",
+  "name": "Radio Croma 87.5 FM Resistencia",
+  "url": "https://stream.zeno.fm/zmfc8fg22yzuv",
+  "url_resolved": "https://stream.zeno.fm/zmfc8fg22yzuv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/afb0b70e-cece-4dd7-a92a-12cb57038768-36327d8cec.png",
+  "tags": "",
+  "state": "Chaco",
+  "bitrate": 128,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "9c9ba9df-8ad4-4573-92be-103af5a3e0ad",
+  "name": "Radio Facundo Quiroga 99.5 FM",
+  "url": "https://01.solumedia.com.ar:9038/stream",
+  "url_resolved": "https://01.solumedia.com.ar:9038/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9c9ba9df-8ad4-4573-92be-103af5a3e0ad-415844d85c.png",
+  "tags": "",
+  "state": "Chaco",
+  "bitrate": 128,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "e6204669-b7e4-41ac-8031-288762abb8d0",
+  "name": "FM Sapucai 89.5",
+  "url": "https://ssl.radiosnethosting.com/index.php?port=9122/;stream.mp3",
+  "url_resolved": "https://ssl.radiosnethosting.com/index.php?port=9122/;stream.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e6204669-b7e4-41ac-8031-288762abb8d0-7294db8b8b.png",
+  "tags": "",
+  "state": "Chaco",
+  "bitrate": 0,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "289c0224-1a4f-41b8-a462-ba6e818a0fb6",
+  "name": "Radio UPCP",
+  "url": "https://stream.zeno.fm/sdehum3c3v8uv",
+  "url_resolved": "https://stream.zeno.fm/sdehum3c3v8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/289c0224-1a4f-41b8-a462-ba6e818a0fb6-4380250356.png",
+  "tags": "",
+  "state": "Chaco",
+  "bitrate": 192,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "caf266c5-948a-4bfd-bc1d-8352703a6019",
+  "name": "La Radio 104.7 FM. Resistencia Chaco. Julio Wajcman",
+  "url": "https://server.laradio.online/proxy/laradio1047",
+  "url_resolved": "https://server.laradio.online/proxy/laradio1047",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/caf266c5-948a-4bfd-bc1d-8352703a6019-89d65b9652.png",
+  "tags": "julio wajcman,la radio 104.7,resistencia chaco",
+  "state": "Chaco",
+  "bitrate": 64,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "18c9a96d-a7e5-4d48-902c-defa5bd7d9c1",
+  "name": "Radio Universidad - FM91.1 UTN Resistencia",
+  "url": "http://01.solumedia.com.ar:8336/",
+  "url_resolved": "http://01.solumedia.com.ar:8336/",
+  "favicon": "",
+  "tags": "magazines,radio universitaria,universidad tecnologica nacional,utn",
+  "state": "Chaco",
+  "bitrate": 128,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "3a8dfdec-7bdc-4de9-84eb-bc37557d1e9f",
+  "name": "Radio Del Puerto 92.1. Barranqueras Chaco. Version 2",
+  "url": "https://streaming.escuchanosonline.com:7106/stream",
+  "url_resolved": "https://streaming.escuchanosonline.com:7106/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "4cdee352-01d1-4390-a254-1a5ad69b7a30",
+  "name": "Fm Gualamba Resistencia",
+  "url": "https://ssl.radiosnethosting.com/?port=9072",
+  "url_resolved": "https://ssl.radiosnethosting.com/?port=9072",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4cdee352-01d1-4390-a254-1a5ad69b7a30-719e44b4d8.png",
+  "tags": "resistencia chaco",
+  "state": "Chaco",
+  "bitrate": 0,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "a28812e0-cb44-4d4f-9c94-2ac0a008abed",
+  "name": "Master FM 89.9",
+  "url": "https://videostream.shockmedia.com.ar:19360/masterfm/masterfm.m3u8",
+  "url_resolved": "https://videostream.shockmedia.com.ar:19360/masterfm/masterfm.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a28812e0-cb44-4d4f-9c94-2ac0a008abed-640142b535.png",
+  "tags": "",
+  "state": "Chaco",
+  "bitrate": 0,
+  "region": "AR-H"
+ },
+ {
+  "stationuuid": "60685fbe-478b-4ee5-9090-f60791e17e7c",
+  "name": "Radio FM Gualamba 93.7. Resistencia Chaco",
+  "url": "https://ssl.radiosnethosting.com/index.php?port=9072",
+  "url_resolved": "https://ssl.radiosnethosting.com/index.php?port=9072",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 0,
+  "region": "AR-H"
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "stationuuid": "1ce84a75-b227-4677-9756-5832b71ddd44",
+  "name": "Red Uyuni: Radio Recuerdos",
+  "url": "https://emiteradio.com/proxy/uyuni2?mp=/stream",
+  "url_resolved": "https://emiteradio.com/proxy/uyuni2?mp=/stream",
+  "favicon": "",
+  "tags": "latina,recuerdo",
+  "state": "Potosí",
+  "bitrate": 128,
+  "region": "BO-P"
+ },
+ {
+  "stationuuid": "0ade8f6a-7c48-4c82-8441-44297f396b9b",
+  "name": "Radio Folklorica Uyuni",
+  "url": "https://emiteradio.com/proxy/uyuni?mp=/stream",
+  "url_resolved": "https://emiteradio.com/proxy/uyuni?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0ade8f6a-7c48-4c82-8441-44297f396b9b-48017297e6.png",
+  "tags": "folklore",
+  "state": "Potosí",
+  "bitrate": 128,
+  "region": "BO-P"
+ },
+ {
+  "stationuuid": "534350a0-182a-4041-a22e-094ba400c56c",
+  "name": "Radio Kollasuyo FM",
+  "url": "https://azura2.bitstreaming.net:8000/radio128.aac",
+  "url_resolved": "https://azura2.bitstreaming.net:8000/radio128.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/534350a0-182a-4041-a22e-094ba400c56c-ad06a20c10.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "BO-P"
+ },
+ {
+  "stationuuid": "497da112-b10b-45a6-b9a1-bcc10fb31fa9",
+  "name": "LVC Radio Digital",
+  "url": "https://live.turadiotv.com/8092/stream",
+  "url_resolved": "https://live.turadiotv.com/8092/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/497da112-b10b-45a6-b9a1-bcc10fb31fa9-92e0408a25.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 112,
+  "region": "BO-P"
+ },
+ {
+  "stationuuid": "de3c5d03-22fc-4e81-81ea-97b422791bee",
+  "name": "Animax Radio",
+  "url": "https://sc.host-live.com:8150/stream",
+  "url_resolved": "https://sc.host-live.com:8150/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/de3c5d03-22fc-4e81-81ea-97b422791bee-e46c82ab2b.png",
+  "tags": "dance,electro,pop",
+  "state": "Potosí",
+  "bitrate": 128,
+  "region": "BO-P"
+ },
+ {
+  "stationuuid": "e0187c39-e032-4c05-9bcc-bda525dc7100",
+  "name": "Potosí on live",
+  "url": "https://stream1.svrdedicado.org/8112/stream",
+  "url_resolved": "https://stream1.svrdedicado.org/8112/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "BO-P"
+ },
+ {
+  "stationuuid": "6dca19af-4c1c-4de9-b907-dbe47b74cc92",
+  "name": "Radio Aclo Potosi",
+  "url": "https://cloudstream2032.conectarhosting.com/8168/stream",
+  "url_resolved": "https://cloudstream2032.conectarhosting.com/8168/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-P"
+ },
+ {
+  "stationuuid": "1f893e5c-692b-4bb4-8134-f872cdee676f",
+  "name": "Stereo Hits Radio",
+  "url": "https://live.turadiotv.com/8018/stream",
+  "url_resolved": "https://live.turadiotv.com/8018/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "BO-P"
+ },
+ {
+  "stationuuid": "03905bc4-5963-437f-ac2e-f9bd3e12e978",
+  "name": "Radio Felicidad FM",
+  "url": "https://streaming5.locucionar.com/proxy/felicidaduyuni?mp=%2Fstream",
+  "url_resolved": "https://streaming5.locucionar.com/proxy/felicidaduyuni?mp=%2Fstream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "BO-P"
+ },
+ {
+  "stationuuid": "721576eb-37e2-4bcb-8901-39b72de1ab3e",
+  "name": "Radio Instrumental U",
+  "url": "https://emiteradio.com/proxy/instrumental?mp=%2Fstream",
+  "url_resolved": "https://emiteradio.com/proxy/instrumental?mp=%2Fstream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-P"
+ }
+]

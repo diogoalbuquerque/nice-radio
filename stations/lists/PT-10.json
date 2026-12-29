@@ -1,0 +1,112 @@
+[
+ {
+  "stationuuid": "481282ec-88c1-4636-8b50-11455052a152",
+  "name": "Classic Rock Portugal",
+  "url": "https://online.classicrock.pt/stream",
+  "url_resolved": "https://online.classicrock.pt/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/481282ec-88c1-4636-8b50-11455052a152-c84b692731.png",
+  "tags": "classic rock,rock",
+  "state": "",
+  "bitrate": 320,
+  "region": "PT-10"
+ },
+ {
+  "stationuuid": "5e1ddf7e-8bbd-11e9-ad01-52543be04c81",
+  "name": "Rádio Miudos",
+  "url": "http://109.71.41.6:8020/live",
+  "url_resolved": "http://109.71.41.6:8020/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5e1ddf7e-8bbd-11e9-ad01-52543be04c81-447e37788d.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-10"
+ },
+ {
+  "stationuuid": "8da7dfb2-bd88-4ab1-9d71-93f841cc32b6",
+  "name": "Rádio de São Miguel 93.4",
+  "url": "https://nl.digitalrm.pt:8140/stream",
+  "url_resolved": "https://nl.digitalrm.pt:8140/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8da7dfb2-bd88-4ab1-9d71-93f841cc32b6-94bb1770e3.png",
+  "tags": "local radio,música portuguesa,regional",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-10"
+ },
+ {
+  "stationuuid": "96197766-0601-11e8-ae97-52543be04c81",
+  "name": "ABC Portugal",
+  "url": "http://centova.radio.com.pt:8547/;",
+  "url_resolved": "http://centova.radio.com.pt:8547/;",
+  "favicon": "",
+  "tags": "latin,latino,world music",
+  "state": "Leiria",
+  "bitrate": 128,
+  "region": "PT-10"
+ },
+ {
+  "stationuuid": "fc276c08-822a-46aa-b71a-afb9e15f9580",
+  "name": "97fm Rádio Clube de Pombal",
+  "url": "https://centova.radios.com.pt/proxy/410?mp=/stream",
+  "url_resolved": "https://centova.radios.com.pt/proxy/410?mp=/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Leiria",
+  "bitrate": 192,
+  "region": "PT-10"
+ },
+ {
+  "stationuuid": "7135b100-4a27-4c61-a6c6-46294f7751c7",
+  "name": "Rádio Dom Fuas 100.1",
+  "url": "https://radiodomfuas.net/stream",
+  "url_resolved": "https://radiodomfuas.net/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7135b100-4a27-4c61-a6c6-46294f7751c7-2ee662184e.png",
+  "tags": "local radio,pop,porto de mós",
+  "state": "Leiria",
+  "bitrate": 192,
+  "region": "PT-10"
+ },
+ {
+  "stationuuid": "93d3a620-2991-4ad8-ab77-4bbb383bc057",
+  "name": "91FM Rádio",
+  "url": "https://sp0.redeaudio.com/9878/stream",
+  "url_resolved": "https://sp0.redeaudio.com/9878/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/93d3a620-2991-4ad8-ab77-4bbb383bc057-8b3abbfd44.png",
+  "tags": "local radio,óbidos",
+  "state": "Leiria",
+  "bitrate": 128,
+  "region": "PT-10"
+ },
+ {
+  "stationuuid": "96197824-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Cister",
+  "url": "http://centova.radio.com.pt:8453/;",
+  "url_resolved": "http://centova.radio.com.pt:8453/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/96197824-0601-11e8-ae97-52543be04c81-857e6dcd49.png",
+  "tags": "local music,talk,world music",
+  "state": "Leiria",
+  "bitrate": 128,
+  "region": "PT-10"
+ },
+ {
+  "stationuuid": "007d00d1-67f0-44e8-a6a2-3cbac6941011",
+  "name": "Record 101,4 FM",
+  "url": "https://nl.digitalrm.pt:8010/stream",
+  "url_resolved": "https://nl.digitalrm.pt:8010/stream",
+  "favicon": "",
+  "tags": "musica portuguesa",
+  "state": "Leiria",
+  "bitrate": 128,
+  "region": "PT-10"
+ },
+ {
+  "stationuuid": "96192def-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Terra Nova",
+  "url": "http://centova.radio.com.pt:9404/;",
+  "url_resolved": "http://centova.radio.com.pt:9404/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/96192def-0601-11e8-ae97-52543be04c81-0b01647f58.png",
+  "tags": "local music,pop,top 40",
+  "state": "Leiria",
+  "bitrate": 128,
+  "region": "PT-10"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "stationuuid": "4000e155-5bef-4f33-9676-5b71c7ace3a4",
+  "name": "FM Centro 100.7",
+  "url": "https://tolkien.republicahosting.net:2378/live",
+  "url_resolved": "https://tolkien.republicahosting.net:2378/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4000e155-5bef-4f33-9676-5b71c7ace3a4-51da39e7cf.png",
+  "tags": "hits,música en español e inglés,oldies,pop,rock",
+  "state": "",
+  "bitrate": 128,
+  "region": "AR-V"
+ },
+ {
+  "stationuuid": "cf923895-4404-4051-90e2-e2a0dc5e9582",
+  "name": "LRA 10 Nacional Ushuaia e Islas Malvinas",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad10",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad10",
+  "favicon": "",
+  "tags": "",
+  "state": "Tierra del Fuego",
+  "bitrate": 140,
+  "region": "AR-V"
+ },
+ {
+  "stationuuid": "6f8bc152-6d3f-4032-89b2-d44d422f1d54",
+  "name": "LRA 24 Radio Nacional Río Grande",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad24",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad24",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6f8bc152-6d3f-4032-89b2-d44d422f1d54-a07222850d.png",
+  "tags": "",
+  "state": "Tierra del Fuego",
+  "bitrate": 160,
+  "region": "AR-V"
+ },
+ {
+  "stationuuid": "8c8e803d-8ba4-40b3-a638-cd8fc89b731e",
+  "name": "Radio Universidad - FM93.5 La Tecno (UTN Tierra del Fuego)",
+  "url": "http://streamall.alsolnet.com/latecno",
+  "url_resolved": "http://streamall.alsolnet.com/latecno",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8c8e803d-8ba4-40b3-a638-cd8fc89b731e-87620640c2.png",
+  "tags": "magazines,radio universitaria",
+  "state": "Tierra del Fuego",
+  "bitrate": 32,
+  "region": "AR-V"
+ }
+]

@@ -1,0 +1,167 @@
+[
+ {
+  "stationuuid": "c6ed0be5-21dd-4b03-aa18-0dbc9a0c3f87",
+  "name": "M80 rádio",
+  "url": "http://stream-icy.bauermedia.pt/m80.mp3",
+  "url_resolved": "http://stream-icy.bauermedia.pt/m80.mp3",
+  "favicon": "",
+  "tags": "1970s,1980s,1990s,2000s",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-15"
+ },
+ {
+  "stationuuid": "d0a160ab-3031-43b3-a093-03b702148116",
+  "name": "Hip Hop Rádio",
+  "url": "https://hiphopradio.pt/stream/index.php",
+  "url_resolved": "https://hiphopradio.pt/stream/index.php",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d0a160ab-3031-43b3-a093-03b702148116-14efdb97fa.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 0,
+  "region": "PT-15"
+ },
+ {
+  "stationuuid": "2a0fb11e-f91a-4553-bfff-3861a1de8fb9",
+  "name": "Rap/Hip Hop",
+  "url": "http://185.32.188.17:8097/stream",
+  "url_resolved": "http://185.32.188.17:8097/stream",
+  "favicon": "",
+  "tags": "hip hop,tuga",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-15"
+ },
+ {
+  "stationuuid": "ffd8655e-d172-441d-b362-1752b67b31e2",
+  "name": "TugaFm",
+  "url": "https://tugafm.stream.laut.fm/tugafm",
+  "url_resolved": "https://tugafm.stream.laut.fm/tugafm",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ffd8655e-d172-441d-b362-1752b67b31e2-e85eadc293.png",
+  "tags": "afro house,house,kizomba,reggae,reggaeton",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-15"
+ },
+ {
+  "stationuuid": "015fc96d-abf5-4b87-a883-4e47e363fe43",
+  "name": "RDS Popular",
+  "url": "https://s9.yesstreaming.net:9062/stream",
+  "url_resolved": "https://s9.yesstreaming.net:9062/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/015fc96d-abf5-4b87-a883-4e47e363fe43-beb3a0151d.png",
+  "tags": "popular music,portuguese music",
+  "state": "Setúbal",
+  "bitrate": 320,
+  "region": "PT-15"
+ },
+ {
+  "stationuuid": "55b91696-6d95-46be-be16-586c94b247f3",
+  "name": "RDS Fado",
+  "url": "https://s9.yesstreaming.net:9058/stream",
+  "url_resolved": "https://s9.yesstreaming.net:9058/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/55b91696-6d95-46be-be16-586c94b247f3-3dd99e64f4.png",
+  "tags": "fado,portuguese music",
+  "state": "Setúbal",
+  "bitrate": 320,
+  "region": "PT-15"
+ },
+ {
+  "stationuuid": "0f4f1565-e7cc-4705-abc7-2593d3b38de6",
+  "name": "SuperFM",
+  "url": "https://play.radioregional.pt:8210/stream/2/;/stream.mp3",
+  "url_resolved": "https://play.radioregional.pt:8210/stream/2/;/stream.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0f4f1565-e7cc-4705-abc7-2593d3b38de6-d694bd5327.png",
+  "tags": "metal,portuguese,rock",
+  "state": "",
+  "bitrate": 256,
+  "region": "PT-15"
+ },
+ {
+  "stationuuid": "cc7cb099-20e5-441d-9de5-5d056e131bb7",
+  "name": "Alternativa Rádio Pt",
+  "url": "https://sp0.redeaudio.com/9870/stream",
+  "url_resolved": "https://sp0.redeaudio.com/9870/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "PT-15"
+ },
+ {
+  "stationuuid": "96198adc-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Clube de Grândola",
+  "url": "http://link.radios.pt/rcg",
+  "url_resolved": "http://link.radios.pt/rcg",
+  "favicon": "",
+  "tags": "adult contemporary,jazz,local music",
+  "state": "Setúbal",
+  "bitrate": 128,
+  "region": "PT-15"
+ },
+ {
+  "stationuuid": "46f17b0b-d886-48ee-b6ae-e3e1c76a021f",
+  "name": "RDS Romantica",
+  "url": "https://s9.yesstreaming.net:9066/stream",
+  "url_resolved": "https://s9.yesstreaming.net:9066/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/46f17b0b-d886-48ee-b6ae-e3e1c76a021f-92f4e7c3b3.png",
+  "tags": "",
+  "state": "Setúbal",
+  "bitrate": 320,
+  "region": "PT-15"
+ },
+ {
+  "stationuuid": "da5c5ad4-b986-4efd-9a58-64cec1022191",
+  "name": "Sesimbra FM 103.9",
+  "url": "https://centova.radio.com.pt/proxy/444?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/444?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/da5c5ad4-b986-4efd-9a58-64cec1022191-8694de32d5.png",
+  "tags": "local radio,sesimbra",
+  "state": "Setúbal",
+  "bitrate": 128,
+  "region": "PT-15"
+ },
+ {
+  "stationuuid": "76619bd6-1d18-4cd9-b9b3-e79643e57f1f",
+  "name": "Rádio Jornal de Setúbal 88.6",
+  "url": "https://centova.radio.com.pt/proxy/421?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/421?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/76619bd6-1d18-4cd9-b9b3-e79643e57f1f-eb82e91d68.png",
+  "tags": "local radio,news,rjs,setúbal",
+  "state": "Setúbal",
+  "bitrate": 128,
+  "region": "PT-15"
+ },
+ {
+  "stationuuid": "915f71da-9670-4c98-bf5a-790163c457ea",
+  "name": "Rádio TDS - Telefonia do Sul 93.9",
+  "url": "https://sp0.redeaudio.com/9150/stream",
+  "url_resolved": "https://sp0.redeaudio.com/9150/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/915f71da-9670-4c98-bf5a-790163c457ea-61556a0bdb.png",
+  "tags": "alcácer do sal,local radio,tds",
+  "state": "Setúbal",
+  "bitrate": 128,
+  "region": "PT-15"
+ },
+ {
+  "stationuuid": "1b85040d-c575-40ce-8741-2839cd8d5099",
+  "name": "Rádio Sines 95.9",
+  "url": "https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8",
+  "url_resolved": "https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1b85040d-c575-40ce-8741-2839cd8d5099-812f769762.png",
+  "tags": "alentejo,local radio,sines",
+  "state": "Setúbal",
+  "bitrate": 4692,
+  "region": "PT-15"
+ },
+ {
+  "stationuuid": "b3f805aa-0cdb-4003-aaa6-8f628a9b6fe5",
+  "name": "Rádio RDS",
+  "url": "https://s9.yesstreaming.net:7070/stream",
+  "url_resolved": "https://s9.yesstreaming.net:7070/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Setúbal",
+  "bitrate": 320,
+  "region": "PT-15"
+ }
+]

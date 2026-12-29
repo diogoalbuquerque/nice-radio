@@ -1,0 +1,24 @@
+[
+ {
+  "stationuuid": "e3d14fc3-7101-43e4-9edf-c61fe2726e8a",
+  "name": "Radio Selva",
+  "url": "https://radio.kapchosting.com/8034/stream",
+  "url_resolved": "https://radio.kapchosting.com/8034/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "EC-N"
+ },
+ {
+  "stationuuid": "5168ab52-11f1-494b-93c4-bb978cd96ac9",
+  "name": "Radio Canela Napo 106.1 FM",
+  "url": "https://canelaradio.makrodigital.com/stream/canelaradionapo",
+  "url_resolved": "https://canelaradio.makrodigital.com/stream/canelaradionapo",
+  "favicon": "",
+  "tags": "chicha,cumbia,cumbia ecuatoriana,entretenimiento,tropical",
+  "state": "Napo",
+  "bitrate": 64,
+  "region": "EC-N"
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "stationuuid": "96496b78-0332-420c-a8c6-9127b23633d6",
+  "name": "Rádio do Folclore Português",
+  "url": "https://sonic.servsonic.com:8012/stream/;?triton-uid=cookie%3Adb9ae7fc-4ab6-4c5f-a649-648dff09bc5a&aw_0_req_lsid=716bfac02645cd424c44b607064f87be",
+  "url_resolved": "https://sonic.servsonic.com:8012/stream/;?triton-uid=cookie%3Adb9ae7fc-4ab6-4c5f-a649-648dff09bc5a&aw_0_req_lsid=716bfac02645cd424c44b607064f87be",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/96496b78-0332-420c-a8c6-9127b23633d6-fdf5f80dcf.png",
+  "tags": "folklore,portuguese music,traditional mexican music",
+  "state": "Coimbra",
+  "bitrate": 128,
+  "region": "PT-06"
+ },
+ {
+  "stationuuid": "4694a5fd-c9e9-439d-94c6-c2aeb8f17171",
+  "name": "Radio Fado de Coimbra",
+  "url": "https://nl.digitalrm.pt:8048/stream",
+  "url_resolved": "https://nl.digitalrm.pt:8048/stream",
+  "favicon": "",
+  "tags": "fado",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-06"
+ },
+ {
+  "stationuuid": "da5f3440-a06e-490e-8117-ac6fdb969346",
+  "name": "Radio Universidade De Coimbra",
+  "url": "https://stream.ruc.pt/high",
+  "url_resolved": "https://stream.ruc.pt/high",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/da5f3440-a06e-490e-8117-ac6fdb969346-6f4b6bdf6b.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 0,
+  "region": "PT-06"
+ },
+ {
+  "stationuuid": "f987d953-b34f-4833-a33e-ca7d502481be",
+  "name": "Rádio Paixão Pela Música",
+  "url": "https://stream-177.surfernetwork.com/oytriyteuelvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJveXRyaXl0ZXVlbHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJRbU0wWmppaVJ4bS1KVzBfcjh2VlJnIiwiaWF0IjoxNzk1OTY2ODc2LCJleHAiOjE3OTU5NjY5MzZ9.sCYSjyzKIIgC0LxskobraTNdDPLlcxZUAD_5rrJb33E",
+  "url_resolved": "https://stream-177.surfernetwork.com/oytriyteuelvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJveXRyaXl0ZXVlbHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJRbU0wWmppaVJ4bS1KVzBfcjh2VlJnIiwiaWF0IjoxNzk1OTY2ODc2LCJleHAiOjE3OTU5NjY5MzZ9.sCYSjyzKIIgC0LxskobraTNdDPLlcxZUAD_5rrJb33E",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f987d953-b34f-4833-a33e-ca7d502481be-7d6996c5b2.png",
+  "tags": "rock",
+  "state": "Coimbra",
+  "bitrate": 128,
+  "region": "PT-06"
+ },
+ {
+  "stationuuid": "1a8eb26c-a44c-47fc-815d-8ce2a225eb0d",
+  "name": "Rádio Regional do Centro",
+  "url": "https://nl.digitalrm.pt:8030/stream?1795975790529",
+  "url_resolved": "https://nl.digitalrm.pt:8030/stream?1795975790529",
+  "favicon": "",
+  "tags": "local news,news,pop",
+  "state": "Coimbra",
+  "bitrate": 128,
+  "region": "PT-06"
+ },
+ {
+  "stationuuid": "4c16cf13-48e2-4cdd-96bf-b00ec499c2bd",
+  "name": "Rádio Saudade",
+  "url": "https://nl.digitalrm.pt:8068/stream",
+  "url_resolved": "https://nl.digitalrm.pt:8068/stream",
+  "favicon": "",
+  "tags": "ballads,fado,portuguese music,romantic,traditional",
+  "state": "Coimbra",
+  "bitrate": 128,
+  "region": "PT-06"
+ },
+ {
+  "stationuuid": "53ef1268-a1f2-4d6f-beaf-6cec98b8fac8",
+  "name": "RUC Rádio Universidade de Coimbra",
+  "url": "http://stream.ruc.pt/high",
+  "url_resolved": "http://stream.ruc.pt/high",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/53ef1268-a1f2-4d6f-beaf-6cec98b8fac8-971919df5d.png",
+  "tags": "alternative,college radio,student radio,university radio",
+  "state": "",
+  "bitrate": 0,
+  "region": "PT-06"
+ }
+]

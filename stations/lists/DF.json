@@ -30,32 +30,12 @@
   "bitrate": 0
  },
  {
-  "stationuuid": "dc8c5a9f-8765-4ad3-bb83-f3c52d91b9d8",
-  "name": "Rádio Eixo",
-  "url": "https://hts02.brascast.com:9758/live",
-  "url_resolved": "https://hts02.brascast.com:9758/live",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dc8c5a9f-8765-4ad3-bb83-f3c52d91b9d8-7a8be9b2a0.png",
-  "tags": "brasília,df,latin,mpb,world",
-  "state": "Distrito Federal",
-  "bitrate": 128
- },
- {
   "stationuuid": "2ecd468b-523e-4f35-8f5b-251390b642f0",
   "name": "Hunter FM - Hits Brasil",
   "url": "https://live.hunter.fm/hitsbrasil_normal",
   "url_resolved": "https://live.hunter.fm/hitsbrasil_normal",
   "favicon": "",
   "tags": "sertaneja,sertanejo",
-  "state": "Distrito Federal",
-  "bitrate": 0
- },
- {
-  "stationuuid": "33629782-ab5b-4654-8012-3e80311b79ab",
-  "name": "Rádio MEC FM",
-  "url": "https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8",
-  "url_resolved": "https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8",
-  "favicon": "",
-  "tags": "",
   "state": "Distrito Federal",
   "bitrate": 0
  },
@@ -70,6 +50,26 @@
   "bitrate": 0
  },
  {
+  "stationuuid": "dc8c5a9f-8765-4ad3-bb83-f3c52d91b9d8",
+  "name": "Rádio Eixo",
+  "url": "https://hts02.brascast.com:9758/live",
+  "url_resolved": "https://hts02.brascast.com:9758/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dc8c5a9f-8765-4ad3-bb83-f3c52d91b9d8-7a8be9b2a0.png",
+  "tags": "brasília,df,latin,mpb,world",
+  "state": "Distrito Federal",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "33629782-ab5b-4654-8012-3e80311b79ab",
+  "name": "Rádio MEC FM",
+  "url": "https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8",
+  "url_resolved": "https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8",
+  "favicon": "",
+  "tags": "",
+  "state": "Distrito Federal",
+  "bitrate": 0
+ },
+ {
   "stationuuid": "4f374f52-6938-4954-a10b-4a70f6048ae9",
   "name": "PorDeus.fm",
   "url": "https://stream.zenolive.com/92ptm8uua2zuv.aac",
@@ -78,6 +78,16 @@
   "tags": "antena 1,band,band news,batista,brazilian music,cbn,christian,christian praise&worship,church,cnn,crente,cristão,deus,devotion,evangelica,fiel,fox,gospel,gospel eletronica,gospel music,hillsong,igreja,jesus,jovem pan,louvor,nethel,planetshakers,pop gospel,pordeus,pordeus.fm,prayer,reggae gospel,worship",
   "state": "Distrito Federal",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "aab7e6fd-6a3c-4e82-a415-a6685c6963bb",
+  "name": "Rádio Nacional Brasília FM",
+  "url": "https://radionacionalfm-stream.ebc.com.br/ebc/radionacionalfm/playlist.m3u8",
+  "url_resolved": "https://radionacionalfm-stream.ebc.com.br/ebc/radionacionalfm/playlist.m3u8",
+  "favicon": "",
+  "tags": "brazilian,mpb",
+  "state": "Distrito Federal",
+  "bitrate": 235
  },
  {
   "stationuuid": "962a954d-0601-11e8-ae97-52543be04c81",
@@ -160,10 +170,20 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "95610d19-0cfb-4a98-b2dc-faa27fbec3ec",
+  "name": "Rádio Justiça 104.7 FM",
+  "url": "https://server01.ouvir.radio.br:8036/stream",
+  "url_resolved": "https://server01.ouvir.radio.br:8036/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/95610d19-0cfb-4a98-b2dc-faa27fbec3ec-103f4f2940.png",
+  "tags": "jornalismo,news,news talk,noticias",
+  "state": "Distrito Federal",
+  "bitrate": 48
+ },
+ {
   "stationuuid": "964704f6-0601-11e8-ae97-52543be04c81",
   "name": "Nova Brasil FM Brasília, DF (ZYC476, 97,5 MHz)",
   "url": "http://provisioning.streamtheworld.com/pls/NOVABRASIL_BSBAAC.pls",
-  "url_resolved": "http://24493.live.streamtheworld.com/NOVABRASIL_BSBAAC_SC",
+  "url_resolved": "http://24273.live.streamtheworld.com/NOVABRASIL_BSBAAC_SC",
   "favicon": "",
   "tags": "brasilia,brazilian music,brazilian pop,mpb",
   "state": "Distrito Federal",
@@ -198,16 +218,6 @@
   "tags": "",
   "state": "Distrito Federal",
   "bitrate": 48
- },
- {
-  "stationuuid": "aab7e6fd-6a3c-4e82-a415-a6685c6963bb",
-  "name": "Rádio Nacional Brasília FM",
-  "url": "https://radionacionalfm-stream.ebc.com.br/ebc/radionacionalfm/playlist.m3u8",
-  "url_resolved": "https://radionacionalfm-stream.ebc.com.br/ebc/radionacionalfm/playlist.m3u8",
-  "favicon": "",
-  "tags": "brazilian,mpb",
-  "state": "Distrito Federal",
-  "bitrate": 235
  },
  {
   "stationuuid": "594546be-bd95-4eb4-9418-7a0767d37486",

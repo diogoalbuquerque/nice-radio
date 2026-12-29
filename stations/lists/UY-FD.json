@@ -1,0 +1,79 @@
+[
+ {
+  "stationuuid": "36548502-58b5-49d4-a57a-2f1c0d7ed43b",
+  "name": "90.3 FM DEL ESTE",
+  "url": "http://usa15.ciudaddigital.com.uy:8010/DelEsteFM",
+  "url_resolved": "http://usa15.ciudaddigital.com.uy:8010/DelEsteFM",
+  "favicon": "",
+  "tags": "entretenimiento,information",
+  "state": "",
+  "bitrate": 24,
+  "region": "UY-FD"
+ },
+ {
+  "stationuuid": "3ef80205-1af5-4225-8154-c116fa05109b",
+  "name": "CW33 La Nueva 1200 AM Radio Florida",
+  "url": "https://streaming1.hostingmontevideo.com:7017/stream.mp3",
+  "url_resolved": "https://streaming1.hostingmontevideo.com:7017/stream.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-FD"
+ },
+ {
+  "stationuuid": "f9aa5a8c-97ab-4525-be0c-04b9fdac0f53",
+  "name": "Latorre FM 103.9 Fray Marcos",
+  "url": "https://ssl.radios-online.info/stream/2960.mp3",
+  "url_resolved": "https://ssl.radios-online.info/stream/2960.mp3",
+  "favicon": "",
+  "tags": "radio comunitaria",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-FD"
+ },
+ {
+  "stationuuid": "f3413b74-83ea-4b2c-a700-db91b3524f8b",
+  "name": "FM Claridad 88.7 Florida",
+  "url": "https://streaming3.hostingmontevideo.com/8020/stream",
+  "url_resolved": "https://streaming3.hostingmontevideo.com/8020/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 112,
+  "region": "UY-FD"
+ },
+ {
+  "stationuuid": "06e2a1c6-be97-448f-98e7-435e4834ce27",
+  "name": "Radio Activa Florida 101.1",
+  "url": "https://streaming1.hostingmontevideo.com:7014/;",
+  "url_resolved": "https://streaming1.hostingmontevideo.com:7014/;",
+  "favicon": "",
+  "tags": "information,radio comunitaria,social",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-FD"
+ },
+ {
+  "stationuuid": "1e083283-6ee9-4385-8fcb-c6b284dd64c2",
+  "name": "FM Florida 89.3",
+  "url": "https://s2.rootuy.xyz/listen/fm_florida/stream",
+  "url_resolved": "https://s2.rootuy.xyz/listen/fm_florida/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1e083283-6ee9-4385-8fcb-c6b284dd64c2-a70b01f421.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-FD"
+ },
+ {
+  "stationuuid": "02aa7e50-cccf-425b-bfbc-45269c493ad9",
+  "name": "FM Libertador 92.3 Florida",
+  "url": "https://fmlibertador-zikoxweb2.radioca.st/stream",
+  "url_resolved": "https://fmlibertador-zikoxweb2.radioca.st/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-FD"
+ }
+]

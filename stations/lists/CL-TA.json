@@ -1,0 +1,101 @@
+[
+ {
+  "stationuuid": "4aac3cdf-29de-4b1c-826b-682645cc3137",
+  "name": "Altura FM",
+  "url": "https://club.asdmedios.cl/listen/alturafm/radio.mp3",
+  "url_resolved": "https://club.asdmedios.cl/listen/alturafm/radio.mp3",
+  "favicon": "",
+  "tags": "latino",
+  "state": "",
+  "bitrate": 256,
+  "region": "CL-TA"
+ },
+ {
+  "stationuuid": "017dbad1-b741-4cb4-ba7d-d599615536fc",
+  "name": "Radio Invasión",
+  "url": "https://us9.maindigitalstream.com/ssl/radioinvasion",
+  "url_resolved": "https://us9.maindigitalstream.com/ssl/radioinvasion",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-TA"
+ },
+ {
+  "stationuuid": "6e365beb-6e13-4af5-8b06-d1ed6fb193ed",
+  "name": "RaX-Dio",
+  "url": "https://stream.zeno.fm/wnx0bsw541zuv",
+  "url_resolved": "https://stream.zeno.fm/wnx0bsw541zuv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-TA"
+ },
+ {
+  "stationuuid": "c0206ab4-0bfd-401c-8248-62016ac010b0",
+  "name": "Raxies FM",
+  "url": "https://stream.zeno.fm/annpmyskb4jtv",
+  "url_resolved": "https://stream.zeno.fm/annpmyskb4jtv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c0206ab4-0bfd-401c-8248-62016ac010b0-e5836c832e.png",
+  "tags": "edm,electro,house,local news,local weather,news,news talk,pop,rock,talk,weather",
+  "state": "Tarapacá",
+  "bitrate": 128,
+  "region": "CL-TA"
+ },
+ {
+  "stationuuid": "abca5d4b-ae23-4a20-b73d-6f10be2baffd",
+  "name": "Radio La Torre Iquique",
+  "url": "https://club.asdmedios.cl/listen/latorre//radio.mp3",
+  "url_resolved": "https://club.asdmedios.cl/listen/latorre//radio.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 320,
+  "region": "CL-TA"
+ },
+ {
+  "stationuuid": "1cf7bd47-c8e0-412a-9a42-780dc3cdc922",
+  "name": "Radio San Andrés",
+  "url": "https://sp1.streamingssl.com/8032/stream",
+  "url_resolved": "https://sp1.streamingssl.com/8032/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1cf7bd47-c8e0-412a-9a42-780dc3cdc922-edc8fca1bf.png",
+  "tags": "",
+  "state": "Tarapacá",
+  "bitrate": 128,
+  "region": "CL-TA"
+ },
+ {
+  "stationuuid": "6d46dbd7-4f42-4d8b-a039-2d00d52babd7",
+  "name": "Radio Municipal Iquique 93.3 FM",
+  "url": "http://audio.streaminghd.cl:9202/;",
+  "url_resolved": "http://audio.streaminghd.cl:9202/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6d46dbd7-4f42-4d8b-a039-2d00d52babd7-1e967982b7.png",
+  "tags": "entretenimiento,information,local government,local radio",
+  "state": "Tarapacá",
+  "bitrate": 112,
+  "region": "CL-TA"
+ },
+ {
+  "stationuuid": "28de5900-711d-4558-b27a-a56a9ab37bcd",
+  "name": "Radio Municipal Iquique",
+  "url": "https://audio.streaminghd.cl:2000/stream/radiomunicipaliquique/;stream.mp3",
+  "url_resolved": "https://audio.streaminghd.cl:2000/stream/radiomunicipaliquique/;stream.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/28de5900-711d-4558-b27a-a56a9ab37bcd-1e967982b7.png",
+  "tags": "",
+  "state": "Tarapacá",
+  "bitrate": 112,
+  "region": "CL-TA"
+ },
+ {
+  "stationuuid": "5ef48ad1-682c-4f17-9650-69f79a2ced05",
+  "name": "RadioMiX",
+  "url": "https://video.mediawebchile.com:2000/stream/radiomixsc/stream",
+  "url_resolved": "https://video.mediawebchile.com:2000/stream/radiomixsc/stream",
+  "favicon": "",
+  "tags": "1980s,remixes",
+  "state": "Tarapacá",
+  "bitrate": 128,
+  "region": "CL-TA"
+ }
+]

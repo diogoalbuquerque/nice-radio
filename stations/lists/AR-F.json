@@ -1,0 +1,57 @@
+[
+ {
+  "stationuuid": "d197346b-49df-4204-b9a2-1bdf63021e02",
+  "name": "Radio Libertad 95.5 FM",
+  "url": "https://streaming01.shockmedia.com.ar:10909/stream?icy=http",
+  "url_resolved": "https://streaming01.shockmedia.com.ar:10909/stream?icy=http",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d197346b-49df-4204-b9a2-1bdf63021e02-3a7d7d58cd.png",
+  "tags": "",
+  "state": "La Rioja",
+  "bitrate": 72,
+  "region": "AR-F"
+ },
+ {
+  "stationuuid": "e311d19f-d909-4a61-867b-9ed20912b3cf",
+  "name": "Radio La Red La Rioja 88.3 FM",
+  "url": "https://streaming01.shockmedia.com.ar:10623/stream",
+  "url_resolved": "https://streaming01.shockmedia.com.ar:10623/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e311d19f-d909-4a61-867b-9ed20912b3cf-b6a996d15f.png",
+  "tags": "",
+  "state": "La Rioja",
+  "bitrate": 128,
+  "region": "AR-F"
+ },
+ {
+  "stationuuid": "3d444239-9f1b-48e9-b76b-2900e08c5475",
+  "name": "Vida La Rioja",
+  "url": "https://radio01.ferozo.com/proxy/ra01001022?mp=%2Fstream&1716444139530=",
+  "url_resolved": "https://radio01.ferozo.com/proxy/ra01001022?mp=%2Fstream&1716444139530=",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "AR-F"
+ },
+ {
+  "stationuuid": "aed366e4-6b3a-4a52-be75-ba4fc3677240",
+  "name": "FM HORIZONTE 106.3",
+  "url": "https://streaming01.shockmedia.com.ar:10517/stream?icy=http",
+  "url_resolved": "https://streaming01.shockmedia.com.ar:10517/stream?icy=http",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/aed366e4-6b3a-4a52-be75-ba4fc3677240-aedc726ccd.png",
+  "tags": "",
+  "state": "La Rioja",
+  "bitrate": 128,
+  "region": "AR-F"
+ },
+ {
+  "stationuuid": "68f1ee4c-90b7-4c9f-8ef3-1e053ca4802c",
+  "name": "Power 90.3 FM",
+  "url": "https://streaming2.locucionar.com/proxy/fmpower903?mp=/stream",
+  "url_resolved": "https://streaming2.locucionar.com/proxy/fmpower903?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/68f1ee4c-90b7-4c9f-8ef3-1e053ca4802c-8dc79eeaac.png",
+  "tags": "larioja,powerfm903,radio argentina",
+  "state": "La Rioja",
+  "bitrate": 32,
+  "region": "AR-F"
+ }
+]

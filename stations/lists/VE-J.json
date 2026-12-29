@@ -1,0 +1,24 @@
+[
+ {
+  "stationuuid": "cab99b2b-ace9-4f4f-b44c-b550e04a84cf",
+  "name": "Radio Romántica",
+  "url": "https://stream.zeno.fm/cploshirboutv",
+  "url_resolved": "https://stream.zeno.fm/cploshirboutv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cab99b2b-ace9-4f4f-b44c-b550e04a84cf-f74330a1b3.png",
+  "tags": "amor,baladas en español,baladas en ingles,love songs,musica romantica",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-J"
+ },
+ {
+  "stationuuid": "d4785f98-d9f8-43fa-917e-a0b968853908",
+  "name": "Lo mejor de mi llano",
+  "url": "https://stream.zeno.fm/0dvlznecjgavv",
+  "url_resolved": "https://stream.zeno.fm/0dvlznecjgavv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d4785f98-d9f8-43fa-917e-a0b968853908-8f13e13b58.png",
+  "tags": "folclor,popular",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-J"
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "stationuuid": "29489790-0b8a-47d7-9b9d-630ebd9934fd",
+  "name": "Antena 1 Madeira (Portugal)",
+  "url": "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8",
+  "url_resolved": "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/29489790-0b8a-47d7-9b9d-630ebd9934fd-05df2e437f.png",
+  "tags": "antena 1 madeira,madeira,news talk,notícias,rdp,rdp madeira,rtp",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 176,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "070c21d8-f919-4c30-aac3-63de93a0d579",
+  "name": "Antena 3 Madeira (Portugal)",
+  "url": "https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8",
+  "url_resolved": "https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/070c21d8-f919-4c30-aac3-63de93a0d579-8b31575449.png",
+  "tags": "antena 1,madeira,rdp,rtp",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 173,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "efdd75ce-edc1-48e9-a503-98a78ce677d4",
+  "name": "Posto Emissor do Funchal (Canal 1 - OM)",
+  "url": "http://centova.radio.com.pt:9422/",
+  "url_resolved": "http://centova.radio.com.pt:9422/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/efdd75ce-edc1-48e9-a503-98a78ce677d4-452acda83e.png",
+  "tags": "",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 128,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "bb780502-1051-42fb-954f-89f8a9bc7790",
+  "name": "Rádio Cantinho da Madeira",
+  "url": "https://servidor16-3.brlogic.com:7150/live",
+  "url_resolved": "https://servidor16-3.brlogic.com:7150/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bb780502-1051-42fb-954f-89f8a9bc7790-f96e8fcd7c.png",
+  "tags": "folclore,local radio,madeira,música madeirense,música popular",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 96,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "8a2b7baa-6da9-4c13-b74b-ec1c7367bbb9",
+  "name": "Rádio Palmeira Madeira (96.1 FM)",
+  "url": "https://audio.serv.pt/8018/stream.mp3",
+  "url_resolved": "https://audio.serv.pt/8018/stream.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8a2b7baa-6da9-4c13-b74b-ec1c7367bbb9-63f8c1694f.png",
+  "tags": "musica popular,musica portuguesa,pop",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 192,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "4d7f4936-d129-4c3f-bb99-1a52798668bb",
+  "name": "Rádio Clube Madeira (106.8 FM)",
+  "url": "https://audio.serv.pt/8020/stream.mp3",
+  "url_resolved": "https://audio.serv.pt/8020/stream.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4d7f4936-d129-4c3f-bb99-1a52798668bb-1e08fe1a17.png",
+  "tags": "",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 192,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "de23e719-22a0-4f40-a47f-a943ba2d3808",
+  "name": "Posto Emissor do Funchal (PEF) - Canal 1 OM",
+  "url": "https://centova.radio.com.pt/proxy/422?mp=/stream;",
+  "url_resolved": "https://centova.radio.com.pt/proxy/422?mp=/stream;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/de23e719-22a0-4f40-a47f-a943ba2d3808-88652edce8.png",
+  "tags": "",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 128,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "7ff5d7ae-29e3-4010-a6e4-35b14bdb79db",
+  "name": "Posto Emissor do Funchal (PEF) - Canal 2 FM",
+  "url": "https://centova.radio.com.pt/proxy/426?mp=/stream;",
+  "url_resolved": "https://centova.radio.com.pt/proxy/426?mp=/stream;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7ff5d7ae-29e3-4010-a6e4-35b14bdb79db-952c251acc.png",
+  "tags": "",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 128,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "37bb28eb-8a16-45cd-a052-4404d7702eae",
+  "name": "Rádio Calheta",
+  "url": "https://player.radiocalheta.pt/listen/radiocalheta/live",
+  "url_resolved": "https://player.radiocalheta.pt/listen/radiocalheta/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/37bb28eb-8a16-45cd-a052-4404d7702eae-45c5fc8952.png",
+  "tags": "",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 192,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "c5a178f9-e706-4197-a82c-81c80a4269b7",
+  "name": "Posto Emissor do Funchal",
+  "url": "https://centova.radio.com.pt/proxy/426?mp=/stream.mp3",
+  "url_resolved": "https://centova.radio.com.pt/proxy/426?mp=/stream.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c5a178f9-e706-4197-a82c-81c80a4269b7-c44c37907e.png",
+  "tags": "",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 128,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "96199a22-0601-11e8-ae97-52543be04c81",
+  "name": "Posto Emissor do Funchal FM",
+  "url": "http://centova.radio.com.pt:9426/;",
+  "url_resolved": "http://centova.radio.com.pt:9426/;",
+  "favicon": "",
+  "tags": "local music,news,talk",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 128,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "f49570e3-9ac2-4af0-90aa-d3c96407a8e4",
+  "name": "Rádio Miradouro",
+  "url": "http://radio.miradouro.pt:8000/stream/",
+  "url_resolved": "http://radio.miradouro.pt:8000/stream/",
+  "favicon": "",
+  "tags": "madeira,pop,são vicente,top 40",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 128,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "db459b64-cee1-48e6-bf50-cc247cd9bd49",
+  "name": "Rádio Praia 91.6",
+  "url": "https://centova.radio.com.pt/proxy/548?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/548?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/db459b64-cee1-48e6-bf50-cc247cd9bd49-96d0e56dee.png",
+  "tags": "local radio,madeira,porto santo",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 128,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "49ae1b6c-c47e-434a-84f0-4a46af3c3c9f",
+  "name": "Posto Emissor do Funchal OM",
+  "url": "http://centova.radio.com.pt:9422/stream",
+  "url_resolved": "http://centova.radio.com.pt:9422/stream",
+  "favicon": "",
+  "tags": "madeira,portuguese",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 128,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "eaa99e4a-2a7c-4e16-96bc-b225bab5b0da",
+  "name": "RTP Antena 3 Madeira",
+  "url": "https://radiocast.rtp.pt/antena3madeira80a.mp3",
+  "url_resolved": "https://radiocast.rtp.pt/antena3madeira80a.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/eaa99e4a-2a7c-4e16-96bc-b225bab5b0da-4b22769608.png",
+  "tags": "alternative,alternative pop,contemporary,madeira,newcomer,pop,youth programming",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 0,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "96199d18-0601-11e8-ae97-52543be04c81",
+  "name": "TSF Rádio Madeira",
+  "url": "http://centova.radio.com.pt:9470/;",
+  "url_resolved": "http://centova.radio.com.pt:9470/;",
+  "favicon": "",
+  "tags": "adult contemporary,local news",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 128,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "66cbd87a-d1ef-48c5-ad70-89217c2451ab",
+  "name": "Rádio Popular 101.0 FM (Madeira)",
+  "url": "https://audio.serv.pt/8008/stream.mp3",
+  "url_resolved": "https://audio.serv.pt/8008/stream.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/66cbd87a-d1ef-48c5-ad70-89217c2451ab-e947e6f993.png",
+  "tags": "câmara de lobos,local radio,madeira,música popular,música portuguesa,pop,popular music,portuguese music",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 192,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "5cccdc98-7fc4-4662-95f4-d37c515aaabc",
+  "name": "Clube Alt (Madeira)",
+  "url": "https://radio.casiv.pt/8028/stream.mp3",
+  "url_resolved": "https://radio.casiv.pt/8028/stream.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5cccdc98-7fc4-4662-95f4-d37c515aaabc-0a1836447e.png",
+  "tags": "alternativa,alternative,música alternativa",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 192,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "8e3f5870-917d-4b68-85ce-dcacc4e9c4be",
+  "name": "Rádio Zarco Madeira (89.6 FM)",
+  "url": "https://audio.serv.pt/8014/stream.mp3",
+  "url_resolved": "https://audio.serv.pt/8014/stream.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8e3f5870-917d-4b68-85ce-dcacc4e9c4be-4f07f9cf92.png",
+  "tags": "madeira,musica regional,pimba,popular",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 192,
+  "region": "PT-30"
+ },
+ {
+  "stationuuid": "2d2dcc6a-6761-40b9-9eb2-3d3df0a65c53",
+  "name": "Rádio Sol Madeira (103.7 FM)",
+  "url": "https://audio.serv.pt/8010/stream.mp3",
+  "url_resolved": "https://audio.serv.pt/8010/stream.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2d2dcc6a-6761-40b9-9eb2-3d3df0a65c53-f16fd61072.png",
+  "tags": "musica popular,musica portuguesa,pop,popular",
+  "state": "Região Autónoma da Madeira",
+  "bitrate": 192,
+  "region": "PT-30"
+ }
+]

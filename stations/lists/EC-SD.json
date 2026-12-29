@@ -1,0 +1,46 @@
+[
+ {
+  "stationuuid": "fdb17a21-7149-48a1-a12f-1acbf87655e6",
+  "name": "Radio Zaracay 100.5 FM",
+  "url": "http://stream-36.zeno.fm/as3xhhc0ts8uv?_=1",
+  "url_resolved": "http://stream-36.zeno.fm/as3xhhc0ts8uv?_=1",
+  "favicon": "",
+  "tags": "quito,zaracay",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-SD"
+ },
+ {
+  "stationuuid": "2d8f8886-b167-44a0-a3e3-39deacad13f5",
+  "name": "La Nueva Unica",
+  "url": "https://streamingecuador.net:8035/stream",
+  "url_resolved": "https://streamingecuador.net:8035/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2d8f8886-b167-44a0-a3e3-39deacad13f5-340406530c.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "EC-SD"
+ },
+ {
+  "stationuuid": "82c36292-b1a7-43ee-a4fc-3a86d0e7ff1d",
+  "name": "Radio Colorado 91.7",
+  "url": "https://streaming.viphosting.cl:7083/stream",
+  "url_resolved": "https://streaming.viphosting.cl:7083/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "EC-SD"
+ },
+ {
+  "stationuuid": "08c17bdc-a7ef-4910-a4ce-eda30d201a5a",
+  "name": "Radio Expresión 102.9 FM",
+  "url": "https://usa3.lhdserver.es:8031/stream",
+  "url_resolved": "https://usa3.lhdserver.es:8031/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/08c17bdc-a7ef-4910-a4ce-eda30d201a5a-134fb71623.png",
+  "tags": "cumbia,entretenimiento,latino,tropical",
+  "state": "",
+  "bitrate": 64,
+  "region": "EC-SD"
+ }
+]

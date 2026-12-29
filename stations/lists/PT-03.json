@@ -1,0 +1,189 @@
+[
+ {
+  "stationuuid": "2d30b019-9a55-477f-970f-6db446ff0d05",
+  "name": "Rádio Fundação",
+  "url": "https://radios2.justweb.pt:8092/stream/1/",
+  "url_resolved": "https://radios2.justweb.pt:8092/stream/1/",
+  "favicon": "",
+  "tags": "",
+  "state": "Braga",
+  "bitrate": 128,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "021c60ad-a699-443d-bfcb-0e30bc4b8047",
+  "name": "Radio EnterMedia",
+  "url": "http://radio.radioentermedia.com/listen/entermedia/radio.mp3",
+  "url_resolved": "http://radio.radioentermedia.com/listen/entermedia/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/021c60ad-a699-443d-bfcb-0e30bc4b8047-9a585913d2.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 0,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "a27c1c5d-f05b-45dd-841a-d2b3d93cebdb",
+  "name": "Rádio Vizela",
+  "url": "https://proxy-audio.ptisp.com:8100/stream",
+  "url_resolved": "https://proxy-audio.ptisp.com:8100/stream",
+  "favicon": "",
+  "tags": "hits,local news",
+  "state": "Braga",
+  "bitrate": 128,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "067115b1-af60-40cb-b937-043a2f69235f",
+  "name": "Antena Minho",
+  "url": "https://centova.radio.com.pt/proxy/464?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/464?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/067115b1-af60-40cb-b937-043a2f69235f-06cf11a1d9.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 160,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "db31f1f9-a469-4188-b8b3-9713557413d9",
+  "name": "Rádio Santiago",
+  "url": "http://eu6.fastcast4u.com:5002/stream",
+  "url_resolved": "http://eu6.fastcast4u.com:5002/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/db31f1f9-a469-4188-b8b3-9713557413d9-e7bedb5b67.png",
+  "tags": "football,local news,local radio",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "9619360d-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Cidade Hoje",
+  "url": "http://centova.radio.com.pt:8119/;",
+  "url_resolved": "http://centova.radio.com.pt:8119/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9619360d-0601-11e8-ae97-52543be04c81-ab097b770e.png",
+  "tags": "local music",
+  "state": "Braga",
+  "bitrate": 128,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "917a3943-cca5-446f-be5c-b407cabf0cbf",
+  "name": "Radio Barcelos FM 91.9",
+  "url": "http://centova.radios.pt:8563/stream",
+  "url_resolved": "http://centova.radios.pt:8563/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "ba6affb5-58dc-42cd-8b52-8e70a554d0fa",
+  "name": "Rádio Braga",
+  "url": "https://stream.zeno.fm/msb59desrp8uv",
+  "url_resolved": "https://stream.zeno.fm/msb59desrp8uv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "bd70b5f3-ccae-44d8-9ea5-1a4778d17069",
+  "name": "Rádio Universitária UMinho",
+  "url": "http://centova.radio.com.pt:9558/stream",
+  "url_resolved": "http://centova.radio.com.pt:9558/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bd70b5f3-ccae-44d8-9ea5-1a4778d17069-4ebecd3934.png",
+  "tags": "indie,universitária",
+  "state": "Braga",
+  "bitrate": 192,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "23ba06c1-e60d-46ed-b56e-6ee6d8c5652f",
+  "name": "Rádio Cávado 102.4",
+  "url": "https://stream.azfm.com/radiocavado",
+  "url_resolved": "https://stream.azfm.com/radiocavado",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/23ba06c1-e60d-46ed-b56e-6ee6d8c5652f-f90f3f0fe1.png",
+  "tags": "barcelos,local radio,news",
+  "state": "Braga",
+  "bitrate": 128,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "2400fd7c-54f9-426e-bf3a-077b7d559d53",
+  "name": "novecinco3cinco",
+  "url": "https://centova.radio.com.pt/proxy/522?mp=/stream&1715267171",
+  "url_resolved": "https://centova.radio.com.pt/proxy/522?mp=/stream&1715267171",
+  "favicon": "",
+  "tags": "dance",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "96193484-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Antena Minho",
+  "url": "http://centova.radio.com.pt:9464/;",
+  "url_resolved": "http://centova.radio.com.pt:9464/;",
+  "favicon": "",
+  "tags": "news,sport,world music",
+  "state": "Braga",
+  "bitrate": 160,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "961936d3-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio nove3cinco",
+  "url": "http://centova.radio.com.pt:9522/;",
+  "url_resolved": "http://centova.radio.com.pt:9522/;",
+  "favicon": "",
+  "tags": "latin,pop,top 40",
+  "state": "Braga",
+  "bitrate": 128,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "b1a88a64-8897-4647-8015-9f04881b81fc",
+  "name": "Voz do Neiva",
+  "url": "https://sp0.redeaudio.com/8092/stream",
+  "url_resolved": "https://sp0.redeaudio.com/8092/stream",
+  "favicon": "",
+  "tags": "folk",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "5f5a69ac-275b-4575-82fd-0076d6f0984b",
+  "name": "Fama Rádio",
+  "url": "https://eu10.fastcast4u.com/famaradio/stream/1/",
+  "url_resolved": "https://eu10.fastcast4u.com/famaradio/stream/1/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5f5a69ac-275b-4575-82fd-0076d6f0984b-8531631e3a.png",
+  "tags": "",
+  "state": "Braga",
+  "bitrate": 128,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "96193548-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Barcelos",
+  "url": "http://centova.radio.com.pt:8563/;",
+  "url_resolved": "http://centova.radio.com.pt:8563/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/96193548-0601-11e8-ae97-52543be04c81-949cc2f9b1.png",
+  "tags": "news,sport,world music",
+  "state": "Braga",
+  "bitrate": 128,
+  "region": "PT-03"
+ },
+ {
+  "stationuuid": "9619379b-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Universitária do Minho",
+  "url": "http://centova.radio.com.pt:9558/;",
+  "url_resolved": "http://centova.radio.com.pt:9558/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9619379b-0601-11e8-ae97-52543be04c81-b2bc3d14e7.png",
+  "tags": "local music,world music",
+  "state": "Braga",
+  "bitrate": 192,
+  "region": "PT-03"
+ }
+]

@@ -1,0 +1,233 @@
+[
+ {
+  "stationuuid": "008e6423-629e-401a-a0a5-3561b539c101",
+  "name": "RadioSat FM - Bolivia",
+  "url": "https://mira.streamerr.co/listen/radiosatbolivia/radio.mp3",
+  "url_resolved": "https://mira.streamerr.co/listen/radiosatbolivia/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/008e6423-629e-401a-a0a5-3561b539c101-7ac738ce23.png",
+  "tags": "variedad,world music",
+  "state": "Santa Cruz",
+  "bitrate": 128,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "dc20a729-0237-41ce-888f-3472a0038b4e",
+  "name": "Radio Caliente",
+  "url": "https://srvstream.elitteradio.com/caliente",
+  "url_resolved": "https://srvstream.elitteradio.com/caliente",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "55752904-d5b9-4bc6-9cb5-3c26d8e40a54",
+  "name": "Classica FM",
+  "url": "http://classicafm.scbbs.net:8000/;?type=http&nocache=839969",
+  "url_resolved": "http://classicafm.scbbs.net:8000/;?type=http&nocache=839969",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/55752904-d5b9-4bc6-9cb5-3c26d8e40a54-8277c223d8.png",
+  "tags": "",
+  "state": "Santa Cruz",
+  "bitrate": 96,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "fb939ceb-5117-4af5-b6c5-ebc188bd809e",
+  "name": "Classica FM",
+  "url": "http://classicafm.scbbs.net:8000/;",
+  "url_resolved": "http://classicafm.scbbs.net:8000/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fb939ceb-5117-4af5-b6c5-ebc188bd809e-8277c223d8.png",
+  "tags": "classics",
+  "state": "Santa Cruz",
+  "bitrate": 96,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "bbd5e5ab-8f41-41ac-8750-e9fa30dbaf6d",
+  "name": "Radio Cristiana Bolivia",
+  "url": "https://stream.zeno.fm/h90vp1rxcfhvv",
+  "url_resolved": "https://stream.zeno.fm/h90vp1rxcfhvv",
+  "favicon": "",
+  "tags": "christian",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "3cfb8d49-ac94-490c-9075-84d8965b0272",
+  "name": "Maritima fm",
+  "url": "https://spanel.gcomstreaming.com/8004/stream",
+  "url_resolved": "https://spanel.gcomstreaming.com/8004/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3cfb8d49-ac94-490c-9075-84d8965b0272-5c897761f7.png",
+  "tags": "local news,news",
+  "state": "",
+  "bitrate": 24,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "151e5b46-11aa-460b-a261-7dc4de5117a8",
+  "name": "Big Radio Bolivia",
+  "url": "http://stream.zeno.fm/cb4zhgss538uv",
+  "url_resolved": "http://stream.zeno.fm/cb4zhgss538uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/151e5b46-11aa-460b-a261-7dc4de5117a8-e810a842af.png",
+  "tags": "caporal,cueca,huayño,saya,taquirari",
+  "state": "Santa Cruz",
+  "bitrate": 64,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "8c63d1b1-78fe-4d9c-9210-0c82ff270129",
+  "name": "Adictiva",
+  "url": "https://stream.zeno.fm/dbh1mzqpky8uv",
+  "url_resolved": "https://stream.zeno.fm/dbh1mzqpky8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8c63d1b1-78fe-4d9c-9210-0c82ff270129-003b337269.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "4647f586-14d1-45ce-9c0e-16e009b10b14",
+  "name": "Power Hit Radio",
+  "url": "https://stream.zeno.fm/nnvc3rp8ptzuv",
+  "url_resolved": "https://stream.zeno.fm/nnvc3rp8ptzuv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4647f586-14d1-45ce-9c0e-16e009b10b14-95328b5b48.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "ef19b711-37b6-4dbb-9820-cb8c3f7a5bc3",
+  "name": "Radio El Deber",
+  "url": "https://cast5.asurahosting.com/proxy/eldeberm/stream",
+  "url_resolved": "https://cast5.asurahosting.com/proxy/eldeberm/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "e18c60e4-da3c-4f87-8c5f-f20961ee4112",
+  "name": "Radio Manantial",
+  "url": "https://emiteradio.com/proxy/manantial?mp=%2Fstream",
+  "url_resolved": "https://emiteradio.com/proxy/manantial?mp=%2Fstream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "cceef6a0-aded-4300-8ec6-3dce9ac5a291",
+  "name": "As Contenidos",
+  "url": "https://one.tucableip.com:8030/radio.mp3",
+  "url_resolved": "https://one.tucableip.com:8030/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cceef6a0-aded-4300-8ec6-3dce9ac5a291-5cc9c77f6c.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "f19ed716-60a1-45c0-ab79-c3b13181fd1d",
+  "name": "Mix FM",
+  "url": "https://laradio.stream/proxy/radiopa2/stream",
+  "url_resolved": "https://laradio.stream/proxy/radiopa2/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "4b6831d7-c28a-4210-94b3-f2197ca71044",
+  "name": "Mosoj Folk",
+  "url": "https://stream.zeno.fm/7dtx2phr6k8uv",
+  "url_resolved": "https://stream.zeno.fm/7dtx2phr6k8uv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "65523a12-8427-4e09-ae7b-c71d0bddd10a",
+  "name": "Radio Acer",
+  "url": "https://live.turadiotv.com/8004/stream",
+  "url_resolved": "https://live.turadiotv.com/8004/stream",
+  "favicon": "",
+  "tags": "variadas",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "9aa46b0c-00cd-407d-b48e-ac592b6a7397",
+  "name": "Radio Fama",
+  "url": "https://srvstream.elitteradio.com/fama",
+  "url_resolved": "https://srvstream.elitteradio.com/fama",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "ffece55e-4507-4ce8-9cc3-cc5482570ed4",
+  "name": "Radio Fiesta",
+  "url": "https://stream.zeno.fm/yekznpzvuk8uv",
+  "url_resolved": "https://stream.zeno.fm/yekznpzvuk8uv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "eb954ea6-7c56-4890-90a9-702a962db7bf",
+  "name": "Radio Betania",
+  "url": "https://emiteradio.com/proxy/radiobetania?mp=%2Fstream",
+  "url_resolved": "https://emiteradio.com/proxy/radiobetania?mp=%2Fstream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 160,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "78d8ee76-f939-4673-82d9-90ed64a73ce7",
+  "name": "Radio Grigota 90.1 FM",
+  "url": "https://stream.zeno.fm/3yt3cyb49qruv",
+  "url_resolved": "https://stream.zeno.fm/3yt3cyb49qruv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "ec26df8a-42ab-497f-bea7-0461fd657adc",
+  "name": "Radio Cruceña 93.3",
+  "url": "https://stream.zeno.fm/ahcu2n7xgnruv",
+  "url_resolved": "https://stream.zeno.fm/ahcu2n7xgnruv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-S"
+ },
+ {
+  "stationuuid": "dbf22f7d-360c-4fba-9fe7-58e395d1ec1f",
+  "name": "Radio Piraí 96.3 FM",
+  "url": "https://emiteradio.com/proxy/radiopirai963?mp=%2Fstream",
+  "url_resolved": "https://emiteradio.com/proxy/radiopirai963?mp=%2Fstream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "BO-S"
+ }
+]

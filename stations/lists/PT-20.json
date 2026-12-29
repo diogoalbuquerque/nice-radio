@@ -1,0 +1,79 @@
+[
+ {
+  "stationuuid": "09cdf92a-c1dc-430c-b917-c22b4f2ac3db",
+  "name": "Rádio Atlântida",
+  "url": "https://cast1.lunabroadcasting.net/listen/atlantida/radio.mp3",
+  "url_resolved": "https://cast1.lunabroadcasting.net/listen/atlantida/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/09cdf92a-c1dc-430c-b917-c22b4f2ac3db-ee15d0dc5c.png",
+  "tags": "azores,açores,local radio,news,talk",
+  "state": "Região Autónoma dos Açores",
+  "bitrate": 128,
+  "region": "PT-20"
+ },
+ {
+  "stationuuid": "9619a540-0601-11e8-ae97-52543be04c81",
+  "name": "TSF Rádio Açores",
+  "url": "http://centova.radio.com.pt:8243/;",
+  "url_resolved": "http://centova.radio.com.pt:8243/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9619a540-0601-11e8-ae97-52543be04c81-a04828197e.png",
+  "tags": "local music,local news",
+  "state": "Região Autónoma dos Açores",
+  "bitrate": 128,
+  "region": "PT-20"
+ },
+ {
+  "stationuuid": "684421b7-1f0e-4af3-a7c3-008da160226b",
+  "name": "Rádio Clube Asas do Atlântico 103.2",
+  "url": "https://centova.radio.com.pt/proxy/538?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/538?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/684421b7-1f0e-4af3-a7c3-008da160226b-eeb6b009ed.png",
+  "tags": "azores,açores,local radio,santa maria",
+  "state": "Região Autónoma dos Açores",
+  "bitrate": 128,
+  "region": "PT-20"
+ },
+ {
+  "stationuuid": "ab0ba0e3-4e96-4740-93ce-853af9f50a2d",
+  "name": "Rádio Clube de Angra 101.1",
+  "url": "https://nl.digitalrm.pt:8104/stream",
+  "url_resolved": "https://nl.digitalrm.pt:8104/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ab0ba0e3-4e96-4740-93ce-853af9f50a2d-758b37ffb4.png",
+  "tags": "angra do heroísmo,azores,açores,local radio,terceira",
+  "state": "Região Autónoma dos Açores",
+  "bitrate": 128,
+  "region": "PT-20"
+ },
+ {
+  "stationuuid": "dbd2c8ed-498a-4470-9e30-e0e1adb7dc6f",
+  "name": "Rádio Antena Nove",
+  "url": "http://centova.radio.com.pt:8565/stream/1/",
+  "url_resolved": "http://centova.radio.com.pt:8565/stream/1/",
+  "favicon": "",
+  "tags": "hits,local news,pop",
+  "state": "Região Autónoma dos Açores",
+  "bitrate": 128,
+  "region": "PT-20"
+ },
+ {
+  "stationuuid": "961e18f1-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Pico",
+  "url": "http://centova.radios.pt:9420/stream",
+  "url_resolved": "http://centova.radios.pt:9420/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/961e18f1-0601-11e8-ae97-52543be04c81-90fc2ba9f1.png",
+  "tags": "",
+  "state": "Região Autónoma dos Açores",
+  "bitrate": 128,
+  "region": "PT-20"
+ },
+ {
+  "stationuuid": "326c6f7c-08d6-49da-9a4b-a6a634e77e3f",
+  "name": "Antena 1 Açores (Portugal)",
+  "url": "https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8",
+  "url_resolved": "https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/326c6f7c-08d6-49da-9a4b-a6a634e77e3f-e87879d4f6.png",
+  "tags": "acores,antena 1,antena 1 açores,azores,açores,local news,noticias,rdp,rdp açores",
+  "state": "Região Autónoma dos Açores",
+  "bitrate": 166,
+  "region": "PT-20"
+ }
+]

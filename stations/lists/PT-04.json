@@ -1,0 +1,57 @@
+[
+ {
+  "stationuuid": "3b35dac1-44f1-4fdc-92d6-d8801bc58e1f",
+  "name": "Rádio Brigantia",
+  "url": "https://centova.radio.com.pt/proxy/491?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/491?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3b35dac1-44f1-4fdc-92d6-d8801bc58e1f-605f84828a.png",
+  "tags": "local radio,news,trás-os-montes",
+  "state": "Bragança",
+  "bitrate": 128,
+  "region": "PT-04"
+ },
+ {
+  "stationuuid": "9618a279-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Ansiães",
+  "url": "http://centova.radio.com.pt:8419/;",
+  "url_resolved": "http://centova.radio.com.pt:8419/;",
+  "favicon": "",
+  "tags": "community radio,local music",
+  "state": "Bragança",
+  "bitrate": 128,
+  "region": "PT-04"
+ },
+ {
+  "stationuuid": "80e95e11-c32f-4fa6-af80-6abb9d5c93ec",
+  "name": "Rádio Torre de Moncorvo 95.9",
+  "url": "https://centova.radio.com.pt/proxy/534?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/534?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/80e95e11-c32f-4fa6-af80-6abb9d5c93ec-009ae32f27.png",
+  "tags": "local radio,rtm,torre de moncorvo",
+  "state": "Bragança",
+  "bitrate": 128,
+  "region": "PT-04"
+ },
+ {
+  "stationuuid": "961950e5-0601-11e8-ae97-52543be04c81",
+  "name": "Terra Quente FM",
+  "url": "http://centova.radio.com.pt:9402/;",
+  "url_resolved": "http://centova.radio.com.pt:9402/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/961950e5-0601-11e8-ae97-52543be04c81-a98945eb5e.png",
+  "tags": "local,pop,talk,top 40",
+  "state": "Bragança",
+  "bitrate": 192,
+  "region": "PT-04"
+ },
+ {
+  "stationuuid": "4061e68a-7f97-44bb-a453-76489a23c99c",
+  "name": "Rádio Regional - Bragança",
+  "url": "https://play.radioregional.pt/stream/5/",
+  "url_resolved": "https://play.radioregional.pt/stream/5/",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-04"
+ }
+]

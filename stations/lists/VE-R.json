@@ -1,0 +1,46 @@
+[
+ {
+  "stationuuid": "aa79face-fb3a-48dc-b1ff-3a74dd228c4a",
+  "name": "Emisora Costa del Sol 93.1 FM",
+  "url": "https://a12.asurahosting.com/listen/sol/radio.mp3",
+  "url_resolved": "https://a12.asurahosting.com/listen/sol/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/aa79face-fb3a-48dc-b1ff-3a74dd228c4a-00c79b073f.png",
+  "tags": "",
+  "state": "Sucre",
+  "bitrate": 192,
+  "region": "VE-R"
+ },
+ {
+  "stationuuid": "e4711260-d9a8-4fde-9645-ff39695bb1f3",
+  "name": "Radio Cumaná",
+  "url": "https://stream1.svrdedicado.org/8036/stream",
+  "url_resolved": "https://stream1.svrdedicado.org/8036/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-R"
+ },
+ {
+  "stationuuid": "86e2057d-bda4-4ed0-8e8f-1e520cc04709",
+  "name": "Radio 2000",
+  "url": "https://streaming.panelautomatizado.com/listen/adclic/radio2000.mp3?refresh=1791934738679",
+  "url_resolved": "https://streaming.panelautomatizado.com/listen/adclic/radio2000.mp3?refresh=1791934738679",
+  "favicon": "",
+  "tags": "programacion variada",
+  "state": "Sucre",
+  "bitrate": 96,
+  "region": "VE-R"
+ },
+ {
+  "stationuuid": "18d3413e-abbc-43a9-bff6-4937f243e0b7",
+  "name": "Salinas 91.3FM La Voz de Araya",
+  "url": "https://stream-177.surfernetwork.com/dn2zapjics8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkbjJ6YXBqaWNzOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJsbkl1WThmRFNobWMyRXAtSy1uVmF3IiwiaWF0IjoxNzk0NzkwMTc2LCJleHAiOjE3OTQ3OTAyMzZ9.GHmt-nNIS1kyWkOctVbnWWAYQAzkpJN_oFdHdCM7KsQ",
+  "url_resolved": "https://stream-177.surfernetwork.com/dn2zapjics8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkbjJ6YXBqaWNzOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJsbkl1WThmRFNobWMyRXAtSy1uVmF3IiwiaWF0IjoxNzk0NzkwMTc2LCJleHAiOjE3OTQ3OTAyMzZ9.GHmt-nNIS1kyWkOctVbnWWAYQAzkpJN_oFdHdCM7KsQ",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/18d3413e-abbc-43a9-bff6-4937f243e0b7-bb6047d24c.png",
+  "tags": "araya,sucre",
+  "state": "Sucre",
+  "bitrate": 128,
+  "region": "VE-R"
+ }
+]

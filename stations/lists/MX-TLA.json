@@ -1,0 +1,57 @@
+[
+ {
+  "stationuuid": "a40a8340-27e9-4ec8-a404-67d715091d97",
+  "name": " RADIO ALTIPLANO 96.5 (Tlaxcala) - 96.5 FM - XHTLAX-FM - CORACYT - Tlaxcala, Tlaxcala",
+  "url": "https://radio11.mega00.com/8018/stream",
+  "url_resolved": "https://radio11.mega00.com/8018/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a40a8340-27e9-4ec8-a404-67d715091d97-ed422136d8.png",
+  "tags": "coracyt,cultura,entretenimiento,español,gobierno del estado de tlaxcala,hablada,política,pública,radio hablada,radio pública,salud,tlaxcala",
+  "state": "Tlaxcala",
+  "bitrate": 128,
+  "region": "MX-TLA"
+ },
+ {
+  "stationuuid": "e0fc2532-7edd-45e3-9eaf-0c1c2bc4d64c",
+  "name": "Radio Tlaxcala - 1430 AM - XETT-AM - CORACYT - Tlaxcala, Tlaxcala",
+  "url": "https://radio11.mega00.com/8022/stream",
+  "url_resolved": "https://radio11.mega00.com/8022/stream",
+  "favicon": "",
+  "tags": "am,entretenimiento,gobierno del estado de tlaxcala,hablada,public,public radio,public service,pública,radio hablada,radio pública,tlaxcala",
+  "state": "Tlaxcala",
+  "bitrate": 128,
+  "region": "MX-TLA"
+ },
+ {
+  "stationuuid": "163f0401-5914-4e8f-b1de-72a353ecfc55",
+  "name": " RADIO CALPULALPAN 94.3 (Calpulalpan) - 94.3 FM - XHCAL-FM - CORACYT - Calpulalpan, Tlaxcala",
+  "url": "https://radio11.mega00.com/8006/stream",
+  "url_resolved": "https://radio11.mega00.com/8006/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/163f0401-5914-4e8f-b1de-72a353ecfc55-9756a8d4b3.png",
+  "tags": "calpulalpan,concesión pública,coracyt,entretenimiento,español,gobierno del estado de tlaxcala,hablada,public,public radio,public service,pública,radio calpulalpan,radio hablada,radio publica,radio pública,tlaxcala",
+  "state": "Tlaxcala",
+  "bitrate": 128,
+  "region": "MX-TLA"
+ },
+ {
+  "stationuuid": "f0acc645-a6de-4efa-9e4c-4c787d834acc",
+  "name": " LA MAS PELIGROSA 1370 (Huamantla) - 1370 AM - XECCBI-AM - La Más Peligrosa Radio - Huamantla, Tlaxcala",
+  "url": "https://stream.zeno.fm/ktezveaxxjzvv",
+  "url_resolved": "https://stream.zeno.fm/ktezveaxxjzvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f0acc645-a6de-4efa-9e4c-4c787d834acc-ee3aa27f3a.png",
+  "tags": "am,entretenimiento,español,la mas peligrosa,la mas peligrosa radio,latin salsa,música en español,música tropical,salsa,tropical,tropical music",
+  "state": "Tlaxcala",
+  "bitrate": 128,
+  "region": "MX-TLA"
+ },
+ {
+  "stationuuid": "4ad9f5e4-8bbd-4a94-9a58-317e1bfb8d2a",
+  "name": "Radio Huamantla",
+  "url": "https://as100.globalhost1.com:8158/",
+  "url_resolved": "https://as100.globalhost1.com:8158/",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "MX-TLA"
+ }
+]

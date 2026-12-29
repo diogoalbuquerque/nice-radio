@@ -1,0 +1,101 @@
+[
+ {
+  "stationuuid": "68dcdb57-25cd-418d-ab80-5f6cdaa1fd01",
+  "name": "La Radio de la Gente LU12 AM 680 Rio Gallegos ",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/LOA_LaOpinionAustral",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/LOA_LaOpinionAustral",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/68dcdb57-25cd-418d-ab80-5f6cdaa1fd01-05bb762c3c.png",
+  "tags": "news talk music",
+  "state": "Santa Cruz",
+  "bitrate": 128,
+  "region": "AR-Z"
+ },
+ {
+  "stationuuid": "3f6d0b48-fc3c-4d51-942d-64b51635081f",
+  "name": "LRA 59 Radio Nacional Gobernador Gregores",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad59",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad59",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3f6d0b48-fc3c-4d51-942d-64b51635081f-ba35b380ad.png",
+  "tags": "",
+  "state": "Santa Cruz",
+  "bitrate": 54,
+  "region": "AR-Z"
+ },
+ {
+  "stationuuid": "87f18271-5cf7-4ce7-ae88-5d69ca15628a",
+  "name": "LRA 56 Radio Nacional Perito Moreno",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad34",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad34",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/87f18271-5cf7-4ce7-ae88-5d69ca15628a-824ed45a7b.png",
+  "tags": "",
+  "state": "Santa Cruz",
+  "bitrate": 28,
+  "region": "AR-Z"
+ },
+ {
+  "stationuuid": "6ba1dd59-ce63-4eee-824b-697f4524de6f",
+  "name": "LU23 Radio Nacional Calafate",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad49",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad49",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6ba1dd59-ce63-4eee-824b-697f4524de6f-75497dfdcc.png",
+  "tags": "",
+  "state": "Santa Cruz",
+  "bitrate": 140,
+  "region": "AR-Z"
+ },
+ {
+  "stationuuid": "e4b04dac-4fbf-406e-85a0-0e98327e4d93",
+  "name": "LRA 18 Radio Nacional Río Turbio",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad18",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad18",
+  "favicon": "",
+  "tags": "",
+  "state": "Santa Cruz",
+  "bitrate": 120,
+  "region": "AR-Z"
+ },
+ {
+  "stationuuid": "97159227-f046-41a3-90f1-506f4d5b0d57",
+  "name": "Radio Actual 93.5",
+  "url": "https://stream.zeno.fm/fh68vgu6echvv",
+  "url_resolved": "https://stream.zeno.fm/fh68vgu6echvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/97159227-f046-41a3-90f1-506f4d5b0d57-722510c431.png",
+  "tags": "",
+  "state": "Santa Cruz",
+  "bitrate": 192,
+  "region": "AR-Z"
+ },
+ {
+  "stationuuid": "1f3e2906-f57c-4dd9-89a0-f6edce6fe719",
+  "name": "Frecuencia Patagonia FM 99.3",
+  "url": "http://server.laradio.online:9188/live",
+  "url_resolved": "http://server.laradio.online:9188/live",
+  "favicon": "",
+  "tags": "",
+  "state": "Santa Cruz",
+  "bitrate": 64,
+  "region": "AR-Z"
+ },
+ {
+  "stationuuid": "21084ef3-0958-4591-9196-5868de99d406",
+  "name": "Radio Provincia de Santa Cruz AM 830 khz Rio Gallegos",
+  "url": "https://transmision-lu14.santacruz.gob.ar/lu14.mp3",
+  "url_resolved": "https://transmision-lu14.santacruz.gob.ar/lu14.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/21084ef3-0958-4591-9196-5868de99d406-029ee33b7b.png",
+  "tags": "news talk music",
+  "state": "Santa Cruz",
+  "bitrate": 0,
+  "region": "AR-Z"
+ },
+ {
+  "stationuuid": "dd6682d6-a261-11e9-a787-52543be04c81",
+  "name": "Nacional Perito Moreno - LRA56 AM860",
+  "url": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad34",
+  "url_resolved": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad34",
+  "favicon": "",
+  "tags": "radio nacional",
+  "state": "Santa Cruz",
+  "bitrate": 28,
+  "region": "AR-Z"
+ }
+]

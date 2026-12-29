@@ -1,0 +1,79 @@
+[
+ {
+  "stationuuid": "9619317f-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Castrense",
+  "url": "http://centova.radio.com.pt:8431/;",
+  "url_resolved": "http://centova.radio.com.pt:8431/;",
+  "favicon": "",
+  "tags": "adult contemporary,local music,world music",
+  "state": "Beja",
+  "bitrate": 128,
+  "region": "PT-02"
+ },
+ {
+  "stationuuid": "96193306-0601-11e8-ae97-52543be04c81",
+  "name": "TLA Rádio",
+  "url": "http://centova.radio.com.pt:8545/;",
+  "url_resolved": "http://centova.radio.com.pt:8545/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/96193306-0601-11e8-ae97-52543be04c81-462c2d03f6.png",
+  "tags": "local music,world music",
+  "state": "Beja",
+  "bitrate": 128,
+  "region": "PT-02"
+ },
+ {
+  "stationuuid": "9618a6f6-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Vidigueira",
+  "url": "http://centova.radio.com.pt:8567/;",
+  "url_resolved": "http://centova.radio.com.pt:8567/;",
+  "favicon": "",
+  "tags": "local music,world music",
+  "state": "Beja",
+  "bitrate": 128,
+  "region": "PT-02"
+ },
+ {
+  "stationuuid": "0a5d4c22-8d26-405b-be94-fc5d62d90da5",
+  "name": "Rádio Pax",
+  "url": "https://centova.radio.com.pt/proxy/484?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/484?mp=/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Beja",
+  "bitrate": 128,
+  "region": "PT-02"
+ },
+ {
+  "stationuuid": "d4211acb-8ae8-4eb0-919c-bfbd8a62c26e",
+  "name": "Rádio Voz da Planície 104.5",
+  "url": "https://rs2.ptservidor.com/proxy/vozdapla/stream",
+  "url_resolved": "https://rs2.ptservidor.com/proxy/vozdapla/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d4211acb-8ae8-4eb0-919c-bfbd8a62c26e-418baa26ce.png",
+  "tags": "alentejo,beja,local radio,news",
+  "state": "Beja",
+  "bitrate": 0,
+  "region": "PT-02"
+ },
+ {
+  "stationuuid": "2aeead6b-d32e-4e47-ac67-b45c7d867077",
+  "name": "Rádio Planície 92.8",
+  "url": "https://rs2.ptservidor.com/proxy/sebsoced?mp=/stream",
+  "url_resolved": "https://rs2.ptservidor.com/proxy/sebsoced?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2aeead6b-d32e-4e47-ac67-b45c7d867077-53ed484110.png",
+  "tags": "alentejo,local radio,moura",
+  "state": "Beja",
+  "bitrate": 128,
+  "region": "PT-02"
+ },
+ {
+  "stationuuid": "9619323b-0601-11e8-ae97-52543be04c81",
+  "name": "Singa FM",
+  "url": "http://centova.radio.com.pt:8487/;",
+  "url_resolved": "http://centova.radio.com.pt:8487/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9619323b-0601-11e8-ae97-52543be04c81-8fc69819b1.png",
+  "tags": "local music,world music",
+  "state": "Beja",
+  "bitrate": 128,
+  "region": "PT-02"
+ }
+]

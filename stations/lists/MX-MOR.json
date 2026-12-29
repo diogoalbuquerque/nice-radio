@@ -1,0 +1,200 @@
+[
+ {
+  "stationuuid": "9427efc8-6d51-4f48-8ba8-d9b09746ed16",
+  "name": "Cumbias Inmortales Corsan",
+  "url": "http://stream-164.zeno.fm/a1r491n45qzuv?zs=-u5Rn38LQn6YWSNdfvxVYg",
+  "url_resolved": "http://stream-164.zeno.fm/a1r491n45qzuv?zs=-u5Rn38LQn6YWSNdfvxVYg",
+  "favicon": "",
+  "tags": "cumbias,exitos,grupero,oldies",
+  "state": "Morelos",
+  "bitrate": 192,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "28e34ffd-5ebd-4994-ad24-a452cbf70fcb",
+  "name": "Cumbias del Sureste",
+  "url": "https://stream-173.zeno.fm/xnoti8wufrgtv?",
+  "url_resolved": "https://stream-173.zeno.fm/xnoti8wufrgtv?",
+  "favicon": "",
+  "tags": "",
+  "state": "Morelos",
+  "bitrate": 192,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "1dcfa014-5e3c-4c0f-8655-ab18821aa8d0",
+  "name": "Radio fórmula (Morelos) - 106.9 FM [Cuernavaca, Morelos]",
+  "url": "https://stream.radiojar.com/5pu7b5yp2p8uv",
+  "url_resolved": "https://stream.radiojar.com/5pu7b5yp2p8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1dcfa014-5e3c-4c0f-8655-ab18821aa8d0-adf6cce559.png",
+  "tags": "news,talk & speech",
+  "state": "Morelos",
+  "bitrate": 0,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "d7e4cbb9-2f57-4f0b-a359-148d25b80108",
+  "name": "La Mejor Cuernavaca - 97.3 FM - XHVZ-FM - MVS Radio - Cuernavaca, MO",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHVZ_SC",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHVZ_SC",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d7e4cbb9-2f57-4f0b-a359-148d25b80108-c2d30f3bc2.png",
+  "tags": "aquí nomás,banda,banda norteña,banda tradicional,cuernavaca,grupera,la mejor,la mejor aquí nomás,la mejor fm,mex,mexican music,morelos,mvs,mvs radio,regional,regional mexican,regional radio,traditional mexican music",
+  "state": "Morelos",
+  "bitrate": 128,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "037bd008-3ef4-4947-81a8-2b2780e62385",
+  "name": " EXA FM 95.7 (Cuernavaca) - 95.7 FM - XHCT-FM - MVS Radio - Cuernavaca, Morelos",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHCTAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHCTAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/037bd008-3ef4-4947-81a8-2b2780e62385-9e97ffc664.png",
+  "tags": "contemporary hits,contemporary hits radio,cuernavaca,el exámetro,en todas partes,entretenimiento,español,exa,exa fm,hits,juvenil,la estación exacta,la estación naranja,morelos,mvs,mvs radio,ponte exa,pop,programas en vivo,regrexa,top,top 100,top 40,top charts,top hits",
+  "state": "Morelos",
+  "bitrate": 48,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "c19e39ff-a86f-4d55-a4c1-55e9d791f59a",
+  "name": "MDK Space Radio",
+  "url": "https://radio.mdkband.com/stream.mp3",
+  "url_resolved": "https://radio.mdkband.com/stream.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c19e39ff-a86f-4d55-a4c1-55e9d791f59a-8b569245f4.png",
+  "tags": "ambient,drone,electronic,experimental,experimental electronic music,glitch,idm,noise",
+  "state": "Morelos",
+  "bitrate": 160,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "94756809-32c7-484b-beb8-b36a2362c3cd",
+  "name": "93.3 Arroba FM (Cuernavaca) - 93.3 FM - XHTB-FM - Radiorama Morelos - Cuernavaca, Morelos",
+  "url": "https://stream.zeno.fm/yt2efgg9d78uv",
+  "url_resolved": "https://stream.zeno.fm/yt2efgg9d78uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/94756809-32c7-484b-beb8-b36a2362c3cd-83f1939b9c.png",
+  "tags": "@fm,@fm te conecta,arroba fm,arroba fm te conecta,cuernavaca,juvenil,morelos,música en español e inglés,pop,pop en español e inglés,pop rock,radiorama,radiorama morelos,te conecta,top,top 100,top 40,top charts,top hits",
+  "state": "Morelos",
+  "bitrate": 80,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "d974df0e-c3d9-4256-b2ec-ebb6f942d947",
+  "name": "La Más Picuda (Cuernavaca)  - 94.9 FM - XHSW-FM - Radiorama - Cuernavaca, MO",
+  "url": "https://server2.sit-mexico.com:2199/proxy/xhsw",
+  "url_resolved": "https://server2.sit-mexico.com:2199/proxy/xhsw",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d974df0e-c3d9-4256-b2ec-ebb6f942d947-9155d09ffe.png",
+  "tags": "cuernavaca,grupera,grupero,la más picuda,mex,mexican music,morelos,musica mexicana,musica regional,musica tradicional mexicana,música en español,música popular mexicana,música regional,radiorama,regional,regional mexican,regional music,regional radio,traditional mexican music",
+  "state": "Morelos",
+  "bitrate": 128,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "dc8ff509-5433-4a05-90a8-70f7ffd6a5ee",
+  "name": "Baladas del Recuerdo",
+  "url": "https://stream-165.zeno.fm/g7vk70rqr68uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnN3ZrNzBycXI2OHV2IiwiaG9zdCI6InN0cmVhbS0xNjUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkRjREZrSkpzUmZHMGVuUGxaRzRxQUEiLCJpYXQiOjE3NTk3NjYwNzEsImV4cCI6MTc1OTc2NjEzMX0.pAurlXoSheL8O5TAQ3",
+  "url_resolved": "https://stream-165.zeno.fm/g7vk70rqr68uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnN3ZrNzBycXI2OHV2IiwiaG9zdCI6InN0cmVhbS0xNjUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkRjREZrSkpzUmZHMGVuUGxaRzRxQUEiLCJpYXQiOjE3NTk3NjYwNzEsImV4cCI6MTc1OTc2NjEzMX0.pAurlXoSheL8O5TAQ3",
+  "favicon": "",
+  "tags": "",
+  "state": "Morelos",
+  "bitrate": 192,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "0fffffc7-4d5b-485c-9209-49ed86a98985",
+  "name": "Tsilinkalli Radio",
+  "url": "https://servidor18-1.brlogic.com:7040/live",
+  "url_resolved": "https://servidor18-1.brlogic.com:7040/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0fffffc7-4d5b-485c-9209-49ed86a98985-3497c1d653.png",
+  "tags": "comunidad,indígenas,música tradicional mexicana,trova,xoxocotla",
+  "state": "Morelos",
+  "bitrate": 96,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "1aad611c-44c9-4bfe-95f8-225a8ebf002f",
+  "name": "LOS40 Cuernavaca - 96.5 FM - XHJMG-FM - Grupo Mundo Comunicaciones - Cuernavaca, Morelos",
+  "url": "https://tv.radiohosting.online:8556/stream",
+  "url_resolved": "https://tv.radiohosting.online:8556/stream",
+  "favicon": "",
+  "tags": "cuernavaca,entretenimiento,español,grupo mundo comunicaciones,juvenil,latin pop,los40,morelos,música en español e inglés,pop,pop en español e inglés,pop rock,radiópolis,top,top 100,top 40,top charts,top hits",
+  "state": "Morelos",
+  "bitrate": 128,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "3c4340a7-3ebc-4915-95f5-f671fe9735e3",
+  "name": "La 99 fm Cuernavaca",
+  "url": "https://stream20.usastreams.com/8054/stream",
+  "url_resolved": "https://stream20.usastreams.com/8054/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3c4340a7-3ebc-4915-95f5-f671fe9735e3-117b2d6708.png",
+  "tags": "",
+  "state": "Morelos",
+  "bitrate": 96,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "b8b5110e-c1ff-491e-8607-e11a4c28e721",
+  "name": "Stereo Vida (Cuernavaca) - 90.3 FM - XHJPA-FM - Radiorama Morelos - Cuernavaca, Morelos",
+  "url": "https://stream.zeno.fm/476gbad3ekhvv",
+  "url_resolved": "https://stream.zeno.fm/476gbad3ekhvv",
+  "favicon": "",
+  "tags": "adulto,adulto contemporáneo,adulto joven,cuernavaca,jojutla,morelos,música del recuerdo,música en español,música variada,pop,pop en español,pop rock,radiorama,radiorama morelos,stereo vida",
+  "state": "Morelos",
+  "bitrate": 64,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "4c18e887-8279-4dbb-9b24-bee1e8a8a71b",
+  "name": "La Ke Buena Cuernavaca 105.3",
+  "url": "https://stream9.mexiserver.com:8020/stream",
+  "url_resolved": "https://stream9.mexiserver.com:8020/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4c18e887-8279-4dbb-9b24-bee1e8a8a71b-fa62dd6fb3.png",
+  "tags": "grupero",
+  "state": "Morelos",
+  "bitrate": 64,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "8a168d53-052e-4153-8333-7d3556fd4974",
+  "name": "La Comadre 101.7 Cuautla Morelos",
+  "url": "https://stream20.usastreams.com:8070/stream",
+  "url_resolved": "https://stream20.usastreams.com:8070/stream",
+  "favicon": "",
+  "tags": "cumbia,grupera,mariachi,regional mexican,salsa",
+  "state": "Morelos",
+  "bitrate": 112,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "deaeeb00-d685-41eb-86bb-675d9d36005f",
+  "name": "100.1 VOX FM Radio Hits (Cuernavaca) - 100.1 FM - XHTIX-FM - Cuernavaca, Morelos",
+  "url": "http://stream9.mexiserver.com/8342/stream",
+  "url_resolved": "http://stream9.mexiserver.com/8342/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/deaeeb00-d685-41eb-86bb-675d9d36005f-2770e29c9a.png",
+  "tags": "clásicos,clásicos en español e inglés,cuernavaca,entretenimiento,español,la hora nacional,morelos,música del recuerdo,música en español e inglés,música variada,pop,pop clásico,pop en español e inglés,pop rock,programas en cadena,programas en vivo,radiópolis,temixco,vox,vox fm,vox love station,vox radio hits",
+  "state": "Morelos",
+  "bitrate": 288,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "3ff9da1b-9567-4a77-8fa1-fd2db559427f",
+  "name": "El Adolfo Radio 91.9 FM",
+  "url": "https://s4.radio.co/s0909bf3ed/listen",
+  "url_resolved": "https://s4.radio.co/s0909bf3ed/listen",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3ff9da1b-9567-4a77-8fa1-fd2db559427f-8b6813da17.png",
+  "tags": "regional mexican",
+  "state": "Morelos",
+  "bitrate": 128,
+  "region": "MX-MOR"
+ },
+ {
+  "stationuuid": "89d3967f-75fe-46c1-87b9-9b093832cf24",
+  "name": "ReAktiva Fm",
+  "url": "https://stream.zeno.fm/3a77wg4vm2zuv",
+  "url_resolved": "https://stream.zeno.fm/3a77wg4vm2zuv",
+  "favicon": "",
+  "tags": "",
+  "state": "Morelos",
+  "bitrate": 96,
+  "region": "MX-MOR"
+ }
+]

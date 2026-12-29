@@ -1,0 +1,123 @@
+[
+ {
+  "stationuuid": "c32900f7-ab01-4741-a7bd-b7c128d6004a",
+  "name": "FM Oyeme",
+  "url": "https://sonic.portalfoxmix.club/8128/stream",
+  "url_resolved": "https://sonic.portalfoxmix.club/8128/stream",
+  "favicon": "",
+  "tags": "noticias,vallenar,webeo",
+  "state": "Atacama",
+  "bitrate": 192,
+  "region": "CL-AT"
+ },
+ {
+  "stationuuid": "18407df2-90f5-4148-950d-daf2fb63b387",
+  "name": "Radio Estrella del Norte",
+  "url": "http://sonic.portalfoxmix.cl:8424/;",
+  "url_resolved": "http://sonic.portalfoxmix.cl:8424/;",
+  "favicon": "",
+  "tags": "christian,freirina,noticias,vallenar",
+  "state": "Atacama",
+  "bitrate": 160,
+  "region": "CL-AT"
+ },
+ {
+  "stationuuid": "72fa03ee-5b40-4fee-88a7-048a9944e9bf",
+  "name": "Club Dance Chile",
+  "url": "https://audio.bitsur.cl/8002/stream",
+  "url_resolved": "https://audio.bitsur.cl/8002/stream",
+  "favicon": "",
+  "tags": "dance,edm,electronic,house,latin dance",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AT"
+ },
+ {
+  "stationuuid": "ccf085f4-8016-45c6-bf55-85ff2cd7129b",
+  "name": "CLUB DANCE CHILE",
+  "url": "https://audio.bitsur.cl/cp/links.php?p=8002&m=pls",
+  "url_resolved": "https://audio.bitsur.cl/cp/links.php?p=8002&m=pls",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 0,
+  "region": "CL-AT"
+ },
+ {
+  "stationuuid": "24b8d726-2cf9-4bd0-bfde-9942b08676da",
+  "name": "FM Okey",
+  "url": "https://streaming.fmokey.cl/moviles.mp3",
+  "url_resolved": "https://streaming.fmokey.cl/moviles.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "Atacama",
+  "bitrate": 160,
+  "region": "CL-AT"
+ },
+ {
+  "stationuuid": "ba6dd884-d148-45cf-aa1a-398207025a9b",
+  "name": "Alternativa FM",
+  "url": "https://radio.tvstream.cl/8056/stream",
+  "url_resolved": "https://radio.tvstream.cl/8056/stream",
+  "favicon": "",
+  "tags": "noticias",
+  "state": "Atacama",
+  "bitrate": 128,
+  "region": "CL-AT"
+ },
+ {
+  "stationuuid": "b3cdcaaa-6e3f-4bef-8799-9eadeb4fd945",
+  "name": "Radio Marcela",
+  "url": "http://archi-us.digitalproserver.com/marcelafm.aac",
+  "url_resolved": "http://archi-us.digitalproserver.com/marcelafm.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b3cdcaaa-6e3f-4bef-8799-9eadeb4fd945-ffdc13b7b4.png",
+  "tags": "adulto joven,noticias,vallenar",
+  "state": "Atacama",
+  "bitrate": 128,
+  "region": "CL-AT"
+ },
+ {
+  "stationuuid": "f44a1cef-c2b6-4f07-a074-29a406a47241",
+  "name": "Radio XQA5",
+  "url": "https://archi-us.digitalproserver.com/xqa-5.aac",
+  "url_resolved": "https://archi-us.digitalproserver.com/xqa-5.aac",
+  "favicon": "",
+  "tags": "freirina,huasco,noticias,vallenar",
+  "state": "Atacama",
+  "bitrate": 40,
+  "region": "CL-AT"
+ },
+ {
+  "stationuuid": "866e47ae-4780-45af-80b2-8e44aa682c3c",
+  "name": "Radio Rebuena 95.7FM",
+  "url": "https://audio5.tustreaming.cl/7930/stream",
+  "url_resolved": "https://audio5.tustreaming.cl/7930/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/866e47ae-4780-45af-80b2-8e44aa682c3c-195eec66df.png",
+  "tags": "",
+  "state": "Atacama",
+  "bitrate": 320,
+  "region": "CL-AT"
+ },
+ {
+  "stationuuid": "0ef1d112-d9a6-4514-94a9-2a7aa05d2582",
+  "name": "Nostálgica 2026",
+  "url": "https://video.mediawebchile.com/stream/8032",
+  "url_resolved": "https://video.mediawebchile.com/stream/8032",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0ef1d112-d9a6-4514-94a9-2a7aa05d2582-0518e29553.png",
+  "tags": "",
+  "state": "Atacama",
+  "bitrate": 128,
+  "region": "CL-AT"
+ },
+ {
+  "stationuuid": "08f3889c-2cd3-4045-9437-b7e5d00270f3",
+  "name": "CLUB DANCE CHILE",
+  "url": "https://stream.clubdance.cl/",
+  "url_resolved": "https://stream.clubdance.cl/",
+  "favicon": "",
+  "tags": "",
+  "state": "Atacama",
+  "bitrate": 128,
+  "region": "CL-AT"
+ }
+]

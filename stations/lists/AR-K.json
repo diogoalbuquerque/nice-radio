@@ -1,0 +1,35 @@
+[
+ {
+  "stationuuid": "239225ed-fd25-4fd0-9256-c3db55588a1b",
+  "name": "100.7 Universidad ",
+  "url": "https://vps-c0159cbc.vps.ovh.ca/6256/;",
+  "url_resolved": "https://vps-c0159cbc.vps.ovh.ca/6256/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/239225ed-fd25-4fd0-9256-c3db55588a1b-57a173fb36.png",
+  "tags": "radio hablada,radio universitaria",
+  "state": "Catamarca",
+  "bitrate": 80,
+  "region": "AR-K"
+ },
+ {
+  "stationuuid": "37dd9656-d0c4-4e0a-9439-1e97bc7ee3cc",
+  "name": "FM 89.3 Santa María de las Misiones",
+  "url": "https://vps-c0159cbc.vps.ovh.ca/9682/;",
+  "url_resolved": "https://vps-c0159cbc.vps.ovh.ca/9682/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/37dd9656-d0c4-4e0a-9439-1e97bc7ee3cc-b47ef7953f.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "AR-K"
+ },
+ {
+  "stationuuid": "b0e31b47-a947-40d4-9e44-f31cc0f9fc52",
+  "name": "Radio Ancasti",
+  "url": "https://streaming.gostreaming.com.ar:10957/;/;type=mp3",
+  "url_resolved": "https://streaming.gostreaming.com.ar:10957/;/;type=mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b0e31b47-a947-40d4-9e44-f31cc0f9fc52-09f088c507.png",
+  "tags": "",
+  "state": "Catamarca",
+  "bitrate": 48,
+  "region": "AR-K"
+ }
+]

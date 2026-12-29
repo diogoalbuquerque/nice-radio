@@ -1,0 +1,90 @@
+[
+ {
+  "stationuuid": "adb5591d-29be-4b43-9a0d-42dcb0779b93",
+  "name": "Turismo Estéreo (Mérida)",
+  "url": "https://radios.mipanel.stream:7062/stream",
+  "url_resolved": "https://radios.mipanel.stream:7062/stream",
+  "favicon": "",
+  "tags": "1970s,1980s,1990s,2000s,adulto contemporaneo,clasicos",
+  "state": "Mérida",
+  "bitrate": 96,
+  "region": "VE-L"
+ },
+ {
+  "stationuuid": "862062db-4b53-4575-a9f6-096646b319d5",
+  "name": "Cordillera 104.7 FM",
+  "url": "https://stream.zeno.fm/fjjqaatp19wtv",
+  "url_resolved": "https://stream.zeno.fm/fjjqaatp19wtv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/862062db-4b53-4575-a9f6-096646b319d5-1d3e3c8e71.png",
+  "tags": "folclor,latino,música popular mexicana,nacional,popular,reggaeton,salsa,variety",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-L"
+ },
+ {
+  "stationuuid": "cbf56ed0-3ef9-4c91-83df-caa10403792b",
+  "name": "Acción 104.5 FM (La diferencia en el dial)",
+  "url": "https://stream.intervalohost.com/accionfm/stream",
+  "url_resolved": "https://stream.intervalohost.com/accionfm/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cbf56ed0-3ef9-4c91-83df-caa10403792b-d062159634.png",
+  "tags": "deportes,noticias,radio hablada,variety,varios",
+  "state": "Mérida",
+  "bitrate": 64,
+  "region": "VE-L"
+ },
+ {
+  "stationuuid": "d4a6219f-74a6-419f-94a0-44c1a5f08940",
+  "name": "WRadio 88.3 FM",
+  "url": "https://stream.vinotintoradio.com/8748/stream",
+  "url_resolved": "https://stream.vinotintoradio.com/8748/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "VE-L"
+ },
+ {
+  "stationuuid": "112f280d-8e03-4a60-929f-170613bc9d82",
+  "name": "Esplendido",
+  "url": "https://stream.zeno.fm/c9i6lkxxdzjtv",
+  "url_resolved": "https://stream.zeno.fm/c9i6lkxxdzjtv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/112f280d-8e03-4a60-929f-170613bc9d82-74d147883a.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-L"
+ },
+ {
+  "stationuuid": "6065b6c9-3657-4ec3-a419-0961427e0c55",
+  "name": "80s Merida",
+  "url": "https://stream.zeno.fm/xdbuj9g5czitv",
+  "url_resolved": "https://stream.zeno.fm/xdbuj9g5czitv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6065b6c9-3657-4ec3-a419-0961427e0c55-bd21d9c53c.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-L"
+ },
+ {
+  "stationuuid": "0521278a-c807-40d9-8f81-bd2587fa686e",
+  "name": "CDR 98.7 FM",
+  "url": "https://laradiossl.online:8347/;",
+  "url_resolved": "https://laradiossl.online:8347/;",
+  "favicon": "",
+  "tags": "entretenimiento,latino,música en español,música variada,radio hablada,variety",
+  "state": "Mérida",
+  "bitrate": 48,
+  "region": "VE-L"
+ },
+ {
+  "stationuuid": "fcbacfd8-4505-4308-bcb9-c0c2653c4da0",
+  "name": "Circuito Comunión Nueva Bolivia 93.1 FN",
+  "url": "https://stream.zeno.fm/abkmpazmyk8uv",
+  "url_resolved": "https://stream.zeno.fm/abkmpazmyk8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fcbacfd8-4505-4308-bcb9-c0c2653c4da0-b3d04a1d1d.png",
+  "tags": "bible,catolica,gospel,radio catolica,religious",
+  "state": "",
+  "bitrate": 32,
+  "region": "VE-L"
+ }
+]

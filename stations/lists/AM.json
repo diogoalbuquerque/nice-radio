@@ -10,6 +10,16 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "1711620a-b6bd-4b9b-bc07-297e0f0649d7",
+  "name": "maresol web radio - Manaus",
+  "url": "https://stream.zeno.fm/pxbrdor4opmvv",
+  "url_resolved": "https://stream.zeno.fm/pxbrdor4opmvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1711620a-b6bd-4b9b-bc07-297e0f0649d7-a116b02156.png",
+  "tags": "jazz,pagode,pop,rock",
+  "state": "Amazonas",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "1dedfe49-c6fd-4105-a017-3857f5069d80",
   "name": "Difusora Manaus 96,9",
   "url": "http://69.16.236.247:9300/;mp3",
@@ -28,16 +38,6 @@
   "tags": "adult contemporary,mpb,música popular brasileira,pop,soft adult contemporary",
   "state": "Amazonas",
   "bitrate": 48
- },
- {
-  "stationuuid": "1711620a-b6bd-4b9b-bc07-297e0f0649d7",
-  "name": "maresol web radio - Manaus",
-  "url": "https://stream.zeno.fm/pxbrdor4opmvv",
-  "url_resolved": "https://stream.zeno.fm/pxbrdor4opmvv",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1711620a-b6bd-4b9b-bc07-297e0f0649d7-a116b02156.png",
-  "tags": "jazz,pagode,pop,rock",
-  "state": "Amazonas",
-  "bitrate": 128
  },
  {
   "stationuuid": "b3a9cf30-7b88-436b-b5c7-ca92eac44091",

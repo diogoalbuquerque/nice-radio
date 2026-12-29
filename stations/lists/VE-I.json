@@ -1,0 +1,24 @@
+[
+ {
+  "stationuuid": "3240629d-1852-41b5-882c-ace15afead79",
+  "name": "Radio baladas y algo mas",
+  "url": "https://stream.zeno.fm/02dze40162quv",
+  "url_resolved": "https://stream.zeno.fm/02dze40162quv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3240629d-1852-41b5-882c-ace15afead79-c2494ecb29.png",
+  "tags": "amor,baladas,baladas en español,música en español",
+  "state": "",
+  "bitrate": 64,
+  "region": "VE-I"
+ },
+ {
+  "stationuuid": "5406b296-ab7d-42aa-aa56-a9cb1c3db021",
+  "name": "Classica 107.3 FM",
+  "url": "https://stream.zeno.fm/wc97d2a1uhktv",
+  "url_resolved": "https://stream.zeno.fm/wc97d2a1uhktv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-I"
+ }
+]

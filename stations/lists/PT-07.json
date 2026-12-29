@@ -1,0 +1,46 @@
+[
+ {
+  "stationuuid": "7cbb7f42-e50f-4886-adc8-f803ef49e5a4",
+  "name": "Evora Flash Online",
+  "url": "https://stream3.svrdedicado.org/8212/stream",
+  "url_resolved": "https://stream3.svrdedicado.org/8212/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7cbb7f42-e50f-4886-adc8-f803ef49e5a4-c96fa3d751.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-07"
+ },
+ {
+  "stationuuid": "96196bd8-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Granada FM",
+  "url": "http://centova.radio.com.pt:8549/;",
+  "url_resolved": "http://centova.radio.com.pt:8549/;",
+  "favicon": "",
+  "tags": "local music,news,talk",
+  "state": "Évora",
+  "bitrate": 128,
+  "region": "PT-07"
+ },
+ {
+  "stationuuid": "337cb1bb-4f32-478b-80c6-8cdbd0f39c37",
+  "name": "Rádio Telefonia do Alentejo 103.2",
+  "url": "https://nl.digitalrm.pt:8046/stream",
+  "url_resolved": "https://nl.digitalrm.pt:8046/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/337cb1bb-4f32-478b-80c6-8cdbd0f39c37-52f70103e5.png",
+  "tags": "alentejo,local radio,évora",
+  "state": "Évora",
+  "bitrate": 128,
+  "region": "PT-07"
+ },
+ {
+  "stationuuid": "9619687d-0601-11e8-ae97-52543be04c81",
+  "name": "Diana FM",
+  "url": "http://centova.radio.com.pt:9460/;",
+  "url_resolved": "http://centova.radio.com.pt:9460/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9619687d-0601-11e8-ae97-52543be04c81-f2bec14e7c.png",
+  "tags": "local music,news,variety",
+  "state": "Évora",
+  "bitrate": 128,
+  "region": "PT-07"
+ }
+]

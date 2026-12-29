@@ -1,0 +1,156 @@
+[
+ {
+  "stationuuid": "62e0f216-547b-477c-b946-59f84df90ef3",
+  "name": "Radio Del Plata Tucumán 93.9 FM",
+  "url": "https://streaming.tucumanradio.com.ar:7066/",
+  "url_resolved": "https://streaming.tucumanradio.com.ar:7066/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/62e0f216-547b-477c-b946-59f84df90ef3-e6330e985d.png",
+  "tags": "",
+  "state": "Tucumán",
+  "bitrate": 128,
+  "region": "AR-T"
+ },
+ {
+  "stationuuid": "0b99f702-3291-4c25-9846-69f58622e5ce",
+  "name": "Rock and Pop Tucumán 106.9 FM",
+  "url": "https://streaming.tucumanradio.com.ar:7066/stream",
+  "url_resolved": "https://streaming.tucumanradio.com.ar:7066/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0b99f702-3291-4c25-9846-69f58622e5ce-367d9e736f.png",
+  "tags": "",
+  "state": "Tucumán",
+  "bitrate": 128,
+  "region": "AR-T"
+ },
+ {
+  "stationuuid": "d23f29ed-08a5-41bd-9e51-f4f5ef696931",
+  "name": "FM Milenium Tucumán",
+  "url": "https://streaming.tucumanradio.com.ar:7067/",
+  "url_resolved": "https://streaming.tucumanradio.com.ar:7067/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d23f29ed-08a5-41bd-9e51-f4f5ef696931-8400e97f63.png",
+  "tags": "",
+  "state": "Tucumán",
+  "bitrate": 64,
+  "region": "AR-T"
+ },
+ {
+  "stationuuid": "0b166724-9a4f-4dc5-84a6-47ddfcc7b56d",
+  "name": "RadioQ",
+  "url": "https://stream.zeno.fm/bxeg2nrzhksvv",
+  "url_resolved": "https://stream.zeno.fm/bxeg2nrzhksvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0b166724-9a4f-4dc5-84a6-47ddfcc7b56d-eb7741fdbf.png",
+  "tags": "noticias locales,programación en vivo",
+  "state": "Tucumán",
+  "bitrate": 128,
+  "region": "AR-T"
+ },
+ {
+  "stationuuid": "d0c182b3-85ba-4cf3-9a88-c9bb355413fe",
+  "name": "Radio Activa 91.3 FM",
+  "url": "https://streamall.alsolnet.com/radioactivahd",
+  "url_resolved": "https://streamall.alsolnet.com/radioactivahd",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d0c182b3-85ba-4cf3-9a88-c9bb355413fe-86773b44b8.png",
+  "tags": "",
+  "state": "Tucumán",
+  "bitrate": 32,
+  "region": "AR-T"
+ },
+ {
+  "stationuuid": "2969e85a-6874-46cb-8ede-50182e2c6c98",
+  "name": "Radio Rivadavia Tucumán 97.7",
+  "url": "https://streaming.tucumanradio.com.ar:7068/stream",
+  "url_resolved": "https://streaming.tucumanradio.com.ar:7068/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2969e85a-6874-46cb-8ede-50182e2c6c98-573ef2da1a.png",
+  "tags": "",
+  "state": "Tucumán",
+  "bitrate": 128,
+  "region": "AR-T"
+ },
+ {
+  "stationuuid": "3dbda587-229f-4d9c-9149-7a48daeba6ef",
+  "name": "FMI TUCUMAN",
+  "url": "https://ssl.radiosnethosting.com/index.php?port=9808",
+  "url_resolved": "https://ssl.radiosnethosting.com/index.php?port=9808",
+  "favicon": "",
+  "tags": "",
+  "state": "Tucumán",
+  "bitrate": 0,
+  "region": "AR-T"
+ },
+ {
+  "stationuuid": "68ade498-4a86-4ce0-80fb-e2adc11d20bb",
+  "name": "Radio Universidad 94.7",
+  "url": "https://radio01.ferozo.com/proxy/ra01001156?mp=/stream;stream.mp3",
+  "url_resolved": "https://radio01.ferozo.com/proxy/ra01001156?mp=/stream;stream.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/68ade498-4a86-4ce0-80fb-e2adc11d20bb-24b2c35417.png",
+  "tags": "radio universitaria",
+  "state": "Tucumán",
+  "bitrate": 128,
+  "region": "AR-T"
+ },
+ {
+  "stationuuid": "b1d336be-e0f9-4186-8c26-ead80a30b4c6",
+  "name": "Radio La Compañera",
+  "url": "https://tolkien.republicahosting.net:2361/live",
+  "url_resolved": "https://tolkien.republicahosting.net:2361/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b1d336be-e0f9-4186-8c26-ead80a30b4c6-70ef80e90b.png",
+  "tags": "",
+  "state": "Tucumán",
+  "bitrate": 128,
+  "region": "AR-T"
+ },
+ {
+  "stationuuid": "75c18a80-0edc-4395-ab27-b00eb8b37533",
+  "name": "Radio Contacto 104.5",
+  "url": "https://streaming.tucumanradio.com.ar:7208/",
+  "url_resolved": "https://streaming.tucumanradio.com.ar:7208/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/75c18a80-0edc-4395-ab27-b00eb8b37533-2d59852b5e.png",
+  "tags": "",
+  "state": "Tucumán",
+  "bitrate": 320,
+  "region": "AR-T"
+ },
+ {
+  "stationuuid": "5a992ec3-6493-4184-86b7-9b9c9e748c82",
+  "name": "FM Sensaciones 95.1",
+  "url": "https://chino.republicahosting.com:2318/live",
+  "url_resolved": "https://chino.republicahosting.com:2318/live",
+  "favicon": "",
+  "tags": "general",
+  "state": "Tucumán",
+  "bitrate": 16,
+  "region": "AR-T"
+ },
+ {
+  "stationuuid": "46419630-0bc3-48e1-af75-b6b5ccf0dd04",
+  "name": "LV7 Radio Tucumán",
+  "url": "https://stream.zeno.fm/hjb5if7bemvvv",
+  "url_resolved": "https://stream.zeno.fm/hjb5if7bemvvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/46419630-0bc3-48e1-af75-b6b5ccf0dd04-9c3e68cfa6.png",
+  "tags": "",
+  "state": "Tucumán",
+  "bitrate": 128,
+  "region": "AR-T"
+ },
+ {
+  "stationuuid": "e146e1bc-0173-47f9-9094-aed67dbd74c1",
+  "name": "Americana FM",
+  "url": "https://stream.zeno.fm/c8g4d755xuhvv",
+  "url_resolved": "https://stream.zeno.fm/c8g4d755xuhvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e146e1bc-0173-47f9-9094-aed67dbd74c1-b091dd2887.png",
+  "tags": "",
+  "state": "Tucumán",
+  "bitrate": 256,
+  "region": "AR-T"
+ },
+ {
+  "stationuuid": "7ae7e714-ba4a-49cc-a5a2-1baa098effb9",
+  "name": "Radio Famaillá",
+  "url": "https://streaming.tucumanradio.com.ar:7069/",
+  "url_resolved": "https://streaming.tucumanradio.com.ar:7069/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7ae7e714-ba4a-49cc-a5a2-1baa098effb9-e5b36a4230.png",
+  "tags": "",
+  "state": "Tucumán",
+  "bitrate": 96,
+  "region": "AR-T"
+ }
+]

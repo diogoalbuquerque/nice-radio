@@ -1,0 +1,233 @@
+[
+ {
+  "stationuuid": "d3f5efa9-3238-49e7-b574-a38f3243f435",
+  "name": "La Reverenda",
+  "url": "https://s2.mexside.net:7082/",
+  "url_resolved": "https://s2.mexside.net:7082/",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "7347794b-6214-40b8-8fc2-ba450b1a5009",
+  "name": " AMOR 100.1 (Mérida) - 100.1 FM - XHYU-FM - Grupo SIPSE Radio - Mérida, Yucatán",
+  "url": "https://webprod.sipse.com.mx:8080/amor",
+  "url_resolved": "https://webprod.sipse.com.mx:8080/amor",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7347794b-6214-40b8-8fc2-ba450b1a5009-aadda3e2f3.png",
+  "tags": "amor,amor sólo música romántica,balada,balada en español,balada pop,balada romántica,baladas,baladas en español,entretenimiento,español,grupo sipse,grupo sipse radio,mérida,música en español,música romántica,pop,pop en español,pop rock,sureste,sólo música romántica,yucatán",
+  "state": "Yucatán",
+  "bitrate": 96,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "e9093f14-6d58-43cf-a2ec-bfd7e982548e",
+  "name": " EXA FM 99.3 (Mérida) - 99.3 FM - XHMRA-FM - MVS Radio - Mérida, Yucatán",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHMRAAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHMRAAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e9093f14-6d58-43cf-a2ec-bfd7e982548e-c451066253.png",
+  "tags": "en todas partes,entretenimiento,español,exa,exa fm,hits,juvenil,la estación exacta,la estación naranja,latin pop,mvs,mvs noticias,mvs radio,mérida,música en español e inglés,ponte exa,pop,pop en español e inglés,pop latino,pop rock,sureste,yucatán,éxitos",
+  "state": "Yucatán",
+  "bitrate": 48,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "e005efce-b64f-4729-87b7-5f73c7e6cf1b",
+  "name": " ARYA 88.5 (Mérida) - 88.5 FM - XHRRF-FM - Península Studios - Mérida, Yucatán",
+  "url": "https://securestreams7.autopo.st/?uri=https://s1.voscast.com:10271/stream",
+  "url_resolved": "https://securestreams7.autopo.st/?uri=https://s1.voscast.com:10271/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e005efce-b64f-4729-87b7-5f73c7e6cf1b-2741aef221.png",
+  "tags": "arya,entretenimiento,español,hits,mérida,música en inglés,pop,pop en inglés,pop rock,sureste,yucatán,éxitos",
+  "state": "Yucatán",
+  "bitrate": 192,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "02537c33-7083-40a1-8d5f-ad926b6d1fe8",
+  "name": "Kiss FM (Mérida) - 97.7 FM - XHGL-FM - Grupo SIPSE Radio - Mérida, Yucatán",
+  "url": "https://cast4.my-control-panel.com/proxy/televis4/kiss977",
+  "url_resolved": "https://cast4.my-control-panel.com/proxy/televis4/kiss977",
+  "favicon": "",
+  "tags": "adult contemporary,adult hits,baladas en inglés,clásicos,clásicos en inglés,entretenimiento,español,grupo sipse,grupo sipse radio,hot ac,hot adult contemporary,kiss fm,kiss fm méxico,mérida,música en inglés,música variada,oldies,pop,pop en inglés,retro,sureste,yucatán",
+  "state": "Yucatán",
+  "bitrate": 128,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "bbd100b8-356d-4a56-ba95-2fac2456b20c",
+  "name": "Candela (Tizimín) - 96.3 FM - XHUP-FM - Cadena RASA - Tizimín, Yucatán",
+  "url": "https://stream.zeno.fm/kg0w97kc4p8uv",
+  "url_resolved": "https://stream.zeno.fm/kg0w97kc4p8uv",
+  "favicon": "",
+  "tags": "cadena rasa,candela,cumbia,cumbias,entretenimiento,español,grupera,grupero,la nueva candela,mexican music,música en español,música popular mexicana,música tropical,sureste,tizimín,tropical,tropical music,yucatán",
+  "state": "Yucatán",
+  "bitrate": 128,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "e390c2e8-6efe-42dc-a112-830b07ff0c85",
+  "name": "RADIO CUARTOS CUADRADOS",
+  "url": "https://sonic01.instainternet.com:8078/stream",
+  "url_resolved": "https://sonic01.instainternet.com:8078/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e390c2e8-6efe-42dc-a112-830b07ff0c85-6f4a607204.png",
+  "tags": "",
+  "state": "Yucatán",
+  "bitrate": 128,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "e037c7f0-37b2-45c2-b12a-884589ef6699",
+  "name": "El Heraldo Radio (Mérida) - 96.9 FM - XHUL-FM - Heraldo Media Group - Mérida, Yucatán",
+  "url": "https://stream.zeno.fm/44t6wqmc4p8uv",
+  "url_resolved": "https://stream.zeno.fm/44t6wqmc4p8uv",
+  "favicon": "",
+  "tags": "cadena rasa,el heraldo radio,entretenimiento,español,heraldo media group,local news,mérida,música y noticias,news,news talk,noticias,noticias cortas,noticias en español,noticias locales,noticias nacionales e internacionales,noticias y comentarios,sureste,world news,yucatán",
+  "state": "Yucatán",
+  "bitrate": 128,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "55699759-b52e-418e-b6dd-606de2b362f6",
+  "name": "+Wow (Mérida) - Online - www.cadenarasa.com - Cadena RASA - Mérida, Yucatán",
+  "url": "https://stream.zeno.fm/jf0uuhbqekguv",
+  "url_resolved": "https://stream.zeno.fm/jf0uuhbqekguv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/55699759-b52e-418e-b6dd-606de2b362f6-c62e793c8c.png",
+  "tags": "cadena rasa,entretenimiento,español,mérida,online,online only,online radio,radio online,sureste,wow,yucatán",
+  "state": "Yucatán",
+  "bitrate": 128,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "f85116ba-1df6-44f4-89f5-f48f13cc8c4a",
+  "name": " CANDELA 95.3 (Mérida) - 95.3 FM - XHMH-FM - Cadena RASA - Mérida, Yucatán",
+  "url": "https://stream.zeno.fm/tbnc01hc4p8uv",
+  "url_resolved": "https://stream.zeno.fm/tbnc01hc4p8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f85116ba-1df6-44f4-89f5-f48f13cc8c4a-0f25c2ea58.png",
+  "tags": "cadena rasa,candela,cumbia,entretenimiento,español,grupera,grupero,la nueva candela,mexican music,mérida,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,música tropical,programas en vivo,regional,regional mexican,regional music,regional radio,salsa,sureste,traditional mexican music,tropical,tropical music,yucatán",
+  "state": "Yucatán",
+  "bitrate": 96,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "3d0f74c9-828c-4aed-8954-9311fa8946cf",
+  "name": " CANDELA 92.7 (Valladolid) - 92.7 FM - XHUM-FM - Cadena RASA - Valladolid, Yucatán",
+  "url": "https://stream.zeno.fm/nv2zf1kc4p8uv",
+  "url_resolved": "https://stream.zeno.fm/nv2zf1kc4p8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3d0f74c9-828c-4aed-8954-9311fa8946cf-e2c655eaf9.png",
+  "tags": "cadena rasa,candela,cumbia,entretenimiento,español,grupera,grupero,la nueva candela,mexican music,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,música tropical,programas en vivo,regional,regional mexican,regional music,regional radio,salsa,sureste,traditional mexican music,tropical,tropical music,valladolid,yucatán",
+  "state": "Yucatán",
+  "bitrate": 128,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "1f87f0ed-7b78-4a61-b2e9-3f31977fada9",
+  "name": "Mexicanísima (Mérida) - 98.9 FM - XHYW-FM - Grupo Radio Digital - Mérida, Yucatán",
+  "url": "http://stream.zeno.fm/4xwhyk6xr98uv",
+  "url_resolved": "http://stream.zeno.fm/4xwhyk6xr98uv",
+  "favicon": "",
+  "tags": "entretenimiento,grupo radio digital,mexican music,mexicanisima,musica latina,musica latinoamericana,musica mexicana,musica regional,musica tradicional mexicana,mérida,música en español,música popular mexicana,música regional,música variada,regional mexican,sureste,traditional mexican music,yucatán",
+  "state": "Yucatán",
+  "bitrate": 64,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "ebc9bd9f-28fa-42e5-98e8-e7bfe5c4fc40",
+  "name": "103.1 Retro (Mérida) - 103.1 FM - XHPYM-FM - Cadena RASA - Mérida, Yucatán",
+  "url": "https://stream.zeno.fm/yxnr8zs7v68uv",
+  "url_resolved": "https://stream.zeno.fm/yxnr8zs7v68uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ebc9bd9f-28fa-42e5-98e8-e7bfe5c4fc40-416fc7e10c.png",
+  "tags": "cadena rasa,classic hits,classics,clásicos,clásicos en español e inglés,entretenimiento,español,mérida,música en español e inglés,música y deportes,música y noticias,noticias y deportes,oldies,pop clásico,pop rock,retro,retro fm,retro music,sureste,yucatán",
+  "state": "Yucatán",
+  "bitrate": 96,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "6107eb6c-525e-4960-8046-814bbc49a692",
+  "name": "Super Stereo (Mérida) - 105.9 FM - XHFCY-FM - Grupo Radio Digital - Mérida, YU",
+  "url": "https://stream.zeno.fm/130pyk2xr98uv",
+  "url_resolved": "https://stream.zeno.fm/130pyk2xr98uv",
+  "favicon": "",
+  "tags": "adult hits,contemporary hits,exitos,hits,mex,mérida,pop,super stereo,sureste,top hits,yucatan,yucatán,éxitos",
+  "state": "Yucatán",
+  "bitrate": 64,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "f79bac89-cbf1-460a-8b0c-0244a28e9227",
+  "name": "Radio fórmula (Mérida) - 94.5 FM [Mérida, Yucatán]",
+  "url": "https://stream.radiojar.com/pp6pmybp3p8uv",
+  "url_resolved": "https://stream.radiojar.com/pp6pmybp3p8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f79bac89-cbf1-460a-8b0c-0244a28e9227-87c243c212.png",
+  "tags": "news,talk & speech",
+  "state": "Yucatán",
+  "bitrate": 0,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "93d206ad-e50d-4208-842e-c33f84cd2393",
+  "name": " LA KEBUENA 90.9 (Mérida) - 90.9 FM - XHMQM-FM - Cadena RASA - Mérida, Yucatán",
+  "url": "https://stream.zeno.fm/2pz1hwmc4p8uv",
+  "url_resolved": "https://stream.zeno.fm/2pz1hwmc4p8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/93d206ad-e50d-4208-842e-c33f84cd2393-bea9f2ef2b.png",
+  "tags": "banda,cadena rasa,entretenimiento,español,grupera,grupero,la ke buena,mexican music,musica regional,mérida,música mexicana,música popular,música popular mexicana,música regional,música tradicional mexicana,popular,programas en vivo,radiópolis,regional,regional mexican,regional radio,traditional mexican music,yucatán",
+  "state": "Yucatán",
+  "bitrate": 128,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "123fa3df-4b9f-4fd2-89c1-b9bd09c74d41",
+  "name": "Radio fórmula (Mérida) - 105.1 FM [Mérida, Yucatán]",
+  "url": "https://stream.radiojar.com/f7zt43bp3p8uv",
+  "url_resolved": "https://stream.radiojar.com/f7zt43bp3p8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/123fa3df-4b9f-4fd2-89c1-b9bd09c74d41-87c243c212.png",
+  "tags": "news,talk & speech",
+  "state": "Yucatán",
+  "bitrate": 0,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "8a855aed-13d8-4a3f-9eb9-e95d5046c7c4",
+  "name": " LA COMADRE 98.5 (Mérida) - 98.5 FM - XHMT-FM - Grupo SIPSE Radio - Mérida, Yucatán",
+  "url": "https://cast4.my-control-panel.com/proxy/televiso/comadremid",
+  "url_resolved": "https://cast4.my-control-panel.com/proxy/televiso/comadremid",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8a855aed-13d8-4a3f-9eb9-e95d5046c7c4-7dc78c4861.png",
+  "tags": "entretenimie,español,grupera,grupero,grupo sipse,grupo sipse radio,la comadre,mexican music,mérida,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,regional,regional mexican,regional music,sureste,traditional mexican music,yucatán",
+  "state": "Yucatán",
+  "bitrate": 128,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "81ce6111-c7f7-4334-9442-99801bed40a6",
+  "name": "104.3 Super Zona (Temax) - 104.3 FM - XHPTEM-FM - RDMX - Temax, Yucatán",
+  "url": "https://stream.zeno.fm/0kfnwylndhsuv",
+  "url_resolved": "https://stream.zeno.fm/0kfnwylndhsuv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/81ce6111-c7f7-4334-9442-99801bed40a6-2740b078b0.png",
+  "tags": "entretenimiento,español,local,local information,local programming,local radio,música en español,música popular mexicana,música variada,radio local,super zona,sureste,temax,variada,yucatán",
+  "state": "Yucatán",
+  "bitrate": 128,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "1e4aeacb-9f04-45ce-b31f-f9896ce242aa",
+  "name": "101.5 Xe'ek (Mérida) - 101.5 FM - XHYK-FM - Península Studios - Mérida, Yucatán",
+  "url": "https://securestreams7.autopo.st/?uri=https://s1.voscast.com:10269/stream",
+  "url_resolved": "https://securestreams7.autopo.st/?uri=https://s1.voscast.com:10269/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1e4aeacb-9f04-45ce-b31f-f9896ce242aa-e7a98e6e32.png",
+  "tags": "entretenimiento,español,latin urban,mérida,música en español,música urbana,música variada,pop,pop en español,sureste,yucatán",
+  "state": "Yucatán",
+  "bitrate": 192,
+  "region": "MX-YUC"
+ },
+ {
+  "stationuuid": "d4628401-c0e9-4e88-b935-346f69bb419f",
+  "name": "La Mejor Mérida - 90.1 FM - XHQW-FM - MVS Radio - Mérida, YU",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHQW_SC",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHQW_SC",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d4628401-c0e9-4e88-b935-346f69bb419f-01ce8f84a7.png",
+  "tags": "aquí nomás,grupera,la mejor,la mejor aquí nomás,la mejor fm,merida,mex,mexican music,musica regional,mvs,mvs radio,mérida,música popular mexicana,música regional,regional,regional mexican,regional radio,traditional mexican music,yucatan,yucatán",
+  "state": "Yucatán",
+  "bitrate": 128,
+  "region": "MX-YUC"
+ }
+]

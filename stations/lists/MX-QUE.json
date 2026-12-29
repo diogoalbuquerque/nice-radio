@@ -1,0 +1,167 @@
+[
+ {
+  "stationuuid": "2921b809-5c1e-45e4-bd66-10ff53ea14bd",
+  "name": " LA MEJOR FM 92.7 (Querétaro) - 92.7 FM - XHXE-FM - Grupo Multimundo Radio - Querétaro, Querétaro",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHXEAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHXEAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2921b809-5c1e-45e4-bd66-10ff53ea14bd-7a922d20c8.png",
+  "tags": "aquí nomás,banda,entretenimiento,grupera,grupero,la mejor,la mejor aquí nomás,la mejor fm,mexican music,multimundo radio,mvs,mvs radio,música en español,música mexicana,música popular mexicana,música regional,panda show,querétaro,querétaro city,regional,regional mexican,regional music,regional radio",
+  "state": "Querétaro",
+  "bitrate": 64,
+  "region": "MX-QUE"
+ },
+ {
+  "stationuuid": "fdb00a73-ce72-4e1b-b6ee-68f74e41ae65",
+  "name": " LA KEBUENA 92.3 (Cadereyta) - 92.3 FM - XHPCMQ-FM - Grupo Edikam - Cadereyta, Querétaro",
+  "url": "https://laradiossl.online:10567/;",
+  "url_resolved": "https://laradiossl.online:10567/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fdb00a73-ce72-4e1b-b6ee-68f74e41ae65-93dcba0d21.png",
+  "tags": "banda,cadereyta,entretenimiento,español,grupera,grupero,grupo edikam,la ke buena,mexican music,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,querétaro,radiópolis,regional,regional mexican,regional music,traditional mexican music",
+  "state": "Querétaro",
+  "bitrate": 32,
+  "region": "MX-QUE"
+ },
+ {
+  "stationuuid": "07028f61-8ac8-434d-b9a6-24a7d20a87f7",
+  "name": "99.1 Exa FM (San Juan del Río) - 99.1 FM - XHVI-FM - San Juan del Río, Querétaro",
+  "url": "https://tv.radiohosting.online:8352/stream",
+  "url_resolved": "https://tv.radiohosting.online:8352/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/07028f61-8ac8-434d-b9a6-24a7d20a87f7-d350f03b3a.png",
+  "tags": "balada pop,entretenimiento,español,exa,exa fm,juvenil,la estación exacta,la estación naranja,multimundo radio,mvs,mvs radio,música actual,música en español e inglés,ponte exa,pop,pop en español e inglés,pop rock,programas en vivo,querétaro,san juan del río",
+  "state": "Querétaro",
+  "bitrate": 160,
+  "region": "MX-QUE"
+ },
+ {
+  "stationuuid": "a5c49213-72e6-4bd8-97ac-6dcee27a45fc",
+  "name": "106.5 Mix (Querétaro) - 106.5 FM - XHGV-FM - Grupo ACIR - Querétaro, Querétaro",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHGVAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHGVAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a5c49213-72e6-4bd8-97ac-6dcee27a45fc-c20cc9a260.png",
+  "tags": "1980s,1990s,2000s,2010s,80s 90s y más,90s y más,acir,clásicos,clásicos en inglés,entretenimiento,español,grupo acir,iheart,iheart radio,mix,mix fm,música en inglés,oldies,pop,pop en inglés,querétaro,querétaro city,retro music",
+  "state": "Querétaro",
+  "bitrate": 48,
+  "region": "MX-QUE"
+ },
+ {
+  "stationuuid": "98b714e9-f4c8-468f-a49b-f2bd3e2dd961",
+  "name": "Lokura FM Rock Querétaro 104.9 FM",
+  "url": "https://mdstrm.com/audio/69399586d3f19db9bddb587e/live.m3u8",
+  "url_resolved": "https://mdstrm.com/audio/69399586d3f19db9bddb587e/live.m3u8",
+  "favicon": "",
+  "tags": "adult alternative,alternative,alternative / indie,alternative rock,capital media,classic rock,lokura fm,música alternativa,querétaro,querétaro city,rock,rock en español,rock en español e inglés,rock en inglés",
+  "state": "Querétaro",
+  "bitrate": 194,
+  "region": "MX-QUE"
+ },
+ {
+  "stationuuid": "0c51e63d-09a9-4309-9e81-450f37987e34",
+  "name": " EXA FM 95.5 (Querétaro) - 95.5 FM - XHOE-FM - Multimundo Radio - Querétaro, Querétaro",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHOEAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHOEAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0c51e63d-09a9-4309-9e81-450f37987e34-301db9a0fd.png",
+  "tags": "contemporary hits,contemporary hits radio,el exámetro,en todas partes,entretenimiento,español,exa,exa fm,juvenil,la estación exacta,la estación naranja,la hora nacional,multimundo radio,mvs,mvs radio,música en español e inglés,ponte exa,pop,pop en español e inglés,pop rock,programas en vivo,programas grabados,querétaro,querétaro city,spanish contemporary hits,youth,youth programming",
+  "state": "Querétaro",
+  "bitrate": 64,
+  "region": "MX-QUE"
+ },
+ {
+  "stationuuid": "acff0816-fa4f-4fce-a669-a6eb1e917fa6",
+  "name": "Radio Querétaro",
+  "url": "https://59d39900ebfb8.streamlock.net/rytqroradio2/rytqroradio2/playlist.m3u8",
+  "url_resolved": "https://59d39900ebfb8.streamlock.net/rytqroradio2/rytqroradio2/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/acff0816-fa4f-4fce-a669-a6eb1e917fa6-25ff3a6d57.png",
+  "tags": "queretaro",
+  "state": "Querétaro",
+  "bitrate": 98,
+  "region": "MX-QUE"
+ },
+ {
+  "stationuuid": "86b4bfeb-045e-4275-9bfc-fda6bd567614",
+  "name": " RADAR 107.5 (Querétaro) - 107.5 FM - XHQRO-FM - Grupo Radar - Querétaro, Querétaro",
+  "url": "https://radios.radiohd.com.mx/8268/stream",
+  "url_resolved": "https://radios.radiohd.com.mx/8268/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/86b4bfeb-045e-4275-9bfc-fda6bd567614-9be936683d.png",
+  "tags": "contemporary hits radio,entretenimiento,español,grupo radar,juvenil,música en español e inglés,música y noticias,pop,pop en español e inglés,pop rock,querétaro,querétaro city,radar,top 40,top hits",
+  "state": "Querétaro",
+  "bitrate": 64,
+  "region": "MX-QUE"
+ },
+ {
+  "stationuuid": "8c046137-bdc2-40e1-b97a-69ae34f9e5cd",
+  "name": "Amor Querétaro - 97.9 FM - XHQTO-FM - Grupo ACIR - Querétaro, QT",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHQTOAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHQTOAAC.aac",
+  "favicon": "",
+  "tags": "acir,amor,amor sólo música romántica,balada,balada en español,baladas,baladas en español,grupo acir,iheart,iheart radio,la hora de luis miguel,la hora nacional,luna de amor,mex,querétaro,sólo música romántica",
+  "state": "Querétaro",
+  "bitrate": 48,
+  "region": "MX-QUE"
+ },
+ {
+  "stationuuid": "e6aeb6cd-8fe8-46b6-8580-264229cb7e1e",
+  "name": "Stereo Cristal (Querétaro) - 101.1 FM - XHJHS-FM - Grupo Radar / Corporación Bajío Comunicaciones - Querétaro, Querétaro",
+  "url": "https://radios.radiohd.com.mx/8274/stream",
+  "url_resolved": "https://radios.radiohd.com.mx/8274/stream",
+  "favicon": "",
+  "tags": "corporación bajío comunicaciones,entretenimiento,español,grupo radar,música del recuerdo,música en español,música romántica,música y noticias,querétaro,querétaro city,románticas,stereo cristal",
+  "state": "Querétaro",
+  "bitrate": 64,
+  "region": "MX-QUE"
+ },
+ {
+  "stationuuid": "0fa80254-ce52-49b1-bbe1-28d7bd438aa3",
+  "name": "BAMOS Radio",
+  "url": "https://play8.tikast.com/proxy/bamosradio?mp=/stream",
+  "url_resolved": "https://play8.tikast.com/proxy/bamosradio?mp=/stream",
+  "favicon": "",
+  "tags": "catholic,christian,religious,talk",
+  "state": "Querétaro",
+  "bitrate": 128,
+  "region": "MX-QUE"
+ },
+ {
+  "stationuuid": "a73b7e35-2e11-4c7b-bf37-9ac01e2e7f83",
+  "name": " K 102.7 (Tequisquiapan) - 102.7 FM - XHPQUI-FM - Tequisquiapan, Querétaro",
+  "url": "https://stream3.mexiserver.com:10167/stream",
+  "url_resolved": "https://stream3.mexiserver.com:10167/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a73b7e35-2e11-4c7b-bf37-9ac01e2e7f83-6d38a10a93.png",
+  "tags": "entretenimiento,español,juvenil,k,k digital,latin pop,pop,pop en español,pop rock,querétaro,tequisquiapan",
+  "state": "Querétaro",
+  "bitrate": 128,
+  "region": "MX-QUE"
+ },
+ {
+  "stationuuid": "49983ace-179f-495a-821f-7c289c691fd9",
+  "name": " RADIO FÓRMULA 88.7 (Querétaro) - 88.7 FM - XHJX-FM - Grupo Fórmula - Querétaro, Querétaro",
+  "url": "http://stream.radiojar.com/qpv58fef3p8uv",
+  "url_resolved": "http://stream.radiojar.com/qpv58fef3p8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/49983ace-179f-495a-821f-7c289c691fd9-9a4660574e.png",
+  "tags": "entretenimiento,español,grupo fórmula,hablada,informativa,local talk,música y noticias,news talk,noticias,noticias cortas,noticias en español,noticias locales,noticias nacionales e internacionales,noticias opinion,noticias y comentarios,noticias y deportes,noticias y música,querétaro,radio fórmula,radio hablada,talk,talk radio,talk show",
+  "state": "Querétaro",
+  "bitrate": 0,
+  "region": "MX-QUE"
+ },
+ {
+  "stationuuid": "08e4cbfa-68d1-4f73-9de4-01ee5432e3ad",
+  "name": "LG el Radio",
+  "url": "https://stream.zeno.fm/a1asrnjjpqmuv",
+  "url_resolved": "https://stream.zeno.fm/a1asrnjjpqmuv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/08e4cbfa-68d1-4f73-9de4-01ee5432e3ad-cd27f5efc8.png",
+  "tags": "classic hits,oldies,variety",
+  "state": "Querétaro",
+  "bitrate": 128,
+  "region": "MX-QUE"
+ },
+ {
+  "stationuuid": "ef1357ed-aba2-4be5-8ad2-32dd02b9bbc8",
+  "name": "K Digital - 102.7 FM - XHPQUI-FM - Tequisquiapan, Querétaro",
+  "url": "https://stream3.mexiserver.com:10167/stream?type=http&nocache=842;",
+  "url_resolved": "https://stream3.mexiserver.com:10167/stream?type=http&nocache=842;",
+  "favicon": "",
+  "tags": "juvenil,k digital,latin pop,pop,pop rock,querétaro,tequisquiapan",
+  "state": "Querétaro",
+  "bitrate": 128,
+  "region": "MX-QUE"
+ }
+]

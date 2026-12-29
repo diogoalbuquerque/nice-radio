@@ -1,0 +1,156 @@
+[
+ {
+  "stationuuid": "25574b02-9550-4b9e-b8be-055ae458c805",
+  "name": "Radio Austral",
+  "url": "https://archi-us.digitalproserver.com/austral.aac",
+  "url_resolved": "https://archi-us.digitalproserver.com/austral.aac",
+  "favicon": "",
+  "tags": "1980s,1990s,news,rock",
+  "state": "Los Ríos",
+  "bitrate": 112,
+  "region": "CL-LR"
+ },
+ {
+  "stationuuid": "6d9f83f6-edf8-4931-b1ff-d3bbf352425b",
+  "name": "Radio Genoveva Valdivia",
+  "url": "https://audio.bitsur.cl/8032/stream",
+  "url_resolved": "https://audio.bitsur.cl/8032/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6d9f83f6-edf8-4931-b1ff-d3bbf352425b-08e59ad49f.png",
+  "tags": "anglo,latino",
+  "state": "Los Ríos",
+  "bitrate": 128,
+  "region": "CL-LR"
+ },
+ {
+  "stationuuid": "a46b2dbc-abca-40bc-beee-292d57a30a79",
+  "name": "Acústica",
+  "url": "https://radio.tvstream.cl/8036/stream",
+  "url_resolved": "https://radio.tvstream.cl/8036/stream",
+  "favicon": "",
+  "tags": "variety",
+  "state": "",
+  "bitrate": 320,
+  "region": "CL-LR"
+ },
+ {
+  "stationuuid": "eeb4001b-ad9e-4fb9-8727-47a9443ceebe",
+  "name": "Biobio Valdivia",
+  "url": "https://unlimited3-cl.dps.live/biobiovaldivia/aac/icecast.audio",
+  "url_resolved": "https://unlimited3-cl.dps.live/biobiovaldivia/aac/icecast.audio",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/eeb4001b-ad9e-4fb9-8727-47a9443ceebe-3899eb2896.png",
+  "tags": "música y noticias",
+  "state": "",
+  "bitrate": 0,
+  "region": "CL-LR"
+ },
+ {
+  "stationuuid": "cbc23dcf-4c35-4c7d-aecb-2ad4dc163210",
+  "name": "Generación 80s 90s Neltume",
+  "url": "https://stream.zeno.fm/hcs6x0szqaotv",
+  "url_resolved": "https://stream.zeno.fm/hcs6x0szqaotv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cbc23dcf-4c35-4c7d-aecb-2ad4dc163210-a1f1ad8b81.png",
+  "tags": "1980s,1990s",
+  "state": "Los Ríos",
+  "bitrate": 128,
+  "region": "CL-LR"
+ },
+ {
+  "stationuuid": "fd8bb7d5-f46b-44d2-b33a-772c9f5163aa",
+  "name": "Región Circular",
+  "url": "https://sonic.portalfoxmix.club/8160/stream",
+  "url_resolved": "https://sonic.portalfoxmix.club/8160/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Los Ríos",
+  "bitrate": 128,
+  "region": "CL-LR"
+ },
+ {
+  "stationuuid": "70799740-9263-48f2-9e72-8c414d79fe71",
+  "name": "Radio Punto 7 Valdivia",
+  "url": "https://redirector.dps.live/p7valdivia/aac/icecast.audio",
+  "url_resolved": "https://redirector.dps.live/p7valdivia/aac/icecast.audio",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "CL-LR"
+ },
+ {
+  "stationuuid": "9f238616-8b89-4adf-ac45-87cd24b3b42a",
+  "name": "Radio Sur Valdivia",
+  "url": "https://audio.divalstream.com/8026/stream",
+  "url_resolved": "https://audio.divalstream.com/8026/stream",
+  "favicon": "",
+  "tags": "1980s",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-LR"
+ },
+ {
+  "stationuuid": "b4ef71ed-f45b-4ac7-94d1-14f23cebd0b9",
+  "name": "Radio Tornagaleones",
+  "url": "http://tornagaleones.ddns.net:9000/stream",
+  "url_resolved": "http://tornagaleones.ddns.net:9000/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b4ef71ed-f45b-4ac7-94d1-14f23cebd0b9-a25c5b33fa.png",
+  "tags": "",
+  "state": "Los Ríos",
+  "bitrate": 320,
+  "region": "CL-LR"
+ },
+ {
+  "stationuuid": "4b395336-7aed-446a-8ade-fd5d9c282c16",
+  "name": "Atractiva 101.3",
+  "url": "https://sonicstream-puntual.grupozgh.cl/8126/;",
+  "url_resolved": "https://sonicstream-puntual.grupozgh.cl/8126/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4b395336-7aed-446a-8ade-fd5d9c282c16-d43540dae7.png",
+  "tags": "musica latina",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-LR"
+ },
+ {
+  "stationuuid": "5153fd51-ce1f-4f50-aba9-4404127e598b",
+  "name": "Radio Exquisita Valdivia",
+  "url": "https://audio.bitsur.cl/8136/exquisita",
+  "url_resolved": "https://audio.bitsur.cl/8136/exquisita",
+  "favicon": "",
+  "tags": "",
+  "state": "Los Ríos",
+  "bitrate": 128,
+  "region": "CL-LR"
+ },
+ {
+  "stationuuid": "43c34c50-0620-481b-afca-c7c57ab517b7",
+  "name": "San José FM",
+  "url": "https://archi-us.digitalproserver.com/radiosanjose.aac",
+  "url_resolved": "https://archi-us.digitalproserver.com/radiosanjose.aac",
+  "favicon": "",
+  "tags": "",
+  "state": "Los Ríos",
+  "bitrate": 256,
+  "region": "CL-LR"
+ },
+ {
+  "stationuuid": "5a5a2c4e-b93d-4e2e-a7fb-13583e3d639d",
+  "name": "Radio Ecos Del Valle",
+  "url": "https://sonic.mallocohosting.cl/8092/stream",
+  "url_resolved": "https://sonic.mallocohosting.cl/8092/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Los Ríos",
+  "bitrate": 128,
+  "region": "CL-LR"
+ },
+ {
+  "stationuuid": "deb1b3df-aa1c-4ff5-8f5b-ade03d1b09f4",
+  "name": "Radio Austral CD97",
+  "url": "http://archi-us.digitalproserver.com/austral.aac",
+  "url_resolved": "http://archi-us.digitalproserver.com/austral.aac",
+  "favicon": "",
+  "tags": "",
+  "state": "Los Ríos",
+  "bitrate": 112,
+  "region": "CL-LR"
+ }
+]

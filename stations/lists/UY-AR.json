@@ -1,0 +1,101 @@
+[
+ {
+  "stationuuid": "5e855bbc-9c88-4dcb-8f80-65404a3c9b33",
+  "name": "Cx 118 La Voz de Artigas",
+  "url": "https://radio-r-7.relay.goword.su/c/RIu13Vx6yMHuLTHxvqL0kA",
+  "url_resolved": "https://radio-r-7.relay.goword.su/c/RIu13Vx6yMHuLTHxvqL0kA",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 0,
+  "region": "UY-AR"
+ },
+ {
+  "stationuuid": "26c4dde3-1811-439f-8bcc-0cc73293217b",
+  "name": "Portal FM 98.1 Artigas",
+  "url": "https://s30.myradiostream.com/:32050/listen.mp3",
+  "url_resolved": "https://s30.myradiostream.com/:32050/listen.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-AR"
+ },
+ {
+  "stationuuid": "45d201ab-7523-4b05-bfab-d4cdd80e838b",
+  "name": "Radio Bella Union",
+  "url": "https://medios.ciudaddigital.com.uy:18092/BellaUnion?_=1797628052401",
+  "url_resolved": "https://medios.ciudaddigital.com.uy:18092/BellaUnion?_=1797628052401",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-AR"
+ },
+ {
+  "stationuuid": "4900043d-41a0-4d44-abda-f49d9091e6a9",
+  "name": "Radio Cuareim 1270 AM",
+  "url": "http://usa15.ciudaddigital.com.uy:29028/Cuareim",
+  "url_resolved": "http://usa15.ciudaddigital.com.uy:29028/Cuareim",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-AR"
+ },
+ {
+  "stationuuid": "26c4870c-a92f-494c-be1e-09a0a05dba7c",
+  "name": "FM Universo 103.7 Bella Union",
+  "url": "https://streaming2.locucionar.com/proxy/fmuniverso?mp=/stream",
+  "url_resolved": "https://streaming2.locucionar.com/proxy/fmuniverso?mp=/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "UY-AR"
+ },
+ {
+  "stationuuid": "fe11a198-29d6-4d96-9f24-8d99dbde4b74",
+  "name": "Radio Norte 105.5 Bella Union",
+  "url": "https://medios.ciudaddigital.com.uy:18044/NorteFM?_=1797874302198",
+  "url_resolved": "https://medios.ciudaddigital.com.uy:18044/NorteFM?_=1797874302198",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-AR"
+ },
+ {
+  "stationuuid": "2de4c4b8-e89c-41a1-a1fc-b4008f26e4c3",
+  "name": "Radio Bella Union",
+  "url": "https://medios.ciudaddigital.com.uy:18092/BellaUnion",
+  "url_resolved": "https://medios.ciudaddigital.com.uy:18092/BellaUnion",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-AR"
+ },
+ {
+  "stationuuid": "491eaf6c-d007-47e4-ac1c-7dbbe150b176",
+  "name": "Radio Estilo Artigas",
+  "url": "https://stream.zeno.fm/v6dm81pbbm8uv",
+  "url_resolved": "https://stream.zeno.fm/v6dm81pbbm8uv",
+  "favicon": "",
+  "tags": "musical",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-AR"
+ },
+ {
+  "stationuuid": "31ab9611-5b46-4754-baaa-bb99fa363ce2",
+  "name": "Radio Mix Artigas",
+  "url": "https://radio.bachistreaming.com/radio-mix-artigas",
+  "url_resolved": "https://radio.bachistreaming.com/radio-mix-artigas",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/31ab9611-5b46-4754-baaa-bb99fa363ce2-26387f2890.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-AR"
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "stationuuid": "65fc0fef-d5d6-4fc1-a856-0bb949ca5710",
+  "name": "Sucremanta Tv",
+  "url": "https://stream.zeno.fm/gli54dgn5kwuv",
+  "url_resolved": "https://stream.zeno.fm/gli54dgn5kwuv",
+  "favicon": "",
+  "tags": "entretenimiento,noticias",
+  "state": "Chuquisaca",
+  "bitrate": 128,
+  "region": "BO-H"
+ },
+ {
+  "stationuuid": "2549fa31-ee00-4082-9e34-65ccaf4db92d",
+  "name": "Radio Antena 2000",
+  "url": "https://cloudstream2032.conectarhosting.com/8202/stream",
+  "url_resolved": "https://cloudstream2032.conectarhosting.com/8202/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-H"
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "stationuuid": "30c15076-cb9d-4194-8566-8ec26db48eec",
+  "name": "Tama Stereo",
+  "url": "https://guri.tepuyserver.net/8457/stream",
+  "url_resolved": "https://guri.tepuyserver.net/8457/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Táchira",
+  "bitrate": 32,
+  "region": "VE-S"
+ },
+ {
+  "stationuuid": "00e9a9d5-6082-4e0f-b9c0-818a8555448b",
+  "name": "La Mega 102.1 (San Crinstobal - Venezuela) ",
+  "url": "http://server6.globalhostla.com:9226/stream",
+  "url_resolved": "http://server6.globalhostla.com:9226/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/00e9a9d5-6082-4e0f-b9c0-818a8555448b-73bb98fa78.png",
+  "tags": "",
+  "state": "Táchira",
+  "bitrate": 32,
+  "region": "VE-S"
+ },
+ {
+  "stationuuid": "295b42d0-0a52-40cf-84eb-58ddd325dea8",
+  "name": "San Sebastian 92.7 San Cristobal",
+  "url": "https://acp4.lorini.net:15042/stream",
+  "url_resolved": "https://acp4.lorini.net:15042/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/295b42d0-0a52-40cf-84eb-58ddd325dea8-7ba72465f5.png",
+  "tags": "latin,programas en vivo",
+  "state": "Táchira",
+  "bitrate": 64,
+  "region": "VE-S"
+ },
+ {
+  "stationuuid": "f3d2d0f4-f868-488c-907e-d20eaed831ad",
+  "name": "Andes 89.3 FM",
+  "url": "http://streamingned.com:7098/;",
+  "url_resolved": "http://streamingned.com:7098/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f3d2d0f4-f868-488c-907e-d20eaed831ad-3421a15963.png",
+  "tags": "entretenimiento,reggaeton,urbano,varios",
+  "state": "",
+  "bitrate": 64,
+  "region": "VE-S"
+ },
+ {
+  "stationuuid": "25fd2442-2b41-48bd-a72e-0c0a7c730962",
+  "name": "105.3 fm San Juan radio ureña",
+  "url": "https://stream.zeno.fm/1adhpuovs8ktv",
+  "url_resolved": "https://stream.zeno.fm/1adhpuovs8ktv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/25fd2442-2b41-48bd-a72e-0c0a7c730962-b48bc4c370.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-S"
+ },
+ {
+  "stationuuid": "053afdbe-db10-4825-b439-a5b1892a9ff9",
+  "name": "Contacto FM 93.7",
+  "url": "https://laradiossl.online:10058/;",
+  "url_resolved": "https://laradiossl.online:10058/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/053afdbe-db10-4825-b439-a5b1892a9ff9-9ad7ec9c54.png",
+  "tags": "latino,local radio,música variada,popular,radio hablada,religious",
+  "state": "Táchira",
+  "bitrate": 32,
+  "region": "VE-S"
+ },
+ {
+  "stationuuid": "b27ad7a1-7f37-4829-9068-63c3c07526ae",
+  "name": "Lider 91.91 San Cristobal",
+  "url": "https://acp4.lorini.net:15024/stream",
+  "url_resolved": "https://acp4.lorini.net:15024/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b27ad7a1-7f37-4829-9068-63c3c07526ae-74ee8279ab.png",
+  "tags": "programas en vivo",
+  "state": "Táchira",
+  "bitrate": 56,
+  "region": "VE-S"
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "stationuuid": "d7864112-a8d4-4d17-8f56-bf97d5be439e",
+  "name": "Alto Tamega FM",
+  "url": "http://188.93.231.97:9300/;",
+  "url_resolved": "http://188.93.231.97:9300/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d7864112-a8d4-4d17-8f56-bf97d5be439e-7ee81e1401.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-17"
+ },
+ {
+  "stationuuid": "961991fd-0601-11e8-ae97-52543be04c81",
+  "name": "Universidade FM",
+  "url": "http://centova.radio.com.pt:8405/;",
+  "url_resolved": "http://centova.radio.com.pt:8405/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/961991fd-0601-11e8-ae97-52543be04c81-2fc4651300.png",
+  "tags": "local music,student,talk,world music",
+  "state": "Vila Real",
+  "bitrate": 128,
+  "region": "PT-17"
+ },
+ {
+  "stationuuid": "aa0f0de8-5977-4c9f-b281-fce48d9ee781",
+  "name": "Rádio Montanha",
+  "url": "https://s2.ndvendas.com:7202/;",
+  "url_resolved": "https://s2.ndvendas.com:7202/;",
+  "favicon": "",
+  "tags": "",
+  "state": "Vila Real",
+  "bitrate": 128,
+  "region": "PT-17"
+ },
+ {
+  "stationuuid": "96191361-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Montalegre",
+  "url": "http://centova.radio.com.pt:9566/;",
+  "url_resolved": "http://centova.radio.com.pt:9566/;",
+  "favicon": "",
+  "tags": "local music,pop,top 40",
+  "state": "Vila Real",
+  "bitrate": 128,
+  "region": "PT-17"
+ },
+ {
+  "stationuuid": "f53ff59d-fd3f-4dd0-9ce7-4654dbb4a128",
+  "name": "Rádio Regional - Chaves",
+  "url": "https://play.radioregional.pt/stream/4/",
+  "url_resolved": "https://play.radioregional.pt/stream/4/",
+  "favicon": "",
+  "tags": "1980s,classic hits,euro hits,hits,local news,news,oldies,pop,sports,top 40,top hits",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-17"
+ },
+ {
+  "stationuuid": "823b9c9b-182a-462b-8fe4-e6e6d12ec9a6",
+  "name": "Rádio Regional - Vila Real",
+  "url": "https://play.radioregional.pt/stream/3/",
+  "url_resolved": "https://play.radioregional.pt/stream/3/",
+  "favicon": "",
+  "tags": "hits,local news,news,pop,sports,top 100,top 40,top charts,top hits",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-17"
+ }
+]

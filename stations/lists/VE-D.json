@@ -1,0 +1,79 @@
+[
+ {
+  "stationuuid": "7f403f72-f042-4fc8-8a0a-adace646fd51",
+  "name": "Llaneros Por Venezuela",
+  "url": "https://stream.zeno.fm/12bg6xa7hv8uv",
+  "url_resolved": "https://stream.zeno.fm/12bg6xa7hv8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7f403f72-f042-4fc8-8a0a-adace646fd51-daf18d6a4e.png",
+  "tags": "folclor,nacional",
+  "state": "",
+  "bitrate": 48,
+  "region": "VE-D"
+ },
+ {
+  "stationuuid": "5ffb9f0b-f99a-4f88-9623-d7a3e46e0eff",
+  "name": "Magic Radio 92.5 Maracay",
+  "url": "https://cloudstream2030.conectarhosting.com/8324/;",
+  "url_resolved": "https://cloudstream2030.conectarhosting.com/8324/;",
+  "favicon": "",
+  "tags": "pop,tecno",
+  "state": "",
+  "bitrate": 64,
+  "region": "VE-D"
+ },
+ {
+  "stationuuid": "1db4bcdb-300b-496e-bebe-289e420b210d",
+  "name": "RCI. Radio Cristo Internacional",
+  "url": "https://stream.zeno.fm/u5dbg3xq8k0uv",
+  "url_resolved": "https://stream.zeno.fm/u5dbg3xq8k0uv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-D"
+ },
+ {
+  "stationuuid": "5fc2ae8a-667d-4df5-b4e3-32c25dd89822",
+  "name": "Energía 99.9 FM",
+  "url": "https://stream.zeno.fm/61raxgccxnhvv",
+  "url_resolved": "https://stream.zeno.fm/61raxgccxnhvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5fc2ae8a-667d-4df5-b4e3-32c25dd89822-c51b2b7c7f.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 56,
+  "region": "VE-D"
+ },
+ {
+  "stationuuid": "1af62757-88de-407e-b569-a6c4294e19a9",
+  "name": "Espacio 96.1 FM",
+  "url": "https://radiointernet.co/8004/stream",
+  "url_resolved": "https://radiointernet.co/8004/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "VE-D"
+ },
+ {
+  "stationuuid": "59697c9d-cf39-47e8-9f48-15fadc63a9f6",
+  "name": "Magnetica 90.1 FM",
+  "url": "https://stream.zeno.fm/f7akwszagywuv",
+  "url_resolved": "https://stream.zeno.fm/f7akwszagywuv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "VE-D"
+ },
+ {
+  "stationuuid": "4617bf31-fa28-4532-8faf-c63dcec6b20c",
+  "name": "Suena Maracay",
+  "url": "https://stream.zeno.fm/t9hwyza88ehvv",
+  "url_resolved": "https://stream.zeno.fm/t9hwyza88ehvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4617bf31-fa28-4532-8faf-c63dcec6b20c-300ed9441b.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-D"
+ }
+]

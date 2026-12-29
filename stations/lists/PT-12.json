@@ -1,0 +1,35 @@
+[
+ {
+  "stationuuid": "9619800a-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Portalegre",
+  "url": "http://centova.radio.com.pt:9492/;",
+  "url_resolved": "http://centova.radio.com.pt:9492/;",
+  "favicon": "",
+  "tags": "local music,pop,top 40",
+  "state": "Portalegre",
+  "bitrate": 128,
+  "region": "PT-12"
+ },
+ {
+  "stationuuid": "ab4b9744-44ad-40e2-8678-1d30198d0cc6",
+  "name": "Radio Portalegre",
+  "url": "https://centova.radio.com.pt/proxy/492?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/492?mp=/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-12"
+ },
+ {
+  "stationuuid": "16f92c84-31ba-49bd-b286-c80ee9fa89f9",
+  "name": "Rádio Nostalgia Elvas",
+  "url": "http://stm1.brstream.com.br:6699/stream",
+  "url_resolved": "http://stm1.brstream.com.br:6699/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/16f92c84-31ba-49bd-b286-c80ee9fa89f9-f35b4d836d.png",
+  "tags": "elvas,oldies",
+  "state": "Portalegre",
+  "bitrate": 64,
+  "region": "PT-12"
+ }
+]

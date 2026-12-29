@@ -1,0 +1,46 @@
+[
+ {
+  "stationuuid": "5a8ce776-13e3-4853-afa3-9ec944498393",
+  "name": "EL SHOW DE PIÑA MIX",
+  "url": "https://stream.zeno.fm/mvu8ut5f2k0uv",
+  "url_resolved": "https://stream.zeno.fm/mvu8ut5f2k0uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5a8ce776-13e3-4853-afa3-9ec944498393-271369bd85.png",
+  "tags": "cumbia,dj,latino,mix,música variada,popular,salsa,tropical",
+  "state": "",
+  "bitrate": 32,
+  "region": "VE-U"
+ },
+ {
+  "stationuuid": "6d3af5f9-78e2-4a1e-90ee-c16e79c04f7b",
+  "name": "Mas Network San Felipe 98.9 FM",
+  "url": "https://stream.zeno.fm/bm3r287mtp8uv",
+  "url_resolved": "https://stream.zeno.fm/bm3r287mtp8uv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 48,
+  "region": "VE-U"
+ },
+ {
+  "stationuuid": "0c434af8-a499-4f7f-84e4-63a1453b9f0c",
+  "name": "Z-RadioHr",
+  "url": "http://16.58.84.50:8000/stream",
+  "url_resolved": "http://16.58.84.50:8000/stream",
+  "favicon": "",
+  "tags": "highrise",
+  "state": "Yaracuy",
+  "bitrate": 128,
+  "region": "VE-U"
+ },
+ {
+  "stationuuid": "39813de4-3565-4dff-a55a-b98407d1b0f8",
+  "name": "Yaritagua Stereo 101.1 Fm",
+  "url": "https://stream.zeno.fm/kchpegean9vuv",
+  "url_resolved": "https://stream.zeno.fm/kchpegean9vuv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/39813de4-3565-4dff-a55a-b98407d1b0f8-1dc44a59cd.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-U"
+ }
+]

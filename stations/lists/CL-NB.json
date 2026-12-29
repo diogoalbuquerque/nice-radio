@@ -1,0 +1,145 @@
+[
+ {
+  "stationuuid": "31e0eb45-91cb-4f2b-a748-c7d0e9a81717",
+  "name": "Radio Alborada 106.1",
+  "url": "https://sonic.portalfoxmix.club/8438/stream",
+  "url_resolved": "https://sonic.portalfoxmix.club/8438/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/31e0eb45-91cb-4f2b-a748-c7d0e9a81717-59e59641da.png",
+  "tags": "",
+  "state": "Ñuble",
+  "bitrate": 128,
+  "region": "CL-NB"
+ },
+ {
+  "stationuuid": "91a44d4d-56f2-44b1-a7b5-8076cbe14407",
+  "name": "Motiva",
+  "url": "https://radiomotiva.edz.cl/motiva",
+  "url_resolved": "https://radiomotiva.edz.cl/motiva",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/91a44d4d-56f2-44b1-a7b5-8076cbe14407-641c2f9a45.png",
+  "tags": "",
+  "state": "Ñuble",
+  "bitrate": 40,
+  "region": "CL-NB"
+ },
+ {
+  "stationuuid": "760eca49-938f-4cee-b8bb-410c47560952",
+  "name": "City Radio POP",
+  "url": "http://cityradio.ddns.net:8000/citypop",
+  "url_resolved": "http://cityradio.ddns.net:8000/citypop",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/760eca49-938f-4cee-b8bb-410c47560952-a0877172f9.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 0,
+  "region": "CL-NB"
+ },
+ {
+  "stationuuid": "e3ea0019-a7fa-4fa3-b614-842e61f3fb8e",
+  "name": "Radio Contexto Ñuble",
+  "url": "https://streaming.viphosting.cl/8028/stream",
+  "url_resolved": "https://streaming.viphosting.cl/8028/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e3ea0019-a7fa-4fa3-b614-842e61f3fb8e-cfb0e92463.png",
+  "tags": "non-profit",
+  "state": "Ñuble",
+  "bitrate": 128,
+  "region": "CL-NB"
+ },
+ {
+  "stationuuid": "d6901a0b-1ad2-40d7-927e-3f029f12e800",
+  "name": "Motiva2",
+  "url": "https://radiomotiva.edz.cl/motiva2",
+  "url_resolved": "https://radiomotiva.edz.cl/motiva2",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d6901a0b-1ad2-40d7-927e-3f029f12e800-570ba72122.png",
+  "tags": "",
+  "state": "Ñuble",
+  "bitrate": 32,
+  "region": "CL-NB"
+ },
+ {
+  "stationuuid": "fb58faee-90d7-4f49-9f8f-464a1a8e1073",
+  "name": "Radio Catalina 106.3 FM",
+  "url": "https://streaming.comunicacioneschile.net/9398/stream",
+  "url_resolved": "https://streaming.comunicacioneschile.net/9398/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Ñuble",
+  "bitrate": 192,
+  "region": "CL-NB"
+ },
+ {
+  "stationuuid": "442f4174-b3b4-40f8-96f8-bc7166f00d5c",
+  "name": "Radio Camelia 93.5 - CPR Presencia",
+  "url": "https://streaming.comunicacioneschile.net/8010/stream",
+  "url_resolved": "https://streaming.comunicacioneschile.net/8010/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/442f4174-b3b4-40f8-96f8-bc7166f00d5c-0d863e273a.png",
+  "tags": "",
+  "state": "Ñuble",
+  "bitrate": 128,
+  "region": "CL-NB"
+ },
+ {
+  "stationuuid": "33e6fe64-bd3f-4839-915e-c5f211c648fe",
+  "name": "Filarmonia Radio",
+  "url": "https://or.mysonicserver.com:8052/stream",
+  "url_resolved": "https://or.mysonicserver.com:8052/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/33e6fe64-bd3f-4839-915e-c5f211c648fe-3062709ea8.png",
+  "tags": "1980s,1990s,2000s,2010s,adult contemporary,classic rock,decades,pop,pop classics,pop dance",
+  "state": "Ñuble",
+  "bitrate": 128,
+  "region": "CL-NB"
+ },
+ {
+  "stationuuid": "e1bc96da-f6f3-4c80-ae7c-9cf63400e8d4",
+  "name": "Radio Cariñosa",
+  "url": "https://archi-us.digitalproserver.com/carinosa-fm.aac",
+  "url_resolved": "https://archi-us.digitalproserver.com/carinosa-fm.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e1bc96da-f6f3-4c80-ae7c-9cf63400e8d4-d2fe1ab9e6.png",
+  "tags": "musica latina",
+  "state": "Ñuble",
+  "bitrate": 128,
+  "region": "CL-NB"
+ },
+ {
+  "stationuuid": "8b42fdc1-a9bb-4b28-a576-01f89bdb7e34",
+  "name": "Radio Contigo",
+  "url": "http://streaming.comunicacioneschile.net:9318/stream",
+  "url_resolved": "http://streaming.comunicacioneschile.net:9318/stream",
+  "favicon": "",
+  "tags": "christian,cueca,folk,religious,talk",
+  "state": "Ñuble",
+  "bitrate": 192,
+  "region": "CL-NB"
+ },
+ {
+  "stationuuid": "a5cf72a1-de5e-420f-8b0d-8aab57a58927",
+  "name": "La Discusión",
+  "url": "http://archi-us.digitalproserver.com/la-discusion-fm.aac",
+  "url_resolved": "http://archi-us.digitalproserver.com/la-discusion-fm.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a5cf72a1-de5e-420f-8b0d-8aab57a58927-1364a40dd6.png",
+  "tags": "news",
+  "state": "Ñuble",
+  "bitrate": 192,
+  "region": "CL-NB"
+ },
+ {
+  "stationuuid": "f51b44c2-5078-42dc-9a24-72ad3f3f5842",
+  "name": "RADIO VISION",
+  "url": "https://neondex.cl/listen/radio_vision/radio.mp3",
+  "url_resolved": "https://neondex.cl/listen/radio_vision/radio.mp3",
+  "favicon": "",
+  "tags": "christmas music",
+  "state": "Ñuble",
+  "bitrate": 192,
+  "region": "CL-NB"
+ },
+ {
+  "stationuuid": "b1a06a20-dcab-4208-ad00-8cd8a1b05314",
+  "name": "Isadora",
+  "url": "https://streaming.comunicacioneschile.net/9326/stream.aac",
+  "url_resolved": "https://streaming.comunicacioneschile.net/9326/stream.aac",
+  "favicon": "",
+  "tags": "",
+  "state": "Ñuble",
+  "bitrate": 96,
+  "region": "CL-NB"
+ }
+]

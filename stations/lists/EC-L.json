@@ -1,0 +1,68 @@
+[
+ {
+  "stationuuid": "dc14ce3c-bcc0-4ed5-9d8d-bcdb09d92724",
+  "name": "Kipa Radio 91.3 Fm Saraguro",
+  "url": "https://radio.lalibre.net/kiparadio",
+  "url_resolved": "https://radio.lalibre.net/kiparadio",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dc14ce3c-bcc0-4ed5-9d8d-bcdb09d92724-e214d806ab.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "EC-L"
+ },
+ {
+  "stationuuid": "2b27ffb4-5601-42f4-8445-7a0b2aa6bc78",
+  "name": "Colambo Radio",
+  "url": "https://sonic.streamseguro.com/8002/stream",
+  "url_resolved": "https://sonic.streamseguro.com/8002/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 320,
+  "region": "EC-L"
+ },
+ {
+  "stationuuid": "3f330685-0158-44ae-b4a6-d58e49567166",
+  "name": "VivaCatamayo Radio Web",
+  "url": "https://sonic.streamseguro.com/8116/stream",
+  "url_resolved": "https://sonic.streamseguro.com/8116/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3f330685-0158-44ae-b4a6-d58e49567166-d375a6e49c.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-L"
+ },
+ {
+  "stationuuid": "bacaedc0-c554-409a-88eb-270d31699f26",
+  "name": "Radio Semillas de Amor",
+  "url": "https://stream.zeno.fm/vkn46n2u4f0uv",
+  "url_resolved": "https://stream.zeno.fm/vkn46n2u4f0uv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-L"
+ },
+ {
+  "stationuuid": "0f4eb92d-b735-4a75-a94f-46ae98ac0083",
+  "name": "Radio Mix 105.7 FM",
+  "url": "https://streaming.ecuaradios.com/radiomix/stream",
+  "url_resolved": "",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0f4eb92d-b735-4a75-a94f-46ae98ac0083-425f630b89.png",
+  "tags": "",
+  "state": "Loja",
+  "bitrate": 320,
+  "region": "EC-L"
+ },
+ {
+  "stationuuid": "e5829273-e9a5-44dd-93e8-ef249c3a1530",
+  "name": "Radio Palmeras FM",
+  "url": "https://accplus.tecnohost.ec:8002/stream",
+  "url_resolved": "https://accplus.tecnohost.ec:8002/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Loja",
+  "bitrate": 128,
+  "region": "EC-L"
+ }
+]

@@ -1,0 +1,13 @@
+[
+ {
+  "stationuuid": "e5c99c37-7e28-4b60-95ef-992444bc4350",
+  "name": "Radio Carisma",
+  "url": "https://aacplus.rstreaminghd.com:7081/live",
+  "url_resolved": "https://aacplus.rstreaminghd.com:7081/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e5c99c37-7e28-4b60-95ef-992444bc4350-70bad46787.png",
+  "tags": "",
+  "state": "Carchi",
+  "bitrate": 128,
+  "region": "EC-C"
+ }
+]

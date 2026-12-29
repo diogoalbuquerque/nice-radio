@@ -1,0 +1,101 @@
+[
+ {
+  "stationuuid": "bbb20d52-7de1-4f68-adf1-72d832e6e504",
+  "name": "Sirio FM 89.5 Fraile Muerto",
+  "url": "https://streaming01.shockmedia.com.ar:10399/stream",
+  "url_resolved": "https://streaming01.shockmedia.com.ar:10399/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-CL"
+ },
+ {
+  "stationuuid": "20e455ed-b861-48a7-9c0d-696bbd4a0d73",
+  "name": "Ritmo FM 88.1 Melo",
+  "url": "https://server.laradio.online/proxy/guillermo_castro?mp=/stream&1797877092348=",
+  "url_resolved": "https://server.laradio.online/proxy/guillermo_castro?mp=/stream&1797877092348=",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-CL"
+ },
+ {
+  "stationuuid": "6e7e1de3-8e98-442a-b402-6bcffcbb3dcf",
+  "name": "Radio Positiva 89.7 Rio Branco",
+  "url": "https://autodj.nvradios.com/radio/8168/radio.mp3",
+  "url_resolved": "https://autodj.nvradios.com/radio/8168/radio.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-CL"
+ },
+ {
+  "stationuuid": "d0b45b4c-aff0-41ed-9ea2-a88e2a76609f",
+  "name": "Nova 98.3 FM Melo",
+  "url": "https://server.laradio.online/proxy/gerardo_maldonado?mp=/stream",
+  "url_resolved": "https://server.laradio.online/proxy/gerardo_maldonado?mp=/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-CL"
+ },
+ {
+  "stationuuid": "49c72af7-96d6-4165-a184-fb8dffaa4cdc",
+  "name": "La Bruja Fm 89.9 Melo",
+  "url": "https://nazca.globalhost1.com:8366/stream",
+  "url_resolved": "https://nazca.globalhost1.com:8366/stream",
+  "favicon": "",
+  "tags": "radio comunitaria",
+  "state": "",
+  "bitrate": 0,
+  "region": "UY-CL"
+ },
+ {
+  "stationuuid": "945780f5-b760-4e9e-8cae-fed86cd97af5",
+  "name": "El Libertador",
+  "url": "https://streamingraddios.online/proxy/llamadad?mp=/stream",
+  "url_resolved": "https://streamingraddios.online/proxy/llamadad?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/945780f5-b760-4e9e-8cae-fed86cd97af5-a30efd813c.png",
+  "tags": "",
+  "state": "Cerro Largo",
+  "bitrate": 40,
+  "region": "UY-CL"
+ },
+ {
+  "stationuuid": "d692ca37-13d7-4cda-8239-91a1212b5884",
+  "name": "Radio Acuarela",
+  "url": "https://onlineradiobox.com/json/uy/acuarela/play?platform=web",
+  "url_resolved": "https://onlineradiobox.com/json/uy/acuarela/play?platform=web",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d692ca37-13d7-4cda-8239-91a1212b5884-3ca8496576.png",
+  "tags": "",
+  "state": "Cerro Largo",
+  "bitrate": 128,
+  "region": "UY-CL"
+ },
+ {
+  "stationuuid": "37ff12d8-ae3b-43fb-8715-392369808d21",
+  "name": "La Voz De Melo",
+  "url": "https://stream.zeno.fm/fzc86k96yy8uv",
+  "url_resolved": "https://stream.zeno.fm/fzc86k96yy8uv",
+  "favicon": "",
+  "tags": "",
+  "state": "Cerro Largo",
+  "bitrate": 128,
+  "region": "UY-CL"
+ },
+ {
+  "stationuuid": "e77b3308-dcc1-48b3-8991-ea10a227a360",
+  "name": "Radio Río Branco",
+  "url": "https://medios.ciudaddigital.com.uy:18164/RioBranco",
+  "url_resolved": "https://medios.ciudaddigital.com.uy:18164/RioBranco",
+  "favicon": "",
+  "tags": "",
+  "state": "Cerro Largo",
+  "bitrate": 128,
+  "region": "UY-CL"
+ }
+]

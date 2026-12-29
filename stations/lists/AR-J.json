@@ -1,0 +1,189 @@
+[
+ {
+  "stationuuid": "dbeddfcc-8c47-40fd-ac5f-fa6b50d990c5",
+  "name": "Radio Activa San Juan FM 88.7",
+  "url": "https://streaming.radiosenlinea.com.ar/9088/stream",
+  "url_resolved": "https://streaming.radiosenlinea.com.ar/9088/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dbeddfcc-8c47-40fd-ac5f-fa6b50d990c5-bee64a8861.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "177027de-6827-4641-bac5-6f7b0d5cb6cb",
+  "name": "Radio La Popu San Juan",
+  "url": "https://stream.arcast.tv:8443/popusanjuan/popusanjuan.stream/playlist.m3u8",
+  "url_resolved": "https://stream.arcast.tv:8443/popusanjuan/popusanjuan.stream/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/177027de-6827-4641-bac5-6f7b0d5cb6cb-50cd111f5e.png",
+  "tags": "",
+  "state": "San Juan",
+  "bitrate": 129,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "92f378d4-9a9b-44fb-81d1-a1c499b758e7",
+  "name": "Cristal 100.3",
+  "url": "https://streaming01.shockmedia.com.ar:10158/stream?icy=http",
+  "url_resolved": "https://streaming01.shockmedia.com.ar:10158/stream?icy=http",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/92f378d4-9a9b-44fb-81d1-a1c499b758e7-8b0389142c.png",
+  "tags": "",
+  "state": "San Juan",
+  "bitrate": 72,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "3686eafc-4fd4-4923-b98b-b9be1793ec21",
+  "name": "Chimbas FM",
+  "url": "https://streaming.radiosenlinea.com.ar:10814/",
+  "url_resolved": "https://streaming.radiosenlinea.com.ar:10814/",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "f0697ba0-a4cd-4235-bf98-ae397a85bd2e",
+  "name": "LRA 23 Radio Nacional San Juan",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad23",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad23",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f0697ba0-a4cd-4235-bf98-ae397a85bd2e-6ee82b4091.png",
+  "tags": "",
+  "state": "San Juan",
+  "bitrate": 39,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "5c1f7c2e-582c-4837-984f-0bd2a968d090",
+  "name": "LRA 51 Radio Nacional Jáchal",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad102",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad102",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5c1f7c2e-582c-4837-984f-0bd2a968d090-f1759ccce4.png",
+  "tags": "",
+  "state": "San Juan",
+  "bitrate": 42,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "ffb4076b-2563-48fa-8e3f-12e2fce507a6",
+  "name": "Pop Life 107.7",
+  "url": "http://streaming1.locucionar.com:14835/stream/;stream/1",
+  "url_resolved": "http://streaming1.locucionar.com:14835/stream/;stream/1",
+  "favicon": "",
+  "tags": "world",
+  "state": "San Juan",
+  "bitrate": 32,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "45ac8791-fae0-4f49-9584-7726efd70891",
+  "name": "Radio Santa Lucia",
+  "url": "https://streaming.radiosenlinea.com.ar/8516/stream",
+  "url_resolved": "https://streaming.radiosenlinea.com.ar/8516/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 56,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "11aa11b0-5190-436a-af4d-ccb74fa1d029",
+  "name": "Radio Santa Lucia 99.7 FM",
+  "url": "https://streaming.radiosenlinea.com.ar:10740/",
+  "url_resolved": "https://streaming.radiosenlinea.com.ar:10740/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/11aa11b0-5190-436a-af4d-ccb74fa1d029-8dad374992.png",
+  "tags": "",
+  "state": "San Juan",
+  "bitrate": 56,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "784e7073-055b-404c-bbc8-45db9ff826b1",
+  "name": "Lider 104.3",
+  "url": "https://stream.arcast.tv:8443/lidersanjuan/lidersanjuan.stream/playlist.m3u8",
+  "url_resolved": "https://stream.arcast.tv:8443/lidersanjuan/lidersanjuan.stream/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/784e7073-055b-404c-bbc8-45db9ff826b1-ad6585041e.png",
+  "tags": "world music",
+  "state": "San Juan",
+  "bitrate": 193,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "677472a0-3820-4642-8b2b-5792d4bdc1aa",
+  "name": "Radio Rock de San Juan",
+  "url": "https://host.serviceinfinito.com.ar:7002/;stream",
+  "url_resolved": "https://host.serviceinfinito.com.ar:7002/;stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/677472a0-3820-4642-8b2b-5792d4bdc1aa-2f14bbce57.png",
+  "tags": "",
+  "state": "San Juan",
+  "bitrate": 96,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "c001445e-6d68-4c70-8e8e-0ac35cd41816",
+  "name": "Radio Cadena Vida",
+  "url": "https://host.serviceinfinito.com.ar:7006/;stream/;stream/1",
+  "url_resolved": "https://host.serviceinfinito.com.ar:7006/;stream/;stream/1",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c001445e-6d68-4c70-8e8e-0ac35cd41816-424186132d.png",
+  "tags": "",
+  "state": "San Juan",
+  "bitrate": 128,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "4d09a173-60a3-40e2-9ea5-049a05279234",
+  "name": "RADIO 103.7 FM Horizonte",
+  "url": "https://radio.arcast.cloud:1060/stream",
+  "url_resolved": "https://radio.arcast.cloud:1060/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4d09a173-60a3-40e2-9ea5-049a05279234-70b8056a6b.png",
+  "tags": "",
+  "state": "San Juan",
+  "bitrate": 96,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "15eda849-fa77-4b25-b0f8-6e94279243c8",
+  "name": "FM Actitud 91.7",
+  "url": "https://streaming.hotmixradio.fr/hotmixradio-dance-128.mp3",
+  "url_resolved": "https://streaming.hotmixradio.fr/hotmixradio-dance-128.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/15eda849-fa77-4b25-b0f8-6e94279243c8-d978c1c196.png",
+  "tags": "",
+  "state": "San Juan",
+  "bitrate": 128,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "ac8c7455-dd8d-4e9a-a3b9-e1d73fc7a141",
+  "name": "Cosmos Fm",
+  "url": "http://s28.myradiostream.com:28240/listen.m4a",
+  "url_resolved": "http://s28.myradiostream.com:28240/listen.m4a",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ac8c7455-dd8d-4e9a-a3b9-e1d73fc7a141-340667646b.png",
+  "tags": "noticias",
+  "state": "San Juan",
+  "bitrate": 56,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "6dd01a3e-f3c4-4e9d-b8e5-9b8a89c83c0f",
+  "name": "Light FM 97.3 San Juan",
+  "url": "https://host.serviceinfinito.com.ar:7000/;stream",
+  "url_resolved": "https://host.serviceinfinito.com.ar:7000/;stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6dd01a3e-f3c4-4e9d-b8e5-9b8a89c83c0f-8ec247a9ed.png",
+  "tags": "",
+  "state": "San Juan",
+  "bitrate": 96,
+  "region": "AR-J"
+ },
+ {
+  "stationuuid": "64a3e08b-8e00-4a24-b69c-c4af71e21c89",
+  "name": "Radio Atómika",
+  "url": "https://streaming.radiosenlinea.com.ar:10672/",
+  "url_resolved": "https://streaming.radiosenlinea.com.ar:10672/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/64a3e08b-8e00-4a24-b69c-c4af71e21c89-ecc0e862e3.png",
+  "tags": "",
+  "state": "San Juan",
+  "bitrate": 48,
+  "region": "AR-J"
+ }
+]

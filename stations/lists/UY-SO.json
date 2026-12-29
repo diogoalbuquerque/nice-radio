@@ -1,0 +1,79 @@
+[
+ {
+  "stationuuid": "4df6c97d-4ebb-4192-b4ef-395094109a6f",
+  "name": "Radio Dolores",
+  "url": "https://streaming.criterioonline.com.ar/proxy/rdolores/stream.mp3",
+  "url_resolved": "https://streaming.criterioonline.com.ar/proxy/rdolores/stream.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 48,
+  "region": "UY-SO"
+ },
+ {
+  "stationuuid": "0311ada8-cb98-46e4-8af2-f7d0e0224119",
+  "name": "Radio Agraciada 1550 AM Mercedes",
+  "url": "http://emisiones.com.uy:8106/agr.mp3",
+  "url_resolved": "http://emisiones.com.uy:8106/agr.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-SO"
+ },
+ {
+  "stationuuid": "52090ff5-1971-4068-8702-c14f73ab8894",
+  "name": "Radio San Salvador 1580 AM Dolores",
+  "url": "https://server-usa2.radioseninternet.net:7038/stream",
+  "url_resolved": "https://server-usa2.radioseninternet.net:7038/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 320,
+  "region": "UY-SO"
+ },
+ {
+  "stationuuid": "81ce0a69-e5a3-40cb-93d9-d16e55097ee6",
+  "name": "FM Skorpio 89.7 Dolores",
+  "url": "https://server-usa2.radioseninternet.net:7023/stream",
+  "url_resolved": "https://server-usa2.radioseninternet.net:7023/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 320,
+  "region": "UY-SO"
+ },
+ {
+  "stationuuid": "5d337c74-4a01-446b-ba65-a6f0bd36a817",
+  "name": "Cronicas FM 94.9 Mercedes",
+  "url": "https://stm.gmpro.top:7096/stream",
+  "url_resolved": "https://stm.gmpro.top:7096/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-SO"
+ },
+ {
+  "stationuuid": "41d2964a-8319-4c7e-bd5e-b65c26e298ad",
+  "name": "Primavera FM 97.1 Mercedes",
+  "url": "https://radio-1.waugi.com:8010/radio.mp3",
+  "url_resolved": "https://radio-1.waugi.com:8010/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/41d2964a-8319-4c7e-bd5e-b65c26e298ad-f98af9defe.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "UY-SO"
+ },
+ {
+  "stationuuid": "1352b55f-a2e3-41c8-83ac-bbd9a21fb56e",
+  "name": "FM Galicia 100.3 Mercedes",
+  "url": "http://emisiones.com.uy:8105/sb",
+  "url_resolved": "http://emisiones.com.uy:8105/sb",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-SO"
+ }
+]

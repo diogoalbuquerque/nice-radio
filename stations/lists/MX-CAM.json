@@ -1,0 +1,123 @@
+[
+ {
+  "stationuuid": "3fea012d-437d-41f3-8b38-efe00f92c2b9",
+  "name": "Kiss FM (Campeche) - 101.9 FM - XHCAM-FM - Grupo SIPSE Radio - Campeche, Campeche",
+  "url": "https://cast4.my-control-panel.com/proxy/televis2/kisscampeche",
+  "url_resolved": "https://cast4.my-control-panel.com/proxy/televis2/kisscampeche",
+  "favicon": "",
+  "tags": "balada pop,campeche,campeche city,clásicos,clásicos en español e inglés,entretenimiento,español,grupo sipse,grupo sipse radio,kiss fm,kiss fm méxico,música en español e inglés,oldies,pop,sureste",
+  "state": "Campeche",
+  "bitrate": 96,
+  "region": "MX-CAM"
+ },
+ {
+  "stationuuid": "8ce62995-11e8-4f2a-a219-f621568f89eb",
+  "name": "La Ke Buena Campeche - 102.7 FM - XHAC-FM - NCS (Núcleo Comunicación del Sureste) - Campeche, CM",
+  "url": "https://sp2.servidorrprivado.com:10887/",
+  "url_resolved": "https://sp2.servidorrprivado.com:10887/",
+  "favicon": "",
+  "tags": "banda,campeche,grupera,la ke buena,mex,mexican music,musica mexicana,musica regional,musica tradicional mexicana,música popular mexicana,música regional,ncs,núcleo comunicación del sureste,radiópolis,regional,regional mexican,regional radio,traditional mexican music",
+  "state": "Campeche",
+  "bitrate": 128,
+  "region": "MX-CAM"
+ },
+ {
+  "stationuuid": "18d3508b-d8fc-4d44-9a7a-0d596a863236",
+  "name": "Exa FM Campeche - 100.3 FM - XHMI-FM - NCS (Núcleo Comunicación del Sureste) - Campeche, CM",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHMI_SC",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHMI_SC",
+  "favicon": "",
+  "tags": "campeche,exa,exa fm,juvenil,mex,mvs,mvs radio,ncs,núcleo comunicación del sureste,ponte exa,pop",
+  "state": "Campeche",
+  "bitrate": 128,
+  "region": "MX-CAM"
+ },
+ {
+  "stationuuid": "61b04bff-c814-4a32-a043-b08dc29abd37",
+  "name": "99.7 Exa FM (Ciudad del Carmen) - 99.7 FM - XHIT-FM - Radiorama - Ciudad del Carmen, Campeche",
+  "url": "https://ss1.audiorama.com.mx:6674/stream",
+  "url_resolved": "https://ss1.audiorama.com.mx:6674/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/61b04bff-c814-4a32-a043-b08dc29abd37-e20397d6a8.png",
+  "tags": "campeche,ciudad del carmen,combo,contemporary hits,contemporary hits radio,en todas partes,entretenimiento,español,exa,exa fm,juvenil,la estación exacta,la estación naranja,latin pop,mvs,mvs radio,música en español e inglés,ponte exa,pop,pop en español e inglés,pop rock,programas en vivo,radiorama,sureste,top,top 100,top 40,top charts,top hits,éxitos",
+  "state": "Campeche",
+  "bitrate": 128,
+  "region": "MX-CAM"
+ },
+ {
+  "stationuuid": "e3b88926-14a6-4229-adfb-b1ddf692ec32",
+  "name": "100.5 La Reverenda (Ciudad del Carmen) - 100.5 FM - XHBCC-FM - Corporativo Rivas - Ciudad del Carmen, Campeche",
+  "url": "https://s2.mexside.net:7162/;",
+  "url_resolved": "https://s2.mexside.net:7162/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e3b88926-14a6-4229-adfb-b1ddf692ec32-a2e4c3aef0.png",
+  "tags": "am,campeche,ciudad del carmen,combo,corporativo rivas,entretenimiento,español,mexican music,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,música tropical,regional,regional mexican,regional music,regional radio,sureste,traditional mexican music,tropical,tropical music",
+  "state": "Campeche",
+  "bitrate": 128,
+  "region": "MX-CAM"
+ },
+ {
+  "stationuuid": "56c97990-0837-4a86-ac6d-f5082ac81c2a",
+  "name": "Bandolera 92.3 FM",
+  "url": "https://ss1.audiorama.com.mx:6570/stream",
+  "url_resolved": "https://ss1.audiorama.com.mx:6570/stream",
+  "favicon": "",
+  "tags": "cumbia,entretenimiento,grupera,tropical,variety",
+  "state": "Campeche",
+  "bitrate": 96,
+  "region": "MX-CAM"
+ },
+ {
+  "stationuuid": "f14354dc-4393-4077-b75f-a96be59ed592",
+  "name": "93.1 Estéreo Vida (Ciudad del Carmen) - 93.1 FM - XHPEBS-FM - Ciudad del Carmen, Campeche",
+  "url": "https://stream.zeno.fm/5y45gqtbcchvv",
+  "url_resolved": "https://stream.zeno.fm/5y45gqtbcchvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f14354dc-4393-4077-b75f-a96be59ed592-8ce94a3647.png",
+  "tags": "campeche,ciudad del carmen,cristiana,español,gospel,música cristiana,música religiosa,programas grabados,religious,sureste",
+  "state": "Campeche",
+  "bitrate": 128,
+  "region": "MX-CAM"
+ },
+ {
+  "stationuuid": "16c888d6-cb07-41bb-bc5d-39b6bf9b68cd",
+  "name": "Globo (Ciudad del Carmen) - 101.3 FM - XHMAB-FM - Organización Radio Carmen - Ciudad del Carmen, Campeche",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHMABAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHMABAAC.aac",
+  "favicon": "",
+  "tags": "balada pop,campeche,ciudad del carmen,clásicos,clásicos en español e inglés,fm globo,globo,hits,jessie cervantes,música del recuerdo,música en español e inglés,música variada,pop,pop clásico,pop en inglés,pop rock,por el placer de vivir,retro",
+  "state": "Campeche",
+  "bitrate": 64,
+  "region": "MX-CAM"
+ },
+ {
+  "stationuuid": "f371fabb-4752-495c-92b8-4dd31df249cd",
+  "name": "Radio Fórmula (Campeche) - 97.3 FM - XHRAC-FM - NCS (Núcleo Comunicación del Sureste) - Campeche, Campeche",
+  "url": "https://sp2.servidorrprivado.com:10886/;",
+  "url_resolved": "https://sp2.servidorrprivado.com:10886/;",
+  "favicon": "",
+  "tags": "campeche,campeche city,hablada,información,information,informativa,local talk,música y noticias,ncs,news talk,noticias,noticias cortas,noticias en español,noticias locales,noticias nacionales e internacionales,noticias opinion,noticias y comentarios,núcleo comunicación del sureste,radio fórmula,radio fórmula primera cadena,radio hablada,talk,talk radio",
+  "state": "Campeche",
+  "bitrate": 128,
+  "region": "MX-CAM"
+ },
+ {
+  "stationuuid": "d76a41de-d59b-4734-b9ac-e802062035ec",
+  "name": " LA COMADRE 95.5 (Ciudad del Carmen) - 95.5 FM - XHPCAR-FM - Grupo SIPSE Radio - Ciudad del Carmen, Campeche",
+  "url": "https://cast4.my-control-panel.com/proxy/televis1/comadrecarmen",
+  "url_resolved": "https://cast4.my-control-panel.com/proxy/televis1/comadrecarmen",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d76a41de-d59b-4734-b9ac-e802062035ec-b35f97fa0b.png",
+  "tags": "campeche,ciudad del carmen,entretenimie,español,grupera,grupero,grupo sipse,grupo sipse radio,la comadre,mexican music,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,regional,regional mexican,regional music,sureste,traditional mexican music",
+  "state": "Campeche",
+  "bitrate": 128,
+  "region": "MX-CAM"
+ },
+ {
+  "stationuuid": "ff5c45c9-2aed-4cbf-af27-5d5ed532185f",
+  "name": "Voces Campeche",
+  "url": "https://streamingcwsradio30.com/8288/stream",
+  "url_resolved": "https://streamingcwsradio30.com/8288/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "MX-CAM"
+ }
+]

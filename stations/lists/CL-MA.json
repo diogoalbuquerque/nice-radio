@@ -1,0 +1,57 @@
+[
+ {
+  "stationuuid": "8f40e6d6-fe3d-427e-8dcb-1e66bf69a7a6",
+  "name": "Radio Presidente Ibanez",
+  "url": "https://ibanez.servercl.com:8000/ibanez",
+  "url_resolved": "https://ibanez.servercl.com:8000/ibanez",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "CL-MA"
+ },
+ {
+  "stationuuid": "493a2273-f1de-4170-ae72-b94616792219",
+  "name": "Blaster radio",
+  "url": "https://stream2.mcvhost.com/blaster/",
+  "url_resolved": "https://stream2.mcvhost.com/blaster/",
+  "favicon": "",
+  "tags": "vari",
+  "state": "Magallanes",
+  "bitrate": 128,
+  "region": "CL-MA"
+ },
+ {
+  "stationuuid": "554d9077-4808-4ff8-8fd2-dc4546b84863",
+  "name": "Digital 99.1 FM - PUNTA ARENAS",
+  "url": "https://radio.digitalfm.cl:8000/ptaarenas",
+  "url_resolved": "https://radio.digitalfm.cl:8000/ptaarenas",
+  "favicon": "",
+  "tags": "entretenimiento,hits,pop",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-MA"
+ },
+ {
+  "stationuuid": "d7f56349-3868-11e8-bb9b-52543be04c81",
+  "name": "Carnaval Punta Arenas",
+  "url": "http://sonando.us.digitalproserver.com/carnaval_puntaarenas.aac",
+  "url_resolved": "http://sonando.us.digitalproserver.com/carnaval_puntaarenas.aac",
+  "favicon": "",
+  "tags": "",
+  "state": "Magallanes",
+  "bitrate": 128,
+  "region": "CL-MA"
+ },
+ {
+  "stationuuid": "3b954cd8-2d7b-4a51-9979-81c9b174a776",
+  "name": "CyberNation Radio",
+  "url": "https://stream.zeno.fm/lcj8aoodegouv",
+  "url_resolved": "https://stream.zeno.fm/lcj8aoodegouv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3b954cd8-2d7b-4a51-9979-81c9b174a776-c7bcd5d024.png",
+  "tags": "",
+  "state": "Magallanes",
+  "bitrate": 128,
+  "region": "CL-MA"
+ }
+]

@@ -10,22 +10,22 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "c064c241-a2c2-4dd9-b889-b292535397fe",
-  "name": "Rádio Studio Flashback",
-  "url": "https://stream-163.zeno.fm/6gv76f1xruquv?zs=SvdWy-tsTtCXPZ9IZC0ASA",
-  "url_resolved": "https://stream-163.zeno.fm/6gv76f1xruquv?zs=SvdWy-tsTtCXPZ9IZC0ASA",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c064c241-a2c2-4dd9-b889-b292535397fe-1e303daaee.png",
-  "tags": "1970s,1980s,1990s,2000s,adult contemporary,adult hits,classic hits,classic rock,classics,flashback,love songs,new classics,oldies,pop,romantic",
-  "state": "Minas Gerais",
-  "bitrate": 128
- },
- {
   "stationuuid": "c4e68be4-9014-4b1f-b29f-2ceeefb665b4",
   "name": "Rádio Ziggy - Raiz (MP3)",
   "url": "http://stream.zeno.fm/pyt8f8z5gd0uv",
   "url_resolved": "http://stream.zeno.fm/pyt8f8z5gd0uv",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c4e68be4-9014-4b1f-b29f-2ceeefb665b4-1d061c4d5b.png",
   "tags": "sertaneja",
+  "state": "Minas Gerais",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "c064c241-a2c2-4dd9-b889-b292535397fe",
+  "name": "Rádio Studio Flashback",
+  "url": "https://stream-163.zeno.fm/6gv76f1xruquv?zs=SvdWy-tsTtCXPZ9IZC0ASA",
+  "url_resolved": "https://stream-163.zeno.fm/6gv76f1xruquv?zs=SvdWy-tsTtCXPZ9IZC0ASA",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c064c241-a2c2-4dd9-b889-b292535397fe-1e303daaee.png",
+  "tags": "1970s,1980s,1990s,2000s,adult contemporary,adult hits,classic hits,classic rock,classics,flashback,love songs,new classics,oldies,pop,romantic",
   "state": "Minas Gerais",
   "bitrate": 128
  },
@@ -50,6 +50,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "691356b0-9319-4400-8ee8-1c3698201c14",
+  "name": "Rádio Youtube",
+  "url": "https://stream.zeno.fm/ye9x2rd5huhvv",
+  "url_resolved": "https://stream.zeno.fm/ye9x2rd5huhvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/691356b0-9319-4400-8ee8-1c3698201c14-54ba62519b.png",
+  "tags": "eclética",
+  "state": "Minas Gerais",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "b0d6222c-8bf8-4fe9-8666-e4b66f7a9057",
   "name": "Rádio Café Viola",
   "url": "https://stm6.xcast.com.br:9328/;?1685284162874",
@@ -68,6 +78,16 @@
   "tags": "rock",
   "state": "Minas Gerais",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "d0823979-3e98-4d12-a5f6-3a995ec0e52f",
+  "name": "Conquista FM 97,7 Sertaneja",
+  "url": "https://rrdns-megasistema.webnow.com.br/conquista.mp3",
+  "url_resolved": "https://rrdns-megasistema.webnow.com.br/conquista.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d0823979-3e98-4d12-a5f6-3a995ec0e52f-e939d0aac1.png",
+  "tags": "country,sertanejo",
+  "state": "Minas Gerais",
+  "bitrate": 96
  },
  {
   "stationuuid": "ff190f46-3e85-40bc-9173-720e8e211fb1",
@@ -90,26 +110,6 @@
   "bitrate": 192
  },
  {
-  "stationuuid": "691356b0-9319-4400-8ee8-1c3698201c14",
-  "name": "Rádio Youtube",
-  "url": "https://stream.zeno.fm/ye9x2rd5huhvv",
-  "url_resolved": "https://stream.zeno.fm/ye9x2rd5huhvv",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/691356b0-9319-4400-8ee8-1c3698201c14-54ba62519b.png",
-  "tags": "eclética",
-  "state": "Minas Gerais",
-  "bitrate": 128
- },
- {
-  "stationuuid": "d0823979-3e98-4d12-a5f6-3a995ec0e52f",
-  "name": "Conquista FM 97,7 Sertaneja",
-  "url": "https://rrdns-megasistema.webnow.com.br/conquista.mp3",
-  "url_resolved": "https://rrdns-megasistema.webnow.com.br/conquista.mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d0823979-3e98-4d12-a5f6-3a995ec0e52f-e939d0aac1.png",
-  "tags": "country,sertanejo",
-  "state": "Minas Gerais",
-  "bitrate": 96
- },
- {
   "stationuuid": "4c51a2e0-b7b5-45bd-ba54-6ec2ec9743f4",
   "name": "VIOLA VIVA CAIPIRA",
   "url": "https://centova.euroti.com.br:20055/stream",
@@ -128,6 +128,26 @@
   "tags": "",
   "state": "Minas Gerais",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "7379f99a-0f90-44a2-9f3c-fcc8fd9687a3",
+  "name": "BandNews FM Belo Horizonte",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_BHAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_BHAAC.aac",
+  "favicon": "",
+  "tags": "news,sports,talk",
+  "state": "Minas Gerais",
+  "bitrate": 64
+ },
+ {
+  "stationuuid": "beae34f5-a369-4dc9-99ae-a419313c601c",
+  "name": "93.3 FM (Barbacena)",
+  "url": "https://sws.onradio.biz/8126/stream?1746145643130",
+  "url_resolved": "https://sws.onradio.biz/8126/stream?1746145643130",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/beae34f5-a369-4dc9-99ae-a419313c601c-5aeeb9f5db.png",
+  "tags": "mpb,noticias",
+  "state": "Minas Gerais",
+  "bitrate": 128
  },
  {
   "stationuuid": "3998f9ae-ed80-4319-8109-0acb29efb256",
@@ -170,22 +190,12 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "7379f99a-0f90-44a2-9f3c-fcc8fd9687a3",
-  "name": "BandNews FM Belo Horizonte",
-  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_BHAAC.aac",
-  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_BHAAC.aac",
-  "favicon": "",
-  "tags": "news,sports,talk",
-  "state": "Minas Gerais",
-  "bitrate": 64
- },
- {
-  "stationuuid": "beae34f5-a369-4dc9-99ae-a419313c601c",
-  "name": "93.3 FM (Barbacena)",
-  "url": "https://sws.onradio.biz/8126/stream?1746145643130",
-  "url_resolved": "https://sws.onradio.biz/8126/stream?1746145643130",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/beae34f5-a369-4dc9-99ae-a419313c601c-5aeeb9f5db.png",
-  "tags": "mpb,noticias",
+  "stationuuid": "fbc8a547-2764-4b35-a3cb-4b9ea2ffab1f",
+  "name": "Antena 1 FM 91.3 MHz / Juiz de Fora - MG",
+  "url": "https://stream02.ouveai.com.br:7017/stream",
+  "url_resolved": "https://stream02.ouveai.com.br:7017/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fbc8a547-2764-4b35-a3cb-4b9ea2ffab1f-c2e58605b8.png",
+  "tags": "soft adult contemporary,soft rock",
   "state": "Minas Gerais",
   "bitrate": 128
  },
@@ -667,7 +677,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/404a9287-ea1b-43e6-991b-786ed0ba6868-8ec1d9f7ce.png",
   "tags": "gospel",
   "state": "Minas Gerais",
-  "bitrate": 48
+  "bitrate": 0
  },
  {
   "stationuuid": "78564b62-70ec-4586-9faf-a288b0fba7bb",
@@ -806,16 +816,6 @@
   "url_resolved": "http://stm4.voxhd.com.br:7842/;",
   "favicon": "",
   "tags": "",
-  "state": "Minas Gerais",
-  "bitrate": 128
- },
- {
-  "stationuuid": "fbc8a547-2764-4b35-a3cb-4b9ea2ffab1f",
-  "name": "Antena 1 FM 91.3 MHz / Juiz de Fora - MG",
-  "url": "https://stream02.ouveai.com.br:7017/stream",
-  "url_resolved": "https://stream02.ouveai.com.br:7017/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fbc8a547-2764-4b35-a3cb-4b9ea2ffab1f-c2e58605b8.png",
-  "tags": "soft adult contemporary,soft rock",
   "state": "Minas Gerais",
   "bitrate": 128
  },

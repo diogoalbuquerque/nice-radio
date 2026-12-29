@@ -1,0 +1,233 @@
+[
+ {
+  "stationuuid": "ed5924eb-6e38-429b-83a9-794d93c1785e",
+  "name": "Radio Chiapas 93.9 FM Tuxtla Gutiérrez",
+  "url": "http://streamingcwsradio10.com:9340/;",
+  "url_resolved": "http://streamingcwsradio10.com:9340/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ed5924eb-6e38-429b-83a9-794d93c1785e-b1de0769a7.png",
+  "tags": "chiapas,cultural,gobierno del estado de chiapas,pública,radio chiapas,radio pública,tuxtla gutiérrez,variedad",
+  "state": "Chiapas",
+  "bitrate": 192,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "56b9da5d-3f0d-49d4-8a41-4d4885c887e5",
+  "name": " W RADIO 1000 (Tapachula) - 1000 AM - XETAC-AM - Grupo Radio Cañón - Tapachula, Chiapas",
+  "url": "https://streaming.servicioswebmx.com/8248/stream",
+  "url_resolved": "https://streaming.servicioswebmx.com/8248/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/56b9da5d-3f0d-49d4-8a41-4d4885c887e5-88161979ed.png",
+  "tags": "am,chiapas,clásicos en inglés,combo,deportes,entretenimiento,entrevistas,español,grupo radio cañón,hablada,informativa,informativo ntr,música en inglés,música y noticias,news,news talk,news talk music,noticias,noticias en español,noticias nacionales e internacionales,noticias y comentarios,noticias y deportes,noticias y música,ntr medios de comunicación,pop,pop en inglés,radio hablada,radiópolis,sports,star group,star radio,tapachula,w radio",
+  "state": "Chiapas",
+  "bitrate": 128,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "9ab83bc4-312d-43c7-91ce-a932aa401d68",
+  "name": "La Ke Buena Comitán - 92.5 FM - XHFRT-FM - Radio Cañón / NTR Medios de Comunicación - Comitán, Chiapas",
+  "url": "https://streaming.servicioswebmx.com/8240/stream",
+  "url_resolved": "https://streaming.servicioswebmx.com/8240/stream",
+  "favicon": "",
+  "tags": "banda,chiapas,comitán,entretenimiento,español,grupera,grupero,grupo radio cañón,la ke buena,mexican music,música mexicana,música popular mexicana,música regional,música tradicional mexicana,ntr medios de comunicación,radiópolis,regional,regional mexican,regional music,regional radio,star radio,sureste,traditional mexican music",
+  "state": "Chiapas",
+  "bitrate": 112,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "305c17bf-5c61-4f5f-85c8-88ff20d52a88",
+  "name": "98.5 Exa FM (Tuxtla) - 98.5 FM - XHCQ-FM - Valanci Media Group - Tuxtla Gutiérrez, Chiapas",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHCQ.mp3",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHCQ.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/305c17bf-5c61-4f5f-85c8-88ff20d52a88-dc1c237061.png",
+  "tags": "chiapas,entretenimiento,español,exa,exa fm,grupo radio digital,juvenil,la estación exacta,la estación naranja,mvs,mvs radio,música en español e inglés,música y noticias,ponte exa,pop,pop en español e inglés,pop rock,programas en vivo,programas grabados,sureste,tuxtla,tuxtla gutiérrez,valanci media group,youth,youth programming",
+  "state": "Chiapas",
+  "bitrate": 128,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "c2818ca4-9c2c-425b-85be-55e978e688cf",
+  "name": "LOS40 Comitán - 95.7 FM - XHCTS-FM - Radio Cañón / NTR Medios de Comunicación - Comitán, Chiapas",
+  "url": "https://streaming.servicioswebmx.com/8242/stream",
+  "url_resolved": "https://streaming.servicioswebmx.com/8242/stream",
+  "favicon": "",
+  "tags": "chiapas,comitán,contemporary hits,contemporary hits radio,entretenimiento,español,grupo radio cañón,juvenil,latin pop,los40,música en español e inglés,música variada,ntr medios de comunicación,pop,pop en español e inglés,pop rock,radiópolis,star radio,sureste,top,top 100,top 40,top charts,top hits",
+  "state": "Chiapas",
+  "bitrate": 112,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "881222cd-2195-407a-b087-3ec0f6170989",
+  "name": "Radio IMER (Comitán) - 107.9 FM / 540 AM - XHEMIT-FM / XEMIT-AM - IMER - Comitán, CS",
+  "url": "https://s2.mexside.net/8050/stream",
+  "url_resolved": "https://s2.mexside.net/8050/stream",
+  "favicon": "",
+  "tags": "am,bachata,balada,balada en español,balada pop,baladas,baladas en español,bolero,boleros,chiapas,comitán,cumbia,cumbias,español,grupera,grupero,imer,instituto mexicano de la radio,jazz,latin  salsa kumbia  merenge  reggaeton,latin salsa,marimba,merengue,merengue bachata,mex,musica regional,música en español,música regional,pop en ingles,pop en inglés,pop rock,radio imer,ranchera,rancheras,regional,regional mexican,regional music,regional radio,rock en ingles,salsa,salsas",
+  "state": "Chiapas",
+  "bitrate": 64,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "2e9c29b9-ce10-4d37-baef-696a77d17a64",
+  "name": " JOYA 101.7 (Tuxtla) - 101.7 FM - XHVV-FM - Valanci Media Group - Tuxtla Gutiérrez, Chiapas",
+  "url": "https://stream.zeno.fm/extbc8p9na0uv",
+  "url_resolved": "https://stream.zeno.fm/extbc8p9na0uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2e9c29b9-ce10-4d37-baef-696a77d17a64-1ae8f080b1.png",
+  "tags": "balada pop,chiapas,entretenimiento,español,grupo radio digital,joya,música en español,pop,pop en español,pop rock,tuxtla,tuxtla gutiérrez,valanci media group",
+  "state": "Chiapas",
+  "bitrate": 80,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "75f92f06-fe3a-41ff-a784-f901914534fc",
+  "name": "Extremo Grupero (Villaflores) - 103.9 FM - XHVF-FM - Radio Núcleo - Villaflores, CS",
+  "url": "http://s4.mexside.net:2044/;stream.nsv",
+  "url_resolved": "http://s4.mexside.net:2044/;stream.nsv",
+  "favicon": "",
+  "tags": "chiapas,extremo,extremo fm,mex,musica variada,música en español,música variada,radio núcleo,sureste,variedad,villaflores",
+  "state": "Chiapas",
+  "bitrate": 96,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "f4e9cb7c-a833-4f3a-a1c1-106ca6bf799a",
+  "name": "LOS40 Tapachula - 99.5 FM - XHEZZZ-FM- Radio Núcleo - Tapachula, Chiapas",
+  "url": "https://stream.freepi.io/8300/live",
+  "url_resolved": "https://stream.freepi.io/8300/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f4e9cb7c-a833-4f3a-a1c1-106ca6bf799a-8b34633632.png",
+  "tags": "chiapas,contemporary hits,contemporary hits radio,entretenimiento,español,juvenil,los40,música en español e inglés,pop,pop en español e inglés,pop rock,radio núcleo,radiópolis,sureste,tapachula,top 40,top hits",
+  "state": "Chiapas",
+  "bitrate": 128,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "398c13be-6890-40e3-ab11-212c0aba4931",
+  "name": "LOS40 Tuxtla 96.1",
+  "url": "https://stream.freepi.io/8308/live",
+  "url_resolved": "https://stream.freepi.io/8308/live",
+  "favicon": "",
+  "tags": "los40,radio núcleo,radiópolis,sureste",
+  "state": "",
+  "bitrate": 128,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "f917d8a6-ebff-449f-bd02-49c313d26bf0",
+  "name": "UNICACH Radio",
+  "url": "https://radiounicach.dynns.com:9000/",
+  "url_resolved": "https://radiounicach.dynns.com:9000/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f917d8a6-ebff-449f-bd02-49c313d26bf0-e2a4dce3ee.png",
+  "tags": "",
+  "state": "Chiapas",
+  "bitrate": 128,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "fc73f552-1e84-44a7-b21b-efee21634f61",
+  "name": "Radio Zoque 105.9 FM",
+  "url": "https://stream.zeno.fm/dazhxtdx64avv",
+  "url_resolved": "https://stream.zeno.fm/dazhxtdx64avv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fc73f552-1e84-44a7-b21b-efee21634f61-248afda0e6.png",
+  "tags": "",
+  "state": "Chiapas",
+  "bitrate": 128,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "c5d71e6b-8dfc-4641-91d2-917b7649bf05",
+  "name": " BELLA MÚSICA 93.1 (Tuxtla) - 93.1 FM - XHREZ-FM - Valanci Media Group - Tuxtla Gutiérrez, Chiapas",
+  "url": "https://stream.zeno.fm/ayrbxv13gd0uv",
+  "url_resolved": "https://stream.zeno.fm/ayrbxv13gd0uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c5d71e6b-8dfc-4641-91d2-917b7649bf05-081805c929.png",
+  "tags": "balada,balada pop,balada romántica,baladas,baladas en español e inglés,bella música,chiapas,concesión social,entretenimiento,español,grupo radio digital,música del recuerdo,música en español e inglés,música romántica,música variada,non-commercial,pop en español e inglés,romantic,romantic music,romántica,románticas,social,sureste,valanci media group",
+  "state": "Chiapas",
+  "bitrate": 64,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "8ccd7d6a-1060-455d-be76-a77c93ea6a18",
+  "name": "La KeBuena Tuxtla 100.1 FM ",
+  "url": "https://stream.freepi.io/8306/live",
+  "url_resolved": "https://stream.freepi.io/8306/live",
+  "favicon": "",
+  "tags": "la ke buena,radio núcleo,radiópolis",
+  "state": "",
+  "bitrate": 128,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "1267a08d-66b9-4b9b-8700-8090358ebdc1",
+  "name": "100.7 La Poderosa (Tonalá) - 100.7 FM - XHCCAJ-FM - Grupo Radio Comunicación - Tonalá, Chiapas",
+  "url": "https://stream.freepi.io:8100/stream",
+  "url_resolved": "https://stream.freepi.io:8100/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1267a08d-66b9-4b9b-8700-8090358ebdc1-78c63f2d3a.png",
+  "tags": "chiapas,entretenimiento,español,grupo radio comunicación,la poderosa,mexican music,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,radiorama,regional,regional mexican,regional music,tonalá,traditional mexican music",
+  "state": "Chiapas",
+  "bitrate": 80,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "a850109e-ed44-4167-bcff-c6b654cb9571",
+  "name": "101.5 Boom FM (Comitán) - 101.5 FM - XHPCOM-FM - Cadena Boom FM - Comitán, Chiapas",
+  "url": "https://stream.freepi.io:8200/stream",
+  "url_resolved": "https://stream.freepi.io:8200/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a850109e-ed44-4167-bcff-c6b654cb9571-2be795d085.png",
+  "tags": "boom fm,chiapas,comitán,entretenimiento,español,mexican music,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,música variada,programas en vivo,regional,regional mexican,regional music,regional radio,sureste,traditional mexican music",
+  "state": "Chiapas",
+  "bitrate": 96,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "32808b8c-c49a-42b5-9433-a6bab5a66700",
+  "name": "91.5 Boom FM (Cintalapa) - 91.5 FM - XHCCAG-FM - Cadena Boom FM - Cintalapa, Chiapas",
+  "url": "https://stream.freepi.io:8202/stream",
+  "url_resolved": "https://stream.freepi.io:8202/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/32808b8c-c49a-42b5-9433-a6bab5a66700-57aedc171e.png",
+  "tags": "boom fm,chiapas,cintalapa,entretenimiento,español,local,local radio,mexican music,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,música variada,programas en vivo,radio local,regional,regional mexican,regional music,regional radio,sureste,traditional mexican music",
+  "state": "Chiapas",
+  "bitrate": 96,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "f7a9febb-4ab4-4b6a-af44-6678f6429f14",
+  "name": " RA, LA ESTACIÓN DE JOVEL 760 (San Cristóbal de las Casas) - 760 AM - XERA-AM - Sistema Chiapaneco de Radio, Televisión y Cinematografía - San Cristóbal de las Casas, Chiapas",
+  "url": "http://streamingcwsradio10.com:9338/stream",
+  "url_resolved": "http://streamingcwsradio10.com:9338/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f7a9febb-4ab4-4b6a-af44-6678f6429f14-79c13ccef5.png",
+  "tags": "am,chiapas,concesión pública,entretenimiento,español,gobierno del estado de chiapas,local,local information,local radio,música en español,noticias locales,programas en vivo,programas grabados,public,public radio,public service,pública,ra la estación de jovel,radio chiapas,radio pública,san cristóbal de las casas,sistema chiapaneco de radio,sureste,televisión y cinematografía",
+  "state": "Chiapas",
+  "bitrate": 48,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "0f192dbb-f36a-428c-b81c-ffbaf3334420",
+  "name": "Suprema Radio XHWM 95.3",
+  "url": "https://streamingcwsradio30.com:7074/;",
+  "url_resolved": "https://streamingcwsradio30.com:7074/;",
+  "favicon": "",
+  "tags": "música variada,noticias",
+  "state": "Chiapas",
+  "bitrate": 256,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "ff37a23b-7774-43d3-a0af-dc55d3243d02",
+  "name": "106.7 Bella Música (Tapachula) - 106.7 FM - XHTPC-FM - Valanci Media Group - Tapachula, Chiapas",
+  "url": "https://stream.zeno.fm/scdv0t33gd0uv",
+  "url_resolved": "https://stream.zeno.fm/scdv0t33gd0uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ff37a23b-7774-43d3-a0af-dc55d3243d02-341e6a5b17.png",
+  "tags": "balada,balada en español,balada pop,balada romántica,baladas,baladas en español,bella música,chiapas,concesión social,entretenimiento,español,grupo radio digital,música del recuerdo,música en español,música romántica,música variada,non-commercial,romantic,romantic music,romántica,románticas,social,sureste,tapachula,valanci media group",
+  "state": "Chiapas",
+  "bitrate": 72,
+  "region": "MX-CHP"
+ },
+ {
+  "stationuuid": "e661e724-f512-4e67-93d6-4a67bd080df3",
+  "name": "La Poderosa (Tuxtla) - 91.1 FM - XHIO-FM - Grupo As Comunicación - Tuxtla Gutiérrez, Chiapas",
+  "url": "https://stream.zeno.fm/koab0etmslzvv",
+  "url_resolved": "https://stream.zeno.fm/koab0etmslzvv",
+  "favicon": "",
+  "tags": "chiapas,entretenimiento,español,grupo as,la poderosa,mexican music,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,regional,regional mexican,regional music,regional radio,sureste,traditional mexican music,tuxtla,tuxtla gutiérrez",
+  "state": "Chiapas",
+  "bitrate": 128,
+  "region": "MX-CHP"
+ }
+]

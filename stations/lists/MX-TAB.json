@@ -1,0 +1,233 @@
+[
+ {
+  "stationuuid": "cdaf9780-0b5c-4ed7-ad78-3735a0f892a7",
+  "name": " LA KEBUENA 89.3 (Villahermosa) - 89.3 FM - XHQQQ-FM - Radio Núcleo - Villahermosa, Tabasco",
+  "url": "https://stream.freepi.io:8328/live",
+  "url_resolved": "https://stream.freepi.io:8328/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cdaf9780-0b5c-4ed7-ad78-3735a0f892a7-76cc974f1f.png",
+  "tags": "banda,entretenimiento,español,grupera,grupero,la ke buena,mexican music,música en español,música mexicana,música popular mexicana,radio núcleo,radiópolis,regional mexican,sureste,tabasco,villahermosa",
+  "state": "Tabasco",
+  "bitrate": 128,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "89929579-3d7c-46bb-9a47-032bed16d7ae",
+  "name": "La Grande de Tabasco (Villahermosa) - 89.7 FM - XHVX-FM - Grupo VX - Villahermosa, TB",
+  "url": "http://radio.golsystems.com.mx:8202/",
+  "url_resolved": "http://radio.golsystems.com.mx:8202/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/89929579-3d7c-46bb-9a47-032bed16d7ae-a5bdf6899b.png",
+  "tags": "grupera,grupero,grupo vx,hablada,latin pop,mex,musica latina,musica latinoamericana,musica mexicana,musica regional,musica tradicional mexicana,música en español,música popular mexicana,música regional,música variada,radio hablada,regional mexican,tab,tabasco,villahermosa",
+  "state": "Tabasco",
+  "bitrate": 64,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "2a34f813-cb3a-4d14-b541-83545b3f0973",
+  "name": " LOS40 101.5 (Villahermosa) - 101.5 FM - XHEPAR - Radio Núcleo - Villahermosa, Tabasco",
+  "url": "https://stream.freepi.io/8326/live",
+  "url_resolved": "https://stream.freepi.io/8326/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2a34f813-cb3a-4d14-b541-83545b3f0973-b68c4fedd5.png",
+  "tags": "contemporary hits radio,el brinquito de la noche,entretenimiento,español,juvenil,los40,música en español e inglés,nos agarró la mañana,pop,pop en español e inglés,pop rock,radiópolis,spanish contemporary hits,sureste,tabasco,top 40,top hits,vhsa,villahermosa",
+  "state": "Tabasco",
+  "bitrate": 128,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "b0fe1778-613e-4c56-b696-7cc44f4543eb",
+  "name": "Radio Futurama (Villahermosa) - 93.7 FM - XHZQ-FM - Villahermosa, Tabasco",
+  "url": "https://stream-141.zeno.fm/avwcs52dbchvv",
+  "url_resolved": "https://stream-141.zeno.fm/avwcs52dbchvv",
+  "favicon": "",
+  "tags": "entretenimiento,español,música en español,pop,sureste,tabasco,villahermosa",
+  "state": "Tabasco",
+  "bitrate": 128,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "90aa34b9-a333-45a7-b82a-e321604d7812",
+  "name": " RADIO UJAT 96.1 (Villahermosa) - 96.1 FM - XHUJAT-FM - UJAT (Universidad Juárez Autónoma de Tabasco) - Villahermosa, Tabasco",
+  "url": "https://streamingcwsradio30.com/8212/stream",
+  "url_resolved": "https://streamingcwsradio30.com/8212/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/90aa34b9-a333-45a7-b82a-e321604d7812-e5c5fbd7cf.png",
+  "tags": "concesión pública,entretenimiento,español,la hora nacional,local,local programming,local radio,música variada,música y noticias,noticias locales,noticias y comentarios,noticias y música,pública,radio pública,radio ujat,radio universitaria,servicio público,sureste,tabasco,university radio,vhsa,villahermosa",
+  "state": "Tabasco",
+  "bitrate": 320,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "676e3848-76a2-4939-bb94-541e356afdfe",
+  "name": " La Rancherita 99.1 (Villahermosa) - 99.1 FM - XHVHT-FM - Grupo AS Comunicación - Villahermosa, Tabasco",
+  "url": "https://stream-150.zeno.fm/hhorff0ftxguv",
+  "url_resolved": "https://stream-150.zeno.fm/hhorff0ftxguv",
+  "favicon": "",
+  "tags": "entretenimiento,español,grupo as,la rancherita,mexican music,música del recuerdo,música en español,música mexicana,música regional,música y noticias,ranchera,rancheras,regional,regional mexican,regional music,sureste,tabasco,traditional mexican music,villahermosa",
+  "state": "Tabasco",
+  "bitrate": 96,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "d11aa4d7-d103-47a4-bc56-a1b09a508572",
+  "name": "Titán (Villahermosa) - 106.3 FM - XHRVI-FM - PubliLu Medios - Villahermosa, Tabasco",
+  "url": "http://master.shoutcast.com:8000/titan-fm-106-3",
+  "url_resolved": "http://master.shoutcast.com:8000/titan-fm-106-3",
+  "favicon": "",
+  "tags": "banda,banda norteña,entretenimiento,español,grupera,grupero,mexican music,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,norteña,regional,regional mexican,regional music,sureste,traditional mexican music",
+  "state": "Tabasco",
+  "bitrate": 128,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "4f6f14e8-4462-4445-b770-df56afabae80",
+  "name": "La Radio de Tabasco 1230 AM",
+  "url": "http://streamingcwsradio30.com:8264/",
+  "url_resolved": "http://streamingcwsradio30.com:8264/",
+  "favicon": "",
+  "tags": "boleros,musica tropical,noticias locales,regional mexican",
+  "state": "Tabasco",
+  "bitrate": 128,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "c9168ef4-c0f9-40a9-a139-111eabafeaae",
+  "name": "Mega 94.9 FM",
+  "url": "http://streamingcwsradio30.com:8262/",
+  "url_resolved": "http://streamingcwsradio30.com:8262/",
+  "favicon": "",
+  "tags": "latin music,pop",
+  "state": "Tabasco",
+  "bitrate": 128,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "e2f8ccf2-5d6b-49e9-8667-e89c8195a4cf",
+  "name": "90.9 Tabasco Hoy Radio (Villahermosa) - 90.9 FM - XHJAP-FM - Grupo Cantón Radio - Villahermosa, Tabasco",
+  "url": "https://s34.myradiostream.com:16810/listen.mp3",
+  "url_resolved": "https://s34.myradiostream.com:16810/listen.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e2f8ccf2-5d6b-49e9-8667-e89c8195a4cf-f6e3bc9dd8.png",
+  "tags": "entretenimiento,español,grupo cantón radio,la hora nacional,música en español,música tropical,música y noticias,noticias locales,noticias y música,programas en vivo,radio local,regional radio,tabasco,tabasco hoy radio,tropical,tropical music,vhsa,villahermosa",
+  "state": "Tabasco",
+  "bitrate": 128,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "808f4e82-0af4-41bf-925b-07fd95f78833",
+  "name": " RADIO CAÑÓN 96.5 (Villahermosa) - 96.5 FM - XHOP-FM - Grupo Radio Cañón - Villahermosa, Tabasco",
+  "url": "https://streaming.servicioswebmx.com/8298/stream",
+  "url_resolved": "https://streaming.servicioswebmx.com/8298/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/808f4e82-0af4-41bf-925b-07fd95f78833-79e0f117de.png",
+  "tags": "balada pop,entretenimiento,español,grupo radio cañón,latin pop,música del recuerdo,música en español,pop,pop rock,radio cañón,sureste,tabasco,villahermosa",
+  "state": "Tabasco",
+  "bitrate": 128,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "83220405-1be2-441a-bf00-9d8b4b61c207",
+  "name": "Radio Fórmula (Tabasco) - 94.1 FM - XHHGR-FM - Grupo Fórmula - Villahermosa, TB",
+  "url": "http://stream.radiojar.com/ft4qrfff3p8uv",
+  "url_resolved": "http://stream.radiojar.com/ft4qrfff3p8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/83220405-1be2-441a-bf00-9d8b4b61c207-621ec0f6d5.png",
+  "tags": "entretenimiento,grupo fórmula,hablada,mex,news talk,radio fórmula,radio fórmula primera cadena,radio hablada,sports talk,tab,tabasco,talk,talk & speech,talk radio,talk show,trión nights,trión weekend,vhsa,villa,villahermosa",
+  "state": "Tabasco",
+  "bitrate": 0,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "4e870cb2-92f1-46de-984e-0c7a9fec7ff1",
+  "name": " XEVA 91.7 (Villahermosa) - 91.7 FM - XHVA-FM - Grupo Pazos - Villahermosa, Tabasco",
+  "url": "https://sg.centrocibernetico.com/xevavillahermosa",
+  "url_resolved": "https://sg.centrocibernetico.com/xevavillahermosa",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4e870cb2-92f1-46de-984e-0c7a9fec7ff1-e5cc3a4d4d.png",
+  "tags": "entretenimiento,español,grupo pazos,información,information,informativa,local,local information,local news,música en español,música y noticias,noticias,noticias en español,noticias locales,noticias nacionales e internacionales,noticias y comentarios,noticias y deportes,noticieros,sureste,tabasco,villahermosa,xeu,xeva",
+  "state": "Tabasco",
+  "bitrate": 128,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "a81c2ccd-04ba-467c-aaeb-23fe400301bd",
+  "name": " VOX Radio Hits (Villahermosa) - 97.3 FM - XHVB-FM - Radio Núcleo - Villahermosa, Tabasco",
+  "url": "https://stream.freepi.io/8330/live",
+  "url_resolved": "https://stream.freepi.io/8330/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a81c2ccd-04ba-467c-aaeb-23fe400301bd-bdc82fb5da.png",
+  "tags": "entretenimiento,español,hits,música del recuerdo,música en español e inglés,pop,pop en español e inglés,pop rock,radio núcleo,radiópolis,sureste,tabasco,villahermosa,vox,vox fm,vox radio hits",
+  "state": "Tabasco",
+  "bitrate": 128,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "1a63b305-eab2-417a-bb41-2989bf9f1d6a",
+  "name": "YA! FM (Villahermosa) - 95.7 FM - XHTAB-FM - Grupo Pazos - Villahermosa, Tabasco",
+  "url": "https://sg.centrocibernetico.com/yafmvillahermosa",
+  "url_resolved": "https://sg.centrocibernetico.com/yafmvillahermosa",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1a63b305-eab2-417a-bb41-2989bf9f1d6a-64b64cbd66.png",
+  "tags": "contemporary hits,contemporary hits radio,entretenimiento,español,grupo pazos,impactante,juvenil,la radio impactante,música en español e inglés,pop,pop en español e inglés,pop rock,radio núcleo comunicación oro,sureste,tabasco,villahermosa,ya! fm",
+  "state": "Tabasco",
+  "bitrate": 128,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "a2e3a2a1-1eab-4a51-b9a5-2316ef9ca2c0",
+  "name": "Mega FM (Tenosique) -102.9 FM - XHTQE-FM - CORAT (Comisión de Radio y Televisión de Tabasco) - Tenosique, TB",
+  "url": "http://streamingcwsradio30.com:8262/mega",
+  "url_resolved": "http://streamingcwsradio30.com:8262/mega",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a2e3a2a1-1eab-4a51-b9a5-2316ef9ca2c0-89349c32fd.png",
+  "tags": "1980s,1990s,60s to 90s,70 80 hits,80s en español,80s rock,90s y más,clasicos en ingles,classic 90s,entretenimiento,gobierno del estado de tabasco,mega fm,music 70s 80s 90s,public,public radio,public service,pública,radio publica,radio pública,rock en ingles,sureste,tabasco,tenosique,villahermosa",
+  "state": "Tabasco",
+  "bitrate": 128,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "ce1b1bc1-2f4c-4c89-9f23-f879f0707227",
+  "name": "XEVT 104.1 FM - XHVT, Telereportaje, FM 104.1, Villahermosa, Tabasco, Mexico",
+  "url": "https://radio.golsystems.com.mx/8054/stream",
+  "url_resolved": "https://radio.golsystems.com.mx/8054/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ce1b1bc1-2f4c-4c89-9f23-f879f0707227-cb3bc68329.png",
+  "tags": "cronicas,en vivo,entrevistas,noticias,online,redes sociales,reportajes,streaming,tabasco,telereportajes,villahermosa",
+  "state": "Tabasco",
+  "bitrate": 24,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "3c4cff13-7911-4b3f-9435-a4d875a4172f",
+  "name": "La Poderosa (Villahermosa) - 92.5 FM - XHTR-FM - Grupo AS Comunicación - Villahermosa, Tabasco",
+  "url": "https://stream.zeno.fm/bfxo2ayqmqdvv",
+  "url_resolved": "https://stream.zeno.fm/bfxo2ayqmqdvv",
+  "favicon": "",
+  "tags": "banda,entretenimiento,español,grupera,grupero,grupo as,la poderosa,mexican music,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,norteña,norteño,ranchera,regional,regional mexican,regional music,regional radio,traditional mexican music",
+  "state": "Tabasco",
+  "bitrate": 96,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "6eeb7b0b-acad-4245-8c6f-9507b2359a7c",
+  "name": "La Q (Villahermosa) - 90.1 FM - XHSAT-FM - Grupo Radio Cañón - Villahermosa, Tabasco",
+  "url": "https://streaming.servicioswebmx.com/8296/stream",
+  "url_resolved": "https://streaming.servicioswebmx.com/8296/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6eeb7b0b-acad-4245-8c6f-9507b2359a7c-86d8b53d11.png",
+  "tags": "entretenimiento,español,grupera,grupero,grupo radio cañón,la q,mexican music,música del recuerdo,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,radiópolis,regional,regional mexican,regional music,regional radio,sureste,tabasco,traditional mexican music,villahermosa",
+  "state": "Tabasco",
+  "bitrate": 128,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "f2ae4dc8-589c-4369-b872-fe846c868ccf",
+  "name": " W RADIO 740 (Villahermosa) - 740 AM - XEKV-AM - Grupo Radio Cañón - Villahermosa, Tabasco",
+  "url": "https://streamingcwsradio30.com/8274/stream",
+  "url_resolved": "https://streamingcwsradio30.com/8274/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f2ae4dc8-589c-4369-b872-fe846c868ccf-8a4cf3997e.png",
+  "tags": "am,combo,entretenimiento,español,grupo radio cañón,música en inglés,música y noticias,noticias,noticias en español,noticias nacionales e internacionales,noticias y deportes,ntr medios de comunicación,radiópolis,star group,sureste,tabasco,villahermosa,w radio",
+  "state": "Tabasco",
+  "bitrate": 112,
+  "region": "MX-TAB"
+ },
+ {
+  "stationuuid": "7d35c307-8fcd-44b1-8288-f6e0061159fe",
+  "name": "Radio Mexicana (Villahermosa) - 98.3 FM - XHLI-FM - Valanci Media Group - Villahermosa, Tabasco",
+  "url": "https://stream.zeno.fm/gq6g1vp3gd0uv",
+  "url_resolved": "https://stream.zeno.fm/gq6g1vp3gd0uv",
+  "favicon": "",
+  "tags": "banda,entretenimiento,español,grupera,grupero,mexican music,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,música tropical,norteña,norteño,radio mexicana,regional,regional mexican,regional music,regional radio,sureste,tabasco,traditional mexican music,tropical,tropical music,villahermosa",
+  "state": "Tabasco",
+  "bitrate": 80,
+  "region": "MX-TAB"
+ }
+]

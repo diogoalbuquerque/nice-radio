@@ -10,16 +10,6 @@
   "bitrate": 48
  },
  {
-  "stationuuid": "b8999692-0fba-4660-8934-c74167efc9e0",
-  "name": "Antena 1  - Porto Alegre",
-  "url": "https://antenaone.crossradio.com.br/stream/1",
-  "url_resolved": "https://antenaone.crossradio.com.br/stream/1",
-  "favicon": "",
-  "tags": "",
-  "state": "Rio Grande do Sul",
-  "bitrate": 96
- },
- {
   "stationuuid": "02fb63e7-410d-4dcb-a85f-1665cbd67a83",
   "name": "Rádio Gaúcha 93.7 FM",
   "url": "https://liverdgaupoa.rbsdirect.com.br/primary/gaucha_rbs.sdp/playlist.m3u8",
@@ -28,6 +18,16 @@
   "tags": "news,soccer",
   "state": "Rio Grande do Sul",
   "bitrate": 1000
+ },
+ {
+  "stationuuid": "b8999692-0fba-4660-8934-c74167efc9e0",
+  "name": "Antena 1  - Porto Alegre",
+  "url": "https://antenaone.crossradio.com.br/stream/1",
+  "url_resolved": "https://antenaone.crossradio.com.br/stream/1",
+  "favicon": "",
+  "tags": "",
+  "state": "Rio Grande do Sul",
+  "bitrate": 96
  },
  {
   "stationuuid": "8914d51f-6458-4dee-9fe8-c2993fe1ec0e",
@@ -40,6 +40,16 @@
   "bitrate": 48
  },
  {
+  "stationuuid": "d1f5394d-984f-4244-9461-da318d026dd8",
+  "name": "Rádio I Love anos 80's",
+  "url": "https://shit-is-merda.stream.laut.fm/shit-is-merda",
+  "url_resolved": "https://shit-is-merda.stream.laut.fm/shit-is-merda",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d1f5394d-984f-4244-9461-da318d026dd8-fbccb9d5ba.png",
+  "tags": "1980s,alternative rock,romantic",
+  "state": "Rio Grande do Sul",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "26ae7032-1659-4cea-ae09-0a30606a276e",
   "name": "Rádio caiçara",
   "url": "https://cast4.audiostream.com.br:2654/mp3",
@@ -48,26 +58,6 @@
   "tags": "pop",
   "state": "Rio Grande do Sul",
   "bitrate": 96
- },
- {
-  "stationuuid": "a36df590-84eb-46d5-bd28-560436e135de",
-  "name": "Rádio Gaúcha",
-  "url": "https://1132747t.ha.azioncdn.net/primary/gaucha_rbs.sdp/playlist.m3u8",
-  "url_resolved": "https://1132747t.ha.azioncdn.net/primary/gaucha_rbs.sdp/playlist.m3u8",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a36df590-84eb-46d5-bd28-560436e135de-5fc5553aa7.png",
-  "tags": "",
-  "state": "Rio Grande do Sul",
-  "bitrate": 1000
- },
- {
-  "stationuuid": "737269d6-fa3e-493c-a5cc-883df75a327e",
-  "name": "Venenos Psicodélicos",
-  "url": "https://stream.zeno.fm/c5bc53qc3k0uv",
-  "url_resolved": "https://stream.zeno.fm/c5bc53qc3k0uv",
-  "favicon": "",
-  "tags": "1960s,1970s,psychedelic rock",
-  "state": "Rio Grande do Sul",
-  "bitrate": 192
  },
  {
   "stationuuid": "d9a43146-5a14-11e8-b0ce-52543be04c81",
@@ -90,6 +80,36 @@
   "bitrate": 48
  },
  {
+  "stationuuid": "a36df590-84eb-46d5-bd28-560436e135de",
+  "name": "Rádio Gaúcha",
+  "url": "https://1132747t.ha.azioncdn.net/primary/gaucha_rbs.sdp/playlist.m3u8",
+  "url_resolved": "https://1132747t.ha.azioncdn.net/primary/gaucha_rbs.sdp/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a36df590-84eb-46d5-bd28-560436e135de-5fc5553aa7.png",
+  "tags": "",
+  "state": "Rio Grande do Sul",
+  "bitrate": 1000
+ },
+ {
+  "stationuuid": "737269d6-fa3e-493c-a5cc-883df75a327e",
+  "name": "Venenos Psicodélicos",
+  "url": "https://stream.zeno.fm/c5bc53qc3k0uv",
+  "url_resolved": "https://stream.zeno.fm/c5bc53qc3k0uv",
+  "favicon": "",
+  "tags": "1960s,1970s,psychedelic rock",
+  "state": "Rio Grande do Sul",
+  "bitrate": 192
+ },
+ {
+  "stationuuid": "99a8db21-bde4-4f3a-a7ae-a0e3553a7ced",
+  "name": "Rádio Caxias",
+  "url": "https://stream.radiocaxias.com.br/listen/radiocaxias/radio.mp3",
+  "url_resolved": "https://stream.radiocaxias.com.br/listen/radiocaxias/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/99a8db21-bde4-4f3a-a7ae-a0e3553a7ced-29b0a4097d.png",
+  "tags": "caxias do sul,journalism,news,sports,talk",
+  "state": "Rio Grande do Sul",
+  "bitrate": 192
+ },
+ {
   "stationuuid": "961e74e5-0601-11e8-ae97-52543be04c81",
   "name": "Atlântida - ATL",
   "url": "http://42747t.lp.azioncdn.net/2747t/a/mp4:access_options/rtmp-live/atl_poa.sdp/playlist.m3u8",
@@ -108,16 +128,6 @@
   "tags": "pop",
   "state": "Rio Grande do Sul",
   "bitrate": 96
- },
- {
-  "stationuuid": "d1f5394d-984f-4244-9461-da318d026dd8",
-  "name": "Rádio I Love anos 80's",
-  "url": "https://shit-is-merda.stream.laut.fm/shit-is-merda",
-  "url_resolved": "https://shit-is-merda.stream.laut.fm/shit-is-merda",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d1f5394d-984f-4244-9461-da318d026dd8-fbccb9d5ba.png",
-  "tags": "1980s,alternative rock,romantic",
-  "state": "Rio Grande do Sul",
-  "bitrate": 128
  },
  {
   "stationuuid": "388cf178-1497-40da-a8c0-f2155362a6dd",
@@ -208,16 +218,6 @@
   "tags": "chillout,electronic,lounge,royalty free",
   "state": "Rio Grande do Sul",
   "bitrate": 0
- },
- {
-  "stationuuid": "99a8db21-bde4-4f3a-a7ae-a0e3553a7ced",
-  "name": "Rádio Caxias",
-  "url": "https://stream.radiocaxias.com.br/listen/radiocaxias/radio.mp3",
-  "url_resolved": "https://stream.radiocaxias.com.br/listen/radiocaxias/radio.mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/99a8db21-bde4-4f3a-a7ae-a0e3553a7ced-29b0a4097d.png",
-  "tags": "caxias do sul,journalism,news,sports,talk",
-  "state": "Rio Grande do Sul",
-  "bitrate": 192
  },
  {
   "stationuuid": "fa900afa-b10a-467f-ace1-f150ae48a61f",
@@ -378,6 +378,16 @@
   "tags": "popular",
   "state": "Rio Grande do Sul",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "f3f87560-6319-48f3-8cb1-d0bbb81657db",
+  "name": "Gauchinha FM",
+  "url": "https://s46.maxcast.com.br:9113/live",
+  "url_resolved": "https://s46.maxcast.com.br:9113/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f3f87560-6319-48f3-8cb1-d0bbb81657db-c905526859.png",
+  "tags": "bailão,música gaúcha,sertanejo,variedades",
+  "state": "Rio Grande do Sul",
+  "bitrate": 128
  },
  {
   "stationuuid": "7cef43d1-7e2e-4204-bced-10c560d08f50",
@@ -823,7 +833,7 @@
   "stationuuid": "56bc3c1f-ca97-49f6-a212-e047dda93239",
   "name": "Kero Rock",
   "url": "https://stm1.painelwshost.com.br:7012/",
-  "url_resolved": "https://stm1.painelwshost.com.br:7012/",
+  "url_resolved": "",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/56bc3c1f-ca97-49f6-a212-e047dda93239-bce8864d3f.png",
   "tags": "classic rock,rock",
   "state": "Rio Grande do Sul",
@@ -986,16 +996,6 @@
   "url_resolved": "http://radioaovivo.ufrgs.br:8000/stream.mp3",
   "favicon": "",
   "tags": "",
-  "state": "Rio Grande do Sul",
-  "bitrate": 128
- },
- {
-  "stationuuid": "04b569c2-d729-4874-ad04-1341f43df03e",
-  "name": "Jovem Pan FM - Osório",
-  "url": "http://centova14.ciclanohost.com.br:8405/stream",
-  "url_resolved": "http://centova14.ciclanohost.com.br:8405/stream",
-  "favicon": "",
-  "tags": "electronic,pop rock",
   "state": "Rio Grande do Sul",
   "bitrate": 128
  }

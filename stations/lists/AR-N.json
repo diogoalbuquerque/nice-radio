@@ -1,0 +1,123 @@
+[
+ {
+  "stationuuid": "f4df535d-d65b-46ad-8498-df5b56a011c7",
+  "name": "ROCK & METAL",
+  "url": "https://cesarradio.realserver.es/listen/rock_y_metal/radio.mp3",
+  "url_resolved": "https://cesarradio.realserver.es/listen/rock_y_metal/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f4df535d-d65b-46ad-8498-df5b56a011c7-863a2ab1a4.png",
+  "tags": "hard rock,heavy metal",
+  "state": "Misiones",
+  "bitrate": 128,
+  "region": "AR-N"
+ },
+ {
+  "stationuuid": "dbb9ab91-6928-4761-a62e-852f0e8a9887",
+  "name": "LRH 713, La Radio 89.9",
+  "url": "https://stream.obercom.com.ar:8020/radio.mp3",
+  "url_resolved": "https://stream.obercom.com.ar:8020/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dbb9ab91-6928-4761-a62e-852f0e8a9887-2ae8ca4b5e.png",
+  "tags": "",
+  "state": "Misiones",
+  "bitrate": 128,
+  "region": "AR-N"
+ },
+ {
+  "stationuuid": "881918cf-16e7-4db6-9eb6-1e84f42ceac6",
+  "name": "88.9 FM Radio Light",
+  "url": "http://streamall.alsolnet.com/radiolightfm",
+  "url_resolved": "http://streamall.alsolnet.com/radiolightfm",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/881918cf-16e7-4db6-9eb6-1e84f42ceac6-dd144297eb.png",
+  "tags": "1980s,1990s,adult contemporary,oldies,variety",
+  "state": "Misiones",
+  "bitrate": 32,
+  "region": "AR-N"
+ },
+ {
+  "stationuuid": "cecbc192-0e61-495f-b325-6fc20e628de5",
+  "name": "FM Street 101.5",
+  "url": "https://ipanel.instream.audio:7006/stream",
+  "url_resolved": "https://ipanel.instream.audio:7006/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cecbc192-0e61-495f-b325-6fc20e628de5-77affc1aa4.png",
+  "tags": "",
+  "state": "Misiones",
+  "bitrate": 128,
+  "region": "AR-N"
+ },
+ {
+  "stationuuid": "e3e567ef-f3a6-43ab-b933-d3cf54f5bccb",
+  "name": "Antena Uno 92.3FM Posadas",
+  "url": "https://radios.solumedia.com:10818/;",
+  "url_resolved": "https://radios.solumedia.com:10818/;",
+  "favicon": "",
+  "tags": "entretenimiento,noticias,radio hablada,variety",
+  "state": "Misiones",
+  "bitrate": 32,
+  "region": "AR-N"
+ },
+ {
+  "stationuuid": "de9573e0-4a4a-44b8-b39f-339e1b75d639",
+  "name": "Radio Express Posadas 88.1 FM",
+  "url": "http://streamall.alsolnet.com:443/cadenaexpress",
+  "url_resolved": "http://streamall.alsolnet.com:443/cadenaexpress",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/de9573e0-4a4a-44b8-b39f-339e1b75d639-68246a8600.png",
+  "tags": "",
+  "state": "Misiones",
+  "bitrate": 32,
+  "region": "AR-N"
+ },
+ {
+  "stationuuid": "269520c6-9b1e-11e8-a767-52543be04c81",
+  "name": "Radiactiva 100.7",
+  "url": "http://sh4.radioonlinehd.com:8533/stream",
+  "url_resolved": "http://sh4.radioonlinehd.com:8533/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/269520c6-9b1e-11e8-a767-52543be04c81-4238ff59d1.png",
+  "tags": "",
+  "state": "Misiones",
+  "bitrate": 32,
+  "region": "AR-N"
+ },
+ {
+  "stationuuid": "c588ab77-8b03-430b-922d-0de91b906028",
+  "name": "Radio News Posadas 89.5",
+  "url": "https://01.solumedia.com.ar:7678/stream",
+  "url_resolved": "https://01.solumedia.com.ar:7678/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c588ab77-8b03-430b-922d-0de91b906028-fa770ece85.png",
+  "tags": "",
+  "state": "Misiones",
+  "bitrate": 32,
+  "region": "AR-N"
+ },
+ {
+  "stationuuid": "98cc536b-bb5f-4af9-8e10-dc06d9b90200",
+  "name": "Radio República",
+  "url": "http://streamlky.alsolnet.com:443/republica99",
+  "url_resolved": "http://streamlky.alsolnet.com:443/republica99",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/98cc536b-bb5f-4af9-8e10-dc06d9b90200-4cc6fa3bdf.png",
+  "tags": "news",
+  "state": "Misiones",
+  "bitrate": 32,
+  "region": "AR-N"
+ },
+ {
+  "stationuuid": "b329146d-490f-4cd1-b27f-80c2325001db",
+  "name": "Pontiac Rock",
+  "url": "https://radios.solumedia.com/6268/stream",
+  "url_resolved": "https://radios.solumedia.com/6268/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b329146d-490f-4cd1-b27f-80c2325001db-eaa2439a8e.png",
+  "tags": "rock",
+  "state": "Misiones",
+  "bitrate": 32,
+  "region": "AR-N"
+ },
+ {
+  "stationuuid": "9b930f3d-5703-43ef-97b1-c2bbd1a96708",
+  "name": "Rock And More",
+  "url": "https://streaming01.shockmedia.com.ar/8616/;",
+  "url_resolved": "https://streaming01.shockmedia.com.ar/8616/;",
+  "favicon": "",
+  "tags": "",
+  "state": "Misiones",
+  "bitrate": 128,
+  "region": "AR-N"
+ }
+]

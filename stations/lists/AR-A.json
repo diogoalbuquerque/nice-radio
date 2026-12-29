@@ -1,0 +1,233 @@
+[
+ {
+  "stationuuid": "e2c6b61f-4c26-43c9-8b41-a3a4a9552c0d",
+  "name": "FM Capital Salta",
+  "url": "https://streaming01.shockmedia.com.ar/8660/stream",
+  "url_resolved": "https://streaming01.shockmedia.com.ar/8660/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e2c6b61f-4c26-43c9-8b41-a3a4a9552c0d-eda5ad80e3.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "9a12e2fe-ba2b-42ae-946e-fa657fb779a4",
+  "name": "Fm Cumbiambera",
+  "url": "https://streaming1.locucionar.com/proxy/fmcumbiambera?mp=/stream",
+  "url_resolved": "https://streaming1.locucionar.com/proxy/fmcumbiambera?mp=/stream",
+  "favicon": "",
+  "tags": "cumbia",
+  "state": "Salta",
+  "bitrate": 32,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "30f4e78d-3937-4dd2-96b7-9b482991ba71",
+  "name": "La Cacharpaya",
+  "url": "https://streaming01.shockmedia.com.ar:10813/stream?icy=http",
+  "url_resolved": "https://streaming01.shockmedia.com.ar:10813/stream?icy=http",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/30f4e78d-3937-4dd2-96b7-9b482991ba71-e8656e180d.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "25015c0e-2a00-4050-b0d8-9e64426c7142",
+  "name": "La Estación Fm 107.9 Salta ",
+  "url": "http://radio.solumedia.com.ar:8462/stream",
+  "url_resolved": "http://radio.solumedia.com.ar:8462/stream",
+  "favicon": "",
+  "tags": "pop",
+  "state": "",
+  "bitrate": 48,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "36975c77-df4a-4083-bb83-031454627468",
+  "name": "Fm Latina 92.5 Salta",
+  "url": "http://streaming.radiosenlinea.com.ar:9640/;",
+  "url_resolved": "http://streaming.radiosenlinea.com.ar:9640/;",
+  "favicon": "",
+  "tags": "pop",
+  "state": "",
+  "bitrate": 96,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "c3de1fbe-ca0c-458c-ae03-407b54727401",
+  "name": "Radio Salta Tropical",
+  "url": "https://stream.zenolive.com/vdcegs6c9zquv",
+  "url_resolved": "https://stream.zenolive.com/vdcegs6c9zquv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "88f4b055-17a9-49db-aa93-1f9cee0bcb18",
+  "name": "Radio Salta AM 840",
+  "url": "https://01.solumedia.com.ar:8348/stream",
+  "url_resolved": "https://01.solumedia.com.ar:8348/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/88f4b055-17a9-49db-aa93-1f9cee0bcb18-aa300b24c7.png",
+  "tags": "",
+  "state": "Salta",
+  "bitrate": 32,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "9630581e-0601-11e8-ae97-52543be04c81",
+  "name": "Dinamo FM 100.9",
+  "url": "http://01.solumedia.com.ar:8144/;",
+  "url_resolved": "http://01.solumedia.com.ar:8144/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9630581e-0601-11e8-ae97-52543be04c81-1f9f18d1d8.png",
+  "tags": "rock",
+  "state": "Salta",
+  "bitrate": 32,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "4d5562da-d698-454a-a948-acec256d28bf",
+  "name": "Radio La Cacharpaya 101.7",
+  "url": "https://streaming01.shockmedia.com.ar:10813/stream/1/",
+  "url_resolved": "https://streaming01.shockmedia.com.ar:10813/stream/1/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4d5562da-d698-454a-a948-acec256d28bf-61518e9d57.png",
+  "tags": "",
+  "state": "Salta",
+  "bitrate": 32,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "24cc1a80-4bc7-48a0-9ad3-4b53472c4a16",
+  "name": "LRA 25 Radio Nacional Tartagal",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad72",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad72",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/24cc1a80-4bc7-48a0-9ad3-4b53472c4a16-51898710b8.png",
+  "tags": "",
+  "state": "Salta",
+  "bitrate": 54,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "1bb1af39-55af-44a1-ac31-4ba6e22a5b03",
+  "name": "FM Popular Salta",
+  "url": "https://emisora.radiosplay.com.ar/8194/stream",
+  "url_resolved": "https://emisora.radiosplay.com.ar/8194/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "d1082580-a7ac-4d47-a336-0041b925ab9f",
+  "name": "Radio Deejay 92.5",
+  "url": "https://streaming.radiosenlinea.com.ar:10648/stream",
+  "url_resolved": "https://streaming.radiosenlinea.com.ar:10648/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d1082580-a7ac-4d47-a336-0041b925ab9f-1da2caf1d9.png",
+  "tags": "",
+  "state": "Salta",
+  "bitrate": 96,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "837bb1f8-bd0f-4933-bdd2-c6f20f882c4b",
+  "name": "Radio Mixer Zone",
+  "url": "https://sonic.streamingchilenos.com:8138/",
+  "url_resolved": "https://sonic.streamingchilenos.com:8138/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/837bb1f8-bd0f-4933-bdd2-c6f20f882c4b-7e9c09ae63.png",
+  "tags": "",
+  "state": "Salta",
+  "bitrate": 320,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "105bee3e-bf25-4aba-9ae3-14258b96aade",
+  "name": "La Estación FM 107.9",
+  "url": "https://01.solumedia.com.ar:8462/stream",
+  "url_resolved": "https://01.solumedia.com.ar:8462/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/105bee3e-bf25-4aba-9ae3-14258b96aade-d39e5eab3c.png",
+  "tags": "",
+  "state": "Salta",
+  "bitrate": 48,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "c79c22e1-08bc-4ee2-9180-874e26748742",
+  "name": "RADIO CIUDAD ORAN",
+  "url": "https://radios.solumedia.com/6430/stream",
+  "url_resolved": "https://radios.solumedia.com/6430/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c79c22e1-08bc-4ee2-9180-874e26748742-3574cd16b4.png",
+  "tags": "",
+  "state": "Salta",
+  "bitrate": 32,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "9ef49010-0242-4ab0-b2fd-e30bd23ce359",
+  "name": "RADIO ORAN",
+  "url": "https://stream.zeno.fm/gfbaoc56onntv",
+  "url_resolved": "https://stream.zeno.fm/gfbaoc56onntv",
+  "favicon": "",
+  "tags": "",
+  "state": "Salta",
+  "bitrate": 192,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "e2cb7cc6-0a41-49ae-9021-20f792c05958",
+  "name": "RADIO GUEMES ORAN",
+  "url": "https://server.radiostreaming.com.ar/8564/stream?1796917411073",
+  "url_resolved": "https://server.radiostreaming.com.ar/8564/stream?1796917411073",
+  "favicon": "",
+  "tags": "",
+  "state": "Salta",
+  "bitrate": 64,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "cf25c3cf-7cb7-48e2-b502-ee28edbb3dcb",
+  "name": "RADIO CADENA NOA ORAN",
+  "url": "http://78.129.252.13:29033/stream?type=.icecast;",
+  "url_resolved": "http://78.129.252.13:29033/stream?type=.icecast;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cf25c3cf-7cb7-48e2-b502-ee28edbb3dcb-1d5d5f6dbb.png",
+  "tags": "",
+  "state": "Salta",
+  "bitrate": 56,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "39501f77-88c4-4381-8575-7f4357847455",
+  "name": "Radio General Guemes AM",
+  "url": "https://sonic.host-live.com/8482/stream",
+  "url_resolved": "https://sonic.host-live.com/8482/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 24,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "0ccd0bd7-64a2-40f6-90b1-96f098ce2d46",
+  "name": "Aries FM 91.1",
+  "url": "https://streaming3.locucionar.com/proxy/ariesonline?mp=/stream",
+  "url_resolved": "https://streaming3.locucionar.com/proxy/ariesonline?mp=/stream",
+  "favicon": "",
+  "tags": "cumbia,entretenimiento,radio hablada",
+  "state": "Salta",
+  "bitrate": 32,
+  "region": "AR-A"
+ },
+ {
+  "stationuuid": "9d4bb1aa-ea8d-4353-acbf-5519300e1eed",
+  "name": "Level Rock FM",
+  "url": "https://streaming2.locucionar.com/proxy/levelrock?mp=/stream",
+  "url_resolved": "https://streaming2.locucionar.com/proxy/levelrock?mp=/stream",
+  "favicon": "",
+  "tags": "rock",
+  "state": "Salta",
+  "bitrate": 26,
+  "region": "AR-A"
+ }
+]

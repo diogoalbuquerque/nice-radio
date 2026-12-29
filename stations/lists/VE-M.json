@@ -1,0 +1,134 @@
+[
+ {
+  "stationuuid": "edd39b36-c1bf-458e-91f1-f1aa19eb824a",
+  "name": "RADIO RUMBOS 670 AM",
+  "url": "https://stream.zeno.fm/c3q3w8zfe18uv?triton-uid-cookie%3A0fae79a4-e789-4b9b-9ca7-d30ae705f0a6",
+  "url_resolved": "https://stream.zeno.fm/c3q3w8zfe18uv?triton-uid-cookie%3A0fae79a4-e789-4b9b-9ca7-d30ae705f0a6",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/edd39b36-c1bf-458e-91f1-f1aa19eb824a-37343bb3f6.png",
+  "tags": "ardió rumbos 670",
+  "state": "",
+  "bitrate": 32,
+  "region": "VE-M"
+ },
+ {
+  "stationuuid": "b98a2c52-e2c5-4d30-8b2a-72257dc92585",
+  "name": "FIESTA VALLENATA",
+  "url": "https://stream.zeno.fm/qlznh4yhpvytv",
+  "url_resolved": "https://stream.zeno.fm/qlznh4yhpvytv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b98a2c52-e2c5-4d30-8b2a-72257dc92585-549947272e.png",
+  "tags": "vallenato",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-M"
+ },
+ {
+  "stationuuid": "b1cc6a8b-4eef-43b3-bff0-2fd0f29d008a",
+  "name": "Chacao 92.3 FM",
+  "url": "https://cloudstream2036.conectarhosting.com/8046/stream",
+  "url_resolved": "https://cloudstream2036.conectarhosting.com/8046/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-M"
+ },
+ {
+  "stationuuid": "a8efa3f2-349a-4a39-a823-0af0e968abf5",
+  "name": "Lider 104.7 FM",
+  "url": "https://stream.zeno.fm/89mx0qh1trhvv",
+  "url_resolved": "https://stream.zeno.fm/89mx0qh1trhvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a8efa3f2-349a-4a39-a823-0af0e968abf5-aa01bb852e.png",
+  "tags": "1960s,1970s,1980s,1990s,amor,baladas,baladas en español,baladas en inglés",
+  "state": "",
+  "bitrate": 96,
+  "region": "VE-M"
+ },
+ {
+  "stationuuid": "e47646bd-1937-46d4-86cc-58d6842d792f",
+  "name": "Circuito X",
+  "url": "http://cp2.lorini.net:39500/stream",
+  "url_resolved": "http://cp2.lorini.net:39500/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e47646bd-1937-46d4-86cc-58d6842d792f-f738191b54.png",
+  "tags": "hits",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-M"
+ },
+ {
+  "stationuuid": "ba7b2e71-a018-4df1-ba0a-31950d6631a5",
+  "name": "Frecuencia Feeling 97.1 FM",
+  "url": "https://server6.globalhostla.com:9332/stream",
+  "url_resolved": "https://server6.globalhostla.com:9332/stream",
+  "favicon": "",
+  "tags": "balada pop,latina",
+  "state": "Miranda",
+  "bitrate": 48,
+  "region": "VE-M"
+ },
+ {
+  "stationuuid": "42c92635-a07b-4299-929f-1c63337f7f3e",
+  "name": "Radio CC Las Margaritas Carrizal",
+  "url": "https://stream.zeno.fm/s017436t6x8uv",
+  "url_resolved": "https://stream.zeno.fm/s017436t6x8uv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "VE-M"
+ },
+ {
+  "stationuuid": "e6344183-f6b1-4417-bee6-b4df0ce6819e",
+  "name": "Utopica stereo",
+  "url": "https://server6.globalhostla.com:9104/stream",
+  "url_resolved": "https://server6.globalhostla.com:9104/stream",
+  "favicon": "",
+  "tags": "salsa colombiana",
+  "state": "Miranda",
+  "bitrate": 64,
+  "region": "VE-M"
+ },
+ {
+  "stationuuid": "0026ee6f-f7b9-406a-8a3b-652c6404e4e0",
+  "name": "Platinum 98.7 Fm",
+  "url": "https://server6.globalhostla.com:9224/stream",
+  "url_resolved": "https://server6.globalhostla.com:9224/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0026ee6f-f7b9-406a-8a3b-652c6404e4e0-dd93232788.png",
+  "tags": "",
+  "state": "Miranda",
+  "bitrate": 64,
+  "region": "VE-M"
+ },
+ {
+  "stationuuid": "32ba80ca-88cb-42fb-b1c0-7e306ba3829f",
+  "name": "Miranda 100.1 FM Stereo",
+  "url": "https://sp.wnetserver.com:7052/stream",
+  "url_resolved": "https://sp.wnetserver.com:7052/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/32ba80ca-88cb-42fb-b1c0-7e306ba3829f-764ed7222b.png",
+  "tags": "latino",
+  "state": "Miranda",
+  "bitrate": 64,
+  "region": "VE-M"
+ },
+ {
+  "stationuuid": "79051a4a-1529-4135-8d75-54fd564a94e2",
+  "name": "La Cima 96.7 FM",
+  "url": "https://server6.globalhostla.com:9128/stream",
+  "url_resolved": "https://server6.globalhostla.com:9128/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/79051a4a-1529-4135-8d75-54fd564a94e2-d0aec92a30.png",
+  "tags": "latino,musica latina",
+  "state": "Miranda",
+  "bitrate": 64,
+  "region": "VE-M"
+ },
+ {
+  "stationuuid": "9115ea81-3d0b-4f69-a4da-971d45b4b664",
+  "name": "Melao 104.1 FM",
+  "url": "https://cast10.plugstreaming.com:2020/stream/race/",
+  "url_resolved": "https://cast10.plugstreaming.com:2020/stream/race/",
+  "favicon": "",
+  "tags": "latino",
+  "state": "Miranda",
+  "bitrate": 56,
+  "region": "VE-M"
+ }
+]

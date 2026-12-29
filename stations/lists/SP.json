@@ -40,16 +40,6 @@
   "bitrate": 0
  },
  {
-  "stationuuid": "fc33f2de-34af-4985-8780-a5536b228c00",
-  "name": "Radio Transdutor - Underground Electronic Music",
-  "url": "https://server28.srvsh.com.br:9138/",
-  "url_resolved": "https://server28.srvsh.com.br:9138/",
-  "favicon": "",
-  "tags": "2000´s vibe,90s influences,ambient,bassline,classic tracks,downtempo,dub,hardcore breakbeat,house,jungle,liquid dnb,lounge,modern production,new beat,techno,underground electronic",
-  "state": "São Paulo",
-  "bitrate": 96
- },
- {
   "stationuuid": "4a17b7fa-42a0-4c32-bdc6-dc1c59066c96",
   "name": "bandnews fm sp",
   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8",
@@ -58,6 +48,16 @@
   "tags": "news,news talk",
   "state": "São Paulo",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "fc33f2de-34af-4985-8780-a5536b228c00",
+  "name": "Radio Transdutor - Underground Electronic Music",
+  "url": "https://server28.srvsh.com.br:9138/",
+  "url_resolved": "https://server28.srvsh.com.br:9138/",
+  "favicon": "",
+  "tags": "2000´s vibe,90s influences,ambient,bassline,classic tracks,downtempo,dub,hardcore breakbeat,house,jungle,liquid dnb,lounge,modern production,new beat,techno,underground electronic",
+  "state": "São Paulo",
+  "bitrate": 96
  },
  {
   "stationuuid": "4d9b07cb-51a6-4389-97a3-4de5f8aac911",
@@ -110,6 +110,16 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "c40c4d59-b54c-11e8-afe1-52543be04c81",
+  "name": "Digital Jazz",
+  "url": "http://stm01.virtualcast.com.br:8190/live",
+  "url_resolved": "http://stm01.virtualcast.com.br:8190/live",
+  "favicon": "",
+  "tags": "blues,bossa nova,jazz",
+  "state": "São Paulo",
+  "bitrate": 48
+ },
+ {
   "stationuuid": "0617d31e-d210-4b30-9763-6cf87104ca2f",
   "name": "Rádio Metropolitana 98.5 FM",
   "url": "https://ice.fabricahost.com.br/metropolitana985sp",
@@ -130,16 +140,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "975713a7-2786-4ce4-91b4-57009ae762b2",
-  "name": "Rádio Aparecida 104.3 FM",
-  "url": "https://aparecida.jmvstream.com/stream?1771934151722",
-  "url_resolved": "https://aparecida.jmvstream.com/stream?1771934151722",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/975713a7-2786-4ce4-91b4-57009ae762b2-bf24e4702f.png",
-  "tags": "católica,christian music,mpb",
-  "state": "São Paulo",
-  "bitrate": 128
- },
- {
   "stationuuid": "ea1961f6-8c80-4b47-b951-4411914dc814",
   "name": "Progressive Earth Radio",
   "url": "http://sv10.hdradios.net:6674/listen.pls?sid=1",
@@ -150,6 +150,16 @@
   "bitrate": 48
  },
  {
+  "stationuuid": "975713a7-2786-4ce4-91b4-57009ae762b2",
+  "name": "Rádio Aparecida 104.3 FM",
+  "url": "https://aparecida.jmvstream.com/stream?1771934151722",
+  "url_resolved": "https://aparecida.jmvstream.com/stream?1771934151722",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/975713a7-2786-4ce4-91b4-57009ae762b2-bf24e4702f.png",
+  "tags": "católica,christian music,mpb",
+  "state": "São Paulo",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "b746312d-1fd9-44c5-9db2-de69a8db009f",
   "name": "RÁDIO LIGA SAMBA",
   "url": "http://srv1.braudio.com.br:7308/;stream.nsv",
@@ -158,56 +168,6 @@
   "tags": "",
   "state": "São Paulo",
   "bitrate": 256
- },
- {
-  "stationuuid": "c4335568-5976-4275-8f21-b9bae8adae78",
-  "name": "CBN São Paulo",
-  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC_SC",
-  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC_SC",
-  "favicon": "",
-  "tags": "news,sports",
-  "state": "São Paulo",
-  "bitrate": 128
- },
- {
-  "stationuuid": "c40c4d59-b54c-11e8-afe1-52543be04c81",
-  "name": "Digital Jazz",
-  "url": "http://stm01.virtualcast.com.br:8190/live",
-  "url_resolved": "http://stm01.virtualcast.com.br:8190/live",
-  "favicon": "",
-  "tags": "blues,bossa nova,jazz",
-  "state": "São Paulo",
-  "bitrate": 48
- },
- {
-  "stationuuid": "1b575746-d639-45f9-b4b7-07b8d82b70f9",
-  "name": "Rádio Buteco Sertanejo",
-  "url": "https://stream.zeno.fm/6kumndewqbruv",
-  "url_resolved": "https://stream.zeno.fm/6kumndewqbruv",
-  "favicon": "",
-  "tags": "1980s,1990s,brazilian music,moda de viola,romantica,sertaneja,sertanejo,sertanejo raiz",
-  "state": "São Paulo",
-  "bitrate": 128
- },
- {
-  "stationuuid": "87325c87-1791-49b6-8b78-27cf4b4413af",
-  "name": "Casa dos Caipiras",
-  "url": "https://8758.brasilstream.com.br/stream",
-  "url_resolved": "https://8758.brasilstream.com.br/stream",
-  "favicon": "",
-  "tags": "caipira,moda de viola,sertanejo raiz,viola",
-  "state": "São Paulo",
-  "bitrate": 128
- },
- {
-  "stationuuid": "c7f6caca-5eb8-418e-a7f1-d52e7ff41926",
-  "name": "Jovem Pan News",
-  "url": "https://stream.zeno.fm/vlcraijc6yiuv",
-  "url_resolved": "https://stream.zeno.fm/vlcraijc6yiuv",
-  "favicon": "",
-  "tags": "news,sports",
-  "state": "São Paulo",
-  "bitrate": 128
  },
  {
   "stationuuid": "484d3f26-659c-4e23-be90-f976849a0e89",
@@ -230,12 +190,32 @@
   "bitrate": 64
  },
  {
+  "stationuuid": "c4335568-5976-4275-8f21-b9bae8adae78",
+  "name": "CBN São Paulo",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC_SC",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC_SC",
+  "favicon": "",
+  "tags": "news,sports",
+  "state": "São Paulo",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "2614b425-9900-4e45-a639-fc63b7721d5f",
   "name": "Rádio Bateu Saudade ",
   "url": "https://kauankubaski.stream.laut.fm/kauankubaski",
   "url_resolved": "https://kauankubaski.stream.laut.fm/kauankubaski",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2614b425-9900-4e45-a639-fc63b7721d5f-f0a0461ed6.png",
   "tags": "1980s,1990s,flashback,love songs,lovesongs,romantic,romantica",
+  "state": "São Paulo",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "1b575746-d639-45f9-b4b7-07b8d82b70f9",
+  "name": "Rádio Buteco Sertanejo",
+  "url": "https://stream.zeno.fm/6kumndewqbruv",
+  "url_resolved": "https://stream.zeno.fm/6kumndewqbruv",
+  "favicon": "",
+  "tags": "1980s,1990s,brazilian music,moda de viola,romantica,sertaneja,sertanejo,sertanejo raiz",
   "state": "São Paulo",
   "bitrate": 128
  },
@@ -250,14 +230,24 @@
   "bitrate": 96
  },
  {
-  "stationuuid": "d927c675-820e-4d82-91ed-791ad86b0907",
-  "name": "Cultura Brasil (fm77.9)",
-  "url": "https://player-culturaam.stream.uol.com.br/live/culturaam.m3u8",
-  "url_resolved": "https://player-culturaam.stream.uol.com.br/live/culturaam.m3u8",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d927c675-820e-4d82-91ed-791ad86b0907-6b0beb611e.png",
-  "tags": "",
+  "stationuuid": "87325c87-1791-49b6-8b78-27cf4b4413af",
+  "name": "Casa dos Caipiras",
+  "url": "https://8758.brasilstream.com.br/stream",
+  "url_resolved": "https://8758.brasilstream.com.br/stream",
+  "favicon": "",
+  "tags": "caipira,moda de viola,sertanejo raiz,viola",
   "state": "São Paulo",
-  "bitrate": 716
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "c7f6caca-5eb8-418e-a7f1-d52e7ff41926",
+  "name": "Jovem Pan News",
+  "url": "https://stream.zeno.fm/vlcraijc6yiuv",
+  "url_resolved": "https://stream.zeno.fm/vlcraijc6yiuv",
+  "favicon": "",
+  "tags": "news,sports",
+  "state": "São Paulo",
+  "bitrate": 128
  },
  {
   "stationuuid": "979ab633-fbc4-4af4-9d14-98a5200fdd2e",
@@ -268,6 +258,36 @@
   "tags": "",
   "state": "São Paulo",
   "bitrate": 0
+ },
+ {
+  "stationuuid": "b6302b14-baca-463a-b984-7024a950a099",
+  "name": "Nova Brasil Fm São Paulo",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac",
+  "favicon": "",
+  "tags": "brazilian music",
+  "state": "São Paulo",
+  "bitrate": 96
+ },
+ {
+  "stationuuid": "d927c675-820e-4d82-91ed-791ad86b0907",
+  "name": "Cultura Brasil (fm77.9)",
+  "url": "https://player-culturaam.stream.uol.com.br/live/culturaam.m3u8",
+  "url_resolved": "https://player-culturaam.stream.uol.com.br/live/culturaam.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d927c675-820e-4d82-91ed-791ad86b0907-6b0beb611e.png",
+  "tags": "",
+  "state": "São Paulo",
+  "bitrate": 716
+ },
+ {
+  "stationuuid": "b3a2b935-fa76-4086-9db3-22da3bb1ee9c",
+  "name": "BandNews FM",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC_SC",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC_SC",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b3a2b935-fa76-4086-9db3-22da3bb1ee9c-f47b5e6a0d.png",
+  "tags": "news,sports",
+  "state": "São Paulo",
+  "bitrate": 64
  },
  {
   "stationuuid": "606fb1a5-5824-4b34-bfb2-18c2e5ca8625",
@@ -290,14 +310,14 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "b6302b14-baca-463a-b984-7024a950a099",
-  "name": "Nova Brasil Fm São Paulo",
-  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac",
-  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac",
-  "favicon": "",
-  "tags": "brazilian music",
+  "stationuuid": "55594c6e-bd3d-42ac-ab88-edc155ba303f",
+  "name": "Rádio Dance Music Anos 2000",
+  "url": "https://cloud1.cdnseguro.com:2190/;",
+  "url_resolved": "https://cloud1.cdnseguro.com:2190/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/55594c6e-bd3d-42ac-ab88-edc155ba303f-97f6173242.png",
+  "tags": "2000s,dance,edm,electronic,techno,trance",
   "state": "São Paulo",
-  "bitrate": 96
+  "bitrate": 128
  },
  {
   "stationuuid": "1dd615a5-46f4-4262-888a-a5470c603d5c",
@@ -308,6 +328,16 @@
   "tags": "",
   "state": "São Paulo",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "70d52c80-84b7-4fc5-99c7-5972f75ded87",
+  "name": "Difusora Jundiaí",
+  "url": "http://shout35.crossradio.com.br:8112/stream?1653871122262",
+  "url_resolved": "http://shout35.crossradio.com.br:8112/stream?1653871122262",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/70d52c80-84b7-4fc5-99c7-5972f75ded87-cc9473ee03.png",
+  "tags": "popular",
+  "state": "São Paulo",
+  "bitrate": 128
  },
  {
   "stationuuid": "1aae2254-3d61-43ab-b9b1-d62f20619b05",
@@ -328,16 +358,6 @@
   "tags": "journalism,soccer",
   "state": "São Paulo",
   "bitrate": 96
- },
- {
-  "stationuuid": "b3a2b935-fa76-4086-9db3-22da3bb1ee9c",
-  "name": "BandNews FM",
-  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC_SC",
-  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC_SC",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b3a2b935-fa76-4086-9db3-22da3bb1ee9c-f47b5e6a0d.png",
-  "tags": "news,sports",
-  "state": "São Paulo",
-  "bitrate": 64
  },
  {
   "stationuuid": "f0d81ba6-285c-4b93-97c9-4398d20c7797",
@@ -380,16 +400,6 @@
   "bitrate": 320
  },
  {
-  "stationuuid": "55594c6e-bd3d-42ac-ab88-edc155ba303f",
-  "name": "Rádio Dance Music Anos 2000",
-  "url": "https://cloud1.cdnseguro.com:2190/;",
-  "url_resolved": "https://cloud1.cdnseguro.com:2190/;",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/55594c6e-bd3d-42ac-ab88-edc155ba303f-97f6173242.png",
-  "tags": "2000s,dance,edm,electronic,techno,trance",
-  "state": "São Paulo",
-  "bitrate": 128
- },
- {
   "stationuuid": "ed0de608-fb9a-49ab-9fd9-91609929be1d",
   "name": "Rádio Jovem Pan 91.1 FM",
   "url": "https://cast2.hoost.com.br:8039/stream",
@@ -430,6 +440,16 @@
   "bitrate": 0
  },
  {
+  "stationuuid": "aab4fd5c-a306-4bbd-974b-de8910f192f4",
+  "name": "Radio Skol Sertanejo",
+  "url": "https://stream.zeno.fm/sczeexhc1eruv",
+  "url_resolved": "https://stream.zeno.fm/sczeexhc1eruv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/aab4fd5c-a306-4bbd-974b-de8910f192f4-e4dd4571d9.png",
+  "tags": "sertanejo",
+  "state": "São Paulo",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "ef5148eb-e880-49e6-a247-bedcc1654d4f",
   "name": "Rádio Biss",
   "url": "https://s09.w3bserver.com/listen/rdiobiss_24be25/radio.mp3",
@@ -440,12 +460,32 @@
   "bitrate": 0
  },
  {
+  "stationuuid": "953ba029-497b-4869-b5ae-d7c72635c3ef",
+  "name": "Corazón do Latino - Radio latina 24h São Paulo",
+  "url": "https://xn--coraodolatino-zeb3d.com.br/listen/radio_magic/radio.mp3",
+  "url_resolved": "https://xn--coraodolatino-zeb3d.com.br/listen/radio_magic/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/953ba029-497b-4869-b5ae-d7c72635c3ef-94bb2388b0.png",
+  "tags": "andean,cumbia,folklore,latin,latino,merengue,salsa,sao paulo",
+  "state": "São Paulo",
+  "bitrate": 192
+ },
+ {
   "stationuuid": "19b3a5ef-9037-43c8-9612-62301a9d4508",
   "name": "Nacional Web 80",
   "url": "https://centova4.transmissaodigital.com:20004/stream",
   "url_resolved": "https://centova4.transmissaodigital.com:20004/stream",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/19b3a5ef-9037-43c8-9612-62301a9d4508-1899633920.png",
   "tags": "",
+  "state": "São Paulo",
+  "bitrate": 128
+ },
+ {
+  "stationuuid": "56e6dfdd-6128-4a91-b231-8c0128e89e16",
+  "name": "Gold FM 94.7",
+  "url": "https://stm2.voxhd.com.br:6808/stream/",
+  "url_resolved": "https://stm2.voxhd.com.br:6808/stream/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/56e6dfdd-6128-4a91-b231-8c0128e89e16-7d91f54e11.png",
+  "tags": "jazz,mpb,rock",
   "state": "São Paulo",
   "bitrate": 128
  },
@@ -490,16 +530,6 @@
   "bitrate": 48
  },
  {
-  "stationuuid": "70d52c80-84b7-4fc5-99c7-5972f75ded87",
-  "name": "Difusora Jundiaí",
-  "url": "http://shout35.crossradio.com.br:8112/stream?1653871122262",
-  "url_resolved": "http://shout35.crossradio.com.br:8112/stream?1653871122262",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/70d52c80-84b7-4fc5-99c7-5972f75ded87-cc9473ee03.png",
-  "tags": "popular",
-  "state": "São Paulo",
-  "bitrate": 128
- },
- {
   "stationuuid": "b09e4efe-a1c0-4cd4-8994-b4edf32dc5ed",
   "name": "Rádio USP 93.7 FM",
   "url": "https://flow.emm.usp.br:8008/radiousp-128.mp3",
@@ -538,6 +568,16 @@
   "tags": "",
   "state": "São Paulo",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "12de1659-aeaf-4f47-b0cb-f388e0438e02",
+  "name": "R�dio RCP",
+  "url": "https://paineldj5.com.br:2199/proxy/rcpfm?mp=/stream",
+  "url_resolved": "https://paineldj5.com.br:2199/proxy/rcpfm?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/12de1659-aeaf-4f47-b0cb-f388e0438e02-f7ae88a00c.png",
+  "tags": "black music,hip hop,rap,rap nacional,rnb,soul",
+  "state": "São Paulo",
+  "bitrate": 0
  },
  {
   "stationuuid": "d34262b6-4cae-43a9-9d99-4f767aad6ca6",
@@ -628,16 +668,6 @@
   "tags": "",
   "state": "São Paulo",
   "bitrate": 64
- },
- {
-  "stationuuid": "aab4fd5c-a306-4bbd-974b-de8910f192f4",
-  "name": "Radio Skol Sertanejo",
-  "url": "https://stream.zeno.fm/sczeexhc1eruv",
-  "url_resolved": "https://stream.zeno.fm/sczeexhc1eruv",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/aab4fd5c-a306-4bbd-974b-de8910f192f4-e4dd4571d9.png",
-  "tags": "sertanejo",
-  "state": "São Paulo",
-  "bitrate": 128
  },
  {
   "stationuuid": "cea91be9-7157-45ff-a871-afe6dc962f91",
@@ -740,16 +770,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "953ba029-497b-4869-b5ae-d7c72635c3ef",
-  "name": "Corazón do Latino - Radio latina 24h São Paulo",
-  "url": "https://xn--coraodolatino-zeb3d.com.br/listen/radio_magic/radio.mp3",
-  "url_resolved": "https://xn--coraodolatino-zeb3d.com.br/listen/radio_magic/radio.mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/953ba029-497b-4869-b5ae-d7c72635c3ef-94bb2388b0.png",
-  "tags": "andean,cumbia,folklore,latin,latino,merengue,salsa,sao paulo",
-  "state": "São Paulo",
-  "bitrate": 192
- },
- {
   "stationuuid": "706f464a-d2b8-4e00-a285-728bfe4d1d58",
   "name": "Rádio Difusora 97.1 FM",
   "url": "https://27403.live.streamtheworld.com/DISFUSORA_RBAAC.aac",
@@ -806,16 +826,6 @@
   "url_resolved": "https://azura3.cmaudioevideo.com:8030/radio.aac",
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f26c8468-0ebe-45ff-b548-50676de32b08-a6fecae991.png",
   "tags": "eclética",
-  "state": "São Paulo",
-  "bitrate": 128
- },
- {
-  "stationuuid": "56e6dfdd-6128-4a91-b231-8c0128e89e16",
-  "name": "Gold FM 94.7",
-  "url": "https://stm2.voxhd.com.br:6808/stream/",
-  "url_resolved": "https://stm2.voxhd.com.br:6808/stream/",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/56e6dfdd-6128-4a91-b231-8c0128e89e16-7d91f54e11.png",
-  "tags": "jazz,mpb,rock",
   "state": "São Paulo",
   "bitrate": 128
  },
@@ -948,15 +958,5 @@
   "tags": "",
   "state": "São Paulo",
   "bitrate": 320
- },
- {
-  "stationuuid": "77fb4d3d-4077-48d3-aa5f-8e978f5c0ec0",
-  "name": "ROMANTICA1",
-  "url": "https://stm23.xcast.com.br:11524/stream",
-  "url_resolved": "https://stm23.xcast.com.br:11524/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/77fb4d3d-4077-48d3-aa5f-8e978f5c0ec0-68c89dd480.png",
-  "tags": "romantico",
-  "state": "São Paulo",
-  "bitrate": 128
  }
 ]

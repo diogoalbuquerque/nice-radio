@@ -1,0 +1,101 @@
+[
+ {
+  "stationuuid": "60ccf256-398b-4514-9569-3716921acdd1",
+  "name": "The VIBE - Dancefloor Radio",
+  "url": "https://radio.vibe.pt/stream",
+  "url_resolved": "https://radio.vibe.pt/stream",
+  "favicon": "",
+  "tags": "dance music,edm,festival,house",
+  "state": "Castelo Branco",
+  "bitrate": 128,
+  "region": "PT-05"
+ },
+ {
+  "stationuuid": "14010884-c57a-4732-96b1-de33f5cc1e8a",
+  "name": "RDS Beira Baixa 98.7",
+  "url": "https://s9.yesstreaming.net:9029/stream",
+  "url_resolved": "https://s9.yesstreaming.net:9029/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/14010884-c57a-4732-96b1-de33f5cc1e8a-36f6db9d66.png",
+  "tags": "beira baixa,idanha-a-nova,local news,portuguese music",
+  "state": "Castelo Branco",
+  "bitrate": 320,
+  "region": "PT-05"
+ },
+ {
+  "stationuuid": "9619563d-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Cova da Beira",
+  "url": "http://centova.radio.com.pt:8467/;",
+  "url_resolved": "http://centova.radio.com.pt:8467/;",
+  "favicon": "",
+  "tags": "local music,talk,variety",
+  "state": "Castelo Branco",
+  "bitrate": 128,
+  "region": "PT-05"
+ },
+ {
+  "stationuuid": "96195488-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Condestável",
+  "url": "http://centova.radio.com.pt:8427/;",
+  "url_resolved": "http://centova.radio.com.pt:8427/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/96195488-0601-11e8-ae97-52543be04c81-df99dfc686.png",
+  "tags": "latin,local music",
+  "state": "Castelo Branco",
+  "bitrate": 160,
+  "region": "PT-05"
+ },
+ {
+  "stationuuid": "de6a226b-e59f-4c0f-91b1-5a0edbc3f8ea",
+  "name": "Rádio Voz da Raia 87.7",
+  "url": "https://centova.radio.com.pt/proxy/557?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/557?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/de6a226b-e59f-4c0f-91b1-5a0edbc3f8ea-28c350692c.png",
+  "tags": "local radio,penamacor",
+  "state": "Castelo Branco",
+  "bitrate": 128,
+  "region": "PT-05"
+ },
+ {
+  "stationuuid": "2dec0803-c02a-4e85-8d98-54515cba97a2",
+  "name": "Rádio Clube da Covilhã 95.6",
+  "url": "https://centova.radio.com.pt/proxy/450?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/450?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2dec0803-c02a-4e85-8d98-54515cba97a2-cea3cd067c.png",
+  "tags": "covilhã,local radio",
+  "state": "Castelo Branco",
+  "bitrate": 128,
+  "region": "PT-05"
+ },
+ {
+  "stationuuid": "1e253208-7861-43fd-a9df-8fbc45d4fccf",
+  "name": "Rádio FLUX",
+  "url": "https://fluxmedia.radioca.st/stream/",
+  "url_resolved": "https://fluxmedia.radioca.st/stream/",
+  "favicon": "",
+  "tags": "1980s,1990s,adult contemporary,dance pop,pop,pop rock,portuguese music,rock,top 40",
+  "state": "Castelo Branco",
+  "bitrate": 192,
+  "region": "PT-05"
+ },
+ {
+  "stationuuid": "cfdfd3a0-1ed5-4b18-9c40-7a36814273e7",
+  "name": "Rádio Cova da Beira",
+  "url": "https://centova.radios.pt/proxy/467?mp=/stream/;",
+  "url_resolved": "https://centova.radios.pt/proxy/467?mp=/stream/;",
+  "favicon": "",
+  "tags": "adf games,local futsal games,local news",
+  "state": "Castelo Branco",
+  "bitrate": 128,
+  "region": "PT-05"
+ },
+ {
+  "stationuuid": "335ac3e2-b88b-45cb-b8b8-044b9f248273",
+  "name": "Radio cantinho da senhora da povoa",
+  "url": "http://185.32.188.17:8065/stream",
+  "url_resolved": "http://185.32.188.17:8065/stream",
+  "favicon": "",
+  "tags": "regional music",
+  "state": "Castelo Branco",
+  "bitrate": 128,
+  "region": "PT-05"
+ }
+]

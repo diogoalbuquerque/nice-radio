@@ -1,0 +1,90 @@
+[
+ {
+  "stationuuid": "30492fe7-76d6-4902-8af2-bbdee89501bf",
+  "name": "FM Mundial 104.1",
+  "url": "https://onlineradiobox.com/json/ve/lafmmundial/play?platform=web",
+  "url_resolved": "https://onlineradiobox.com/json/ve/lafmmundial/play?platform=web",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/30492fe7-76d6-4902-8af2-bbdee89501bf-3b9980150e.png",
+  "tags": "",
+  "state": "Carabobo",
+  "bitrate": 64,
+  "region": "VE-G"
+ },
+ {
+  "stationuuid": "8cc8b185-324b-4fd0-836c-1396b11fb971",
+  "name": "Salsa 106.5 FM",
+  "url": "https://stream.zeno.fm/v9v33dl9ut8tv",
+  "url_resolved": "https://stream.zeno.fm/v9v33dl9ut8tv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-G"
+ },
+ {
+  "stationuuid": "f6115588-e1f2-43b1-85b2-bde372f6f84b",
+  "name": "Inspira Radio",
+  "url": "https://radio.inspiraradio.com/listen/inspira_radio/radio96.mp3",
+  "url_resolved": "https://radio.inspiraradio.com/listen/inspira_radio/radio96.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f6115588-e1f2-43b1-85b2-bde372f6f84b-415aa68f1f.png",
+  "tags": "",
+  "state": "Carabobo",
+  "bitrate": 96,
+  "region": "VE-G"
+ },
+ {
+  "stationuuid": "fe64c24d-c976-4dce-b86b-636b82a648d9",
+  "name": "WOAO 88.1 FM",
+  "url": "https://stream.zeno.fm/361as28sbc9uv",
+  "url_resolved": "https://stream.zeno.fm/361as28sbc9uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fe64c24d-c976-4dce-b86b-636b82a648d9-ccbe1c80ee.png",
+  "tags": "hits,pop",
+  "state": "",
+  "bitrate": 112,
+  "region": "VE-G"
+ },
+ {
+  "stationuuid": "7772b485-121a-40c8-ab13-661a38020cba",
+  "name": "JULIANS STEREO 90.1 FM",
+  "url": "https://stream.zeno.fm/kzyvw4mexh0uv",
+  "url_resolved": "https://stream.zeno.fm/kzyvw4mexh0uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7772b485-121a-40c8-ab13-661a38020cba-8eec37f145.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 224,
+  "region": "VE-G"
+ },
+ {
+  "stationuuid": "2abc0ee0-adb7-4a24-988e-f3761f2593e5",
+  "name": "JESUCRISTORADIOFM",
+  "url": "https://stream.zeno.fm/lwh8nxobg7rtv",
+  "url_resolved": "https://stream.zeno.fm/lwh8nxobg7rtv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2abc0ee0-adb7-4a24-988e-f3761f2593e5-4936a7449e.png",
+  "tags": "",
+  "state": "Carabobo",
+  "bitrate": 128,
+  "region": "VE-G"
+ },
+ {
+  "stationuuid": "835a4060-3bb0-4652-b5f6-1e761f2c1007",
+  "name": "El Evangelio Cambia Radio 96.3 FM",
+  "url": "https://radio.inspiraradio.com/listen/eec_radio/radio96.mp3",
+  "url_resolved": "https://radio.inspiraradio.com/listen/eec_radio/radio96.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/835a4060-3bb0-4652-b5f6-1e761f2c1007-4b1c08d881.png",
+  "tags": "",
+  "state": "Carabobo",
+  "bitrate": 96,
+  "region": "VE-G"
+ },
+ {
+  "stationuuid": "f2f97604-b4cc-494e-a48c-7f3aa8770dcf",
+  "name": "Espacio Network ",
+  "url": "https://acp2.lorini.net:28050/stream",
+  "url_resolved": "https://acp2.lorini.net:28050/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Carabobo",
+  "bitrate": 64,
+  "region": "VE-G"
+ }
+]

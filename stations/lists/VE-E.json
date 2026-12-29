@@ -1,0 +1,57 @@
+[
+ {
+  "stationuuid": "db55d207-3c09-49df-bbe4-f5a483ca5bde",
+  "name": "Radio Retro",
+  "url": "https://stream.zeno.fm/07brb24epkhvv",
+  "url_resolved": "https://stream.zeno.fm/07brb24epkhvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/db55d207-3c09-49df-bbe4-f5a483ca5bde-d611b44f59.png",
+  "tags": "1960s,1970s,1980s,1990s,classic hits,oldies,retro",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-E"
+ },
+ {
+  "stationuuid": "73fc2a69-f1a0-41c0-a2ea-fc5405e4476d",
+  "name": "Radio La Romantica",
+  "url": "https://stream.zeno.fm/28hgnyp8568uv",
+  "url_resolved": "https://stream.zeno.fm/28hgnyp8568uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/73fc2a69-f1a0-41c0-a2ea-fc5405e4476d-a1376ede33.png",
+  "tags": "amor,baladas en español,musica romantica,música en español",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-E"
+ },
+ {
+  "stationuuid": "4770fe1e-30cf-4602-a9ac-5ac867226103",
+  "name": "Clasicos Del Vallenato",
+  "url": "https://stream.zeno.fm/y2nsu1p6ynhvv",
+  "url_resolved": "https://stream.zeno.fm/y2nsu1p6ynhvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4770fe1e-30cf-4602-a9ac-5ac867226103-35d842a031.png",
+  "tags": "vallenato",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-E"
+ },
+ {
+  "stationuuid": "4165a018-b6bb-473d-8643-de4e1b86f7d1",
+  "name": "El Portal del amor 96.5 FM",
+  "url": "https://stream.zeno.fm/ufgm3qr2pa0uv",
+  "url_resolved": "https://stream.zeno.fm/ufgm3qr2pa0uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4165a018-b6bb-473d-8643-de4e1b86f7d1-28079bf2a3.png",
+  "tags": "amor,baladas en español,local radio,musica romantica",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-E"
+ },
+ {
+  "stationuuid": "edfd57c6-37f6-4e6e-a7f5-3dd6b02b3ebb",
+  "name": "Onlineentrepanas.com",
+  "url": "https://streaming.produccionesvanessa.com/8054/stream",
+  "url_resolved": "https://streaming.produccionesvanessa.com/8054/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/edfd57c6-37f6-4e6e-a7f5-3dd6b02b3ebb-bcefac5a0b.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-E"
+ }
+]

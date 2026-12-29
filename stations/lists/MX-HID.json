@@ -1,0 +1,112 @@
+[
+ {
+  "stationuuid": "7960cd8f-7242-4741-b69f-73a65395c45f",
+  "name": " MIX 92.5 (Pachuca) - 92.5 FM - XHPK-FM - Grupo ACIR - Pachuca, Hidalgo",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHPKFMAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHPKFMAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7960cd8f-7242-4741-b69f-73a65395c45f-4df5451720.png",
+  "tags": "1980s,1990s,2000s,2010s,80s 90s y más,90s y más,acir,adult contemporary,adult hits,adult top 40,classic hits,clásicos,clásicos en inglés,entretenimiento,español,especial mix,grupo acir,hidalgo,hits,iheart,iheart radio,mix,mix fm,música en inglés,música y noticias,pachuca,panorama informativo,pop,pop clásico,pop en inglés,pop rock",
+  "state": "Hidalgo",
+  "bitrate": 48,
+  "region": "MX-HID"
+ },
+ {
+  "stationuuid": "005a5f2e-4221-4a6c-bb10-cc6c76aa391a",
+  "name": "BANDOLERA 100.5 - 100.5 FM - XHIDO-FM - NRM Comunicaciones - Tula, HG",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHIDOFMGAVCAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHIDOFMGAVCAAC.aac",
+  "favicon": "",
+  "tags": "",
+  "state": "Hidalgo",
+  "bitrate": 32,
+  "region": "MX-HID"
+ },
+ {
+  "stationuuid": "96495b41-0601-11e8-ae97-52543be04c81",
+  "name": "XHIDO-FM \"Super Stereo 100.5\" Tula, HG",
+  "url": "http://provisioning.streamtheworld.com/pls/XHIDOFMGAVCAAC.pls",
+  "url_resolved": "http://26303.live.streamtheworld.com/XHIDOFMGAVCAAC_SC",
+  "favicon": "",
+  "tags": "adult contemporary,tula",
+  "state": "Hidalgo",
+  "bitrate": 32,
+  "region": "MX-HID"
+ },
+ {
+  "stationuuid": "9c2821e3-0dd8-4d2d-9e28-daf4789a3ae7",
+  "name": "Airosa FM",
+  "url": "https://airosafm-mayeutica.radioca.st/stream",
+  "url_resolved": "https://airosafm-mayeutica.radioca.st/stream",
+  "favicon": "",
+  "tags": "alternative rock,electronic,pop,top 40",
+  "state": "Hidalgo",
+  "bitrate": 128,
+  "region": "MX-HID"
+ },
+ {
+  "stationuuid": "50cb0632-fe95-47f8-853f-f71f3e7f4db1",
+  "name": "106.1 Crystal (Pachuca) - 106.1 FM - XHPCA-FM - Grupo Siete - Pachuca, Hidalgo",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHMYFMAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHMYFMAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/50cb0632-fe95-47f8-853f-f71f3e7f4db1-2badec1278.png",
+  "tags": "crystal,entretenimiento,español,grupera,grupero,grupo siete,hidalgo,mexican music,música en español,música mexicana,música popular mexicana,música regional,pachuca,radio crystal,regional,regional mexican,regional music,regional radio",
+  "state": "Hidalgo",
+  "bitrate": 64,
+  "region": "MX-HID"
+ },
+ {
+  "stationuuid": "8e3cdee9-2213-4931-85d2-8d50af2bf1de",
+  "name": " RADIO DISNEY 95.7 (Pachuca) - 95.7 FM - XHMY-FM - Grupo Siete - Pachuca, Hidalgo",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHPCAFMAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHPCAFMAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8e3cdee9-2213-4931-85d2-8d50af2bf1de-982eec5f81.png",
+  "tags": "contemporary hits,contemporary hits radio,disney,entretenimiento,español,familia,familiar,grupo siete,hidalgo,hits,juvenil,música en español e inglés,pachuca,pop,pop en español e inglés,pop rock,radio disney,top hits",
+  "state": "Hidalgo",
+  "bitrate": 64,
+  "region": "MX-HID"
+ },
+ {
+  "stationuuid": "d15103ab-a6e9-4dc9-818f-ef629b6200e8",
+  "name": "La Comadre Pachuca - 104.5 FM - XHRD-FM - Grupo ACIR - Pachuca, HG",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHRDAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHRDAAC.aac",
+  "favicon": "",
+  "tags": "acir,banda,grupera,grupo acir,iheart,iheart radio,la comadre,musica regional,puros éxitos!!!,regional mexican",
+  "state": "Hidalgo",
+  "bitrate": 48,
+  "region": "MX-HID"
+ },
+ {
+  "stationuuid": "e86cac42-0328-44ab-acea-453d16c40467",
+  "name": "Ultra (Tulancingo) - 102.9 FM - XHTNO-FM - Grupo ULTRA - Tulancingo, Hidalgo",
+  "url": "https://icecastultra.duckdns.org/livetul",
+  "url_resolved": "https://icecastultra.duckdns.org/livetul",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e86cac42-0328-44ab-acea-453d16c40467-7803228e68.png",
+  "tags": "balada pop,contemporary,contemporary hits,entretenimiento,español,grupo ultra,hidalgo,juvenil,latin pop,música en español e inglés,música y noticias,pop,pop en español e inglés,pop rock,spanish contemporary hits,top,top 100,top 40,top charts,top hits,tulancingo,ultra",
+  "state": "Hidalgo",
+  "bitrate": 40,
+  "region": "MX-HID"
+ },
+ {
+  "stationuuid": "4eb3ee96-363a-4a1a-9063-e527a70fea3d",
+  "name": "Shamanic Radio Art",
+  "url": "http://air.radioart.online/hShamanic.mp3?dlid=db5ceb796b3f6b3b40cb449ed670f317",
+  "url_resolved": "http://air.radioart.online/hShamanic.mp3?dlid=db5ceb796b3f6b3b40cb449ed670f317",
+  "favicon": "",
+  "tags": "",
+  "state": "Hidalgo",
+  "bitrate": 192,
+  "region": "MX-HID"
+ },
+ {
+  "stationuuid": "c6fcdb9e-e389-4894-bbac-922310ef618b",
+  "name": "Mayéutica Radio",
+  "url": "https://mayeuticaradio-mayeutica.radioca.st/stream",
+  "url_resolved": "https://mayeuticaradio-mayeutica.radioca.st/stream",
+  "favicon": "",
+  "tags": "alternativo,electronica,pop,top 40",
+  "state": "Hidalgo",
+  "bitrate": 128,
+  "region": "MX-HID"
+ }
+]

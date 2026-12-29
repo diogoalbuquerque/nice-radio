@@ -1,0 +1,167 @@
+[
+ {
+  "stationuuid": "7f93746d-a548-40a3-9ea0-e366174038c4",
+  "name": "Fm Inolvidable 93.1",
+  "url": "https://inolvidable-2.nty.uy/",
+  "url_resolved": "https://inolvidable-2.nty.uy/",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-CA"
+ },
+ {
+  "stationuuid": "a1d9e634-7829-42c4-b509-79106234fb55",
+  "name": "INOLVIDABLE FM",
+  "url": "https://inolvidable-1.nty.uy/",
+  "url_resolved": "https://inolvidable-1.nty.uy/",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-CA"
+ },
+ {
+  "stationuuid": "fba9c6de-ee84-4db7-ab12-c97ed5347789",
+  "name": "Atlantida FM 89.9",
+  "url": "http://server-uk1.radioseninternet.net:8034/;",
+  "url_resolved": "http://server-uk1.radioseninternet.net:8034/;",
+  "favicon": "",
+  "tags": "1980s,1990s,classic hits",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-CA"
+ },
+ {
+  "stationuuid": "4df982e0-a83e-403e-98ae-709302848de1",
+  "name": "Cauces FM 89.1",
+  "url": "https://streaming.radiosenlinea.com.ar/8870/stream",
+  "url_resolved": "https://streaming.radiosenlinea.com.ar/8870/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4df982e0-a83e-403e-98ae-709302848de1-ce6c9f1159.png",
+  "tags": "baladas en español,deportes,entretenimiento,musica romantica,pop en español,variety",
+  "state": "",
+  "bitrate": 32,
+  "region": "UY-CA"
+ },
+ {
+  "stationuuid": "285d89a3-9f3b-457e-98b6-c91693b71d90",
+  "name": "Radio Continental 1600 AM Pando",
+  "url": "https://server-usa2.radioseninternet.net/9316/stream",
+  "url_resolved": "https://server-usa2.radioseninternet.net/9316/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-CA"
+ },
+ {
+  "stationuuid": "0bbcd2cf-a369-4f70-a4f3-9879414904f9",
+  "name": "90.1 FM Ideal",
+  "url": "https://streaming3.locucionar.com/proxy/fmideal901?mp=%2Fstream",
+  "url_resolved": "https://streaming3.locucionar.com/proxy/fmideal901?mp=%2Fstream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0bbcd2cf-a369-4f70-a4f3-9879414904f9-5f137d1a62.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "UY-CA"
+ },
+ {
+  "stationuuid": "08af79ad-214f-4abb-9c37-5b7e8a2b39d2",
+  "name": "Radio Cristal 1470 AM Las Piedras",
+  "url": "http://uk24freenew.listen2myradio.com:18927/;",
+  "url_resolved": "http://uk24freenew.listen2myradio.com:18927/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/08af79ad-214f-4abb-9c37-5b7e8a2b39d2-91c4554ccc.png",
+  "tags": "generalista",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-CA"
+ },
+ {
+  "stationuuid": "29fed327-eb7d-4ef5-8792-881853452a7e",
+  "name": "Ciudadana 92.3 FM Ciudad de la Costa",
+  "url": "https://stream.radiopro.uy:8010/ciudadana",
+  "url_resolved": "https://stream.radiopro.uy:8010/ciudadana",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-CA"
+ },
+ {
+  "stationuuid": "b1131a1f-1d57-4245-a2ef-cc99eed25845",
+  "name": "Ecos Musicales",
+  "url": "https://streaming01.radiosenlinea.com.ar/9748/stream",
+  "url_resolved": "https://streaming01.radiosenlinea.com.ar/9748/stream",
+  "favicon": "",
+  "tags": "oldies",
+  "state": "",
+  "bitrate": 192,
+  "region": "UY-CA"
+ },
+ {
+  "stationuuid": "41493b3e-977e-414c-8ea3-0555f72ca6f7",
+  "name": "Radio Cien Web",
+  "url": "https://stream.xweb.ar/8096/stream",
+  "url_resolved": "https://stream.xweb.ar/8096/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/41493b3e-977e-414c-8ea3-0555f72ca6f7-d8183e63cb.png",
+  "tags": "tropical",
+  "state": "",
+  "bitrate": 48,
+  "region": "UY-CA"
+ },
+ {
+  "stationuuid": "be8c6ef6-7a00-4f9e-8cd5-60b864fe6957",
+  "name": "Radio Objetivo",
+  "url": "https://server-usa2.radioseninternet.net:10970/stream",
+  "url_resolved": "https://server-usa2.radioseninternet.net:10970/stream",
+  "favicon": "",
+  "tags": "deportiva,musica variada",
+  "state": "",
+  "bitrate": 104,
+  "region": "UY-CA"
+ },
+ {
+  "stationuuid": "d4d2839f-3282-41b5-b9c5-0383e247a60b",
+  "name": "Emisora Logos",
+  "url": "https://radios.iwstreaming.uy/8006/stream",
+  "url_resolved": "https://radios.iwstreaming.uy/8006/stream",
+  "favicon": "",
+  "tags": "religiosa",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-CA"
+ },
+ {
+  "stationuuid": "c2b097f7-92b0-443a-bfa0-46cd142ea4c1",
+  "name": "Fm San Ramón",
+  "url": "https://sanramon-zikoxweb.radioca.st/stream",
+  "url_resolved": "https://sanramon-zikoxweb.radioca.st/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-CA"
+ },
+ {
+  "stationuuid": "95daaff5-5803-4662-af59-2df2e486d848",
+  "name": "Radio Uno FM",
+  "url": "http://radio.hostlagarto.com:9822/",
+  "url_resolved": "http://radio.hostlagarto.com:9822/",
+  "favicon": "",
+  "tags": "",
+  "state": "Canelones",
+  "bitrate": 64,
+  "region": "UY-CA"
+ },
+ {
+  "stationuuid": "9c52b881-e2a8-4e0f-b628-218693d3f002",
+  "name": "FM Naturaleza 88.1",
+  "url": "http://stm.gmpro.top:7006/",
+  "url_resolved": "http://stm.gmpro.top:7006/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9c52b881-e2a8-4e0f-b628-218693d3f002-6b57c6b2af.png",
+  "tags": "",
+  "state": "Canelones",
+  "bitrate": 48,
+  "region": "UY-CA"
+ }
+]

@@ -1,0 +1,35 @@
+[
+ {
+  "stationuuid": "78131840-0694-4baf-93bc-fb6510e5bb39",
+  "name": "LibelulaChile ONLINE",
+  "url": "https://radio.libelulachile.cl/listen/online/radio.mp3",
+  "url_resolved": "https://radio.libelulachile.cl/listen/online/radio.mp3",
+  "favicon": "",
+  "tags": "familia",
+  "state": "Arica y Parinacota",
+  "bitrate": 128,
+  "region": "CL-AP"
+ },
+ {
+  "stationuuid": "3a596d33-b56c-463b-8bc0-3ef7e6976408",
+  "name": "LibelulaChile REC",
+  "url": "https://radio.libelulachile.cl/listen/rec/radio.mp3",
+  "url_resolved": "https://radio.libelulachile.cl/listen/rec/radio.mp3",
+  "favicon": "",
+  "tags": "archivo,música en español,sonido estrella",
+  "state": "Arica y Parinacota",
+  "bitrate": 128,
+  "region": "CL-AP"
+ },
+ {
+  "stationuuid": "3c9d6772-d0ee-4aeb-82b7-d4481f608285",
+  "name": "STEED EDM Radio",
+  "url": "https://radios.blumhost.es:8042/stream",
+  "url_resolved": "https://radios.blumhost.es:8042/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Arica y Parinacota",
+  "bitrate": 128,
+  "region": "CL-AP"
+ }
+]

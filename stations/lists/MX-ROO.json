@@ -1,0 +1,222 @@
+[
+ {
+  "stationuuid": "a0ac6bd7-91ed-41a2-8eed-4e22397a25b8",
+  "name": "580 Mix (Cancún) - 580 AM - XEYI-AM - Grupo ACIR - Cancún, Quintana Roo",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHYIFMAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHYIFMAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a0ac6bd7-91ed-41a2-8eed-4e22397a25b8-5592d19462.png",
+  "tags": "1980s,1990s,2000s,2010s,acir,adult contemporary,adult hits,am,cancún,classic hits,clásicos,clásicos en inglés,combo,entretenimiento,español,grupo acir,iheart,iheart radio,mix,mix fm,música en inglés,música y noticias,old's kool,oldies,panorama informativo,pop,pop clásico,pop en inglés,programas en vivo,quintana roo,remix con dj jaarac,retro,retro hits,retro music,sureste",
+  "state": "Quintana Roo",
+  "bitrate": 48,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "2eeadec3-d73a-4fe0-b970-515f6b3bf727",
+  "name": "Hits 96.5 FM Cancún",
+  "url": "https://stream.zeno.fm/qpzbhhq1nywuv?ver=863509",
+  "url_resolved": "https://stream.zeno.fm/qpzbhhq1nywuv?ver=863509",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2eeadec3-d73a-4fe0-b970-515f6b3bf727-081959152f.png",
+  "tags": "adult contemporary,cancún,charts,hits,hot adult contemporary,música en inglés,música variada,pop,promoexitos,quintana roo,top 40,top hits,variety",
+  "state": "Quintana Roo",
+  "bitrate": 128,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "f62a07b1-7585-4af8-8e70-8a30d058cb9d",
+  "name": " CHETUMAL FM 100.9 (Chetumal) - 100.9 FM - XHCHE-FM - SQCS (Sistema Quintanarroense de Comunicación Social) - Chetumal, Quintana Roo",
+  "url": "https://sp2.servidorrprivado.com/3981/stream",
+  "url_resolved": "https://sp2.servidorrprivado.com/3981/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f62a07b1-7585-4af8-8e70-8a30d058cb9d-1345277e4e.png",
+  "tags": "chetumal,chetumal fm,entretenimiento,español,gobierno del estado de quintana roo,la hora nacional,música en español,public,public radio,public service,pública,radio pública,sureste",
+  "state": "Quintana Roo",
+  "bitrate": 160,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "a9e64228-fc0e-4547-8611-da390fdfc0c7",
+  "name": " LATIDOS FM 89.7 (Chetumal) - 89.7 FM - XHLAR-FM - Luna Medios - Chetumal, Quintana Roo",
+  "url": "https://radios.lunamedios.mx/8002/stream",
+  "url_resolved": "https://radios.lunamedios.mx/8002/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a9e64228-fc0e-4547-8611-da390fdfc0c7-2cf45bb8a4.png",
+  "tags": "bacalar,chetumal,entretenimiento,español,latidos fm,música del recuerdo,música en español,música romántica,música variada,pop,pop en español,quintana roo,romántica,románticas,sureste",
+  "state": "Quintana Roo",
+  "bitrate": 128,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "80768725-e8f1-4b1d-8084-5253b40ab871",
+  "name": "90.5 Estéreo Mar",
+  "url": "https://streaming.servicioswebmx.com/8036/stream",
+  "url_resolved": "https://streaming.servicioswebmx.com/8036/stream",
+  "favicon": "",
+  "tags": "adult contemporary,hits,pop en español e inglés",
+  "state": "Quintana Roo",
+  "bitrate": 128,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "7197750c-aba9-4815-8edd-a9afc4a72d3f",
+  "name": " Kiss FM (Chetumal) - 95.3 FM - XHROO-FM - Grupo SIPSE Radio - Chetumal, Quintana Roo",
+  "url": "https://cast4.asurahosting.com/proxy/radiocan/stream",
+  "url_resolved": "https://cast4.asurahosting.com/proxy/radiocan/stream",
+  "favicon": "",
+  "tags": "belice,chetumal,clásicos,clásicos en español e inglés,entretenimiento,español,grupo sipse,grupo sipse radio,hot ac,hot adult contemporary,hot hits,kiss fm,kiss fm méxico,música en español e inglés,oldies,quintana roo,sureste",
+  "state": "Quintana Roo",
+  "bitrate": 128,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "4fc8a80c-f39a-46d3-a163-dd3a637028c3",
+  "name": " CARIBE FM 101.9 (Cancún) - 101.9 FM - XHCBJ-FM - SQCS (Sistema Quintanarroense de Comunicación Social) - Cancún, Quintana Roo",
+  "url": "https://sp2.servidorrprivado.com/8042/stream",
+  "url_resolved": "https://sp2.servidorrprivado.com/8042/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4fc8a80c-f39a-46d3-a163-dd3a637028c3-519ebb3174.png",
+  "tags": "benito juárez,cancún,caribe fm,entretenimiento,español,gobierno del estado de quintana roo,música en español,public,public radio,public service,pública,radio pública,sureste",
+  "state": "Quintana Roo",
+  "bitrate": 128,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "9fb8a2e7-b1cb-11e8-afe1-52543be04c81",
+  "name": "Radio Tulum",
+  "url": "http://streaming.radio.co/s510dd57df/listen",
+  "url_resolved": "http://streaming.radio.co/s510dd57df/listen",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9fb8a2e7-b1cb-11e8-afe1-52543be04c81-4e5eb5be6f.png",
+  "tags": "",
+  "state": "Quintana Roo",
+  "bitrate": 192,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "1034c71f-84c0-4a2f-88c8-cbd3bafd4951",
+  "name": " LA GUADALUPANA 101.7 (Chetumal) - 101.7 FM - XHROOC-FM - Grupo SIPSE Radio - Chetumal, Quintana Roo",
+  "url": "https://cast4.asurahosting.com/proxy/lavozdeq/stream",
+  "url_resolved": "https://cast4.asurahosting.com/proxy/lavozdeq/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1034c71f-84c0-4a2f-88c8-cbd3bafd4951-ede5b3b43a.png",
+  "tags": "banda,chetumal,entretenimiento,español,grupo sipse,grupo sipse radio,la guadalupana,mexican music,música en español,música mexicana,música popular mexicana,música regional,quintana roo,regional,regional mexican,regional music,sureste",
+  "state": "Quintana Roo",
+  "bitrate": 128,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "8b33166a-a067-4371-a6b6-f1d685741a3e",
+  "name": " RADIO TURQUESA 105.1 (Cancún) - 105.1 FM - XHNUC-FM - Grupo Turquesa - Cancún, Quintana Roo",
+  "url": "https://stream.miradio.in/proxy/rt1051/live",
+  "url_resolved": "https://stream.miradio.in/proxy/rt1051/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8b33166a-a067-4371-a6b6-f1d685741a3e-46d3de869c.png",
+  "tags": "cancún,corridos tumbados,entretenimiento,español,grupo turquesa,mexican music,música en español,música mexicana,música popular mexicana,música regional,quintana roo,radio turquesa,regional,regional mexican,regional music,regional radio,sureste",
+  "state": "Quintana Roo",
+  "bitrate": 64,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "fa9cad04-cbb9-4600-a45e-642c5bde0cf2",
+  "name": "92.1 W Radio (Chetumal) - 92.1 FM - XHCCBQ-FM - Grupo Radio Cañón - Chetumal, Quintana Roo",
+  "url": "https://streaming.servicioswebmx.com/8256/stream",
+  "url_resolved": "https://streaming.servicioswebmx.com/8256/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fa9cad04-cbb9-4600-a45e-642c5bde0cf2-9a11044e39.png",
+  "tags": "belice,chetumal,clásicos en inglés,entretenimiento,entrevistas,español,grupo radio cañón,hablada,informativa,informativo ntr,música en inglés,música y noticias,news,news talk,news talk music,noticias,noticias en español,noticias locales,noticias nacionales e internacionales,noticias y comentarios,noticias y deportes,noticias y música,ntr medios de comunicación,pop,pop en inglés,programas en vivo,quintana roo,radio hablada,radiópolis,star group,star radio,sureste,w radio",
+  "state": "Quintana Roo",
+  "bitrate": 192,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "bdd8dd56-0f27-4f41-a0d1-2cc718484a37",
+  "name": "Downtown Tulum Radio",
+  "url": "https://stream11.mexiserver.com/proxy/downtowntulum/stream",
+  "url_resolved": "https://stream11.mexiserver.com/proxy/downtowntulum/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bdd8dd56-0f27-4f41-a0d1-2cc718484a37-805bfee92f.png",
+  "tags": "afro house,deep house,electronic,house,soulful house,tech house,techno",
+  "state": "Quintana Roo",
+  "bitrate": 256,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "96dafcb2-3a85-48c9-b348-32bd2b1eca1e",
+  "name": "RCA 105.9 Radio Cultural Ayuntamiento",
+  "url": "https://usa3.lhdserver.es:8307/stream",
+  "url_resolved": "https://usa3.lhdserver.es:8307/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/96dafcb2-3a85-48c9-b348-32bd2b1eca1e-38aa8a3127.png",
+  "tags": "cultural,deportiva,entrevistas,local news,noticias,radio hablada,social,talk radio",
+  "state": "Quintana Roo",
+  "bitrate": 320,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "f1d06a12-9df7-4600-8421-93b0624a1948",
+  "name": "Radio Estereo Playa",
+  "url": "https://stream.zeno.fm/rrcwp4ehorpvv",
+  "url_resolved": "https://stream.zeno.fm/rrcwp4ehorpvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f1d06a12-9df7-4600-8421-93b0624a1948-f8a7c95503.png",
+  "tags": "1980s,balearic,cumbia,disco,funk,gothic rock,house,new wave,post-punk,salsa,synth-pop",
+  "state": "Quintana Roo",
+  "bitrate": 128,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "ab5c49af-e392-4376-be6e-4716a8553ee3",
+  "name": "Sol Stereo (Cozumel) - 89.9 FM / 810 AM - XHRB-FM / XERB-AM - Cozumel, Quintana Roo",
+  "url": "https://securestream.mxradio.xyz/cozumel/",
+  "url_resolved": "https://securestream.mxradio.xyz/cozumel/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ab5c49af-e392-4376-be6e-4716a8553ee3-e746136a6e.png",
+  "tags": "cozumel,juvenil,pop,quintana roo,sol stereo,sureste",
+  "state": "Quintana Roo",
+  "bitrate": 128,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "c047edea-207b-4992-8826-676d49786310",
+  "name": "Entera2 TV y RADIO",
+  "url": "https://stream.zeno.fm/qehngjpm3gnvv",
+  "url_resolved": "https://stream.zeno.fm/qehngjpm3gnvv",
+  "favicon": "",
+  "tags": "cine,cinema,espectáculos,noticias,noticias y deportes,terrorcore,videojuegos",
+  "state": "Quintana Roo",
+  "bitrate": 128,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "d5be4852-dfcd-4298-9c7f-8872d8f8254c",
+  "name": " SOL STEREO 97.7 (Chetumal) - 97.7 FM - XHWO-FM - Grupo Sol Comunicaciones - Chetumal, Quintana Roo",
+  "url": "https://securestream.mxradio.xyz/chetumal/",
+  "url_resolved": "https://securestream.mxradio.xyz/chetumal/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d5be4852-dfcd-4298-9c7f-8872d8f8254c-afc68e72e6.png",
+  "tags": "chetumal,entretenimiento,español,grupo sol comunicaciones,música en español,pop,quintana roo,sol stereo,sureste",
+  "state": "Quintana Roo",
+  "bitrate": 128,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "d4d8d572-17d2-4954-b242-89ab354822ac",
+  "name": "Haahil FM 91.3 FM Chetumal",
+  "url": "https://stream.miradio.in/proxy/haahilfm/live",
+  "url_resolved": "https://stream.miradio.in/proxy/haahilfm/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d4d8d572-17d2-4954-b242-89ab354822ac-c40ddba5fd.png",
+  "tags": "banda,banda norteña,chetumal,grupo turquesa,haahil,música en español,música mexicana,música popular mexicana,música variada,quintana roo,regional mexican,variado,variety",
+  "state": "Quintana Roo",
+  "bitrate": 96,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "ca7243ce-110e-40b2-b049-4a19f406f237",
+  "name": "Radio Chetumal - 860 AM - XECTL-AM - SQCS (Sistema Quintanarroense de Comunicación Social) - Chetumal, Quintana Roo",
+  "url": "https://sp2.servidorrprivado.com/9132/stream",
+  "url_resolved": "https://sp2.servidorrprivado.com/9132/stream",
+  "favicon": "",
+  "tags": "am,chetumal,entretenimiento,español,gobierno del estado de quintana roo,música en español,public,public radio,public service,pública,radio chetumal,radio pública,sureste",
+  "state": "Quintana Roo",
+  "bitrate": 128,
+  "region": "MX-ROO"
+ },
+ {
+  "stationuuid": "2ee29cc6-9100-4f47-a205-78fa76fe524f",
+  "name": "MIX Cancún - 93.1 FM / 580 AM - XHYI-FM / XEYI-AM - Grupo ACIR - Cancún, QR",
+  "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/XHYIFMAAC.aac",
+  "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/XHYIFMAAC.aac",
+  "favicon": "",
+  "tags": "1980s,1990s,2000s,2010s,90s y más,acir,am,cancún,grupo acir,mex,mix,mix fm,pop,quintana roo",
+  "state": "Quintana Roo",
+  "bitrate": 48,
+  "region": "MX-ROO"
+ }
+]

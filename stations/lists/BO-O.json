@@ -1,0 +1,68 @@
+[
+ {
+  "stationuuid": "9d4985e1-0163-4339-9bc6-2ea2cacac5b5",
+  "name": "SUPER CLASICOS HUANUNI",
+  "url": "https://stream.zeno.fm/1z7bt08y0nhvv",
+  "url_resolved": "https://stream.zeno.fm/1z7bt08y0nhvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9d4985e1-0163-4339-9bc6-2ea2cacac5b5-e89cbcd825.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-O"
+ },
+ {
+  "stationuuid": "e5e6d25d-a622-480e-9bf1-68b280607782",
+  "name": "Oxigeno/Radio",
+  "url": "https://stream.zeno.fm/akau8u93p98uv",
+  "url_resolved": "https://stream.zeno.fm/akau8u93p98uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e5e6d25d-a622-480e-9bf1-68b280607782-f94ec144fb.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "BO-O"
+ },
+ {
+  "stationuuid": "4cca9544-5925-41e2-b4cd-235dac57abd2",
+  "name": "VoxRadio ElSajama.com",
+  "url": "https://emiteradio.com/proxy/voxradio?mp=%2Fstream",
+  "url_resolved": "https://emiteradio.com/proxy/voxradio?mp=%2Fstream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4cca9544-5925-41e2-b4cd-235dac57abd2-a70d15ff2d.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 80,
+  "region": "BO-O"
+ },
+ {
+  "stationuuid": "def2c8cd-e422-4934-9653-343ec96700a3",
+  "name": "Radio Transamericana Oruro",
+  "url": "https://server.laradio.online/proxy/transamericana?mp=%2Fstream",
+  "url_resolved": "https://server.laradio.online/proxy/transamericana?mp=%2Fstream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-O"
+ },
+ {
+  "stationuuid": "863c09a6-cef8-42cc-a1a1-6e580b6446aa",
+  "name": "Radio American Dj 99.9 Huanuni",
+  "url": "https://stream.zeno.fm/n2t6qq8cdchvv",
+  "url_resolved": "https://stream.zeno.fm/n2t6qq8cdchvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/863c09a6-cef8-42cc-a1a1-6e580b6446aa-756b5fb878.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-O"
+ },
+ {
+  "stationuuid": "7cde0a5e-c94b-4280-b8df-96261e720b1f",
+  "name": "Caravana Deportiva",
+  "url": "https://stream.zeno.fm/q2km9gqmymruv",
+  "url_resolved": "https://stream.zeno.fm/q2km9gqmymruv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 48,
+  "region": "BO-O"
+ }
+]

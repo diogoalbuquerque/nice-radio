@@ -1,0 +1,46 @@
+[
+ {
+  "stationuuid": "838c155d-6d7e-430f-bed7-0eb69aa2b438",
+  "name": "Remix Music Radio Web",
+  "url": "https://stream.zeno.fm/s4vcagrndg8uv?1730221729450",
+  "url_resolved": "https://stream.zeno.fm/s4vcagrndg8uv?1730221729450",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/838c155d-6d7e-430f-bed7-0eb69aa2b438-a0b9dc4c8d.png",
+  "tags": "dj,latino,mix,música en español,música variada,reggaeton,salsa",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-T"
+ },
+ {
+  "stationuuid": "cfa5557f-20a8-4085-8ead-072ae98f0eb0",
+  "name": "Trujillana 104.5 FM",
+  "url": "https://app0102.sonicpanelradio.com/8744/stream",
+  "url_resolved": "https://app0102.sonicpanelradio.com/8744/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cfa5557f-20a8-4085-8ead-072ae98f0eb0-94f71a2a0e.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 48,
+  "region": "VE-T"
+ },
+ {
+  "stationuuid": "8a774517-18f6-41f8-b60b-e69a93f53756",
+  "name": "Ebenezer 94.5 FM",
+  "url": "https://stream.zeno.fm/shfz70w4k1nvv",
+  "url_resolved": "https://stream.zeno.fm/shfz70w4k1nvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8a774517-18f6-41f8-b60b-e69a93f53756-468d75d51f.png",
+  "tags": "bible,cristiana,evangelio,gospel,religious",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-T"
+ },
+ {
+  "stationuuid": "348c4c1f-2a5a-41dd-9e71-6b589e863e16",
+  "name": "Trujillo 102.5 Fm",
+  "url": "https://sslstream.online/8028/stream",
+  "url_resolved": "https://sslstream.online/8028/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "VE-T"
+ }
+]

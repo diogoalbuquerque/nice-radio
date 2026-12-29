@@ -1,0 +1,57 @@
+[
+ {
+  "stationuuid": "4b323f8e-cb0b-4db6-8c28-21269186e25a",
+  "name": "Antena Livre de Gouveia",
+  "url": "https://centova.radio.com.pt/proxy/456?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/456?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4b323f8e-cb0b-4db6-8c28-21269186e25a-6ca71e3072.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-09"
+ },
+ {
+  "stationuuid": "bba00123-d638-4c4c-891a-1f6520320fcb",
+  "name": "Rádio Fronteira",
+  "url": "https://radios2.justweb.pt/8074/stream",
+  "url_resolved": "https://radios2.justweb.pt/8074/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bba00123-d638-4c4c-891a-1f6520320fcb-3ee6a594cb.png",
+  "tags": "almeida,vilar formoso",
+  "state": "Guarda",
+  "bitrate": 128,
+  "region": "PT-09"
+ },
+ {
+  "stationuuid": "6205e661-705d-4d6b-b871-e75a17c4fba2",
+  "name": "Rádio Imagem 87.6",
+  "url": "https://sp0.redeaudio.com:10884/stream",
+  "url_resolved": "https://sp0.redeaudio.com:10884/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6205e661-705d-4d6b-b871-e75a17c4fba2-dfeba77834.png",
+  "tags": "beiras,fornos de algodres,local radio",
+  "state": "Guarda",
+  "bitrate": 128,
+  "region": "PT-09"
+ },
+ {
+  "stationuuid": "960bcef5-0601-11e8-ae97-52543be04c81",
+  "name": "Antena Livre",
+  "url": "http://centova.radio.com.pt:9456/;",
+  "url_resolved": "http://centova.radio.com.pt:9456/;",
+  "favicon": "",
+  "tags": "local music",
+  "state": "Guarda",
+  "bitrate": 128,
+  "region": "PT-09"
+ },
+ {
+  "stationuuid": "961976a8-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Elmo",
+  "url": "http://centova.radio.com.pt:8463/;",
+  "url_resolved": "http://centova.radio.com.pt:8463/;",
+  "favicon": "",
+  "tags": "local music,world music",
+  "state": "Guarda",
+  "bitrate": 128,
+  "region": "PT-09"
+ }
+]

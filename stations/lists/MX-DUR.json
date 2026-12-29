@@ -1,0 +1,167 @@
+[
+ {
+  "stationuuid": "37d7969d-1e68-44aa-9b42-d2eb8e5d5a37",
+  "name": " EXA FM 101.3 (Durango) - 101.3 FM - XHCAV-FM - Armas Radio - Durango, Durango",
+  "url": "https://stream9.mexiserver.com:8114/;",
+  "url_resolved": "https://stream9.mexiserver.com:8114/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/37d7969d-1e68-44aa-9b42-d2eb8e5d5a37-231d3b7301.png",
+  "tags": "contemporary hits radio,durango,durango city,el exámetro,en todas partes,entretenimiento,español,exa,exa fm,la estación exacta,la estación naranja,mvs,mvs radio,música en español e inglés,música y noticias,ponte exa,pop,pop en español e inglés,pop rock,spanish contemporary hits",
+  "state": "Durango",
+  "bitrate": 128,
+  "region": "MX-DUR"
+ },
+ {
+  "stationuuid": "462a0c94-d97c-40fd-9787-6527748334e6",
+  "name": "104.5 Vida Romántica (Durango) - 104.5 FM - XHDRD-FM - Radiorama Durango - Durango, Durango",
+  "url": "http://stream.zeno.fm/g1c3rka6dkhvv",
+  "url_resolved": "http://stream.zeno.fm/g1c3rka6dkhvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/462a0c94-d97c-40fd-9787-6527748334e6-a43956ee1c.png",
+  "tags": "balada,balada en español,balada pop,balada romántica,baladas,baladas en español,durango,durango city,entretenimiento,español,música del recuerdo,música en español,música romántica,pop,radiorama,radiorama durango,románticas,vida romántica",
+  "state": "Durango",
+  "bitrate": 128,
+  "region": "MX-DUR"
+ },
+ {
+  "stationuuid": "4ae7503d-ab28-47d8-a853-3e437b8a9f5f",
+  "name": "92.5 W Radio (Durango) - 92.5 FM - XHCCAU-FM - Grupo Radio Cañón - Durango, Durango",
+  "url": "https://streaming.servicioswebmx.com/8264/stream",
+  "url_resolved": "https://streaming.servicioswebmx.com/8264/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4ae7503d-ab28-47d8-a853-3e437b8a9f5f-535cf23edc.png",
+  "tags": "clásicos en inglés,durango,durango city,entretenimiento,entrevistas,español,grupo radio cañón,hablada,música en inglés,música y noticias,news,news talk,news talk music,noticias,noticias en español,noticias locales,noticias nacionales e internacionales,noticias y comentarios,noticias y deportes,noticias y música,ntr medios de comunicación,pop,pop en inglés,programas en vivo,radio hablada,radiópolis,sports,star group,w radio",
+  "state": "Durango",
+  "bitrate": 192,
+  "region": "MX-DUR"
+ },
+ {
+  "stationuuid": "14a1b743-0547-4194-af9f-bd14c7c3f7e8",
+  "name": "Lobos FM (Laguna) - 88.7 FM - XHLUAD-FM - Universidad Autónoma de Durango - Gómez Palacio, DG",
+  "url": "http://streamingcwsradio10.com:9302/",
+  "url_resolved": "http://streamingcwsradio10.com:9302/",
+  "favicon": "",
+  "tags": "coahuila,colegio,college,college radio,durango,gómez palacio,laguna,lobos fm,radio universitaria,state college,torreón,universidad autónoma de durango,universitaria,university,university radio",
+  "state": "Durango",
+  "bitrate": 128,
+  "region": "MX-DUR"
+ },
+ {
+  "stationuuid": "67eb961b-83f5-4495-a922-66f5e797aece",
+  "name": " LA MEJOR FM 103.7 (Durango) - 103.7 FM - XHDGO-FM - Armas Radio - Durango, Durango",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHDGOAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHDGOAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/67eb961b-83f5-4495-a922-66f5e797aece-3dacf5c01f.png",
+  "tags": "am,aquí nomás,armas radio,banda,combo,durango,durango city,entretenimiento,grupera,grupero,la mejor,la mejor aquí nomás,la mejor fm,mexican music,mvs,mvs radio,música en español,música mexicana,música popular mexicana,música regional,música y noticias,ranchera,regional,regional mexican,regional music,regional radio",
+  "state": "Durango",
+  "bitrate": 64,
+  "region": "MX-DUR"
+ },
+ {
+  "stationuuid": "8e3cfb5b-c486-429b-8549-de35780dcabc",
+  "name": " LA KEBUENA 94.9 (Durango) - 94.9 FM - XHCCAV-FM - GPM Grupo Promomedios - Durango, Durango",
+  "url": "https://radioweb.stream/durango.durango/xhccav.aac/icecast.audio",
+  "url_resolved": "https://radioweb.stream/durango.durango/xhccav.aac/icecast.audio",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8e3cfb5b-c486-429b-8549-de35780dcabc-fe31002f83.png",
+  "tags": "banda,durango,durango city,entretenimiento,español,gpm,grupera,grupero,grupo promomedios,la ke buena,mexican music,música mexicana,música popular mexicana,música regional,música tradicional mexicana,radiópolis,regional,regional mexican,regional music,regional radio,traditional mexican music",
+  "state": "Durango",
+  "bitrate": 32,
+  "region": "MX-DUR"
+ },
+ {
+  "stationuuid": "90c4e522-c309-4018-8e68-aa1d4c54b55f",
+  "name": "Lobos - 94.1 FM [Durango, Durango]",
+  "url": "http://streamingcwsradio10.com:9300/;stream.mp3",
+  "url_resolved": "http://streamingcwsradio10.com:9300/;stream.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "Durango",
+  "bitrate": 128,
+  "region": "MX-DUR"
+ },
+ {
+  "stationuuid": "21436e6a-bd48-4929-b981-ef7cbdc5777a",
+  "name": "99.7 Arroba FM (Durango) - 99.7 FM - XHOH-FM - Radiorama Durango - Durango, Durango",
+  "url": "https://stream.zeno.fm/pp1aypg9d78uv",
+  "url_resolved": "https://stream.zeno.fm/pp1aypg9d78uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/21436e6a-bd48-4929-b981-ef7cbdc5777a-17e7d13b17.png",
+  "tags": "@fm,@fm te conecta,arroba fm,arroba fm te conecta,contemporary hits,contemporary hits radio,durango,durango city,entretenimiento,español,juvenil,música en español e inglés,pop,pop en español e inglés,pop rock,programas en vivo,radiorama,spanish contemporary hits,te conecta,youth",
+  "state": "Durango",
+  "bitrate": 128,
+  "region": "MX-DUR"
+ },
+ {
+  "stationuuid": "eeae5375-972e-4a1f-9e61-b2d886c8d051",
+  "name": " RADIO UNIVERSIDAD 100.5 (Durango) - 100.5 FM - XHHD-FM - Universidad Juárez del Estado de Durango (UJED) - Durango, Durango",
+  "url": "https://streaming.radio.ujed.mx/stream",
+  "url_resolved": "https://streaming.radio.ujed.mx/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/eeae5375-972e-4a1f-9e61-b2d886c8d051-ead9b20015.png",
+  "tags": "concesión pública,cultural,durango,durango city,español,música en español e inglés,música variada,pública,radio pública,radio universidad,radio universitaria,ujed,universitaria,university,university radio,variada,variety,variety hits",
+  "state": "Durango",
+  "bitrate": 128,
+  "region": "MX-DUR"
+ },
+ {
+  "stationuuid": "b698d891-f622-49f4-9bc7-48d319f993bc",
+  "name": " RADIO FÓRMULA 590 (Durango) - 590 AM - XEE-AM - Grupo Fórmula - Durango, Durango",
+  "url": "https://stream.radiojar.com/z6tstbtg4p8uv",
+  "url_resolved": "https://stream.radiojar.com/z6tstbtg4p8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b698d891-f622-49f4-9bc7-48d319f993bc-cb87240746.png",
+  "tags": "am,combo,durango,durango city,entretenimiento,español,grupo fórmula,hablada,informativa,noticias,noticias en español,noticias locales,noticias nacionales e internacionales,noticias y comentarios,noticias y deportes,noticias y música,radio fórmula,radio hablada",
+  "state": "Durango",
+  "bitrate": 0,
+  "region": "MX-DUR"
+ },
+ {
+  "stationuuid": "3828c23b-9355-4676-bafd-c76cd444790f",
+  "name": " EL VIEJÓN 91.7 (El Salto) - 91.7 FM - XHCCAX-FM - Grupo Franco Comunicaciones del Norte - El Salto, Durango",
+  "url": "https://sp2.servidorrprivado.com:9961/stream",
+  "url_resolved": "https://sp2.servidorrprivado.com:9961/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3828c23b-9355-4676-bafd-c76cd444790f-cfade81457.png",
+  "tags": "durango,el salto,el viejón,entretenimiento,español,grupo franco comunicaciones del norte,mexican music,música en español,música mexicana,música popular mexicana,música regional,regional,regional mexican,regional music,regional radio",
+  "state": "Durango",
+  "bitrate": 128,
+  "region": "MX-DUR"
+ },
+ {
+  "stationuuid": "f638c58a-dddd-4827-a672-f6440f0f5a95",
+  "name": "La Tremenda (Durango) - 96.5 FM - XHDNG-FM - Grupo Garza Limón - Durango, DG",
+  "url": "https://radio.latremenda.com.mx/Durango",
+  "url_resolved": "https://radio.latremenda.com.mx/Durango",
+  "favicon": "",
+  "tags": "durango,grupera,grupero,grupo garza limón,la tremenda,mex,mexican music,musica mexicana,musica popular,musica regional,musica tradicional mexicana,música popular mexicana,música regional,popular,popular music,regional,regional mexican,regional music,regional radio,traditional mexican music",
+  "state": "Durango",
+  "bitrate": 160,
+  "region": "MX-DUR"
+ },
+ {
+  "stationuuid": "8fd7d719-7749-4bf6-aa10-48f8757b8a68",
+  "name": "99.5 La Z (Laguna) - 99.5 FM - XHGZ-FM - Grupo Radio Centro - Gómez Palacio, Durango",
+  "url": "https://sp04.servidorrprivado.com:8188/sid=1",
+  "url_resolved": "https://sp04.servidorrprivado.com:8188/sid=1",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8fd7d719-7749-4bf6-aa10-48f8757b8a68-fd0bd4728d.png",
+  "tags": "agregada en 2026,coahuila,comarca lagunera,durango,entretenimiento,español,gps media,grupera,grupero,grupo radio centro,gómez palacio,la hora nacional,la z,lanzada en 2026,mexican music,mexican popular music,música en español,música mexicana,música popular mexicana,música regional,programas en vivo,regional,regional mexican,regional music,regional radio,torreón",
+  "state": "Durango",
+  "bitrate": 128,
+  "region": "MX-DUR"
+ },
+ {
+  "stationuuid": "e9f281c9-15af-47bd-95c8-d1d71e76a812",
+  "name": " LA TREMENDA 560 (Santiago Papasquiaro) - 560 AM - XESRD-AM - Grupo Garza Limón - Santiago Papasquiaro, Durango",
+  "url": "https://radio.latremenda.com.mx/Santiago",
+  "url_resolved": "https://radio.latremenda.com.mx/Santiago",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e9f281c9-15af-47bd-95c8-d1d71e76a812-8b24e5f11d.png",
+  "tags": "am,combo,durango,entretenimiento,español,la tremenda,mexican music,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,música y noticias,regional,regional mexican,regional music,santiago papasquiaro,traditional mexican music",
+  "state": "Durango",
+  "bitrate": 185,
+  "region": "MX-DUR"
+ },
+ {
+  "stationuuid": "95da900c-e519-4354-8770-756a83bdec56",
+  "name": "España FM 92.9",
+  "url": "https://sh4.radioonlinehd.com:8526/stream",
+  "url_resolved": "https://sh4.radioonlinehd.com:8526/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/95da900c-e519-4354-8770-756a83bdec56-48ea0d8bfa.png",
+  "tags": "college radio,cultural,education",
+  "state": "Durango",
+  "bitrate": 128,
+  "region": "MX-DUR"
+ }
+]

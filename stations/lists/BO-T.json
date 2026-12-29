@@ -1,0 +1,46 @@
+[
+ {
+  "stationuuid": "7e3acae8-85da-4ae5-bb50-4008dc9bd8b8",
+  "name": "Radio Fides Tarija",
+  "url": "https://usa14.fastcast4u.com/proxy/fidestarija?mp=/1",
+  "url_resolved": "https://usa14.fastcast4u.com/proxy/fidestarija?mp=/1",
+  "favicon": "",
+  "tags": "spanish oldies,talk",
+  "state": "",
+  "bitrate": 96,
+  "region": "BO-T"
+ },
+ {
+  "stationuuid": "33cdf264-03de-4ece-ba12-978bb120cbdf",
+  "name": "Radio Activa Yacuiba",
+  "url": "https://stream.zeno.fm/qsg4fw3kmy8uv",
+  "url_resolved": "https://stream.zeno.fm/qsg4fw3kmy8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/33cdf264-03de-4ece-ba12-978bb120cbdf-22d2b2df9d.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "BO-T"
+ },
+ {
+  "stationuuid": "f63dde06-33c7-45d2-94f4-ad87e352a6a0",
+  "name": "RADIO 24 DE JULIO 97.1 FM VILLA MONTES - TRAIJA",
+  "url": "https://stream.zeno.fm/tu8weq69fwzuv",
+  "url_resolved": "https://stream.zeno.fm/tu8weq69fwzuv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f63dde06-33c7-45d2-94f4-ad87e352a6a0-7cea4429d1.png",
+  "tags": "hits,latino,pop",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-T"
+ },
+ {
+  "stationuuid": "23e60d4a-8a80-4513-b4dc-8531ec2e8a00",
+  "name": "La Sabrosita",
+  "url": "https://stream.zeno.fm/dxzi6fnk5t2tv",
+  "url_resolved": "https://stream.zeno.fm/dxzi6fnk5t2tv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/23e60d4a-8a80-4513-b4dc-8531ec2e8a00-302797ddbf.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "BO-T"
+ }
+]

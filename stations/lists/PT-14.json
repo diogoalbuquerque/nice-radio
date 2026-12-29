@@ -1,0 +1,156 @@
+[
+ {
+  "stationuuid": "c5fb7fec-8dac-41b6-8cbf-5d319130bafe",
+  "name": "Iris Fm",
+  "url": "https://radios3.justweb.pt/8002/stream",
+  "url_resolved": "https://radios3.justweb.pt/8002/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c5fb7fec-8dac-41b6-8cbf-5d319130bafe-891a74958e.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "PT-14"
+ },
+ {
+  "stationuuid": "cd08ddef-18ae-421c-85a3-971ee8caa5d5",
+  "name": "RES FM ",
+  "url": "http://stream2.soundflux.eu:8440/stream",
+  "url_resolved": "http://stream2.soundflux.eu:8440/stream",
+  "favicon": "",
+  "tags": "dance,deep,electronic music,house,tech house,techno,underground music",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-14"
+ },
+ {
+  "stationuuid": "c67f0ff7-fe56-4204-a6ab-b61a3749b232",
+  "name": "Rádio Hertz",
+  "url": "https://radios2.justweb.pt/8042/stream",
+  "url_resolved": "https://radios2.justweb.pt/8042/stream",
+  "favicon": "",
+  "tags": "adult contemporary,local news",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-14"
+ },
+ {
+  "stationuuid": "b62df336-e1a5-4875-983a-8d3a9d158089",
+  "name": "Rádio Bonfim 104.9",
+  "url": "https://stream2.soundflux.eu/8438/stream",
+  "url_resolved": "https://stream2.soundflux.eu/8438/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b62df336-e1a5-4875-983a-8d3a9d158089-ef96b62031.png",
+  "tags": "local radio,música popular,música portuguesa,popular music",
+  "state": "Santarém",
+  "bitrate": 128,
+  "region": "PT-14"
+ },
+ {
+  "stationuuid": "9618e6cb-0601-11e8-ae97-52543be04c81",
+  "name": "Hiper FM",
+  "url": "http://195.23.85.126:9500/;",
+  "url_resolved": "http://195.23.85.126:9500/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9618e6cb-0601-11e8-ae97-52543be04c81-a403e3536f.png",
+  "tags": "electro,pop,top 40",
+  "state": "Santarém",
+  "bitrate": 128,
+  "region": "PT-14"
+ },
+ {
+  "stationuuid": "206b4dd9-d3b4-43d5-a775-fcf3a0213289",
+  "name": "res fm",
+  "url": "https://stream2.soundflux.eu:8440/stream",
+  "url_resolved": "https://stream2.soundflux.eu:8440/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Santarém",
+  "bitrate": 128,
+  "region": "PT-14"
+ },
+ {
+  "stationuuid": "39b39e75-07e1-44de-a410-198596c16b95",
+  "name": "RVS - Rádio Voz do Sorraia 94.7",
+  "url": "https://centova.radio.com.pt/proxy/511?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/511?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/39b39e75-07e1-44de-a410-198596c16b95-33fb985b32.png",
+  "tags": "coruche,local radio,ribatejo,rvs",
+  "state": "Santarém",
+  "bitrate": 128,
+  "region": "PT-14"
+ },
+ {
+  "stationuuid": "cd7f66ce-c6ab-4ca8-8f60-51d4d3148db1",
+  "name": "Rádio Monte Carmelo",
+  "url": "https://rs2.ptservidor.com/proxy/ordemdos?mp=/stream",
+  "url_resolved": "https://rs2.ptservidor.com/proxy/ordemdos?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cd7f66ce-c6ab-4ca8-8f60-51d4d3148db1-02b5eca9cf.png",
+  "tags": "catholic,christian,religious",
+  "state": "Santarém",
+  "bitrate": 128,
+  "region": "PT-14"
+ },
+ {
+  "stationuuid": "961987df-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Antena Livre",
+  "url": "http://centova.radio.com.pt:8571/;",
+  "url_resolved": "http://centova.radio.com.pt:8571/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/961987df-0601-11e8-ae97-52543be04c81-f86517121d.png",
+  "tags": "adult contemporary,local music,pop,top 40",
+  "state": "Santarém",
+  "bitrate": 128,
+  "region": "PT-14"
+ },
+ {
+  "stationuuid": "a201c22b-df97-45c5-bf12-b1d932c8024b",
+  "name": "Rádio Médio Tejo",
+  "url": "https://stream.expandenarrativa.pt/radio",
+  "url_resolved": "https://stream.expandenarrativa.pt/radio",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a201c22b-df97-45c5-bf12-b1d932c8024b-916d38dd26.png",
+  "tags": "abrantes,alcanena,constância,entroncamento,ferreira do zêzere,mação,médio tejo,ourém,regional,santarém,sardoal,tomar,torres novas,vila nova da barquinha",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-14"
+ },
+ {
+  "stationuuid": "9619895a-0601-11e8-ae97-52543be04c81",
+  "name": "Tejo Rádio Jornal",
+  "url": "http://centova.radio.com.pt:8531/;",
+  "url_resolved": "http://centova.radio.com.pt:8531/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9619895a-0601-11e8-ae97-52543be04c81-edff9cadb6.png",
+  "tags": "news,world music",
+  "state": "Santarém",
+  "bitrate": 128,
+  "region": "PT-14"
+ },
+ {
+  "stationuuid": "e3dc7180-68d2-4823-9581-63ce887fc012",
+  "name": "Rádio Tágide",
+  "url": "https://azuracast.rhoster.pt/listen/radio_tagide/radio.mp3",
+  "url_resolved": "https://azuracast.rhoster.pt/listen/radio_tagide/radio.mp3",
+  "favicon": "",
+  "tags": "old time radio,oldies",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-14"
+ },
+ {
+  "stationuuid": "c354aea8-c722-4288-8012-4baf003cb24b",
+  "name": "Monsanto",
+  "url": "https://s9.yesstreaming.net:9029/",
+  "url_resolved": "https://s9.yesstreaming.net:9029/",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 320,
+  "region": "PT-14"
+ },
+ {
+  "stationuuid": "9618efdc-0601-11e8-ae97-52543be04c81",
+  "name": "Torres Novas FM",
+  "url": "http://centova.radio.com.pt:8475/;",
+  "url_resolved": "http://centova.radio.com.pt:8475/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9618efdc-0601-11e8-ae97-52543be04c81-761dc4d19c.png",
+  "tags": "adult contemporary,world music",
+  "state": "Santarém",
+  "bitrate": 128,
+  "region": "PT-14"
+ }
+]

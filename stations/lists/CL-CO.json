@@ -1,0 +1,145 @@
+[
+ {
+  "stationuuid": "62a71062-0660-4325-b1a0-6154d16509ac",
+  "name": "Mi Radio",
+  "url": "https://audio1.tustreaming.cl/9020/stream",
+  "url_resolved": "https://audio1.tustreaming.cl/9020/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "CL-CO"
+ },
+ {
+  "stationuuid": "3b229df2-a91d-408c-bfd3-9b2eae134487",
+  "name": "Radio Montecarlo",
+  "url": "https://sonic.mallocohosting.cl/8032/stream",
+  "url_resolved": "https://sonic.mallocohosting.cl/8032/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-CO"
+ },
+ {
+  "stationuuid": "4460b427-5bf0-4395-89b2-5bf98b6a2eab",
+  "name": "CLANONE RADIO",
+  "url": "https://app.sonicpanelradio.com/rapmusic/stream",
+  "url_resolved": "https://app.sonicpanelradio.com/rapmusic/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4460b427-5bf0-4395-89b2-5bf98b6a2eab-bc91a9dc50.png",
+  "tags": "black music,dancehall,hiphop r&b,rap,reggae,roots reggae,trap",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-CO"
+ },
+ {
+  "stationuuid": "f34c324e-b817-4ae6-a023-5ae26ea04727",
+  "name": "Radio Guayacán",
+  "url": "https://sonic.mallocohosting.cl/8038/stream",
+  "url_resolved": "https://sonic.mallocohosting.cl/8038/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f34c324e-b817-4ae6-a023-5ae26ea04727-056818736f.png",
+  "tags": "",
+  "state": "Coquimbo",
+  "bitrate": 128,
+  "region": "CL-CO"
+ },
+ {
+  "stationuuid": "de652e4a-d74e-417c-a7c1-c0caa7f78855",
+  "name": "Radio Universitaria de La Serena",
+  "url": "https://radio.cic.userena.cl/radio-uls",
+  "url_resolved": "https://radio.cic.userena.cl/radio-uls",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/de652e4a-d74e-417c-a7c1-c0caa7f78855-2925e5ce37.png",
+  "tags": "classical,jazz",
+  "state": "Coquimbo",
+  "bitrate": 128,
+  "region": "CL-CO"
+ },
+ {
+  "stationuuid": "a787630c-3f66-43f1-ba77-4fc3e09f042e",
+  "name": "Radio Carnaval 104.5 FM",
+  "url": "https://cp2.streamchileno.cl//listen//radiocarnaval//radio.mp3",
+  "url_resolved": "https://cp2.streamchileno.cl//listen//radiocarnaval//radio.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "Coquimbo",
+  "bitrate": 32,
+  "region": "CL-CO"
+ },
+ {
+  "stationuuid": "535988e2-606f-4ea4-af02-40f74c606dea",
+  "name": "Radio San Bartolomé",
+  "url": "https://sonicpanel.chileservidores.cl:8030/stream/1/",
+  "url_resolved": "https://sonicpanel.chileservidores.cl:8030/stream/1/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/535988e2-606f-4ea4-af02-40f74c606dea-eb2dcea55a.png",
+  "tags": "local news,misc",
+  "state": "Coquimbo",
+  "bitrate": 128,
+  "region": "CL-CO"
+ },
+ {
+  "stationuuid": "40f18948-cf21-4d22-a855-32575883b909",
+  "name": "Radio Dulce 103.1 Pichidangui y Los Vilos",
+  "url": "https://stream.zeno.fm/xhrihm1akwquv",
+  "url_resolved": "https://stream.zeno.fm/xhrihm1akwquv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/40f18948-cf21-4d22-a855-32575883b909-a5d24bd484.png",
+  "tags": "",
+  "state": "Coquimbo",
+  "bitrate": 160,
+  "region": "CL-CO"
+ },
+ {
+  "stationuuid": "e2236136-1368-43a7-ac3b-412b648bfee0",
+  "name": "Mi Radio La Serena - Coquimbo",
+  "url": "http://s6.jcwebnew.com:9020/stream",
+  "url_resolved": "http://s6.jcwebnew.com:9020/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "CL-CO"
+ },
+ {
+  "stationuuid": "62fd3e2a-8dff-435c-b5de-b28ff84cadbd",
+  "name": "Digital 97.7 FM - LA SERENA",
+  "url": "https://radio.digitalfm.cl:8000/laserena1",
+  "url_resolved": "https://radio.digitalfm.cl:8000/laserena1",
+  "favicon": "",
+  "tags": "entretenimiento,hits,pop",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-CO"
+ },
+ {
+  "stationuuid": "38ecef0c-048c-4128-b8cf-2b0c63850e12",
+  "name": "Conexion Radio",
+  "url": "https://tunein.radiomaniacos.cl/conexionradio",
+  "url_resolved": "https://tunein.radiomaniacos.cl/conexionradio",
+  "favicon": "",
+  "tags": "",
+  "state": "Coquimbo",
+  "bitrate": 128,
+  "region": "CL-CO"
+ },
+ {
+  "stationuuid": "b0f9cd1c-4dfc-4e04-9ed1-a84a233f8b8a",
+  "name": "Radio Dulce ILLAPEL 98.3 FM",
+  "url": "https://stream.zeno.fm/kc5hofr05tavv",
+  "url_resolved": "https://stream.zeno.fm/kc5hofr05tavv",
+  "favicon": "",
+  "tags": "adult contemporary,entretenimiento,musica romantica,música en español,noticias,radio hablada",
+  "state": "",
+  "bitrate": 160,
+  "region": "CL-CO"
+ },
+ {
+  "stationuuid": "bac2740b-4cfe-4ee8-9f86-c76a636343f6",
+  "name": "Radio Iglesia Cristiana La Serena",
+  "url": "https://servidor32.brlogic.com:7050/live",
+  "url_resolved": "https://servidor32.brlogic.com:7050/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bac2740b-4cfe-4ee8-9f86-c76a636343f6-facb81f981.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "CL-CO"
+ }
+]

@@ -40,6 +40,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "21cc59d1-83c5-408c-bff1-f797e3916cbd",
+  "name": "sucesso fm 101,5",
+  "url": "https://www.radios.com.br/play/playlist/18220/listen-radio.m3u",
+  "url_resolved": "https://radio02.logicahost.com.br:7035/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/21cc59d1-83c5-408c-bff1-f797e3916cbd-b0aad64092.png",
+  "tags": "",
+  "state": "Goiás",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "d4fa1f3e-db66-437c-8528-79f281c2e535",
   "name": "Rádio Máxima Goiânia ",
   "url": "http://sv12.hdradios.net:7696/",

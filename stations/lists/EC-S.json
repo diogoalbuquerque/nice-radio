@@ -1,0 +1,46 @@
+[
+ {
+  "stationuuid": "4d0b47e8-2460-4081-9963-781360b51615",
+  "name": "Radio Reloj",
+  "url": "https://radio.kapchosting.com/8018/stream",
+  "url_resolved": "https://radio.kapchosting.com/8018/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-S"
+ },
+ {
+  "stationuuid": "55c0027b-bcc8-4793-a3e3-7e674705ef65",
+  "name": "RCS. Morona Santiago Stereo",
+  "url": "http://stream.zeno.fm/2r6uvhcw438uv",
+  "url_resolved": "http://stream.zeno.fm/2r6uvhcw438uv",
+  "favicon": "",
+  "tags": "1970s,1980s,bachata,baladas,salsa,tecno",
+  "state": "",
+  "bitrate": 48,
+  "region": "EC-S"
+ },
+ {
+  "stationuuid": "41ce5cc6-f518-4dfe-9ab2-0970942c57d5",
+  "name": "Sentimientos",
+  "url": "https://radiohdstreaming.com/radio/8120/sentimientos",
+  "url_resolved": "https://radiohdstreaming.com/radio/8120/sentimientos",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/41ce5cc6-f518-4dfe-9ab2-0970942c57d5-e8559b1fd5.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "EC-S"
+ },
+ {
+  "stationuuid": "31d8f137-af73-4e55-b4f4-05db0c7d05d9",
+  "name": "Radio Canela Morona Santiago 91.7 FM",
+  "url": "https://canelaradio.makrodigital.com/stream/canelaradiomacas",
+  "url_resolved": "https://canelaradio.makrodigital.com/stream/canelaradiomacas",
+  "favicon": "",
+  "tags": "chicha,cumbia,cumbia ecuatoriana,entretenimiento,tropical",
+  "state": "Morona Santiago",
+  "bitrate": 112,
+  "region": "EC-S"
+ }
+]

@@ -30,16 +30,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "91b43e8e-5a05-45b6-a43e-f2a9b739efea",
-  "name": "Ilha do Mel FM",
-  "url": "https://str1.streamhostpg.com.br:8002/stream",
-  "url_resolved": "https://str1.streamhostpg.com.br:8002/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/91b43e8e-5a05-45b6-a43e-f2a9b739efea-7694ab7098.png",
-  "tags": "local news,pop,sports",
-  "state": "Paraná",
-  "bitrate": 96
- },
- {
   "stationuuid": "9cc39d6a-ee85-4b81-95bf-92b6141670c8",
   "name": "Rádio Transamérica 100.1 FM",
   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RT_SPAAC.aac",
@@ -48,6 +38,16 @@
   "tags": "pop,sertanejo,sertanejo raiz",
   "state": "Paraná",
   "bitrate": 32
+ },
+ {
+  "stationuuid": "91b43e8e-5a05-45b6-a43e-f2a9b739efea",
+  "name": "Ilha do Mel FM",
+  "url": "https://str1.streamhostpg.com.br:8002/stream",
+  "url_resolved": "https://str1.streamhostpg.com.br:8002/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/91b43e8e-5a05-45b6-a43e-f2a9b739efea-7694ab7098.png",
+  "tags": "local news,pop,sports",
+  "state": "Paraná",
+  "bitrate": 96
  },
  {
   "stationuuid": "a35b909a-b461-11e8-afe1-52543be04c81",

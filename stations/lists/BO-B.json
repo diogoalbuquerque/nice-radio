@@ -1,0 +1,57 @@
+[
+ {
+  "stationuuid": "61fa6198-eed5-4f87-aef7-e324759ddc8f",
+  "name": "Radio San Miguel",
+  "url": "https://stream.zeno.fm/n0gybrq4k0hvv",
+  "url_resolved": "https://stream.zeno.fm/n0gybrq4k0hvv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-B"
+ },
+ {
+  "stationuuid": "dd021861-0090-4d98-b95d-160ec5d675a6",
+  "name": "Bendita Trinidad",
+  "url": "https://streaming01.radiosenlinea.com.ar/8050/stream",
+  "url_resolved": "https://streaming01.radiosenlinea.com.ar/8050/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dd021861-0090-4d98-b95d-160ec5d675a6-c00abae030.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-B"
+ },
+ {
+  "stationuuid": "959a63c3-57e3-40f3-95db-1ecf2956a07c",
+  "name": "Bolivia Radio: Bolivia Deportiva",
+  "url": "https://cast4.asurahosting.com/proxy/erick/stream",
+  "url_resolved": "https://cast4.asurahosting.com/proxy/erick/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/959a63c3-57e3-40f3-95db-1ecf2956a07c-19f1747965.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 160,
+  "region": "BO-B"
+ },
+ {
+  "stationuuid": "c7a0ea30-245c-4369-9f40-ece49d0fd245",
+  "name": "Radio Mega Rurrenabaque",
+  "url": "https://live.turadiotv.com/8030/stream",
+  "url_resolved": "https://live.turadiotv.com/8030/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 112,
+  "region": "BO-B"
+ },
+ {
+  "stationuuid": "b70ed91a-a0c3-40b9-abe1-d5a5c856bc5f",
+  "name": "Onda Latina",
+  "url": "https://stream.zeno.fm/up1903z55c9uv",
+  "url_resolved": "https://stream.zeno.fm/up1903z55c9uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b70ed91a-a0c3-40b9-abe1-d5a5c856bc5f-0d8a574d6e.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "BO-B"
+ }
+]

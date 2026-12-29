@@ -1,5 +1,15 @@
 [
  {
+  "stationuuid": "4d6757fb-8063-4f2c-bd13-1a9480097527",
+  "name": "Rádio Nordeste Fm 104.9 - Sua rádio Cidadã",
+  "url": "https://stream.radionordestefm.com.br/nordeste.aac",
+  "url_resolved": "https://stream.radionordestefm.com.br/nordeste.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4d6757fb-8063-4f2c-bd13-1a9480097527-05e787dd6b.png",
+  "tags": "brejo paraibano,community,guarabira,news,talk",
+  "state": "Paraíba",
+  "bitrate": 64
+ },
+ {
   "stationuuid": "60633a59-98ab-4372-a33d-b7f83513de0c",
   "name": " Rádio Universidade 105.1 FM",
   "url": "https://stm20.srvstm.com:7264/;?type=https&nocache=1",
@@ -80,16 +90,6 @@
   "bitrate": 128
  },
  {
-  "stationuuid": "4d6757fb-8063-4f2c-bd13-1a9480097527",
-  "name": "Rádio Nordeste Fm 104.9 - Sua rádio Cidadã",
-  "url": "https://stream.radionordestefm.com.br/nordeste.aac",
-  "url_resolved": "https://stream.radionordestefm.com.br/nordeste.aac",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4d6757fb-8063-4f2c-bd13-1a9480097527-05e787dd6b.png",
-  "tags": "brejo paraibano,community,guarabira,news,talk",
-  "state": "Paraíba",
-  "bitrate": 104
- },
- {
   "stationuuid": "6d2e2602-7569-4267-bb8e-644dafd6aaea",
   "name": "Rádio Arapuan 98.9 FM",
   "url": "https://www.radios.com.br/play/playlist/34271/listen-radio.m3u",
@@ -140,6 +140,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "7db3a0a9-970c-4f95-afdf-bf404b601386",
+  "name": "Rádio Tamo Colado",
+  "url": "https://tamocolado.45-239-253-9.sslip.io/tamocolado.aac",
+  "url_resolved": "https://tamocolado.45-239-253-9.sslip.io/tamocolado.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7db3a0a9-970c-4f95-afdf-bf404b601386-6449bfb1db.png",
+  "tags": "brega,forró,pagode,românticas,sertanejo",
+  "state": "Paraíba",
+  "bitrate": 64
+ },
+ {
   "stationuuid": "4e6f61d0-7b3b-4545-a46d-cc6b49df8cd9",
   "name": "Rádio Lance Oficial",
   "url": "https://166.stm-ip.net:7024/stream",
@@ -147,7 +157,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4e6f61d0-7b3b-4545-a46d-cc6b49df8cd9-9c9ac8cb07.png",
   "tags": "",
   "state": "Paraíba",
-  "bitrate": 128
+  "bitrate": 64
  },
  {
   "stationuuid": "87596ced-713f-4179-884b-29f111bb6938",

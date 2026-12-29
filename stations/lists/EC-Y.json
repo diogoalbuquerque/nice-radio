@@ -1,0 +1,35 @@
+[
+ {
+  "stationuuid": "acc8e380-5d9a-11e9-a622-52543be04c81",
+  "name": "Radio Aventura 107.1 FM",
+  "url": "http://streaming.hdserver.biz:9424/listen.pls",
+  "url_resolved": "http://streaming.hdserver.biz:9424/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/acc8e380-5d9a-11e9-a622-52543be04c81-f2da6c1f4e.png",
+  "tags": "news,noticias",
+  "state": "Pastaza",
+  "bitrate": 72,
+  "region": "EC-Y"
+ },
+ {
+  "stationuuid": "15df8d18-5d98-11e9-a622-52543be04c81",
+  "name": "Radio Mokawa 93.9 FM",
+  "url": "http://stream.hdserver.biz:9474/listen.pls",
+  "url_resolved": "http://stream.hdserver.biz:9474/stream",
+  "favicon": "",
+  "tags": "folk,news,noticias",
+  "state": "Pastaza",
+  "bitrate": 64,
+  "region": "EC-Y"
+ },
+ {
+  "stationuuid": "1e63cd36-ca1e-4862-a548-06a7ab5d3bbc",
+  "name": "Clásica FM",
+  "url": "https://radio.soft-dg.com/clasica_fm/index.m3u8",
+  "url_resolved": "https://radio.soft-dg.com/clasica_fm/index.m3u8",
+  "favicon": "",
+  "tags": "clasic rock,clasicos en ingles,classic hits",
+  "state": "Pastaza",
+  "bitrate": 382,
+  "region": "EC-Y"
+ }
+]

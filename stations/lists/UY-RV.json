@@ -1,0 +1,79 @@
+[
+ {
+  "stationuuid": "3ed0c8a0-30fa-4260-bc6b-133f91cccadc",
+  "name": "Columbia FM 88.5",
+  "url": "https://stm.gmpro.top:7008/;",
+  "url_resolved": "https://stm.gmpro.top:7008/;",
+  "favicon": "",
+  "tags": "cumbia,entretenimiento,latino,música variada,tropical",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-RV"
+ },
+ {
+  "stationuuid": "6c514f49-f736-11e9-bbf2-52543be04c81",
+  "name": "Radio Rivera CX144 AM 1440",
+  "url": "http://usa15.ciudaddigital.com.uy:8060/RiveraAM",
+  "url_resolved": "http://usa15.ciudaddigital.com.uy:8060/RiveraAM",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6c514f49-f736-11e9-bbf2-52543be04c81-b8296f72e2.png",
+  "tags": "news talk",
+  "state": "",
+  "bitrate": 112,
+  "region": "UY-RV"
+ },
+ {
+  "stationuuid": "5640931d-b7e9-45ec-b8e7-c0a33d2b16c5",
+  "name": "Radio Internacional 1480 AM Rivera",
+  "url": "https://srv1.radiostreamuy.com/listen/internacional_am/radio.mp3",
+  "url_resolved": "https://srv1.radiostreamuy.com/listen/internacional_am/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5640931d-b7e9-45ec-b8e7-c0a33d2b16c5-2f116d5549.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "UY-RV"
+ },
+ {
+  "stationuuid": "60d86493-1918-49de-9b64-89df6030b4a4",
+  "name": "Radio Activa Rivera 89.9",
+  "url": "https://app.sonicpanelradio.com/8120/stream",
+  "url_resolved": "https://app.sonicpanelradio.com/8120/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 160,
+  "region": "UY-RV"
+ },
+ {
+  "stationuuid": "6123d113-587e-4013-88f8-bc6541c968de",
+  "name": "Radio Internacional 94.5 FM Rivera",
+  "url": "https://srv1.radiostreamuy.com/listen/internacional_fm/radio.mp3",
+  "url_resolved": "https://srv1.radiostreamuy.com/listen/internacional_fm/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6123d113-587e-4013-88f8-bc6541c968de-2f116d5549.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "UY-RV"
+ },
+ {
+  "stationuuid": "5d4e1f44-a844-4fc7-abed-b218f7a6d605",
+  "name": "FM Tranqueras 107.3",
+  "url": "https://srv1.radiostreamuy.com/listen/tranqueras_fm/radio.mp3",
+  "url_resolved": "https://srv1.radiostreamuy.com/listen/tranqueras_fm/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5d4e1f44-a844-4fc7-abed-b218f7a6d605-beec1cb6e3.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-RV"
+ },
+ {
+  "stationuuid": "28b3fb25-4284-426c-85ca-f5b7d171232e",
+  "name": "Radio Cien Rivera",
+  "url": "https://ssl.radios-online.info/stream/3290.mp3",
+  "url_resolved": "https://ssl.radios-online.info/stream/3290.mp3",
+  "favicon": "",
+  "tags": "oldies",
+  "state": "",
+  "bitrate": 0,
+  "region": "UY-RV"
+ }
+]

@@ -1,0 +1,145 @@
+[
+ {
+  "stationuuid": "ff454d36-e4ea-4905-8beb-5c69b35af4b4",
+  "name": "Radio Caramelo San Vicente",
+  "url": "https://cast.radioservicios.cl:8316/sanvicente",
+  "url_resolved": "https://cast.radioservicios.cl:8316/sanvicente",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-LI"
+ },
+ {
+  "stationuuid": "db5e728f-d3b8-4107-9223-5738d726be2a",
+  "name": "La Karibeña Chile",
+  "url": "http://5.9.65.9:8028/sanvicente",
+  "url_resolved": "http://5.9.65.9:8028/sanvicente",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-LI"
+ },
+ {
+  "stationuuid": "44d68b4e-ae35-4ed9-8ea5-b38b2a035a05",
+  "name": "ICTUE Codegua",
+  "url": "https://audio3.tustreaming.cl/7210/stream",
+  "url_resolved": "https://audio3.tustreaming.cl/7210/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/44d68b4e-ae35-4ed9-8ea5-b38b2a035a05-cfa80375c1.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 72,
+  "region": "CL-LI"
+ },
+ {
+  "stationuuid": "9ab87741-b2b5-4034-8483-fc4e2f2a77a1",
+  "name": "Caramelo Rengo FM",
+  "url": "https://sonic01.zglobalhost.com/8020/stream",
+  "url_resolved": "https://sonic01.zglobalhost.com/8020/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 320,
+  "region": "CL-LI"
+ },
+ {
+  "stationuuid": "db1dc494-edf6-4c97-b160-b0bd029ce8ce",
+  "name": "Radio Cosmonova Rengo",
+  "url": "https://sonic-us.arkeo.cl/9996/stream",
+  "url_resolved": "https://sonic-us.arkeo.cl/9996/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "CL-LI"
+ },
+ {
+  "stationuuid": "881c5b09-b894-4baf-a3cb-4eed4f4135ab",
+  "name": "106.1 Exitos San Vicente",
+  "url": "https://sonic.mistreamingtv.uno/8062/stream/1/",
+  "url_resolved": "https://sonic.mistreamingtv.uno/8062/stream/1/",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "CL-LI"
+ },
+ {
+  "stationuuid": "963790e6-987d-42a8-bc1c-ace680cb181f",
+  "name": "Radio Santa Cruz",
+  "url": "https://archi-us.digitalproserver.com/santa-cruz-fm.aac",
+  "url_resolved": "https://archi-us.digitalproserver.com/santa-cruz-fm.aac",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-LI"
+ },
+ {
+  "stationuuid": "fc547592-e1de-4da9-8512-a4a0e5fc1789",
+  "name": "Radio Machali",
+  "url": "https://sp001.servidoresph.com/8060/stream",
+  "url_resolved": "https://sp001.servidoresph.com/8060/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "CL-LI"
+ },
+ {
+  "stationuuid": "3ff34737-7e4b-4206-8b2a-a77465e6038e",
+  "name": "Bonita",
+  "url": "https://sonicpanel.chileservidores.cl/8032/stream",
+  "url_resolved": "https://sonicpanel.chileservidores.cl/8032/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Libertador General Bernardo O'Higgins",
+  "bitrate": 64,
+  "region": "CL-LI"
+ },
+ {
+  "stationuuid": "37d34f11-25fa-430e-9778-847fa4db6b3b",
+  "name": "Radio Colombina",
+  "url": "https://cast.radioservicios.cl:8314/radio",
+  "url_resolved": "https://cast.radioservicios.cl:8314/radio",
+  "favicon": "",
+  "tags": "classic rock,misc,new wave,pop,pop rock",
+  "state": "Libertador General Bernardo O'Higgins",
+  "bitrate": 128,
+  "region": "CL-LI"
+ },
+ {
+  "stationuuid": "5f7656fd-9683-4b7e-8fd2-de6cc708ca72",
+  "name": "Radio Sanfurgo",
+  "url": "https://sonic.portalfoxmix.club/8146/stream",
+  "url_resolved": "https://sonic.portalfoxmix.club/8146/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5f7656fd-9683-4b7e-8fd2-de6cc708ca72-3138b85042.png",
+  "tags": "classic",
+  "state": "Libertador General Bernardo O'Higgins",
+  "bitrate": 128,
+  "region": "CL-LI"
+ },
+ {
+  "stationuuid": "2ea8bb00-4e77-4a06-8b7a-f32be9f40370",
+  "name": "ENLINEARADIO 102.7 FM",
+  "url": "https://sonicpanel.chileservidores.cl/8050/stream",
+  "url_resolved": "https://sonicpanel.chileservidores.cl/8050/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2ea8bb00-4e77-4a06-8b7a-f32be9f40370-b06a6331b1.png",
+  "tags": "latin,pop,top 40",
+  "state": "Libertador General Bernardo O'Higgins",
+  "bitrate": 128,
+  "region": "CL-LI"
+ },
+ {
+  "stationuuid": "2edbf9c3-9cc2-458d-b834-2b1c1416adb4",
+  "name": "La Mexicana 95.3 San Vicente",
+  "url": "http://audio0.tustreaming.cl:7160/aire",
+  "url_resolved": "http://audio0.tustreaming.cl:7160/aire",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-LI"
+ }
+]

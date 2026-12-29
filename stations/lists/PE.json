@@ -107,7 +107,7 @@
   "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c9b3e557-2215-49d0-9997-2b5ba6f1deab-501aeca5a6.png",
   "tags": "",
   "state": "Pernambuco",
-  "bitrate": 3585
+  "bitrate": 6731
  },
  {
   "stationuuid": "ceda4928-608c-4db7-99c7-f4658d4b24cb",
@@ -278,6 +278,16 @@
   "tags": "",
   "state": "Pernambuco",
   "bitrate": 0
+ },
+ {
+  "stationuuid": "caad8f51-3bda-4289-a342-130c2e637b1d",
+  "name": "Bezerros FM",
+  "url": "https://sv10.hdradios.net:8616/stream",
+  "url_resolved": "https://sv10.hdradios.net:8616/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/caad8f51-3bda-4289-a342-130c2e637b1d-639a7897bb.png",
+  "tags": "",
+  "state": "Pernambuco",
+  "bitrate": 128
  },
  {
   "stationuuid": "f0ea08b6-6702-4ac9-82ab-745e12908d33",

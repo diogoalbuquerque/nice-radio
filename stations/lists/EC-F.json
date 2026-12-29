@@ -1,0 +1,46 @@
+[
+ {
+  "stationuuid": "b7b88347-bf77-4b91-90b7-55d4bb4cf235",
+  "name": "Ondas del Volante",
+  "url": "https://dattavolt.com/8168/stream",
+  "url_resolved": "https://dattavolt.com/8168/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "EC-F"
+ },
+ {
+  "stationuuid": "19f9d279-9b98-4418-a21c-adfe489c5f26",
+  "name": "Radio La Reina De Biblián Internacional",
+  "url": "https://aacplus.rstreaminghd.com/8020/stream",
+  "url_resolved": "https://aacplus.rstreaminghd.com/8020/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-F"
+ },
+ {
+  "stationuuid": "f113b7a6-22c1-4426-a762-2c7e586e5b21",
+  "name": "Radio La voz de Ingapirca",
+  "url": "https://stream.zeno.fm/k51xpp3fmzzuv",
+  "url_resolved": "https://stream.zeno.fm/k51xpp3fmzzuv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "EC-F"
+ },
+ {
+  "stationuuid": "e44dec95-7df6-4d88-9f64-82b8b4214dda",
+  "name": "Cañar Stereo 97.3 FM",
+  "url": "https://ecuamedios.net:10937/stream",
+  "url_resolved": "https://ecuamedios.net:10937/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e44dec95-7df6-4d88-9f64-82b8b4214dda-fffa38bd00.png",
+  "tags": "entretenimiento,hits,latino,música en español,música variada",
+  "state": "",
+  "bitrate": 96,
+  "region": "EC-F"
+ }
+]

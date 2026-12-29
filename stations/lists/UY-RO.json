@@ -1,0 +1,57 @@
+[
+ {
+  "stationuuid": "b3ff3e18-878a-483c-86b8-c048abd0d095",
+  "name": "Acuario FM 94.9",
+  "url": "https://radio25-zikoxstream.radioca.st/stream",
+  "url_resolved": "https://radio25-zikoxstream.radioca.st/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b3ff3e18-878a-483c-86b8-c048abd0d095-384a8ce30f.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-RO"
+ },
+ {
+  "stationuuid": "9abf17cc-e0e6-4780-9765-fb1217dc80f0",
+  "name": "Oxigeno FM 88.3 La Paloma",
+  "url": "https://streaming1.hostingmontevideo.com/8050/stream",
+  "url_resolved": "https://streaming1.hostingmontevideo.com/8050/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "UY-RO"
+ },
+ {
+  "stationuuid": "0dfdc9f1-52e9-4933-a63e-237ffbb20df7",
+  "name": "Radio Fortaleza 1320 AM Rocha",
+  "url": "https://server-usa2.radioseninternet.net:7016/stream",
+  "url_resolved": "https://server-usa2.radioseninternet.net:7016/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-RO"
+ },
+ {
+  "stationuuid": "c5824270-1023-4846-a2da-34d78f43d17f",
+  "name": "Cadena del Sol 91.7 Rocha",
+  "url": "https://audiostream.i9suaradio.com:1915/stream",
+  "url_resolved": "https://audiostream.i9suaradio.com:1915/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c5824270-1023-4846-a2da-34d78f43d17f-0a2863bec2.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-RO"
+ },
+ {
+  "stationuuid": "4c93e90b-4357-429a-870a-d76fb17bebcc",
+  "name": "Navegante FM 94.1 Rocha",
+  "url": "http://server.gostreaming.com.ar:8046/;",
+  "url_resolved": "http://server.gostreaming.com.ar:8046/;",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-RO"
+ }
+]

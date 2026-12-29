@@ -1,0 +1,13 @@
+[
+ {
+  "stationuuid": "2d6650bb-6d49-4570-b124-0ec131101626",
+  "name": "Sintonia FM 88.9 San José",
+  "url": "https://streaming5.locucionar.com/proxy/sintonia889?mp=/stream",
+  "url_resolved": "https://streaming5.locucionar.com/proxy/sintonia889?mp=/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "UY-SJ"
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "stationuuid": "96199065-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Valdevez",
+  "url": "http://centova.radios.pt:9508/stream",
+  "url_resolved": "http://centova.radios.pt:9508/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/96199065-0601-11e8-ae97-52543be04c81-87df68acbc.png",
+  "tags": "local music",
+  "state": "Viana do Castelo",
+  "bitrate": 128,
+  "region": "PT-16"
+ },
+ {
+  "stationuuid": "efb04263-1b43-4391-9fa4-72242335a3f0",
+  "name": "Barca FM 99.6",
+  "url": "https://centova.radio.com.pt/proxy/483?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/483?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/efb04263-1b43-4391-9fa4-72242335a3f0-f341af0904.png",
+  "tags": "local radio,música portuguesa,pop",
+  "state": "Viana do Castelo",
+  "bitrate": 128,
+  "region": "PT-16"
+ },
+ {
+  "stationuuid": "96198e05-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Barca",
+  "url": "http://centova.radio.com.pt:8483/;",
+  "url_resolved": "http://centova.radio.com.pt:8483/;",
+  "favicon": "",
+  "tags": "local music",
+  "state": "Viana do Castelo",
+  "bitrate": 128,
+  "region": "PT-16"
+ },
+ {
+  "stationuuid": "60954678-c39e-4ca2-8fac-6ab64c5ea267",
+  "name": "Rádio Caminha 106.2",
+  "url": "https://sp0.redeaudio.com/9918/stream",
+  "url_resolved": "https://sp0.redeaudio.com/9918/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/60954678-c39e-4ca2-8fac-6ab64c5ea267-cda578cb90.png",
+  "tags": "caminha,local radio",
+  "state": "Viana do Castelo",
+  "bitrate": 192,
+  "region": "PT-16"
+ },
+ {
+  "stationuuid": "96198f99-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Popular Afifense",
+  "url": "http://centova.radio.com.pt:8471/;",
+  "url_resolved": "http://centova.radio.com.pt:8471/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/96198f99-0601-11e8-ae97-52543be04c81-90047245f7.png",
+  "tags": "adult contemporary,local music",
+  "state": "Viana do Castelo",
+  "bitrate": 128,
+  "region": "PT-16"
+ },
+ {
+  "stationuuid": "7365e570-cacc-4e43-a38b-533bb0b70236",
+  "name": "Cantinho dos Emigrantes",
+  "url": "https://cast.redewt.net:9825/stream",
+  "url_resolved": "https://cast.redewt.net:9825/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Viana do Castelo",
+  "bitrate": 128,
+  "region": "PT-16"
+ },
+ {
+  "stationuuid": "96189b23-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Ondas do Lima",
+  "url": "http://centova.radio.com.pt:8407/;",
+  "url_resolved": "http://centova.radio.com.pt:8407/;",
+  "favicon": "",
+  "tags": "local music,talk",
+  "state": "Viana do Castelo",
+  "bitrate": 128,
+  "region": "PT-16"
+ }
+]

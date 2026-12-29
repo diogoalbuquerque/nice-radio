@@ -1,0 +1,123 @@
+[
+ {
+  "stationuuid": "fe5342d3-f5fa-4444-803a-ddb3e11328c0",
+  "name": "Radio Fiesta 97.1 Jujuy",
+  "url": "https://5cd577a3dd8ec.streamlock.net/radiofiesta/live_1/playlist.m3u8",
+  "url_resolved": "https://5cd577a3dd8ec.streamlock.net/radiofiesta/live_1/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fe5342d3-f5fa-4444-803a-ddb3e11328c0-8f5497ef7f.png",
+  "tags": "",
+  "state": "Jujuy",
+  "bitrate": 169,
+  "region": "AR-Y"
+ },
+ {
+  "stationuuid": "6216a417-161d-4beb-b8bd-56afbd6c8232",
+  "name": "Radio Recuerdos FM 106.7",
+  "url": "https://streaming7.locucionar.com:26112/stream",
+  "url_resolved": "https://streaming7.locucionar.com:26112/stream",
+  "favicon": "",
+  "tags": "remember,romance,soft pop",
+  "state": "Jujuy",
+  "bitrate": 32,
+  "region": "AR-Y"
+ },
+ {
+  "stationuuid": "1efbac15-aa4d-41f2-802c-73039e8e8dd8",
+  "name": "LRA 22 Radio Nacional Jujuy AM 790",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad22",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad22",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1efbac15-aa4d-41f2-802c-73039e8e8dd8-fa8fd18d97.png",
+  "tags": "",
+  "state": "Jujuy",
+  "bitrate": 39,
+  "region": "AR-Y"
+ },
+ {
+  "stationuuid": "a33e3859-662d-4e73-bbea-ac3e2d6c9f3b",
+  "name": "Radio Mitre Jujuy 106.3 FM",
+  "url": "https://5cd577a3dd8ec.streamlock.net/radiomitre/live_2/playlist.m3u8",
+  "url_resolved": "https://5cd577a3dd8ec.streamlock.net/radiomitre/live_2/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a33e3859-662d-4e73-bbea-ac3e2d6c9f3b-e7d28d55c8.png",
+  "tags": "",
+  "state": "Jujuy",
+  "bitrate": 100,
+  "region": "AR-Y"
+ },
+ {
+  "stationuuid": "9cfd078a-c295-4476-aae6-5cb2cd32050f",
+  "name": "FM Trópico 97.7",
+  "url": "https://radio.arcast.cloud:1300/stream",
+  "url_resolved": "https://radio.arcast.cloud:1300/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9cfd078a-c295-4476-aae6-5cb2cd32050f-512f38272e.png",
+  "tags": "",
+  "state": "Jujuy",
+  "bitrate": 128,
+  "region": "AR-Y"
+ },
+ {
+  "stationuuid": "392db296-3e05-4500-9582-e0a20857d467",
+  "name": "Radio City FM 107.1",
+  "url": "https://5cd577a3dd8ec.streamlock.net/radiocity/live_1/playlist.m3u8",
+  "url_resolved": "https://5cd577a3dd8ec.streamlock.net/radiocity/live_1/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/392db296-3e05-4500-9582-e0a20857d467-7e7f6071f5.png",
+  "tags": "",
+  "state": "Jujuy",
+  "bitrate": 169,
+  "region": "AR-Y"
+ },
+ {
+  "stationuuid": "82b1fe45-50cb-4cd7-92db-02f42ac5d52e",
+  "name": "La voz de VCI",
+  "url": "http://stream.zeno.fm/ke2bvwydmzzuv",
+  "url_resolved": "http://stream.zeno.fm/ke2bvwydmzzuv",
+  "favicon": "",
+  "tags": "evangelical christian,radio evangelica,vcienseña",
+  "state": "Jujuy",
+  "bitrate": 32,
+  "region": "AR-Y"
+ },
+ {
+  "stationuuid": "d5d435af-f324-449c-86d5-cea88f7e16d2",
+  "name": "Radio Cadena Sol 106.5 FM",
+  "url": "http://www.genexservicios.com:8294/;",
+  "url_resolved": "http://www.genexservicios.com:8294/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d5d435af-f324-449c-86d5-cea88f7e16d2-e6f4e424dc.png",
+  "tags": "bible,cristiana,evangelio,gospel,musica cristiana,religious",
+  "state": "Jujuy",
+  "bitrate": 32,
+  "region": "AR-Y"
+ },
+ {
+  "stationuuid": "739c22a9-ed6b-4427-bf15-8ecea9e178b9",
+  "name": "Radio 2 Jujuy",
+  "url": "http://181.177.20.20:8000/radio2",
+  "url_resolved": "http://181.177.20.20:8000/radio2",
+  "favicon": "",
+  "tags": "news",
+  "state": "Jujuy",
+  "bitrate": 128,
+  "region": "AR-Y"
+ },
+ {
+  "stationuuid": "0664dd1e-f8d9-4428-88df-00542221290d",
+  "name": "Lw8 Radio Jujuy",
+  "url": "https://radio.arcast.cloud:1280/stream",
+  "url_resolved": "https://radio.arcast.cloud:1280/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0664dd1e-f8d9-4428-88df-00542221290d-4936e83d38.png",
+  "tags": "",
+  "state": "Jujuy",
+  "bitrate": 128,
+  "region": "AR-Y"
+ },
+ {
+  "stationuuid": "ee3dd678-3030-4100-9e7c-60ecdbfdca4f",
+  "name": "Radio Ciudad 88.1 - Jujuy",
+  "url": "http://181.177.20.20:8000/radiociudad",
+  "url_resolved": "http://181.177.20.20:8000/radiociudad",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ee3dd678-3030-4100-9e7c-60ecdbfdca4f-b56addb4e4.png",
+  "tags": "latin music,local news,news,pop",
+  "state": "Jujuy",
+  "bitrate": 64,
+  "region": "AR-Y"
+ }
+]

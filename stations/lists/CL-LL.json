@@ -1,0 +1,156 @@
+[
+ {
+  "stationuuid": "7e005244-06bb-42a4-9f9a-164f35e34ca3",
+  "name": "RADIO ACTIVA 92.5 cl",
+  "url": "http://stream.zeno.fm/pvs6hqz3crtvv",
+  "url_resolved": "http://stream.zeno.fm/pvs6hqz3crtvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7e005244-06bb-42a4-9f9a-164f35e34ca3-3692a6412d.png",
+  "tags": "pop rock",
+  "state": "Los Lagos",
+  "bitrate": 128,
+  "region": "CL-LL"
+ },
+ {
+  "stationuuid": "568b4bac-ab1f-4620-8143-679aa6336f03",
+  "name": "Frecuencia Rock 95.3",
+  "url": "http://audio.streaminghd.cl:9206/stream",
+  "url_resolved": "http://audio.streaminghd.cl:9206/stream",
+  "favicon": "",
+  "tags": "rock",
+  "state": "",
+  "bitrate": 160,
+  "region": "CL-LL"
+ },
+ {
+  "stationuuid": "9c4129b7-6376-4baf-8fe9-66ad49dd7474",
+  "name": "Radio Amiga Fm 100.7",
+  "url": "https://streams.radiomast.io/aff8c0f0-5d0c-41d6-83b2-71daff574701",
+  "url_resolved": "https://streams.radiomast.io/aff8c0f0-5d0c-41d6-83b2-71daff574701",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-LL"
+ },
+ {
+  "stationuuid": "4b9eb877-25be-45dc-85cf-d3ae9c85c791",
+  "name": "Musicoop",
+  "url": "https://sonic.portalfoxmix.club/8486/stream",
+  "url_resolved": "https://sonic.portalfoxmix.club/8486/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4b9eb877-25be-45dc-85cf-d3ae9c85c791-4a2c68bf7b.png",
+  "tags": "classical music,regional radio",
+  "state": "Los Lagos",
+  "bitrate": 128,
+  "region": "CL-LL"
+ },
+ {
+  "stationuuid": "8db741d5-9280-4a41-8e5f-46587275ef93",
+  "name": "Purranque FM",
+  "url": "https://sonic.portalfoxmix.club/8396//stream",
+  "url_resolved": "https://sonic.portalfoxmix.club/8396//stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 320,
+  "region": "CL-LL"
+ },
+ {
+  "stationuuid": "68bdd539-63ae-4d46-aeab-f669a444d339",
+  "name": "Radio Punto Siete Osorno Chile",
+  "url": "https://redirector.dps.live/p7osorno/mp3/icecast.audio",
+  "url_resolved": "https://redirector.dps.live/p7osorno/mp3/icecast.audio",
+  "favicon": "",
+  "tags": "",
+  "state": "Los Lagos",
+  "bitrate": 128,
+  "region": "CL-LL"
+ },
+ {
+  "stationuuid": "6471e63d-2d61-4954-bbee-956d8594c8f9",
+  "name": "FM Alegre Despertar",
+  "url": "http://uk25freenew.listen2myradio.com:32945/;",
+  "url_resolved": "http://uk25freenew.listen2myradio.com:32945/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6471e63d-2d61-4954-bbee-956d8594c8f9-021a5fce15.png",
+  "tags": "classic rock,pop,varios",
+  "state": "Los Lagos",
+  "bitrate": 128,
+  "region": "CL-LL"
+ },
+ {
+  "stationuuid": "b4893190-c993-47ce-894a-1579d60683ee",
+  "name": "CQX-OSORNO",
+  "url": "http://5.9.65.9:8065/stream",
+  "url_resolved": "http://5.9.65.9:8065/stream",
+  "favicon": "",
+  "tags": "misc",
+  "state": "",
+  "bitrate": 80,
+  "region": "CL-LL"
+ },
+ {
+  "stationuuid": "ef9a0e26-0ebe-47e7-888a-867065654776",
+  "name": "Bio-Bio Osorno",
+  "url": "https://redirector.dps.live/biobioosorno/aac/icecast.audio",
+  "url_resolved": "https://redirector.dps.live/biobioosorno/aac/icecast.audio",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 0,
+  "region": "CL-LL"
+ },
+ {
+  "stationuuid": "a5763e0b-af41-4131-8fe3-72903901f6be",
+  "name": "Radio Punto 7 Osorno",
+  "url": "https://redirector.dps.live/p7osorno/aac/icecast.audio",
+  "url_resolved": "https://redirector.dps.live/p7osorno/aac/icecast.audio",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-LL"
+ },
+ {
+  "stationuuid": "d44e3fce-f350-44e5-ba16-c5b6306b8943",
+  "name": "Radio Punto 7 Puerto Montt",
+  "url": "https://redirector.dps.live/p7puertomontt/aac/icecast.audio",
+  "url_resolved": "https://redirector.dps.live/p7puertomontt/aac/icecast.audio",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-LL"
+ },
+ {
+  "stationuuid": "58419e40-5531-4271-b55e-d157f2593bff",
+  "name": "Radio Bio-Bio Puerto Montt",
+  "url": "https://unlimited3-cl.dps.live/biobiopuertomontt/mp3/icecast.audio",
+  "url_resolved": "https://unlimited3-cl.dps.live/biobiopuertomontt/mp3/icecast.audio",
+  "favicon": "",
+  "tags": "música y noticias",
+  "state": "",
+  "bitrate": 0,
+  "region": "CL-LL"
+ },
+ {
+  "stationuuid": "178de5e4-6232-48b2-8b11-5d20421d700e",
+  "name": "Radio Súper Sol Osorno",
+  "url": "https://sonic-us.fhost.cl/8366/stream",
+  "url_resolved": "https://sonic-us.fhost.cl/8366/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 160,
+  "region": "CL-LL"
+ },
+ {
+  "stationuuid": "84f8b14e-609d-4934-8d39-e97e8812abf2",
+  "name": "Esperanza FM 90.1 Ancud",
+  "url": "https://streaming.chiloestreaming.com:9654/stream",
+  "url_resolved": "https://streaming.chiloestreaming.com:9654/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Los Lagos",
+  "bitrate": 128,
+  "region": "CL-LL"
+ }
+]

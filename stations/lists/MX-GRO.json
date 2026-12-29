@@ -1,0 +1,189 @@
+[
+ {
+  "stationuuid": "cd516409-cff3-4dc9-8995-452ab98ad7ac",
+  "name": "Radio Quelite",
+  "url": "http://stream.zenolive.com/6nn4g7r73rquv",
+  "url_resolved": "http://stream.zenolive.com/6nn4g7r73rquv",
+  "favicon": "",
+  "tags": "",
+  "state": "Guerrero",
+  "bitrate": 128,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "8c9ae669-7dc3-4714-9856-2fec89b193f1",
+  "name": "Los40 Acapulco 102.3 FM",
+  "url": "https://streaming.servicioswebmx.com/8258/stream",
+  "url_resolved": "https://streaming.servicioswebmx.com/8258/stream",
+  "favicon": "",
+  "tags": "acapulco,adult contemporary,grupo radio cañón,guerrero,hits,hot adult contemporary,latin pop,latino,los40,música en español e inglés,música popular mexicana,ntr medios de comunicación,pop,pop en español e inglés,radiópolis,reggaeton,top 40,top hits",
+  "state": "Guerrero",
+  "bitrate": 128,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "fac18d6d-4d30-4472-ae47-87beb500d256",
+  "name": " EXA FM 99.3 (Acapulco) - 99.3 FM - XHNQ-FM - MVS Radio - Acapulco, Guerrero",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHNQAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHNQAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fac18d6d-4d30-4472-ae47-87beb500d256-1393df780f.png",
+  "tags": "acapulco,en todas partes,entretenimiento,español,exa,exa fm,guerrero,hits,juvenil,la estación exacta,la estación naranja,latin pop,mvs,mvs noticias,mvs radio,música en español e inglés,ponte exa,pop,pop en español e inglés,pop latino,pop rock,éxitos",
+  "state": "Guerrero",
+  "bitrate": 48,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "f7050ded-3d4c-4c93-ac3f-d6a116410764",
+  "name": "Radio Fórmula Guerrero 96.1 Acapulco",
+  "url": "https://stream.radiojar.com/13ptp3cn3p8uv",
+  "url_resolved": "https://stream.radiojar.com/13ptp3cn3p8uv",
+  "favicon": "",
+  "tags": "acapulco,grupo fórmula,guerrero,hablada,información,informativa,noticias,noticias y comentarios,radio fórmula,radio fórmula segunda cadena,radio hablada",
+  "state": "Guerrero",
+  "bitrate": 0,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "632c6131-52af-4f78-adc1-b96aba9de866",
+  "name": "95.3 La Bestia Grupera (Acapulco) - 95.3 FM - XHEVP-FM - Grupo Audiorama Comunicaciones - Acapulco, Guerrero",
+  "url": "https://sg.centrocibernetico.com/audiorama-xhevp",
+  "url_resolved": "https://sg.centrocibernetico.com/audiorama-xhevp",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/632c6131-52af-4f78-adc1-b96aba9de866-adcca59ffc.png",
+  "tags": "acapulco,entretenimiento,español,grupera,grupero,grupo audiorama comunicaciones,guerrero,la bestia grupera,la hora nacional,mexican music,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,radiorama,regional,regional mexican,regional radio,traditional mexican music",
+  "state": "Guerrero",
+  "bitrate": 25,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "6c9c8eaa-bb0a-437e-ad2c-ae6b5bfcc50b",
+  "name": "La Ke Buena 93.9 Iguala",
+  "url": "https://streaming.servicioswebmx.com/8292/stream",
+  "url_resolved": "https://streaming.servicioswebmx.com/8292/stream",
+  "favicon": "",
+  "tags": "banda,banda norteña,corridos,cumbia,grupera,grupo radio cañón,guerrero,iguala,la ke buena,mariachi,musica latina,música popular mexicana,música regional,norteño,ntr medios de comunicación,radiópolis,reggaeton,regional mexican,salsa,sierreño",
+  "state": "Guerrero",
+  "bitrate": 128,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "cf846b65-838f-4102-af85-98691a25d645",
+  "name": "Altamix 91.9FM",
+  "url": "http://sp2.servidorrprivado.com:9366/;",
+  "url_resolved": "http://sp2.servidorrprivado.com:9366/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cf846b65-838f-4102-af85-98691a25d645-716f4a5e57.png",
+  "tags": "banda,entretenimiento,grupera,musica variada,radio hablada,regional mexican",
+  "state": "Guerrero",
+  "bitrate": 128,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "aa142832-195f-4873-a382-1283b74f64e2",
+  "name": "Vida (Acapulco) - 89.7 FM - XHKJ-FM - Grupo Audiorama Comunicaciones - Acapulco, Guerrero",
+  "url": "https://ss1.audiorama.com.mx:6610/",
+  "url_resolved": "https://ss1.audiorama.com.mx:6610/",
+  "favicon": "",
+  "tags": "acapulco,entretenimiento,español,grupo audiorama comunicaciones,guerrero,latin,latin music,latin pop,latina,latino,latino-pop,musica romantica,música en español,romantic,romantic music,romántica,románticas,vida",
+  "state": "Guerrero",
+  "bitrate": 128,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "816f0353-85d0-4cad-8e5a-194787d44a9b",
+  "name": "91.9 Altamix (Ciudad Altamirano) - 91.9 FM - XHSCBP-FM - Altamiradio Comunicaciones, A.C. - Ciudad Altamirano, Guerrero",
+  "url": "http://sp2.servidorrprivado.com:9366/stream",
+  "url_resolved": "http://sp2.servidorrprivado.com:9366/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/816f0353-85d0-4cad-8e5a-194787d44a9b-716f4a5e57.png",
+  "tags": "altamix,ciudad altamirano,comunitaria,concesión comunitaria,concesión social,entretenimiento,español,guerrero,local,local information,local programming,local radio,música variada,noticias locales,programas en vivo,radio comunitaria,social,variada",
+  "state": "Guerrero",
+  "bitrate": 128,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "91a6af56-fbb9-4e1b-8567-a706961a40da",
+  "name": " EL HERALDO RADIO 94.1 (Acapulco) - 94.1 FM - XHCSAB-FM - Heraldo Media Group - Acapulco, Guerrero",
+  "url": "https://stream.radiojar.com/4xsen8k61gpwv",
+  "url_resolved": "https://stream.radiojar.com/4xsen8k61gpwv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/91a6af56-fbb9-4e1b-8567-a706961a40da-4c0eab0b69.png",
+  "tags": "clásicos,clásicos en español e inglés,concesión social,el heraldo radio,entretenimiento,español,hablada,heraldo media group,información,informativa,international news,la hora nacional,local news,música del recuerdo,música en español e inglés,música y noticias,news,news talk,news talk music,noticias,noticias cortas,noticias en español,noticias locales,noticias nacionales e internacionales,noticias opinion,noticias y comentarios,noticias y deportes,noticias y música,noticieros,pop en español e inglés,programas en vivo,radio hablada,social,world news",
+  "state": "Guerrero",
+  "bitrate": 0,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "30421c32-c6b5-416e-9538-875fd1bac304",
+  "name": "Radio UAGro",
+  "url": "https://stream3.mexiserver.com:10034/stream?icy=https",
+  "url_resolved": "https://stream3.mexiserver.com:10034/stream?icy=https",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/30421c32-c6b5-416e-9538-875fd1bac304-0a7e3e9d4d.png",
+  "tags": "",
+  "state": "Guerrero",
+  "bitrate": 64,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "aa1dd973-020c-4783-a191-d12004994287",
+  "name": " LA KEBUENA 96.1 (Taxco) - 96.1 FM - XHXC-FM - Grupo Radio Cañón - Taxco, Guerrero",
+  "url": "https://streaming.servicioswebmx.com/8288/stream",
+  "url_resolved": "https://streaming.servicioswebmx.com/8288/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/aa1dd973-020c-4783-a191-d12004994287-72bcaa563d.png",
+  "tags": "banda,grupera,grupero,grupo radio cañón,guerrero,la ke buena,mexican music,música mexicana,música popular mexicana,música regional,música tradicional mexicana,ntr medios de comunicación,radiópolis,regional,regional mexican,regional music,regional radio,star group,star radio,taxco,traditional mexican music,tropical",
+  "state": "Guerrero",
+  "bitrate": 128,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "c0f92315-dc8f-430d-84cc-70995dcc3d8d",
+  "name": "La Mejor Acapulco - 100.1 FM - XHSE-FM - MVS Radio - Acapulco, GR",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHSE_SC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHSE_SC.aac",
+  "favicon": "",
+  "tags": "acapulco,aquí nomás,banda,banda norteña,banda tradicional,grupera,guerrero,la mejor,la mejor aquí nomás,la mejor fm,mex,mexican music,mvs,mvs radio,regional,regional mexican,regional radio,traditional mexican music",
+  "state": "Guerrero",
+  "bitrate": 128,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "6d06dc53-117b-4e4b-863e-6144d31decdb",
+  "name": "107.9 DSS Radio (Chilpancingo) - 107.9 FM - XHSCAS-FM - Digital con Sentido Social 106.3, A.C. - Chilpancingo, Guerrero",
+  "url": "https://cast3.my-control-panel.com/proxy/dssradio?mp=/;",
+  "url_resolved": "https://cast3.my-control-panel.com/proxy/dssradio?mp=/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6d06dc53-117b-4e4b-863e-6144d31decdb-74b06b23f4.png",
+  "tags": "chilpancingo,concesión social,dss radio,guerrero,local,local information,local news,local radio,local talk,música y noticias,noticias locales,noticias y música,servicio social,social",
+  "state": "Guerrero",
+  "bitrate": 320,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "97ca2ab5-dc1b-4657-8aea-f7847adddbf9",
+  "name": " LA BESTIA GRUPERA 99.7 (Chilpancingo) - 99.7 FM - XHEPI-FM - Grupo Audiorama Comunicaciones - Chilpancingo, Guerrero",
+  "url": "https://sg.centrocibernetico.com/audiorama-xhepi",
+  "url_resolved": "https://sg.centrocibernetico.com/audiorama-xhepi",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/97ca2ab5-dc1b-4657-8aea-f7847adddbf9-7abb86031a.png",
+  "tags": "banda,banda norteña,banda tradicional,chilpancingo,entretenimiento,español,grupera,grupo audiorama comunicaciones,guerrero,la bestia grupera,mexican music,música mexicana,música popular mexicana,música regional,música tradicional mexicana,regional,regional mexican,regional music,traditional mexican music",
+  "state": "Guerrero",
+  "bitrate": 25,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "4e38b78f-b572-4410-b4fc-96d76a695c9e",
+  "name": "Lokura FM Grupera Chilpancingo 97.1 FM",
+  "url": "https://mdstrm.com/audio/6938a4c076757faf73182a48/live.m3u8",
+  "url_resolved": "https://mdstrm.com/audio/6938a4c076757faf73182a48/live.m3u8",
+  "favicon": "",
+  "tags": "banda,banda norteña,capital media,chilpancingo,cumbia,grupera,grupero,guerrero,lokura fm,mariachi,música mexicana,música popular mexicana,norteño,regional mexican,sierreño",
+  "state": "Guerrero",
+  "bitrate": 194,
+  "region": "MX-GRO"
+ },
+ {
+  "stationuuid": "97e07e2c-a22e-439b-a0a3-4e6f06d4f631",
+  "name": " W RADIO 105.1 (Chilpancingo) - 105.1 FM - XHEZUM-FM - Grupo Radio Cañón - Chilpancingo, Guerrero",
+  "url": "https://streamingcwsradio30.com/8122/stream",
+  "url_resolved": "https://streamingcwsradio30.com/8122/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/97e07e2c-a22e-439b-a0a3-4e6f06d4f631-60ab62318c.png",
+  "tags": "chilpancingo,deportes,entretenimiento,español,grupo radio cañón,guerrero,hablada,música en inglés,música y noticias,news,news talk,news talk music,noticias,noticias en español,noticias nacionales e internacionales,noticias y comentarios,ntr medios de comunicación,pop,pop en inglés,radio hablada,radiópolis,sports,w radio",
+  "state": "Guerrero",
+  "bitrate": 128,
+  "region": "MX-GRO"
+ }
+]

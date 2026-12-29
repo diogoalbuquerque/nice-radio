@@ -1,0 +1,79 @@
+[
+ {
+  "stationuuid": "b7d649cc-1201-4498-ab7d-a546ce03356f",
+  "name": "La Red Villa Mercedes 99.1 FM",
+  "url": "https://sonic.host-live.com:8032/stream",
+  "url_resolved": "https://sonic.host-live.com:8032/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b7d649cc-1201-4498-ab7d-a546ce03356f-b3490909cb.png",
+  "tags": "",
+  "state": "San Luis",
+  "bitrate": 80,
+  "region": "AR-D"
+ },
+ {
+  "stationuuid": "b6cfc436-ceef-4964-aa02-9f680307025a",
+  "name": "Frecuencia Sundance 98.7",
+  "url": "https://streaming01.shockmedia.com.ar:10948/stream?icy=http",
+  "url_resolved": "https://streaming01.shockmedia.com.ar:10948/stream?icy=http",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b6cfc436-ceef-4964-aa02-9f680307025a-78cd66ca27.png",
+  "tags": "",
+  "state": "San Luis",
+  "bitrate": 36,
+  "region": "AR-D"
+ },
+ {
+  "stationuuid": "0b6c5a94-7a38-41f3-8b5a-66cc65b042e1",
+  "name": "La Red San Luis 88.3 FM",
+  "url": "https://streamconex.com:8056/",
+  "url_resolved": "https://streamconex.com:8056/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0b6c5a94-7a38-41f3-8b5a-66cc65b042e1-5ba8543fb0.png",
+  "tags": "",
+  "state": "San Luis",
+  "bitrate": 128,
+  "region": "AR-D"
+ },
+ {
+  "stationuuid": "a74d2ab6-2310-4f55-aa9c-4ecebbac21a4",
+  "name": "Radio Tiempo Villa Mercedes",
+  "url": "https://stream-152.zeno.fm/6v6wmf2sivevv?zs=n7o6R7wmQQmLfi8nD1ADNA",
+  "url_resolved": "https://stream-152.zeno.fm/6v6wmf2sivevv?zs=n7o6R7wmQQmLfi8nD1ADNA",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "AR-D"
+ },
+ {
+  "stationuuid": "f1d23a17-28a6-44bb-8d5f-c4d5c9d37d90",
+  "name": "LRA 29 Radio Nacional San Luis",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad29",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad29",
+  "favicon": "",
+  "tags": "",
+  "state": "San Luis",
+  "bitrate": 39,
+  "region": "AR-D"
+ },
+ {
+  "stationuuid": "57997a8c-62b7-423e-b74d-f6db4cfd2a67",
+  "name": "FM Amistad 95.5",
+  "url": "https://ssl.veemesoft.com.ar/2e6f4b4334e33852ccb8",
+  "url_resolved": "https://ssl.veemesoft.com.ar/2e6f4b4334e33852ccb8",
+  "favicon": "",
+  "tags": "christian-gospel",
+  "state": "San Luis",
+  "bitrate": 80,
+  "region": "AR-D"
+ },
+ {
+  "stationuuid": "9925c413-9cce-4a5d-af64-c04ccff578b4",
+  "name": "Estacion XLW",
+  "url": "http://radio.solumedia.com.ar:7009/;",
+  "url_resolved": "http://radio.solumedia.com.ar:7009/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9925c413-9cce-4a5d-af64-c04ccff578b4-f9fb2d5a85.png",
+  "tags": "",
+  "state": "San Luis",
+  "bitrate": 112,
+  "region": "AR-D"
+ }
+]

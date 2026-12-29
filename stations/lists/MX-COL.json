@@ -1,0 +1,112 @@
+[
+ {
+  "stationuuid": "dcb91705-4ce2-4f34-8feb-67535667559f",
+  "name": " LOKURA FM 104.5 (Colima) - 104.5 FM - XHTTT-FM - Capital Media - Colima, Colima",
+  "url": "https://mdstrm.com/audio/6939d9771e27fe9d27f16c59/live.m3u8",
+  "url_resolved": "https://mdstrm.com/audio/6939d9771e27fe9d27f16c59/live.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/dcb91705-4ce2-4f34-8feb-67535667559f-c15528f7e6.png",
+  "tags": "capital media,colima,colima city,entretenimiento,español,grupera,grupero,lokura fm,lokura fm grupera,mexican music,música en español,música mexicana,música popular mexicana,música regional,regional,regional mexican,regional music",
+  "state": "Colima",
+  "bitrate": 98,
+  "region": "MX-COL"
+ },
+ {
+  "stationuuid": "37679cae-6977-4a04-8dc1-db6aa1e6f4fd",
+  "name": "Universo - 94.9 FM [Colima, Colima]",
+  "url": "https://www.radiohosting.online/stream/?puerto=9738",
+  "url_resolved": "https://www.radiohosting.online/stream/?puerto=9738",
+  "favicon": "",
+  "tags": "news,talk & speech",
+  "state": "Colima",
+  "bitrate": 0,
+  "region": "MX-COL"
+ },
+ {
+  "stationuuid": "1c2869e4-943e-4146-93a0-01c8df3580d6",
+  "name": "Latidos FM - Online - www.lunamedios.com - Luna Medios - Colima, Colima",
+  "url": "https://rr5100.globalhost1.com/8002/stream",
+  "url_resolved": "https://rr5100.globalhost1.com/8002/stream",
+  "favicon": "",
+  "tags": "colima,colima city,internet radio,latidos fm,luna medios,música del recuerdo,música en español,música romántica,online,online only,pop,radio online,romántica,románticas",
+  "state": "Colima",
+  "bitrate": 128,
+  "region": "MX-COL"
+ },
+ {
+  "stationuuid": "ff03998b-3778-4654-a7a4-98bbb14d4e4d",
+  "name": "Radio Moyo (Tecomán) - Online - Tecomán, CL",
+  "url": "http://163.172.198.16:8541/;",
+  "url_resolved": "http://163.172.198.16:8541/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ff03998b-3778-4654-a7a4-98bbb14d4e4d-4e40988aa2.png",
+  "tags": "bailable,dance,dance music,entretenimiento,juvenil,music only,online,online only,only music,radio online",
+  "state": "Colima",
+  "bitrate": 64,
+  "region": "MX-COL"
+ },
+ {
+  "stationuuid": "e17f26cc-419e-443b-83e8-7b93699c8eda",
+  "name": "La Mejor Manzanillo - 96.3 FM - XHECS-FM - Manzanillo, CL",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHVGFM_SC",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHVGFM_SC",
+  "favicon": "",
+  "tags": "aquí nomás,banda,banda norteña,banda tradicional,colima,entretenimiento,español,grupera,grupero,la mejor,la mejor aquí nomás,la mejor fm,manzanillo,mex,mexican music,musica mexicana,musica regional,musica tradicional mexicana,mvs,mvs radio,música en español,música popular mexicana,música regional,regional,regional mexican,regional music,regional radio,traditional mexican music",
+  "state": "Colima",
+  "bitrate": 128,
+  "region": "MX-COL"
+ },
+ {
+  "stationuuid": "9b33e05a-f840-42ae-ae42-82247c4675df",
+  "name": " LUPE 560 (Manzanillo) - 560 AM - XEMZA-AM - Grupo Radiofónico ZER - Manzanillo, Colima",
+  "url": "https://live.zuperdns.net/1895/stream/",
+  "url_resolved": "https://live.zuperdns.net/1895/stream/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9b33e05a-f840-42ae-ae42-82247c4675df-f0d391310d.png",
+  "tags": "banda,banda norteña,banda tradicional,cihuatlán,colima,entretenimiento,español,grupo radiofónico zer,jalisco,manzanillo,mexican music,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,regional mexican,traditional mexican music",
+  "state": "Colima",
+  "bitrate": 64,
+  "region": "MX-COL"
+ },
+ {
+  "stationuuid": "d1a105b1-fa92-4866-a412-1145fbf7a90e",
+  "name": "99.7 Exa FM (Colima) - 99.7 FM - XHCOC-FM - JA Radio - Colima, Colima",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHCOCFMAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHCOCFMAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d1a105b1-fa92-4866-a412-1145fbf7a90e-50aa07649e.png",
+  "tags": "colima,colima city,contemporary hits,contemporary hits radio,en todas partes,entretenimiento,español,exa,exa fm,ja radio,juvenil,la estación exacta,la estación naranja,mvs,mvs radio,música actual,música en español e inglés,música variada,música y noticias,ponte exa,pop,pop en español e inglés,pop rock,youth",
+  "state": "Colima",
+  "bitrate": 64,
+  "region": "MX-COL"
+ },
+ {
+  "stationuuid": "86e95528-501a-4699-8f24-9f975edaa2af",
+  "name": "Sur de Jalisco y Colima",
+  "url": "https://radio.mierp.uk/listen/sur_de_jalisco_y_colima/sur_de_jalisco_y_colima.mp3",
+  "url_resolved": "https://radio.mierp.uk/listen/sur_de_jalisco_y_colima/sur_de_jalisco_y_colima.mp3",
+  "favicon": "",
+  "tags": "baladas en español,banda,ciudad guzman,colima,juangaaaa,la carnita asada,la cubia,musica 24 horas,musica latina,musica romantica,musica variada,música del recuerdo,radio en vivo,radio por internet,ranchera,sayula,sur de jalisco,tamazula,tecoman,un cumbion,zapotiltic,zapotlan el grande",
+  "state": "Colima",
+  "bitrate": 64,
+  "region": "MX-COL"
+ },
+ {
+  "stationuuid": "72db1082-d5cb-4744-8368-9893d9f67c27",
+  "name": "Epicentro FM",
+  "url": "https://stream.radiojar.com/8p5dw88cnhpwv",
+  "url_resolved": "https://stream.radiojar.com/8p5dw88cnhpwv",
+  "favicon": "",
+  "tags": "",
+  "state": "Colima",
+  "bitrate": 0,
+  "region": "MX-COL"
+ },
+ {
+  "stationuuid": "277ce438-620c-4028-ae65-a90aae0fe28d",
+  "name": " LA KEBUENA 95.5 (Colima) - 95.5 FM - XHCMM-FM - 95.5 FM - Luna Medios - Coalcomán, Michoacán",
+  "url": "https://radios.lunamedios.mx:8308/;",
+  "url_resolved": "https://radios.lunamedios.mx:8308/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/277ce438-620c-4028-ae65-a90aae0fe28d-638db91c19.png",
+  "tags": "banda,coalcomán,colima,entretenimiento,español,grupera,grupero,jalisco,la ke buena,mexican music,michoacán,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,radiópolis,regional,regional mexican,regional music,traditional mexican music",
+  "state": "Colima",
+  "bitrate": 128,
+  "region": "MX-COL"
+ }
+]

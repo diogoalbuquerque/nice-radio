@@ -1,0 +1,112 @@
+[
+ {
+  "stationuuid": "eddf73a6-104a-4629-9fc7-743605137962",
+  "name": "Radio Punto Centro",
+  "url": "https://stream.zeno.fm/ks3a5u8yfm8uv",
+  "url_resolved": "https://stream.zeno.fm/ks3a5u8yfm8uv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-CO"
+ },
+ {
+  "stationuuid": "9fe7190b-687b-40f2-bdfc-51530c57f0b2",
+  "name": "colonia am 550",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/COLONIA_ADP.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/COLONIA_ADP.aac",
+  "favicon": "",
+  "tags": "talk & speech",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-CO"
+ },
+ {
+  "stationuuid": "ef97b41b-2ac6-415e-8e9f-6d6a099cbca0",
+  "name": "Radio del Oeste 1490 AM Nueva Helvecia",
+  "url": "https://radiolatina.live/8106/stream",
+  "url_resolved": "https://radiolatina.live/8106/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ef97b41b-2ac6-415e-8e9f-6d6a099cbca0-25c7a70004.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "UY-CO"
+ },
+ {
+  "stationuuid": "e5616643-e859-4012-a647-e3894b61cd7b",
+  "name": "Rosario FM 89.9 Colonia",
+  "url": "https://streamrosariofm.digital:8004/stream",
+  "url_resolved": "https://streamrosariofm.digital:8004/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-CO"
+ },
+ {
+  "stationuuid": "3bd5987b-917f-4ed1-bc1c-6c5dca42411e",
+  "name": "Radio Reflejos 90.7 Nueva Helvecia",
+  "url": "https://radiolatina.live/8108/stream",
+  "url_resolved": "https://radiolatina.live/8108/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3bd5987b-917f-4ed1-bc1c-6c5dca42411e-25c7a70004.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-CO"
+ },
+ {
+  "stationuuid": "3cddb04e-00db-4249-9b57-d307ca446887",
+  "name": "FM Rio 90.9 Nueva Palmira",
+  "url": "https://sp2.servidorrprivado.com:10981/stream",
+  "url_resolved": "https://sp2.servidorrprivado.com:10981/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 320,
+  "region": "UY-CO"
+ },
+ {
+  "stationuuid": "28f62748-6aa3-4589-b379-c588e029e6b5",
+  "name": "Amanecer FM 91.9 Colonia",
+  "url": "http://198.100.145.187:17700/;",
+  "url_resolved": "http://198.100.145.187:17700/;",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-CO"
+ },
+ {
+  "stationuuid": "d5a6a508-1f01-45d1-bd01-9ad17862d353",
+  "name": "FM Magica 93.5",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MAGICAAAC_SC",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/MAGICAAAC_SC",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-CO"
+ },
+ {
+  "stationuuid": "aefce117-65b8-4381-822a-0ab74ddc50f9",
+  "name": "Radio Lugares 102.7 Carmelo",
+  "url": "https://radio02.ferozo.com/proxy/ra02001694",
+  "url_resolved": "https://radio02.ferozo.com/proxy/ra02001694",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/aefce117-65b8-4381-822a-0ab74ddc50f9-7b5346e107.png",
+  "tags": "radio comunitaria",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-CO"
+ },
+ {
+  "stationuuid": "3abdcdee-4173-49af-85f7-93eb4bca5951",
+  "name": "Radio Carmelo",
+  "url": "https://server.laradio.online/proxy/martin_barragan05?mp=/stream",
+  "url_resolved": "https://server.laradio.online/proxy/martin_barragan05?mp=/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 48,
+  "region": "UY-CO"
+ }
+]

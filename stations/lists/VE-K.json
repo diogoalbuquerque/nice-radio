@@ -1,0 +1,112 @@
+[
+ {
+  "stationuuid": "29f27302-3772-4b97-be1e-4405d22a6f7e",
+  "name": "DJ Shaggy Venezuela Radio",
+  "url": "https://laradiossl.online:9226/;",
+  "url_resolved": "https://laradiossl.online:9226/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/29f27302-3772-4b97-be1e-4405d22a6f7e-ad7dbfd125.png",
+  "tags": "música en español e inglés,música variada,variety",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-K"
+ },
+ {
+  "stationuuid": "cff8e384-a8d7-4b76-aa97-51870a499e07",
+  "name": "Dj Shaggy Venezuela",
+  "url": "https://radio.mipanel.stream:7000/stream",
+  "url_resolved": "https://radio.mipanel.stream:7000/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cff8e384-a8d7-4b76-aa97-51870a499e07-2dcf69c24e.png",
+  "tags": "",
+  "state": "Lara",
+  "bitrate": 128,
+  "region": "VE-K"
+ },
+ {
+  "stationuuid": "e97797e0-7af3-49d3-ade2-40d3dd1664e6",
+  "name": "La Mega 95.7 FM ( Valencia - Venezuela)",
+  "url": "http://acp4.lorini.net:15004/stream",
+  "url_resolved": "http://acp4.lorini.net:15004/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Lara",
+  "bitrate": 64,
+  "region": "VE-K"
+ },
+ {
+  "stationuuid": "34485d63-8615-42d7-8cb4-8661c7472f44",
+  "name": "FrecuenciaLatina",
+  "url": "https://stream.zeno.fm/0wysz3m9am1vv",
+  "url_resolved": "https://stream.zeno.fm/0wysz3m9am1vv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-K"
+ },
+ {
+  "stationuuid": "3f52c3f5-efc4-4ae5-ac10-ee9d750cfe14",
+  "name": "Rumba 100.1 Barquisimeto FM",
+  "url": "https://cast10.plugstreaming.com:2020/stream/r1001/;",
+  "url_resolved": "https://cast10.plugstreaming.com:2020/stream/r1001/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3f52c3f5-efc4-4ae5-ac10-ee9d750cfe14-d055a1aa5f.png",
+  "tags": "entretenimiento,latin pop,música variada,pop en español,radio hablada,reggaeton",
+  "state": "",
+  "bitrate": 64,
+  "region": "VE-K"
+ },
+ {
+  "stationuuid": "bc0a4fb0-cab5-433d-93a7-db7a9ca95a1a",
+  "name": "Kontacto 99.3 FM",
+  "url": "https://radiostream.interven.ca/listen/kontactofm/radio.mp3",
+  "url_resolved": "https://radiostream.interven.ca/listen/kontactofm/radio.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-K"
+ },
+ {
+  "stationuuid": "3ec6d6a3-9569-40fe-afdd-2c845c3a08b2",
+  "name": "Radio Dinámica Barquisimeto 92.9FM",
+  "url": "https://guri.tepuyserver.net/8012/stream",
+  "url_resolved": "https://guri.tepuyserver.net/8012/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3ec6d6a3-9569-40fe-afdd-2c845c3a08b2-217d2f37a8.png",
+  "tags": "bible,cristiana,evangelio,gospel,radio hablada,religious",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-K"
+ },
+ {
+  "stationuuid": "6a32cc45-752b-48a2-9c51-1173e14d17f6",
+  "name": "LA Mega 103.3 (Barquismeto - Venezuela)",
+  "url": "http://acp4.lorini.net:35000/stream",
+  "url_resolved": "http://acp4.lorini.net:35000/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Lara",
+  "bitrate": 64,
+  "region": "VE-K"
+ },
+ {
+  "stationuuid": "f06cc08f-ce2c-4e7e-9024-6ee0d04d85e6",
+  "name": "NoEsFm",
+  "url": "https://noesfm.radioca.st//;?type=http",
+  "url_resolved": "https://noesfm.radioca.st//;?type=http",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f06cc08f-ce2c-4e7e-9024-6ee0d04d85e6-d468e2fd2e.png",
+  "tags": "",
+  "state": "Lara",
+  "bitrate": 192,
+  "region": "VE-K"
+ },
+ {
+  "stationuuid": "61f8410a-5003-45f7-ad66-cc7b1741c6fa",
+  "name": "Esperanza Radio Quíbor",
+  "url": "https://esperanza-proxy.esperanzaradioquibor.workers.dev/",
+  "url_resolved": "https://esperanza-proxy.esperanzaradioquibor.workers.dev/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/61f8410a-5003-45f7-ad66-cc7b1741c6fa-ee2ba57647.png",
+  "tags": "",
+  "state": "Lara",
+  "bitrate": 128,
+  "region": "VE-K"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "stationuuid": "5f663a9d-5fd5-4a87-ad42-ce839c222fd0",
+  "name": "ARAPEY (AM 1450)",
+  "url": "http://emisiones.com.uy:8085/arapey",
+  "url_resolved": "http://emisiones.com.uy:8085/arapey",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5f663a9d-5fd5-4a87-ad42-ce839c222fd0-00e3c504b4.png",
+  "tags": "noticias opinion,sports,talking,variety",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-SA"
+ },
+ {
+  "stationuuid": "b58eb7ad-0076-46c7-9e32-643aac0a7801",
+  "name": "Mundo fm",
+  "url": "http://emisiones.com.uy:8088/mundo",
+  "url_resolved": "http://emisiones.com.uy:8088/mundo",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-SA"
+ },
+ {
+  "stationuuid": "005ff5db-b504-479e-a86f-31b5781b1e74",
+  "name": "Planeta Radio Salto",
+  "url": "https://stream.zeno.fm/9y3dskfdwnhvv",
+  "url_resolved": "https://stream.zeno.fm/9y3dskfdwnhvv",
+  "favicon": "",
+  "tags": "oldies",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-SA"
+ },
+ {
+  "stationuuid": "310e612d-08b9-4ed0-8104-dbca7b4eed51",
+  "name": "Radio Turistica 1410 AM Salto",
+  "url": "http://emisiones.com.uy:8086/turistic",
+  "url_resolved": "http://emisiones.com.uy:8086/turistic",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-SA"
+ },
+ {
+  "stationuuid": "47290165-a721-4be1-9bbd-db9e4ff223b0",
+  "name": "Emisora del Lago 88.3 Salto",
+  "url": "http://emisiones.com.uy:8116/lago",
+  "url_resolved": "http://emisiones.com.uy:8116/lago",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-SA"
+ },
+ {
+  "stationuuid": "6632e610-2442-4622-9f6d-298e2c655522",
+  "name": "Radio Salto 1120 AM",
+  "url": "http://emisiones.com.uy:8087/salto",
+  "url_resolved": "http://emisiones.com.uy:8087/salto",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6632e610-2442-4622-9f6d-298e2c655522-508744cf38.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-SA"
+ },
+ {
+  "stationuuid": "ba6c0d29-1188-4541-86d2-20608a9f0a56",
+  "name": "Preferencia FM 95.1 Salto",
+  "url": "https://radio.vivostream.net:8318/stream",
+  "url_resolved": "https://radio.vivostream.net:8318/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ba6c0d29-1188-4541-86d2-20608a9f0a56-8fee8a8f7b.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-SA"
+ },
+ {
+  "stationuuid": "52d65ca3-99b6-11e9-a605-52543be04c81",
+  "name": "America FM",
+  "url": "http://emisiones.com.uy:8118/america",
+  "url_resolved": "http://emisiones.com.uy:8118/america",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/52d65ca3-99b6-11e9-a605-52543be04c81-f5b6d9f9f2.png",
+  "tags": "salto uruguay",
+  "state": "Salto",
+  "bitrate": 128,
+  "region": "UY-SA"
+ }
+]

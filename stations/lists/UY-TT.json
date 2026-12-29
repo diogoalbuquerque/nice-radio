@@ -1,0 +1,90 @@
+[
+ {
+  "stationuuid": "74bb61ea-570f-41de-b588-0a2b8ac60ee8",
+  "name": "Mega FM",
+  "url": "https://radio.cimaspeed.com/8070/stream",
+  "url_resolved": "https://radio.cimaspeed.com/8070/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/74bb61ea-570f-41de-b588-0a2b8ac60ee8-4e27eee369.png",
+  "tags": "",
+  "state": "Treinta y Tres",
+  "bitrate": 128,
+  "region": "UY-TT"
+ },
+ {
+  "stationuuid": "ed1466fc-9791-4f4c-aebf-fe89cff61dfd",
+  "name": "Perfil FM",
+  "url": "https://radiosar.com:8086/stream",
+  "url_resolved": "https://radiosar.com:8086/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Treinta y Tres",
+  "bitrate": 128,
+  "region": "UY-TT"
+ },
+ {
+  "stationuuid": "c0877115-5b48-4aff-82cd-e6e416f3467b",
+  "name": "Radio Difusora 33",
+  "url": "https://server-usa2.radioseninternet.net/8132/stream",
+  "url_resolved": "https://server-usa2.radioseninternet.net/8132/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c0877115-5b48-4aff-82cd-e6e416f3467b-b2a7224389.png",
+  "tags": "",
+  "state": "Treinta y Tres",
+  "bitrate": 64,
+  "region": "UY-TT"
+ },
+ {
+  "stationuuid": "a2d6019a-f5f9-43f2-bcc5-eaab3e1347fa",
+  "name": "Radio Patria",
+  "url": "https://medios.ciudaddigital.com.uy:18052/PatriaAM",
+  "url_resolved": "https://medios.ciudaddigital.com.uy:18052/PatriaAM",
+  "favicon": "",
+  "tags": "",
+  "state": "Treinta y Tres",
+  "bitrate": 128,
+  "region": "UY-TT"
+ },
+ {
+  "stationuuid": "a90f4ea6-3b32-42f2-9934-1a7e24dbf744",
+  "name": "Neutral FM",
+  "url": "https://sp.dattavolt.com:7024/stream",
+  "url_resolved": "https://sp.dattavolt.com:7024/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a90f4ea6-3b32-42f2-9934-1a7e24dbf744-ede3bc40fb.png",
+  "tags": "latin,news,pop",
+  "state": "",
+  "bitrate": 320,
+  "region": "UY-TT"
+ },
+ {
+  "stationuuid": "1186065d-e942-4f44-850e-63f46e128f0b",
+  "name": "Difusora Treinta y Tres 1390 AM",
+  "url": "https://server-usa2.radioseninternet.net:7013/stream",
+  "url_resolved": "https://server-usa2.radioseninternet.net:7013/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-TT"
+ },
+ {
+  "stationuuid": "e50cd68a-3e28-4af9-ae8c-396fc44d1ffb",
+  "name": "Treinta y Tres FM 94.3",
+  "url": "https://server-usa2.radioseninternet.net:7014/stream",
+  "url_resolved": "https://server-usa2.radioseninternet.net:7014/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-TT"
+ },
+ {
+  "stationuuid": "7bcc71f1-a1cb-4e9d-9dff-3b5a215ff37a",
+  "name": "FM Conquistador 97.3 Treinta y Tres",
+  "url": "http://198.204.234.10:8143/stream",
+  "url_resolved": "http://198.204.234.10:8143/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-TT"
+ }
+]

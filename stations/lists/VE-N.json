@@ -1,0 +1,79 @@
+[
+ {
+  "stationuuid": "0c7ded05-7a15-4f35-b47d-6219792d5a10",
+  "name": "NucleaR radio Venezuela.",
+  "url": "https://stream.zeno.fm/ghfrtkgu666vv",
+  "url_resolved": "https://stream.zeno.fm/ghfrtkgu666vv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0c7ded05-7a15-4f35-b47d-6219792d5a10-4db69efa0e.png",
+  "tags": "",
+  "state": "Monagas",
+  "bitrate": 128,
+  "region": "VE-N"
+ },
+ {
+  "stationuuid": "62b2a279-a416-41f4-848c-c55c3f589306",
+  "name": "Caribeña 103.7 FM",
+  "url": "https://centova.hostingelectrica.net/proxy/cariben1/stream",
+  "url_resolved": "https://centova.hostingelectrica.net/proxy/cariben1/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-N"
+ },
+ {
+  "stationuuid": "91b71121-4966-4192-9d31-3b53b14d6129",
+  "name": "Orescal Dj Radio",
+  "url": "https://stream.zeno.fm/46n8q9t34d0uv",
+  "url_resolved": "https://stream.zeno.fm/46n8q9t34d0uv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-N"
+ },
+ {
+  "stationuuid": "72a1bc0e-aa28-4742-8813-9764c4a07c79",
+  "name": "Tu Preferida",
+  "url": "https://stream.zeno.fm/vutnpdcs1v8uv",
+  "url_resolved": "https://stream.zeno.fm/vutnpdcs1v8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/72a1bc0e-aa28-4742-8813-9764c4a07c79-9fccc4c27a.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-N"
+ },
+ {
+  "stationuuid": "28cbdd2a-cd6e-4b2a-95d5-6fb30832f761",
+  "name": "Maturin Beats",
+  "url": "https://stream.zeno.fm/b8zrsm0x5mruv",
+  "url_resolved": "https://stream.zeno.fm/b8zrsm0x5mruv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/28cbdd2a-cd6e-4b2a-95d5-6fb30832f761-a1f29d78d7.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-N"
+ },
+ {
+  "stationuuid": "7da7e5b7-d557-4f34-997b-baae5416f25c",
+  "name": "Dinamik 89.9 FM",
+  "url": "https://stream.zeno.fm/wmnqq0m2uk8uv",
+  "url_resolved": "https://stream.zeno.fm/wmnqq0m2uk8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7da7e5b7-d557-4f34-997b-baae5416f25c-9ae2363554.png",
+  "tags": "entretenimiento,hits,música en español e inglés,pop,radio hablada,rock",
+  "state": "Monagas",
+  "bitrate": 96,
+  "region": "VE-N"
+ },
+ {
+  "stationuuid": "98e2fce4-863c-4aff-bcc0-32c209c0eb8b",
+  "name": "Radio Sol 89.1 Maturin",
+  "url": "https://stream-67.zeno.fm/r2errtf2uk8uv?%20zs=7GPKP3MTQtWE9TZYVk5Khg",
+  "url_resolved": "https://stream-67.zeno.fm/r2errtf2uk8uv?%20zs=7GPKP3MTQtWE9TZYVk5Khg",
+  "favicon": "",
+  "tags": "radio sol",
+  "state": "",
+  "bitrate": 96,
+  "region": "VE-N"
+ }
+]

@@ -40,6 +40,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "5472237e-f2e2-41eb-b783-a3f63b225ffe",
+  "name": "Educadora FM Bahia- 107.5 fm",
+  "url": "https://streaming.educadorafm.ba.gov.br/stream-01",
+  "url_resolved": "https://streaming.educadorafm.ba.gov.br/stream-01",
+  "favicon": "",
+  "tags": "",
+  "state": "Bahia",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "d9bff3e6-ca14-498a-868d-d400766beb71",
   "name": "Bandnews FM Salvador",
   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SALAAC.aac",
@@ -380,16 +390,6 @@
   "bitrate": 64
  },
  {
-  "stationuuid": "5472237e-f2e2-41eb-b783-a3f63b225ffe",
-  "name": "Educadora FM Bahia- 107.5 fm",
-  "url": "https://streaming.educadorafm.ba.gov.br/stream-01",
-  "url_resolved": "https://streaming.educadorafm.ba.gov.br/stream-01",
-  "favicon": "",
-  "tags": "",
-  "state": "Bahia",
-  "bitrate": 128
- },
- {
   "stationuuid": "7360b558-8f9d-4397-9996-92c531d85b73",
   "name": "Digital FM",
   "url": "https://8058.brasilstream.com.br/stream",
@@ -593,7 +593,7 @@
   "stationuuid": "c6908544-cef0-40df-86fa-959f38ab2d73",
   "name": "Rádio 95 FM Jequié - BA",
   "url": "https://stream01.ouveai.com.br:1040/stream?1716398413708=",
-  "url_resolved": "https://stream01.ouveai.com.br:1040/stream?1716398413708=",
+  "url_resolved": "",
   "favicon": "",
   "tags": "ecletica",
   "state": "Bahia",
@@ -613,7 +613,7 @@
   "stationuuid": "a38c11b9-ba9a-4b5b-a2cb-4cf40b1d26c9",
   "name": "Radio Rede Dakota",
   "url": "https://stream.zeno.fm/rpudyh6mfuhvv",
-  "url_resolved": "https://stream.zeno.fm/rpudyh6mfuhvv",
+  "url_resolved": "",
   "favicon": "",
   "tags": "",
   "state": "Bahia",

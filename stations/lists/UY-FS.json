@@ -1,0 +1,35 @@
+[
+ {
+  "stationuuid": "2b964cff-c00b-4245-b0d1-bb7e425405b0",
+  "name": "Radio Cinco 89.7 FM Trinidad",
+  "url": "https://streaming6.locucionar.com:24454/stream",
+  "url_resolved": "https://streaming6.locucionar.com:24454/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "UY-FS"
+ },
+ {
+  "stationuuid": "3068d19f-a500-4fa6-b105-652316ed479b",
+  "name": "La Cien 100.5 Trinidad",
+  "url": "https://streaming5.locucionar.com/proxy/1005fm?mp=/stream",
+  "url_resolved": "https://streaming5.locucionar.com/proxy/1005fm?mp=/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "UY-FS"
+ },
+ {
+  "stationuuid": "3dcfa6b2-6cd5-48e1-a9e9-9929713c2a49",
+  "name": "Sur FM 107.1 Trinidad",
+  "url": "https://https.nvradios.com/radio/9330/radio.mp3",
+  "url_resolved": "https://https.nvradios.com/radio/9330/radio.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-FS"
+ }
+]

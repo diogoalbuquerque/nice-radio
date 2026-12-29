@@ -1,0 +1,90 @@
+[
+ {
+  "stationuuid": "27b1bae3-17fb-4fbf-a2e3-a714bdcae203",
+  "name": "Caraguatá la voz",
+  "url": "https://icecasthd.net/proxy/fmcaraguatalavoz/stream",
+  "url_resolved": "https://icecasthd.net/proxy/fmcaraguatalavoz/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 32,
+  "region": "UY-TA"
+ },
+ {
+  "stationuuid": "02c73aae-897a-4fb6-bddc-9cd65c50ad49",
+  "name": "Armonía FM 92.5",
+  "url": "http://usa15.ciudaddigital.com.uy:8132/ArmoniaFM",
+  "url_resolved": "http://usa15.ciudaddigital.com.uy:8132/ArmoniaFM",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/02c73aae-897a-4fb6-bddc-9cd65c50ad49-6bcc29bd1c.png",
+  "tags": "deportes,hits,música en español e inglés,noticias,pop,radio hablada,top 40,variety",
+  "state": "",
+  "bitrate": 96,
+  "region": "UY-TA"
+ },
+ {
+  "stationuuid": "e0975f90-85bf-4fe9-8d8f-fcc11305fffa",
+  "name": "Zorrilla de San Martin",
+  "url": "https://server-usa2.radioseninternet.net/9312/stream",
+  "url_resolved": "https://server-usa2.radioseninternet.net/9312/stream",
+  "favicon": "",
+  "tags": "classical",
+  "state": "",
+  "bitrate": 32,
+  "region": "UY-TA"
+ },
+ {
+  "stationuuid": "9425558c-4f2d-47d6-a196-8219006f9095",
+  "name": "Tacuarembó FM 90.3",
+  "url": "https://tacuarembo-zikoxweb2.radioca.st/stream",
+  "url_resolved": "https://tacuarembo-zikoxweb2.radioca.st/stream",
+  "favicon": "",
+  "tags": "radio comunitaria",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-TA"
+ },
+ {
+  "stationuuid": "4391ef40-a98d-4fed-a49a-af604f074018",
+  "name": "La Comuna 95.5 Tacuarembó",
+  "url": "https://s2.servicioderadio.com:7041/stream",
+  "url_resolved": "https://s2.servicioderadio.com:7041/stream",
+  "favicon": "",
+  "tags": "radio comunitaria",
+  "state": "",
+  "bitrate": 48,
+  "region": "UY-TA"
+ },
+ {
+  "stationuuid": "ba3df61a-5480-418b-b07e-41c3b41a4b2a",
+  "name": "Radio Tacuarembó 1280 AM",
+  "url": "https://as100.globalhost1.com/8034/1280am",
+  "url_resolved": "https://as100.globalhost1.com/8034/1280am",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ba3df61a-5480-418b-b07e-41c3b41a4b2a-6bcc29bd1c.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-TA"
+ },
+ {
+  "stationuuid": "d46cc5ee-4be5-4d0c-b21a-6e9b68871036",
+  "name": "FM Musica 88.9 Tacuarembó",
+  "url": "https://server-usa2.radioseninternet.net:7021/stream",
+  "url_resolved": "https://server-usa2.radioseninternet.net:7021/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 72,
+  "region": "UY-TA"
+ },
+ {
+  "stationuuid": "6ce540c2-5342-41ba-a8b4-04143cb9d89b",
+  "name": "FM Tiempo 101.7 Tacuarembó",
+  "url": "https://as100.globalhost1.com/8144/stream",
+  "url_resolved": "https://as100.globalhost1.com/8144/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6ce540c2-5342-41ba-a8b4-04143cb9d89b-e3863ae125.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "UY-TA"
+ }
+]

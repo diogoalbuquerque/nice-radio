@@ -1,0 +1,79 @@
+[
+ {
+  "stationuuid": "583d9d6c-477a-4df5-9f8d-c123eb8d5966",
+  "name": "La Coquetisima Online ",
+  "url": "http://stream.zeno.fm/529kmm15gv8uv",
+  "url_resolved": "http://stream.zeno.fm/529kmm15gv8uv",
+  "favicon": "",
+  "tags": "latina,música en español",
+  "state": "Imbabura",
+  "bitrate": 128,
+  "region": "EC-I"
+ },
+ {
+  "stationuuid": "ee9c9ef1-f56a-4403-af5c-36a6d397ef24",
+  "name": "RCS. Imbabura Stereo",
+  "url": "http://stream.zeno.fm/kewgx19v438uv",
+  "url_resolved": "http://stream.zeno.fm/kewgx19v438uv",
+  "favicon": "",
+  "tags": "baladas 70 80 cumbia varios",
+  "state": "",
+  "bitrate": 48,
+  "region": "EC-I"
+ },
+ {
+  "stationuuid": "8450d2c4-97be-490a-9d22-eb18f41493aa",
+  "name": "VibraFM Ecuador",
+  "url": "https://streamingecuador.net:7040/stream",
+  "url_resolved": "https://streamingecuador.net:7040/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "EC-I"
+ },
+ {
+  "stationuuid": "668a69fc-9d22-4d52-8780-fbd7e70b0a10",
+  "name": "Volcano Radio",
+  "url": "https://stream.zeno.fm/ptumr2qh0ziuv",
+  "url_resolved": "https://stream.zeno.fm/ptumr2qh0ziuv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "EC-I"
+ },
+ {
+  "stationuuid": "c1fec517-7814-4397-8718-6c6a551e9ace",
+  "name": "Radio Canela Imbabura 92.7 FM",
+  "url": "https://canelaradio.makrodigital.com/stream/canelaradioibarra",
+  "url_resolved": "https://canelaradio.makrodigital.com/stream/canelaradioibarra",
+  "favicon": "",
+  "tags": "chicha,cumbia,entretenimiento,tropical",
+  "state": "Imbabura",
+  "bitrate": 128,
+  "region": "EC-I"
+ },
+ {
+  "stationuuid": "bb676376-3e06-426e-86f0-960a33a7adf7",
+  "name": "Radio Los Lagos",
+  "url": "https://as100.globalhost1.com/8172/stream",
+  "url_resolved": "https://as100.globalhost1.com/8172/stream",
+  "favicon": "",
+  "tags": "cumbia ecuatoriana",
+  "state": "Imbabura",
+  "bitrate": 128,
+  "region": "EC-I"
+ },
+ {
+  "stationuuid": "0710e2f8-6589-4f6f-a6f7-876fc74f2d4c",
+  "name": "Radio ibarra web",
+  "url": "https://stream1.svrdedicado.org/8338/stream",
+  "url_resolved": "https://stream1.svrdedicado.org/8338/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "EC-I"
+ }
+]

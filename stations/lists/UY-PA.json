@@ -1,0 +1,134 @@
+[
+ {
+  "stationuuid": "d7c7b10a-c736-479f-bdb4-eb3936879a75",
+  "name": "Horizonte - FM 106.3",
+  "url": "http://1063fm.ddns.net:8025/online",
+  "url_resolved": "http://1063fm.ddns.net:8025/online",
+  "favicon": "",
+  "tags": "cultura,folclore,información,pop,rock,sociedad",
+  "state": "Paysandú",
+  "bitrate": 80,
+  "region": "UY-PA"
+ },
+ {
+  "stationuuid": "7f22bc88-e4e1-46b6-ab63-efca9067fcda",
+  "name": "Latina - FM 95.3",
+  "url": "http://medios.ciudaddigital.com.uy:8168/LatinaFM",
+  "url_resolved": "http://medios.ciudaddigital.com.uy:8168/LatinaFM",
+  "favicon": "",
+  "tags": "cultura,información,pop,rock",
+  "state": "Paysandú",
+  "bitrate": 80,
+  "region": "UY-PA"
+ },
+ {
+  "stationuuid": "4d8e230e-2fcc-4332-8310-db7052859ebb",
+  "name": "La Otra - FM 104.5",
+  "url": "https://cento02.mipanelradio.com/proxy/fmlaotra?mp=/stream",
+  "url_resolved": "https://cento02.mipanelradio.com/proxy/fmlaotra?mp=/stream",
+  "favicon": "",
+  "tags": "cultura,folclore,información,pop,rock,sociedad",
+  "state": "Paysandú",
+  "bitrate": 48,
+  "region": "UY-PA"
+ },
+ {
+  "stationuuid": "915e77b1-9539-4363-9139-6b01f92c77d0",
+  "name": "Mas FM 101.3",
+  "url": "https://one.cloudstreaming.eu:7002/stream",
+  "url_resolved": "https://one.cloudstreaming.eu:7002/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-PA"
+ },
+ {
+  "stationuuid": "e9a0ea6f-ed0d-4091-8221-986249dc6d92",
+  "name": "Exito - FM 99.7",
+  "url": "http://salida.stream.com.uy:8506/stream",
+  "url_resolved": "http://salida.stream.com.uy:8506/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e9a0ea6f-ed0d-4091-8221-986249dc6d92-d40858a9ba.png",
+  "tags": "comunicación,cultura,información,pop,rock",
+  "state": "Paysandú",
+  "bitrate": 192,
+  "region": "UY-PA"
+ },
+ {
+  "stationuuid": "cfdbf40d-836b-410b-8a4d-b63189099152",
+  "name": "Radio CW 39",
+  "url": "https://salida.stream.com.uy:8508/stream",
+  "url_resolved": "https://salida.stream.com.uy:8508/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/cfdbf40d-836b-410b-8a4d-b63189099152-ed5c66e780.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-PA"
+ },
+ {
+  "stationuuid": "944fc098-5e6c-47f3-9109-b2390ac3bc9b",
+  "name": "Felicidad - AM 1240",
+  "url": "http://medios.ciudaddigital.com.uy:8042/Felicidad",
+  "url_resolved": "http://medios.ciudaddigital.com.uy:8042/Felicidad",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/944fc098-5e6c-47f3-9109-b2390ac3bc9b-c83aa65520.png",
+  "tags": "cultura,deportes,información",
+  "state": "Paysandú",
+  "bitrate": 24,
+  "region": "UY-PA"
+ },
+ {
+  "stationuuid": "5d91de0b-a6ef-42f0-bfea-f1403540fbef",
+  "name": "Radio Paysandú 1240 AM",
+  "url": "https://salida.stream.com.uy:8510/stream",
+  "url_resolved": "https://salida.stream.com.uy:8510/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "UY-PA"
+ },
+ {
+  "stationuuid": "aec4da29-d0b5-4d9f-83a0-63c228ff688b",
+  "name": "Maxima FM 97.7 Paysandú",
+  "url": "https://salida.stream.com.uy:8514/stream",
+  "url_resolved": "https://salida.stream.com.uy:8514/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/aec4da29-d0b5-4d9f-83a0-63c228ff688b-6c81c0b382.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-PA"
+ },
+ {
+  "stationuuid": "a5e7a871-c304-4068-a067-7dcbd23f4aed",
+  "name": "RADIO FELICIDAD - URUGUAY",
+  "url": "https://medios.ciudaddigital.com.uy:18042/Felicidad",
+  "url_resolved": "https://medios.ciudaddigital.com.uy:18042/Felicidad",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a5e7a871-c304-4068-a067-7dcbd23f4aed-c83aa65520.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 24,
+  "region": "UY-PA"
+ },
+ {
+  "stationuuid": "de763e10-21ee-428c-a7d8-ed1697e155f6",
+  "name": "La voz de Paysandú - AM 1320",
+  "url": "http://salida.stream.com.uy:8508/stream",
+  "url_resolved": "http://salida.stream.com.uy:8508/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/de763e10-21ee-428c-a7d8-ed1697e155f6-29481c2ec2.png",
+  "tags": "cultura,folclore,información,pop,rock",
+  "state": "Paysandú",
+  "bitrate": 128,
+  "region": "UY-PA"
+ },
+ {
+  "stationuuid": "d6ddfa9c-9466-4fdf-aeca-e178dd82f375",
+  "name": "Contacto FM",
+  "url": "https://salida.stream.com.uy:8512/stream",
+  "url_resolved": "https://salida.stream.com.uy:8512/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d6ddfa9c-9466-4fdf-aeca-e178dd82f375-daea2c61e6.png",
+  "tags": "",
+  "state": "Paysandú",
+  "bitrate": 192,
+  "region": "UY-PA"
+ }
+]

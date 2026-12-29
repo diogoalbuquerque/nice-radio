@@ -1,0 +1,46 @@
+[
+ {
+  "stationuuid": "82859cc1-6703-454f-8355-0df271ba3dc4",
+  "name": "Radio Renacer en Cristo",
+  "url": "https://a1.asurahosting.com/listen/radio_renacer_en_cristo,__renueva_tu_fe_cada_dia/radio.mp3",
+  "url_resolved": "https://a1.asurahosting.com/listen/radio_renacer_en_cristo,__renueva_tu_fe_cada_dia/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/82859cc1-6703-454f-8355-0df271ba3dc4-ce25428bb1.png",
+  "tags": "christian",
+  "state": "Aisén del General Carlos Ibañez del Campo",
+  "bitrate": 192,
+  "region": "CL-AI"
+ },
+ {
+  "stationuuid": "664dce71-b723-4b62-95e4-70eb22b46c4d",
+  "name": "Radio Las Nieves",
+  "url": "https://audio2.tustreaming.cl:10987/stream",
+  "url_resolved": "https://audio2.tustreaming.cl:10987/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/664dce71-b723-4b62-95e4-70eb22b46c4d-22f7c7970f.png",
+  "tags": "1980s,1990s,2000s,anglo,latin music,musica chilena,pop,regional radio,talk radio",
+  "state": "Aisén del General Carlos Ibañez del Campo",
+  "bitrate": 128,
+  "region": "CL-AI"
+ },
+ {
+  "stationuuid": "5bd76930-4bb4-4584-979f-05469f55ff90",
+  "name": "Radio Barroso Coyhaique",
+  "url": "https://stream.zeno.fm/7ez3f7m271zuv",
+  "url_resolved": "https://stream.zeno.fm/7ez3f7m271zuv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AI"
+ },
+ {
+  "stationuuid": "1e17754c-9e4a-475e-be53-0777c0b68002",
+  "name": "La Melinkana FM",
+  "url": "https://audio3.tustreaming.cl/7050/stream",
+  "url_resolved": "https://audio3.tustreaming.cl/7050/stream",
+  "favicon": "",
+  "tags": "folk,musica chilena,news,pop,rancheras,talk radio",
+  "state": "Aisén del General Carlos Ibañez del Campo",
+  "bitrate": 96,
+  "region": "CL-AI"
+ }
+]

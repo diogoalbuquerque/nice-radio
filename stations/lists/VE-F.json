@@ -1,0 +1,134 @@
+[
+ {
+  "stationuuid": "3a621309-f79b-493b-b0fe-f6117f5dd4b0",
+  "name": "Radio Caroní 93.1 FM",
+  "url": "https://stream-179.zeno.fm/qyngrh87vv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxeW5ncmg4N3Z2OHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InU4c3RwNEJyU0VlSGFlWGZBcnZEc3ciLCJpYXQiOjE3ODA3OTkzMzUsImV4cCI6MTc4MDc5OTM5NX0.4Unrg19Ijncl74B_L5p4DPROwq1FMdsx3E2QPhpS5SA",
+  "url_resolved": "https://stream-179.zeno.fm/qyngrh87vv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxeW5ncmg4N3Z2OHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InU4c3RwNEJyU0VlSGFlWGZBcnZEc3ciLCJpYXQiOjE3ODA3OTkzMzUsImV4cCI6MTc4MDc5OTM5NX0.4Unrg19Ijncl74B_L5p4DPROwq1FMdsx3E2QPhpS5SA",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3a621309-f79b-493b-b0fe-f6117f5dd4b0-d796ec9c17.png",
+  "tags": "",
+  "state": "Bolívar",
+  "bitrate": 32,
+  "region": "VE-F"
+ },
+ {
+  "stationuuid": "d900b623-144f-4783-80a6-2663ce7f80be",
+  "name": "Radio Fe y Alegría - Cd. Guayana 103.1FM",
+  "url": "https://worldradio.online/proxy/?q=http://aler.org:8000/ciudadguayana.aac&plugin_id=13399&site_id=15942544",
+  "url_resolved": "https://worldradio.online/proxy/?q=http://aler.org:8000/ciudadguayana.aac&plugin_id=13399&site_id=15942544",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d900b623-144f-4783-80a6-2663ce7f80be-05843a7d21.png",
+  "tags": "bolívar,católica,fe y alegría",
+  "state": "Bolívar",
+  "bitrate": 64,
+  "region": "VE-F"
+ },
+ {
+  "stationuuid": "b59b9507-a9c0-4353-88dc-039d778d85d8",
+  "name": "Bolivariana Stereo 104.3 FM",
+  "url": "https://streamingned.com:7196/stream//stream",
+  "url_resolved": "https://streamingned.com:7196/stream//stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b59b9507-a9c0-4353-88dc-039d778d85d8-2489aa0b39.png",
+  "tags": "latin music,pop",
+  "state": "Bolívar",
+  "bitrate": 64,
+  "region": "VE-F"
+ },
+ {
+  "stationuuid": "0ea209d2-ec84-4e76-a680-04050d9895c6",
+  "name": "Tu Zona V.I.P Radio",
+  "url": "https://app0102.sonicpanelradio.com/8404/stream",
+  "url_resolved": "https://app0102.sonicpanelradio.com/8404/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "VE-F"
+ },
+ {
+  "stationuuid": "5e820513-e57f-4a88-95ed-e993c54a30ab",
+  "name": "LIDER 100.3 FM PUERTO ORDAZ",
+  "url": "https://stream.zeno.fm/ee4zas6mva0uv",
+  "url_resolved": "https://stream.zeno.fm/ee4zas6mva0uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5e820513-e57f-4a88-95ed-e993c54a30ab-210b4f7a00.png",
+  "tags": "entretenimiento,hits,música en español e inglés,pop",
+  "state": "",
+  "bitrate": 64,
+  "region": "VE-F"
+ },
+ {
+  "stationuuid": "f1f053fc-b355-48a8-9cbf-c436051400ef",
+  "name": "CUYUNI FM 106.5",
+  "url": "https://stream.zeno.fm/xag8wa3c4v8uv",
+  "url_resolved": "https://stream.zeno.fm/xag8wa3c4v8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f1f053fc-b355-48a8-9cbf-c436051400ef-950ff9428a.png",
+  "tags": "entretenimiento,latino,merengue,pop,reggaeton,salsa",
+  "state": "",
+  "bitrate": 32,
+  "region": "VE-F"
+ },
+ {
+  "stationuuid": "e6eb026f-fbb2-4ced-b0b1-a184a910423f",
+  "name": "Más Network 92.1FM",
+  "url": "https://server6.globalhostla.com:9194/stream",
+  "url_resolved": "https://server6.globalhostla.com:9194/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e6eb026f-fbb2-4ced-b0b1-a184a910423f-8d087ee14e.png",
+  "tags": "latin music,pop,urban",
+  "state": "Bolívar",
+  "bitrate": 64,
+  "region": "VE-F"
+ },
+ {
+  "stationuuid": "b2a528c9-aa18-4dd4-87a4-96db72abbdbe",
+  "name": "LA MEGA 88.9 FM - Puerto Ordaz",
+  "url": "http://acp4.lorini.net:10115/stream",
+  "url_resolved": "http://acp4.lorini.net:10115/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Bolívar",
+  "bitrate": 128,
+  "region": "VE-F"
+ },
+ {
+  "stationuuid": "7d86337d-614e-41ff-b00b-ad0d1c73b981",
+  "name": "Dinámica 95.5 FM (Puerto Ordaz)",
+  "url": "https://acp2.lorini.net:41066/stream",
+  "url_resolved": "https://acp2.lorini.net:41066/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Bolívar",
+  "bitrate": 128,
+  "region": "VE-F"
+ },
+ {
+  "stationuuid": "14a33659-bb9b-4105-b15f-fed9712b83f4",
+  "name": "Éxitos 90.5 FM - Puerto Ordaz",
+  "url": "https://acp4.lorini.net:10109/stream",
+  "url_resolved": "https://acp4.lorini.net:10109/stream",
+  "favicon": "",
+  "tags": "news,pop,talk",
+  "state": "Bolívar",
+  "bitrate": 64,
+  "region": "VE-F"
+ },
+ {
+  "stationuuid": "1bcabfb0-80f0-4579-92a0-32685ba72337",
+  "name": "Chevere 100.7 FM",
+  "url": "http://streamingned.com:7342/stream",
+  "url_resolved": "http://streamingned.com:7342/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1bcabfb0-80f0-4579-92a0-32685ba72337-f46bfe35c2.png",
+  "tags": "",
+  "state": "Bolívar",
+  "bitrate": 64,
+  "region": "VE-F"
+ },
+ {
+  "stationuuid": "72feca42-1fb2-4179-a984-4ca0a83eb48a",
+  "name": "Pentagrama 107.3FM",
+  "url": "https://acp2.lorini.net:28012/stream",
+  "url_resolved": "https://acp2.lorini.net:28012/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/72feca42-1fb2-4179-a984-4ca0a83eb48a-208241b7b5.png",
+  "tags": "adulto contemporaneo,guayana,noticias,puerto ordaz",
+  "state": "Bolívar",
+  "bitrate": 128,
+  "region": "VE-F"
+ }
+]

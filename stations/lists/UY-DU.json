@@ -1,0 +1,68 @@
+[
+ {
+  "stationuuid": "ff2dbc81-64da-4ea0-ab6c-751b36d342c5",
+  "name": "Radio Sarandí del Yi",
+  "url": "https://server-usa2.radioseninternet.net/8074/stream",
+  "url_resolved": "https://server-usa2.radioseninternet.net/8074/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 56,
+  "region": "UY-DU"
+ },
+ {
+  "stationuuid": "61b7fe57-f94a-4b76-b555-e66b8275fb4b",
+  "name": "Radio Yi 960 AM Durazno",
+  "url": "https://medios.ciudaddigital.com.uy:18144/AM960",
+  "url_resolved": "https://medios.ciudaddigital.com.uy:18144/AM960",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/61b7fe57-f94a-4b76-b555-e66b8275fb4b-b512c5bb13.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "UY-DU"
+ },
+ {
+  "stationuuid": "20dc3597-21cf-4605-a4ee-829ac8c9fc32",
+  "name": "Radio Durazno 1430 AM",
+  "url": "https://radiodurazno.uy/api/public/stream",
+  "url_resolved": "https://radiodurazno.uy/api/public/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/20dc3597-21cf-4605-a4ee-829ac8c9fc32-9a69952904.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 0,
+  "region": "UY-DU"
+ },
+ {
+  "stationuuid": "9a9386f1-57e5-49c3-8e37-57e2051bebeb",
+  "name": "Radio City 95.1 Durazno",
+  "url": "https://medios.ciudaddigital.com.uy:18030/CityFM",
+  "url_resolved": "https://medios.ciudaddigital.com.uy:18030/CityFM",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9a9386f1-57e5-49c3-8e37-57e2051bebeb-bd9622fcd4.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "UY-DU"
+ },
+ {
+  "stationuuid": "4fd69544-cde6-4cae-9e57-85769c5c598f",
+  "name": "Diversidad FM Durazno 89.3",
+  "url": "https://radios.solumedia.com:6600/stream",
+  "url_resolved": "https://radios.solumedia.com:6600/stream",
+  "favicon": "",
+  "tags": "radio comunitaria",
+  "state": "",
+  "bitrate": 192,
+  "region": "UY-DU"
+ },
+ {
+  "stationuuid": "c2825811-7c1e-4b20-aeed-26098de532db",
+  "name": "Boreal 106.5 Durazno",
+  "url": "https://s2.servicioderadio.com:7220/stream",
+  "url_resolved": "https://s2.servicioderadio.com:7220/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c2825811-7c1e-4b20-aeed-26098de532db-cfe6614529.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-DU"
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "stationuuid": "2c7839af-5c9c-4c66-bda0-abc92d911ff6",
+  "name": "Tu Consentida Radio Riobamba - Ecuador",
+  "url": "https://stream.zeno.fm/schpxuubvv8uv",
+  "url_resolved": "https://stream.zeno.fm/schpxuubvv8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2c7839af-5c9c-4c66-bda0-abc92d911ff6-b01d64f09d.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-H"
+ },
+ {
+  "stationuuid": "79688255-aded-4d8f-9da8-26c6f6d40279",
+  "name": "Radio Andina",
+  "url": "https://grupomundodigital.com:8580/stream",
+  "url_resolved": "https://grupomundodigital.com:8580/stream",
+  "favicon": "",
+  "tags": "musica latinoamericana,popular culture,regional music",
+  "state": "Chimborazo",
+  "bitrate": 128,
+  "region": "EC-H"
+ },
+ {
+  "stationuuid": "dbd80755-f9dc-44a2-bb90-3be2335e75c0",
+  "name": "RCS. Chimborazo Stereo ",
+  "url": "http://stream.zeno.fm/epr9867v438uv",
+  "url_resolved": "http://stream.zeno.fm/epr9867v438uv",
+  "favicon": "",
+  "tags": "nacional cumbia 70 80 varios",
+  "state": "",
+  "bitrate": 48,
+  "region": "EC-H"
+ },
+ {
+  "stationuuid": "54bdc37b-2525-4369-b981-b34909baec91",
+  "name": "RG RADIO DONDE SEA",
+  "url": "https://stream.zeno.fm/7u6yb6zc42quv",
+  "url_resolved": "https://stream.zeno.fm/7u6yb6zc42quv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-H"
+ },
+ {
+  "stationuuid": "66049647-67b9-4c15-b04d-f11cf6467c45",
+  "name": "Radio Canela Chimborazo 94.5 FM",
+  "url": "https://canelaradio.makrodigital.com/stream/canelaradiochimborazo",
+  "url_resolved": "https://canelaradio.makrodigital.com/stream/canelaradiochimborazo",
+  "favicon": "",
+  "tags": "cumbia,cumbia ecuatoriana,entretenimiento,tropical",
+  "state": "Chimborazo",
+  "bitrate": 128,
+  "region": "EC-H"
+ }
+]

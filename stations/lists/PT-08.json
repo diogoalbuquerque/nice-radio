@@ -1,0 +1,145 @@
+[
+ {
+  "stationuuid": "673e8d67-47aa-4990-aced-bc110d91e7e6",
+  "name": "Total FM",
+  "url": "https://eu57-sonic.instainternet.com:8068/stream",
+  "url_resolved": "https://eu57-sonic.instainternet.com:8068/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/673e8d67-47aa-4990-aced-bc110d91e7e6-3245173f61.png",
+  "tags": "algarve,local radio,pop,top 40",
+  "state": "Faro",
+  "bitrate": 128,
+  "region": "PT-08"
+ },
+ {
+  "stationuuid": "923370c7-4443-4721-b942-969fbd3e0c27",
+  "name": "RDS Algarve 94.0",
+  "url": "https://s9.yesstreaming.net:9070/stream",
+  "url_resolved": "https://s9.yesstreaming.net:9070/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/923370c7-4443-4721-b942-969fbd3e0c27-87be6c72b3.png",
+  "tags": "algarve,local news,portuguese music",
+  "state": "Faro",
+  "bitrate": 320,
+  "region": "PT-08"
+ },
+ {
+  "stationuuid": "20002015-dd09-430c-a986-d085c84840a6",
+  "name": "Radio Guadiana",
+  "url": "http://sp0.redeaudio.com:9844/",
+  "url_resolved": "http://sp0.redeaudio.com:9844/",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-08"
+ },
+ {
+  "stationuuid": "291257ce-928c-4471-96a0-f33d22950519",
+  "name": "Cool FM Albufeira",
+  "url": "https://a1.asurahosting.com:9360/radio.mp3",
+  "url_resolved": "https://a1.asurahosting.com:9360/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/291257ce-928c-4471-96a0-f33d22950519-a8c4dd453c.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-08"
+ },
+ {
+  "stationuuid": "40c4ae65-2aca-4d11-8b40-c958944ea7c0",
+  "name": "Radio Albufeira Online",
+  "url": "https://stream.zeno.fm/en3v5u9zarruv",
+  "url_resolved": "https://stream.zeno.fm/en3v5u9zarruv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-08"
+ },
+ {
+  "stationuuid": "9619730d-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Lagoa",
+  "url": "http://centova.radio.com.pt:9488/;",
+  "url_resolved": "http://centova.radio.com.pt:9488/;",
+  "favicon": "",
+  "tags": "local music",
+  "state": "Faro",
+  "bitrate": 128,
+  "region": "PT-08"
+ },
+ {
+  "stationuuid": "100e3f42-c43d-49e3-93e0-6d6d4e60642b",
+  "name": "Cool FM Albufeira",
+  "url": "https://cool-fm.link/listen/stream/live.mp3",
+  "url_resolved": "https://cool-fm.link/listen/stream/live.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/100e3f42-c43d-49e3-93e0-6d6d4e60642b-d34ab4371f.png",
+  "tags": "",
+  "state": "Faro",
+  "bitrate": 192,
+  "region": "PT-08"
+ },
+ {
+  "stationuuid": "244514eb-f629-4bc1-ad0a-c3cc08c84027",
+  "name": "RUA FM - Rádio Universitária do Algarve",
+  "url": "https://centova.radio.com.pt/proxy/037?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/037?mp=/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Faro",
+  "bitrate": 0,
+  "region": "PT-08"
+ },
+ {
+  "stationuuid": "34f5055f-1fca-432e-8d41-9131fd8e0b86",
+  "name": "Rádio Portimão",
+  "url": "https://sp0.redeaudio.com/9440/stream",
+  "url_resolved": "https://sp0.redeaudio.com/9440/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-08"
+ },
+ {
+  "stationuuid": "a758ad06-a8b4-4784-abb3-9a289f1966fc",
+  "name": "Go Algarve Radio",
+  "url": "https://eu4.fastcast4u.com/stream/goalgarveradio1/stream.pls",
+  "url_resolved": "https://eu4.fastcast4u.com/proxy/goalgarveradio1/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a758ad06-a8b4-4784-abb3-9a289f1966fc-f2f14af5bb.png",
+  "tags": "ecletic,oldies,trend",
+  "state": "Faro",
+  "bitrate": 96,
+  "region": "PT-08"
+ },
+ {
+  "stationuuid": "ae4b9856-2eff-4d29-882f-660f575ff69d",
+  "name": "RIO - Rádio Internacional Odemira",
+  "url": "https://hts02.brascast.com:10476/live",
+  "url_resolved": "https://hts02.brascast.com:10476/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ae4b9856-2eff-4d29-882f-660f575ff69d-f6654b16d3.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 320,
+  "region": "PT-08"
+ },
+ {
+  "stationuuid": "961970f5-0601-11e8-ae97-52543be04c81",
+  "name": "Alvor FM",
+  "url": "http://centova.radio.com.pt:8469/;",
+  "url_resolved": "http://centova.radio.com.pt:8469/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/961970f5-0601-11e8-ae97-52543be04c81-90aa5be461.png",
+  "tags": "pop,top 40",
+  "state": "Faro",
+  "bitrate": 192,
+  "region": "PT-08"
+ },
+ {
+  "stationuuid": "9619725a-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Horizonte Algarve",
+  "url": "http://centova.radio.com.pt:9458/;",
+  "url_resolved": "http://centova.radio.com.pt:9458/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9619725a-0601-11e8-ae97-52543be04c81-3dcc37634e.png",
+  "tags": "house,top 40,world music",
+  "state": "Faro",
+  "bitrate": 128,
+  "region": "PT-08"
+ }
+]

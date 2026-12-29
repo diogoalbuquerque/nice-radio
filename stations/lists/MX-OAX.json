@@ -1,0 +1,211 @@
+[
+ {
+  "stationuuid": "092190f9-d2b0-429c-9dbd-b179227bb238",
+  "name": "88.1 La Zapoteca (San Baltazar Chichicápam) - 88.1 FM - XHSCGB-FM - La Esperanza Zapoteca, A.C. - San Baltazar Chichicápam, Oaxaca",
+  "url": "https://sp3.servidorrprivado.com:10840/stream",
+  "url_resolved": "https://sp3.servidorrprivado.com:10840/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/092190f9-d2b0-429c-9dbd-b179227bb238-65c1fc82ad.png",
+  "tags": "comunitaria,concesión comunitaria,entretenimiento,español,local,local radio,mexican music,música en español,música mexicana,música popular mexicana,música regional,noticias locales,oaxaca,programas en vivo,radio comunitaria,radio local,regional,regional mexican,regional music,regional radio,san baltazar chichicápam,sureste",
+  "state": "Oaxaca",
+  "bitrate": 128,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "eaed448e-9a58-42b5-8b04-b71ec48a247c",
+  "name": "tuxtepExa FM Tuxtepec - 101.3 FM - XHPTUX-FM - Grupo Rojaz - Tuxtepec, OA",
+  "url": "https://stream5.mexiserver.com:1007/",
+  "url_resolved": "https://stream5.mexiserver.com:1007/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/eaed448e-9a58-42b5-8b04-b71ec48a247c-cf77f741d4.png",
+  "tags": "en todas partes,entretenimiento,exa,exa fm,grupo rojaz,juvenil,la estación exacta,la estación naranja,mex,musica latina,musica latinoamericana,mvs,mvs radio,música en español,música urbana,oaxaca,ponte exa,pop,top 40,tuxtepec",
+  "state": "Oaxaca",
+  "bitrate": 128,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "502adf34-6f62-4edc-809d-e299a9b17fb7",
+  "name": "650 La Voz del Angel (Puerto Ángel) - 650 AM - XEPX-AM - Grupo Radio Solución - Puerto Ángel, Oaxaca",
+  "url": "https://stream.zeno.fm/9liwkbahprctv",
+  "url_resolved": "https://stream.zeno.fm/9liwkbahprctv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/502adf34-6f62-4edc-809d-e299a9b17fb7-b4e9c51dd5.png",
+  "tags": "combo,entretenimiento,español,grupo radio solución,la hora nacional,local,local radio,música en español e inglés,música variada,oaxaca,puerto ángel,radio local,san pedro pochutla,variada,variado,variedad,variety,variety hits",
+  "state": "Oaxaca",
+  "bitrate": 192,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "82a81c4c-ff63-45e4-b178-bca0c2dd9405",
+  "name": "Exa FM Oaxaca - 98.5 FM - XHNR-FM - ORO (Organización Radiofónica de Oaxaca) - Oaxaca, OA",
+  "url": "http://ororadio2.serverroom.us:4638/;",
+  "url_resolved": "http://ororadio2.serverroom.us:4638/;",
+  "favicon": "",
+  "tags": "en todas partes,exa,exa fm,la estación exacta,la estación naranja,mex,mvs,mvs radio,oaxaca,organización radiofónica de oaxaca,oro,ponte exa,pop,top 40",
+  "state": "Oaxaca",
+  "bitrate": 64,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "767b0117-6ee8-4568-b42f-c237196571be",
+  "name": " LA FAVORITA 88.1 (Chalcatongo) - 88.1 FM - XHÑUC-FM - Ñucuaha, A.C. - Chalcatongo de Hidalgo, Oaxaca",
+  "url": "https://stream9.mexiserver.com:8096/stream",
+  "url_resolved": "https://stream9.mexiserver.com:8096/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/767b0117-6ee8-4568-b42f-c237196571be-a5aecd7106.png",
+  "tags": "chalcatongo de hidalgo,community,community radio,comunitaria,concesión comunitaria,concesión social,concesión social comunitaria,entretenimiento,español,la favorita,mexican music,música en español,música mexicana,música popular mexicana,música regional,oaxaca,radio comunitaria,radio local,regional,regional mexican,regional music,regional radio,servicio social,social",
+  "state": "Oaxaca",
+  "bitrate": 128,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "11714017-7abb-49f9-8687-f567f88c4677",
+  "name": "RADIO LA SANTANERA 102.5 FM",
+  "url": "https://stream.zeno.fm/t7u837kspc9uv",
+  "url_resolved": "https://stream.zeno.fm/t7u837kspc9uv",
+  "favicon": "",
+  "tags": "musica regional",
+  "state": "Oaxaca",
+  "bitrate": 128,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "82e6c9de-f7d9-4816-8bcf-27b3dafaab7c",
+  "name": "LOS40 Oaxaca - 89.7 FM - XHOCA-FM - Grupo Radio Cañón - Oaxaca, Oaxaca",
+  "url": "https://streaming.servicioswebmx.com/8270/stream",
+  "url_resolved": "https://streaming.servicioswebmx.com/8270/stream",
+  "favicon": "",
+  "tags": "contemporary hits,contemporary hits radio,entretenimiento,español,grupo radio cañón,juvenil,los40,música en español e inglés,ntr medios de comunicación,oaxaca,oaxaca city,pop,pop en español e inglés,pop rock,radiópolis,spanish contemporary hits,star group,top,top 40,top charts,top hits",
+  "state": "Oaxaca",
+  "bitrate": 128,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "7f5e5739-0489-4084-a5b4-5851f428746a",
+  "name": " W RADIO 95.7 (Oaxaca) - 95.7 FM - XHCE-FM - Grupo Encuentro - Oaxaca, Oaxaca",
+  "url": "https://www.encuentroradiotv.com:8443/oaxaca957.mp3",
+  "url_resolved": "https://www.encuentroradiotv.com:8443/oaxaca957.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7f5e5739-0489-4084-a5b4-5851f428746a-3f55b56d7a.png",
+  "tags": "encuentro radio y televisión,entretenimiento,entrevistas,español,grupo encuentro,música en inglés,música y noticias,noticias,noticias en español,noticias locales,noticias nacionales e internacionales,noticias y deportes,noticias y música,oaxaca,oaxaca city,radiópolis,w radio",
+  "state": "Oaxaca",
+  "bitrate": 128,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "1f71871a-4852-4a02-9bf5-464e62aa2bfd",
+  "name": "la mejor 105.3 fm ",
+  "url": "https://17853.live.streamtheworld.com/XEOU.mp3",
+  "url_resolved": "https://17853.live.streamtheworld.com/XEOU.mp3",
+  "favicon": "",
+  "tags": "grupera,norteña",
+  "state": "Oaxaca",
+  "bitrate": 128,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "a6b9064c-a9ce-4baa-8d90-19f9bce3c55b",
+  "name": "Oreja FM 105.7 Oaxaca",
+  "url": "https://stream.zeno.fm/5yaxrwzln6ouv",
+  "url_resolved": "https://stream.zeno.fm/5yaxrwzln6ouv",
+  "favicon": "",
+  "tags": "baladas en español,grupo as,musica romantica,música en español,oaxaca,oaxaca city,oreja fm,pop",
+  "state": "Oaxaca",
+  "bitrate": 128,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "da7ce4a0-ac5d-4002-a711-aeaa51df0022",
+  "name": "La grandiosa 88.5",
+  "url": "https://radiolagrandiosa.com/stream/huajuapan?t=1797880958484",
+  "url_resolved": "https://radiolagrandiosa.com/stream/huajuapan?t=1797880958484",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/da7ce4a0-ac5d-4002-a711-aeaa51df0022-f77f3e5d27.png",
+  "tags": "",
+  "state": "Oaxaca",
+  "bitrate": 128,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "5a189b64-3024-4af4-9443-fc54d37b3a98",
+  "name": " RADIO ACTIVA 89.1 (Salina Cruz) - 89.1 FM - XHIKE-FM - Ike Siidi Viaa, AC - Salina Cruz, Oaxaca",
+  "url": "http://sp3.servidorrprivado.com/6617/;",
+  "url_resolved": "http://sp3.servidorrprivado.com/6617/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/5a189b64-3024-4af4-9443-fc54d37b3a98-c78dd71f2b.png",
+  "tags": "community,community news,community radio,comunitaria,comunitario,comunity,comunitária,entretenimiento,español,local,local information,local news,local programming,local radio,local talk,música en español,noticias locales,oaxaca,radio activa,radio comunitaria,radios comunitarias,salina cruz,sureste,variedad,variedades,variety",
+  "state": "Oaxaca",
+  "bitrate": 64,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "ebb2f57d-dd22-46cf-bd92-399ff38f8a8d",
+  "name": "La Poderosa Oaxaca 100.1 FM",
+  "url": "https://stream.zeno.fm/yg63h9ekvjhvv",
+  "url_resolved": "https://stream.zeno.fm/yg63h9ekvjhvv",
+  "favicon": "",
+  "tags": "banda,banda norteña,cumbias,grupera,grupero,grupo as,la poderosa,mariachi,música tradicional mexicana,norteño,oaxaca,oaxaca city,regional mexican,sierreño",
+  "state": "Oaxaca",
+  "bitrate": 128,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "619d9f4f-7bcf-4308-8073-5c74dd99efd6",
+  "name": "La Mexicana Oaxaca 94.9 FM",
+  "url": "https://stream.zeno.fm/0foxzyrupdutv",
+  "url_resolved": "https://stream.zeno.fm/0foxzyrupdutv",
+  "favicon": "",
+  "tags": "banda,banda norteña,cumbia,grupera,grupero,grupo as,la mexicana,mariachi,musica tradicional mexicana,música popular mexicana,norteño,oaxaca,oaxaca city,regional mexican,sierreño",
+  "state": "Oaxaca",
+  "bitrate": 128,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "90ec654b-0bb1-4666-a795-b520f42ad9d7",
+  "name": "Sonido100 salina cruz",
+  "url": "https://stream.zeno.fm/uek0gewozwpvv",
+  "url_resolved": "https://stream.zeno.fm/uek0gewozwpvv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "f3e850ac-ec31-4d0b-bce9-ae93d37e21da",
+  "name": "100.1 Hits (Huajuapan) - 100.1 FM - XHPHUA-FM - Enza Telecom - Huajuapan de León, Oaxaca",
+  "url": "https://stream.zeno.fm/1ozriqxnwr0uv",
+  "url_resolved": "https://stream.zeno.fm/1ozriqxnwr0uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f3e850ac-ec31-4d0b-bce9-ae93d37e21da-94180e549d.png",
+  "tags": "entretenimiento,español,huajuapan,juvenil,música actual,música en español,música urbana,oaxaca,pop,pop en español,pop rock",
+  "state": "Oaxaca",
+  "bitrate": 128,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "005718a1-7e6f-411f-9427-29f9d5c39a90",
+  "name": "Bonita FM 95.1",
+  "url": "https://stream.zeno.fm/05g7pygka3quv",
+  "url_resolved": "https://stream.zeno.fm/05g7pygka3quv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/005718a1-7e6f-411f-9427-29f9d5c39a90-a9b69f239c.png",
+  "tags": "bible,cumbia,gospel,grupera,local radio,noticias y comentarios,radio hablada,religious",
+  "state": "Oaxaca",
+  "bitrate": 128,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "2a1a456d-bf19-4c96-9567-359f8af99035",
+  "name": " LA MEJOR FM 101.7 (Oaxaca) - 101.7 FM - XHZB-FM - Organización Radiofónica de Oaxaca (ORO) - Oaxaca, Oaxaca",
+  "url": "http://ororadio.serverroom.us:9142/stream",
+  "url_resolved": "http://ororadio.serverroom.us:9142/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2a1a456d-bf19-4c96-9567-359f8af99035-fae7d8b7f0.png",
+  "tags": "aquí nomás,banda,banda norteña,banda tradicional,entretenimiento,español,grupera,grupero,la mejor,la mejor aquí nomás,la mejor fm,mexican music,mvs,mvs radio,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,música y noticias,noticias locales,noticias regionales,oaxaca,organización radiofónica de oaxaca,oro,regional,regional mexican,regional music,regional radio,traditional mexican music",
+  "state": "Oaxaca",
+  "bitrate": 64,
+  "region": "MX-OAX"
+ },
+ {
+  "stationuuid": "a7d13d1c-6484-4bf0-bd09-39313ef5d815",
+  "name": "La Mejor Puerto Escondido - 94.1 FM - XHEDO-FM - Puerto Escondido, OA",
+  "url": "https://stream9.mexiserver.com:7120/",
+  "url_resolved": "https://stream9.mexiserver.com:7120/",
+  "favicon": "",
+  "tags": "aquí nomás,banda,banda norteña,banda tradicional,entretenimiento,español,grupera,grupero,la mejor,la mejor aquí nomás,la mejor fm,mex,mexican music,musica mexicana,musica regional,musica tradicional mexicana,mvs,mvs radio,música en español,música popular mexicana,música regional,oaxaca,puerto escondido,regional,regional mexican,regional music,regional radio,traditional mexican music",
+  "state": "Oaxaca",
+  "bitrate": 64,
+  "region": "MX-OAX"
+ }
+]

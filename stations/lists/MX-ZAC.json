@@ -1,0 +1,200 @@
+[
+ {
+  "stationuuid": "caa4db3c-1c30-499a-9338-e316bf9c9be9",
+  "name": " LA MEJOR FM 107.9 (Fresnillo) - 107.9 FM - XHEMA-FM - Grupo Radiofónico B15 - Fresnillo, Zacatecas",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHEMAAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHEMAAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/caa4db3c-1c30-499a-9338-e316bf9c9be9-eabbea8465.png",
+  "tags": "aquí nomás,banda,entretenimiento,español,fresnillo,grupera,grupero,grupo radiofónico b-15,la mejor,la mejor aquí nomás,la mejor fm,mexican music,mexico city,mvs,mvs radio,música mexicana,música popular mexicana,música regional,música tradicional mexicana,regional,regional mexican,regional music,traditional mexican music,zacatecas",
+  "state": "Zacatecas",
+  "bitrate": 64,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "3a721e9d-069a-43dc-97ec-681de32cac61",
+  "name": "La Líder Stereo ZER (Zacatecas) - 96.5 FM - XHZER-FM - Grupo Radiofónico ZER - Zacatecas, ZA",
+  "url": "https://cast.zuperdns.net/8006/stream",
+  "url_resolved": "https://cast.zuperdns.net/8006/stream",
+  "favicon": "",
+  "tags": "grupo radiofónico zer,la líder,la líder stereo zer,mex,mexican music,musica mexicana,musica regional,musica tradicional mexicana,música popular mexicana,música regional,regional,regional mexican,regional music,regional radio,traditional mexican music,zacatecas",
+  "state": "Zacatecas",
+  "bitrate": 64,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "55a49089-e50c-4d39-a097-1ad10468c765",
+  "name": "Sonido Estrella (Zacatecas) - 89.9 FM - XHEPC-FM - Zacatecas, ZA",
+  "url": "https://radioforte.com/8010/stream",
+  "url_resolved": "https://radioforte.com/8010/stream",
+  "favicon": "",
+  "tags": "noticias,noticias cortas,noticias en español,noticias locales,noticias opinion,noticias y comentarios,sonido estrella,zacatecas",
+  "state": "Zacatecas",
+  "bitrate": 128,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "8f58598a-fce7-4869-9a3d-6f5959cec5ea",
+  "name": "Exa FM Fresnillo - 100.5 FM - XHFRE-FM - Grupo B15 - Fresnillo, Zacatecas",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHFREAAC.AAC",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHFREAAC.AAC",
+  "favicon": "",
+  "tags": "entretenimiento,español,exa,exa fm,fresnillo,grupo radiofónico b-15,juvenil,la estación exacta,la estación naranja,mvs,mvs radio,música en español,música en español e inglés,música variada,ponte exa,pop,pop en español e inglés,pop rock,zacatecas",
+  "state": "Zacatecas",
+  "bitrate": 64,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "25020987-fe5e-489d-a393-2a45ac355cab",
+  "name": "La Ke Buena Tlaltenango Zacatecas 90.1 FM ",
+  "url": "https://streaming.servicioswebmx.com:8304/stream/1/",
+  "url_resolved": "https://streaming.servicioswebmx.com:8304/stream/1/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/25020987-fe5e-489d-a393-2a45ac355cab-bd62cc1adb.png",
+  "tags": "regional mexican",
+  "state": "",
+  "bitrate": 128,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "317223b6-228b-40e5-9301-41e6be31675e",
+  "name": "La Grande (Río Grande) - 97.1 FM - XHZC-FM - Río Grande, ZA",
+  "url": "http://radioforte.com:8004/",
+  "url_resolved": "http://radioforte.com:8004/",
+  "favicon": "",
+  "tags": "mex,musica latina,musica latinoamericana,musica mexicana,musica regional,musica tropical,música en español,música popular mexicana,música regional,música variada,regional,regional mexican,regional radio,río grande,zacatecas",
+  "state": "Zacatecas",
+  "bitrate": 128,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "b564f549-9847-44fc-840e-3efb3bd076b5",
+  "name": "La Voz (Zacatecas) - 96.1 FM - XHGPE-FM - Grupo Imagenzac - Guadalupe, ZA",
+  "url": "https://sp2.servidorrprivado.com:10800/",
+  "url_resolved": "https://sp2.servidorrprivado.com:10800/",
+  "favicon": "",
+  "tags": "concesión social,guadalupe,mex,música y noticias,noticias,noticias cortas,noticias en español,noticias locales,noticias opinion,noticias y comentarios,social,zacatecas",
+  "state": "Zacatecas",
+  "bitrate": 112,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "1af19e13-c736-455d-bf78-a1d0ea3040a7",
+  "name": "Radio Jerez (Zac) XHXM 89.1",
+  "url": "https://cast.zuperdns.net:8016/stream/1/",
+  "url_resolved": "https://cast.zuperdns.net:8016/stream/1/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1af19e13-c736-455d-bf78-a1d0ea3040a7-11a8eec0b5.png",
+  "tags": "banda,corridos,cumbia,mariachi,norteño,pop,ranchera,rock",
+  "state": "Zacatecas",
+  "bitrate": 32,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "04fce073-e869-4b1d-b4b7-cd5f9dcf6d56",
+  "name": "Radio Zacatecas - 97.9 FM - XHZH-FM - SIZART (Sistema Zacatecano de Radio y Televisión) - Zacatecas, ZA",
+  "url": "https://streamingcwsradio30.com:7051/;",
+  "url_resolved": "https://streamingcwsradio30.com:7051/;",
+  "favicon": "",
+  "tags": "cultura,cultural,educativa,mex,zacatecas",
+  "state": "Zacatecas",
+  "bitrate": 192,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "75daa423-074c-4dc1-a5df-52705a2b8a9a",
+  "name": "Lobos - 95.5 FM [Zacatecas, Zacatecas]",
+  "url": "http://streamingcwsradio20.com:9420/;stream.mp3",
+  "url_resolved": "http://streamingcwsradio20.com:9420/;stream.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "Zacatecas",
+  "bitrate": 128,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "0300327c-5ea4-4a1e-9500-1033bd77d448",
+  "name": "AMOR es (Zacatecas) - 99.3 FM - XHZAZ-FM - Grupo Radiofónico ZER - Zacatecas, Zacatecas",
+  "url": "https://cast.zuperdns.net/8002/stream/",
+  "url_resolved": "https://cast.zuperdns.net/8002/stream/",
+  "favicon": "",
+  "tags": "80s en español,balada,balada en español,balada pop,baladas,baladas en español,entretenimiento,español,grupo radiofónico zer,grupo zer,latino,latino-pop,musica latinoamericana,musica romantica,música del recuerdo,música en español,música variada,pop,pop en español,pop latino,romance,romantic,romantic music,romantica,romántica,románticas,zacatecas,zacatecas city",
+  "state": "Zacatecas",
+  "bitrate": 64,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "030457a8-c104-42b7-b0ca-c678691aa92a",
+  "name": "Caxcán FM - 95.1 FM - XHJRS-FM - Grupo Radiofónico ZER - Jalpa, Zacatecas",
+  "url": "https://cast.zuperdns.net/8008/stream/;stream.mp3?nochache=0.3141970676706438",
+  "url_resolved": "https://cast.zuperdns.net/8008/stream/;stream.mp3?nochache=0.3141970676706438",
+  "favicon": "",
+  "tags": "caxcán fm,entretenimiento,español,grupo radiofónico zer,grupo zer,jalpa,mexican music,música del recuerdo,música en español,música mexicana,música popular mexicana,música regional,música tradicional mexicana,regional,regional mexican,regional music,regional radio,traditional mexican music,zacatecas",
+  "state": "Zacatecas",
+  "bitrate": 64,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "960ae97e-a7d6-45cc-aa9e-9b751bb6798c",
+  "name": "Radio UPN Zacatecas",
+  "url": "https://stream.zeno.fm/22ey6a5fec9uv",
+  "url_resolved": "https://stream.zeno.fm/22ey6a5fec9uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/960ae97e-a7d6-45cc-aa9e-9b751bb6798c-bbc423f3a2.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "ce7f2738-0b26-47e3-8567-759413d4bf44",
+  "name": " W RADIO 94.3 (Fresnillo) - 94.3 FM - XHPFRZ-FM - Grupo Radio Cañon - Fresnillo, Zacatecas",
+  "url": "https://streaming.servicioswebmx.com/8300/stream",
+  "url_resolved": "https://streaming.servicioswebmx.com/8300/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ce7f2738-0b26-47e3-8567-759413d4bf44-84c9fc50fa.png",
+  "tags": "entretenimiento,entrevistas,español,fresnillo,grupo radio cañón,hablada,música en inglés,música y noticias,news,news talk,news talk music,noticias,noticias en español,noticias locales,noticias nacionales e internacionales,noticias y comentarios,noticias y deportes,noticias y música,ntr medios de comunicación,pop,pop en inglés,radio hablada,radiópolis,sports,star group,w radio,zacatecas",
+  "state": "Zacatecas",
+  "bitrate": 192,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "b111506b-08ec-47db-bdb6-1d064e7ebedd",
+  "name": "La Ele (Fresnillo) - 95.1 FM - XHEL-FM - Torres Corporativo - Fresnillo,  ZA",
+  "url": "https://radioforte.com/8008/stream",
+  "url_resolved": "https://radioforte.com/8008/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b111506b-08ec-47db-bdb6-1d064e7ebedd-3016fb47a0.png",
+  "tags": "fresnillo,mex,música del recuerdo,música variada,zacatecas",
+  "state": "Zacatecas",
+  "bitrate": 128,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "bae09ed2-ffa9-4d56-9fb6-a15a7b882640",
+  "name": " DIGITAL 106.5 (Zacatecas) - 106.5 FM - XHLK-FM - Grupo Radiofónico ZER - Zacatecas, Zacatecas",
+  "url": "https://cast.zuperdns.net/8020/stream/",
+  "url_resolved": "https://cast.zuperdns.net/8020/stream/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bae09ed2-ffa9-4d56-9fb6-a15a7b882640-58cd87ce81.png",
+  "tags": "digital,entretenimiento,español,grupo radiofónico zer,grupo zer,juvenil,latin pop,latino,música en español e inglés,música urbana,pop,pop dance,pop en español e inglés,pop latino,pop rock,top,top 100,top 40,top charts,top hits,zacatecas,zacatecas city",
+  "state": "Zacatecas",
+  "bitrate": 56,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "1c504b42-e1a8-4c08-b4b3-9f3f28f982f6",
+  "name": "La Q Lomas De Calera 640 AM",
+  "url": "https://streaming.servicioswebmx.com/8196/stream",
+  "url_resolved": "https://streaming.servicioswebmx.com/8196/stream",
+  "favicon": "",
+  "tags": "baladas en español,banda,banda norteña,grupera,gruperas del recuerdo,grupero,grupo radio cañón,la q,lomas de calera,mariachi,música del recuerdo,música mexicana,música popular mexicana,norteña,norteño,ntr medios de comunicación,radiópolis,regional mexican,salsa,sierreño,zacatecas",
+  "state": "Zacatecas",
+  "bitrate": 224,
+  "region": "MX-ZAC"
+ },
+ {
+  "stationuuid": "c1356023-c5e2-4082-824b-e5912832f956",
+  "name": "Radio Peñasco 98.9",
+  "url": "https://c7.radioboss.fm:8483/stream",
+  "url_resolved": "https://c7.radioboss.fm:8483/stream",
+  "favicon": "",
+  "tags": "música regional,pop,reggae,rock",
+  "state": "Zacatecas",
+  "bitrate": 320,
+  "region": "MX-ZAC"
+ }
+]

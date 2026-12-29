@@ -1,0 +1,145 @@
+[
+ {
+  "stationuuid": "049b823e-6d84-4332-a456-c100e1754929",
+  "name": "Radio Victoria FM",
+  "url": "https://sonic.portalfoxmix.cl/8146/stream",
+  "url_resolved": "https://sonic.portalfoxmix.cl/8146/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AR"
+ },
+ {
+  "stationuuid": "fe9116aa-b4c9-43ab-8c91-6463007e3dbb",
+  "name": "Distorsion FM FLAC ",
+  "url": "https://radioemisoras.cl/distorsion.flac",
+  "url_resolved": "https://radioemisoras.cl/distorsion.flac",
+  "favicon": "",
+  "tags": "flac,jazz,rock",
+  "state": "",
+  "bitrate": 1200,
+  "region": "CL-AR"
+ },
+ {
+  "stationuuid": "17b25e9b-c712-41ee-93dc-36e92407be45",
+  "name": "Antonella Radio Victoria",
+  "url": "https://sp.totalstreaming.net/8030/stream",
+  "url_resolved": "https://sp.totalstreaming.net/8030/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/17b25e9b-c712-41ee-93dc-36e92407be45-c67fddb8e4.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AR"
+ },
+ {
+  "stationuuid": "c60864c2-ab1d-4da3-8b70-083d1285f800",
+  "name": "Radio Universal Villarrica",
+  "url": "https://s02.azuracast.cl/radio/8120/villarrica",
+  "url_resolved": "https://s02.azuracast.cl/radio/8120/villarrica",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AR"
+ },
+ {
+  "stationuuid": "364e4f7e-b445-461e-b955-587e7968f673",
+  "name": "Universal Pitrufquen Chile",
+  "url": "https://s02.azuracast.cl/listen/radio_universal/universal",
+  "url_resolved": "https://s02.azuracast.cl/listen/radio_universal/universal",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/364e4f7e-b445-461e-b955-587e7968f673-03f831c5ac.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AR"
+ },
+ {
+  "stationuuid": "9a3c2e69-fdcf-4200-b19e-b865052d6318",
+  "name": "Radio Nativa FM",
+  "url": "https://audio.streaminghd.cl:9136/",
+  "url_resolved": "https://audio.streaminghd.cl:9136/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9a3c2e69-fdcf-4200-b19e-b865052d6318-814f40bd9f.png",
+  "tags": "pop en inglés",
+  "state": "La Araucanía",
+  "bitrate": 128,
+  "region": "CL-AR"
+ },
+ {
+  "stationuuid": "03e76c7f-17ca-466f-9d56-832e788dd834",
+  "name": "Cadenza Radio",
+  "url": "https://sonic.portalfoxmix.club/8230/stream",
+  "url_resolved": "https://sonic.portalfoxmix.club/8230/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AR"
+ },
+ {
+  "stationuuid": "da62c064-6af7-40aa-b813-62d1d13506b4",
+  "name": "Radio Loncoche",
+  "url": "https://audio2.tustreaming.cl:8074/stream",
+  "url_resolved": "https://audio2.tustreaming.cl:8074/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AR"
+ },
+ {
+  "stationuuid": "e247dd15-a7c4-4013-8e7f-703d2276cf0f",
+  "name": "Radio Edelweiss",
+  "url": "https://stmv5.voxtvhd.com.br/edelweisstv/edelweisstv/playlist.m3u8",
+  "url_resolved": "https://stmv5.voxtvhd.com.br/edelweisstv/edelweisstv/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e247dd15-a7c4-4013-8e7f-703d2276cf0f-474b6353e2.png",
+  "tags": "música de clásicos especialmente 80 y 90",
+  "state": "La Araucanía",
+  "bitrate": 0,
+  "region": "CL-AR"
+ },
+ {
+  "stationuuid": "5c3dc5a7-018a-4958-8b5c-4f2362f488ae",
+  "name": "Radio Bio Bio Temuco",
+  "url": "https://unlimited3-cl.dps.live/biobiotemuco/aac/icecast.audio",
+  "url_resolved": "https://unlimited3-cl.dps.live/biobiotemuco/aac/icecast.audio",
+  "favicon": "",
+  "tags": "news",
+  "state": "La Araucanía",
+  "bitrate": 0,
+  "region": "CL-AR"
+ },
+ {
+  "stationuuid": "63577159-6318-424f-aa6c-f30da3737065",
+  "name": "Radio la Sureña",
+  "url": "https://stream.zeno.fm/ssmz1n5vmd0uv",
+  "url_resolved": "https://stream.zeno.fm/ssmz1n5vmd0uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/63577159-6318-424f-aa6c-f30da3737065-02acd19066.png",
+  "tags": "",
+  "state": "La Araucanía",
+  "bitrate": 128,
+  "region": "CL-AR"
+ },
+ {
+  "stationuuid": "c68e0418-f3c2-4757-85d3-bfafa7726e83",
+  "name": "UFRO Radio",
+  "url": "https://mdstrm.com/audio/5e7d00bf57988307b310abff/live.m3u8",
+  "url_resolved": "https://mdstrm.com/audio/5e7d00bf57988307b310abff/live.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c68e0418-f3c2-4757-85d3-bfafa7726e83-e6d11ef9e1.png",
+  "tags": "radio universitaria,university radio",
+  "state": "La Araucanía",
+  "bitrate": 111,
+  "region": "CL-AR"
+ },
+ {
+  "stationuuid": "b21b5d95-29d7-4abc-9b44-5a660079a9e1",
+  "name": "Punto 7 - Temuco",
+  "url": "https://redirector.dps.live/p7temuco/aac/icecast.audio",
+  "url_resolved": "https://redirector.dps.live/p7temuco/aac/icecast.audio",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "CL-AR"
+ }
+]

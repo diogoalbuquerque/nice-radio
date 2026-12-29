@@ -1,0 +1,35 @@
+[
+ {
+  "stationuuid": "744956f9-4d83-4cf6-836b-ff2c197eadb3",
+  "name": "LRA 8 Radio Nacional Formosa",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad8",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad8",
+  "favicon": "",
+  "tags": "",
+  "state": "Formosa",
+  "bitrate": 42,
+  "region": "AR-P"
+ },
+ {
+  "stationuuid": "6bbfd274-ee93-4754-861f-a4b796814705",
+  "name": "Radio Metropolis 105.3",
+  "url": "https://ssl.radiosnethosting.com/index.php?port=9460/;stream.mp3",
+  "url_resolved": "https://ssl.radiosnethosting.com/index.php?port=9460/;stream.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6bbfd274-ee93-4754-861f-a4b796814705-dbf29cb83d.png",
+  "tags": "",
+  "state": "Formosa",
+  "bitrate": 0,
+  "region": "AR-P"
+ },
+ {
+  "stationuuid": "58652a36-96d6-4bbf-b8f4-cf649e51362a",
+  "name": "Radio Del Sol Formosa",
+  "url": "https://stmvideo7.livecastv.com/rds959/rds959/playlist.m3u8",
+  "url_resolved": "https://stmvideo7.livecastv.com/rds959/rds959/playlist.m3u8",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/58652a36-96d6-4bbf-b8f4-cf649e51362a-cc5acf04e1.png",
+  "tags": "",
+  "state": "Formosa",
+  "bitrate": 0,
+  "region": "AR-P"
+ }
+]

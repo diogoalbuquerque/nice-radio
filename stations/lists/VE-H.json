@@ -1,0 +1,35 @@
+[
+ {
+  "stationuuid": "f371c313-1c6e-4781-a19a-ceb01f4813c7",
+  "name": "Pop Rock Venezuela",
+  "url": "https://stream.zeno.fm/6bqat9tdyxhvv",
+  "url_resolved": "https://stream.zeno.fm/6bqat9tdyxhvv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-H"
+ },
+ {
+  "stationuuid": "fdc78d65-0f51-4198-8588-aecb431496b7",
+  "name": "Pastoreña FM",
+  "url": "https://stream.zeno.fm/7ikd65htmwptv",
+  "url_resolved": "https://stream.zeno.fm/7ikd65htmwptv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fdc78d65-0f51-4198-8588-aecb431496b7-43c9d5314a.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-H"
+ },
+ {
+  "stationuuid": "645e133e-7c51-46eb-96e0-a73863fc128f",
+  "name": "Baladas de Oro",
+  "url": "https://usa3.fastcast4u.com/proxy/hwmgkabt/stream",
+  "url_resolved": "https://usa3.fastcast4u.com/proxy/hwmgkabt/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/645e133e-7c51-46eb-96e0-a73863fc128f-8e5053fdfe.png",
+  "tags": "amor sólo música romántica,baladas en español,romance",
+  "state": "Cojedes",
+  "bitrate": 96,
+  "region": "VE-H"
+ }
+]

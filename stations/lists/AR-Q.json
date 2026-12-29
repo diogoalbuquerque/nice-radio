@@ -1,0 +1,156 @@
+[
+ {
+  "stationuuid": "33a8040b-a7a4-4479-8207-6fb2939d8ab1",
+  "name": "LU5 AM 600",
+  "url": "https://live.lu5am.com:8443/LU5?type=.mp3&amp;_=1",
+  "url_resolved": "https://live.lu5am.com:8443/LU5?type=.mp3&amp;_=1",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/33a8040b-a7a4-4479-8207-6fb2939d8ab1-9bc01c4eb2.png",
+  "tags": "",
+  "state": "Neuquén",
+  "bitrate": 100,
+  "region": "AR-Q"
+ },
+ {
+  "stationuuid": "d3eb126e-4cc2-4617-97a1-59ba5dde005e",
+  "name": "RADIO 7 NEUQUÉN",
+  "url": "https://stream.arcast.net:4443/radio7neuquen/ngrp:radio7neuquen_all/playlist.m3u8",
+  "url_resolved": "https://stream.arcast.net:4443/radio7neuquen/ngrp:radio7neuquen_all/playlist.m3u8",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 1699,
+  "region": "AR-Q"
+ },
+ {
+  "stationuuid": "e615c2c8-606e-403c-abca-b8fa7d3df76f",
+  "name": "Radio Mitre Patagonia - FM 90.5",
+  "url": "https://sc.host-live.com:10810/stream",
+  "url_resolved": "https://sc.host-live.com:10810/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e615c2c8-606e-403c-abca-b8fa7d3df76f-fe684a9593.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 82,
+  "region": "AR-Q"
+ },
+ {
+  "stationuuid": "d67dcf6e-82db-4695-b7a0-42b00d645848",
+  "name": "AM 550 LA PRIMERA",
+  "url": "https://sonic.host-live.com:10851/stream",
+  "url_resolved": "https://sonic.host-live.com:10851/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d67dcf6e-82db-4695-b7a0-42b00d645848-c8bcafb274.png",
+  "tags": "noticias",
+  "state": "Neuquén",
+  "bitrate": 90,
+  "region": "AR-Q"
+ },
+ {
+  "stationuuid": "a3a3571f-cff6-46fd-8b82-22f92ae93c61",
+  "name": "Radio Las Palmas",
+  "url": "https://sonic.host-live.com:10853/stream?_=1",
+  "url_resolved": "https://sonic.host-live.com:10853/stream?_=1",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a3a3571f-cff6-46fd-8b82-22f92ae93c61-27fb906718.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "AR-Q"
+ },
+ {
+  "stationuuid": "601772ea-f3bc-4ce2-91c9-5dd5aa369171",
+  "name": "NEUQUEN ROCK",
+  "url": "https://server.laradio.online/proxy/marco_aravena02?mp=/stream",
+  "url_resolved": "https://server.laradio.online/proxy/marco_aravena02?mp=/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "AR-Q"
+ },
+ {
+  "stationuuid": "9f93d2f9-d044-4a17-b6cd-7d9ea7306a19",
+  "name": "Radio 6: Canciones Son Amores",
+  "url": "https://radio.eduneu.eu:8050/radio.mp3",
+  "url_resolved": "https://radio.eduneu.eu:8050/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9f93d2f9-d044-4a17-b6cd-7d9ea7306a19-c579acbe3f.png",
+  "tags": "1970s,1980s,pop,rock,talk",
+  "state": "Neuquén",
+  "bitrate": 192,
+  "region": "AR-Q"
+ },
+ {
+  "stationuuid": "8c8e5270-66be-49b9-9877-a6b8a515ba03",
+  "name": "LRA 17 Radio Nacional Zapala",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad17",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad17",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8c8e5270-66be-49b9-9877-a6b8a515ba03-ef6463f63c.png",
+  "tags": "",
+  "state": "Neuquén",
+  "bitrate": 185,
+  "region": "AR-Q"
+ },
+ {
+  "stationuuid": "b70cc5b8-1868-40fe-b4b9-28857b8c7450",
+  "name": "Sensation Radio 107.5 Neuquén",
+  "url": "http://radio01.ferozo.com:8976/;stream.nsv",
+  "url_resolved": "http://radio01.ferozo.com:8976/;stream.nsv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b70cc5b8-1868-40fe-b4b9-28857b8c7450-8eb18ec0f3.png",
+  "tags": "talk",
+  "state": "Neuquén",
+  "bitrate": 80,
+  "region": "AR-Q"
+ },
+ {
+  "stationuuid": "30cd056d-8823-4861-808c-be1261b6c362",
+  "name": "Radio 7: De La Noche A La Mañana",
+  "url": "https://radio.eduneu.eu:8060/radio.mp3",
+  "url_resolved": "https://radio.eduneu.eu:8060/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/30cd056d-8823-4861-808c-be1261b6c362-28d802589f.png",
+  "tags": "",
+  "state": "Neuquén",
+  "bitrate": 192,
+  "region": "AR-Q"
+ },
+ {
+  "stationuuid": "a829ea6d-449f-4483-be03-2cbba1de6cc6",
+  "name": "FM CENTENARIO 99.3",
+  "url": "https://streaming.radiosenlinea.com.ar/9694/stream",
+  "url_resolved": "https://streaming.radiosenlinea.com.ar/9694/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a829ea6d-449f-4483-be03-2cbba1de6cc6-d04d9d0755.png",
+  "tags": "information,latino,local radio,música en español,noticias,pop",
+  "state": "",
+  "bitrate": 96,
+  "region": "AR-Q"
+ },
+ {
+  "stationuuid": "e452c445-302c-4406-a2a6-3bb1d3c48d7d",
+  "name": "Fm Cordillerana JDA",
+  "url": "http://centova.radiosnethosting.com:9696/stream",
+  "url_resolved": "http://centova.radiosnethosting.com:9696/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Neuquén",
+  "bitrate": 96,
+  "region": "AR-Q"
+ },
+ {
+  "stationuuid": "58247a7d-5bfb-4002-8ac5-156970e1faa3",
+  "name": "LRA 53 Radio Nacional San Martín de los Andes",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad53",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad53",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/58247a7d-5bfb-4002-8ac5-156970e1faa3-71b537e5bd.png",
+  "tags": "",
+  "state": "Neuquén",
+  "bitrate": 160,
+  "region": "AR-Q"
+ },
+ {
+  "stationuuid": "b06cf7d9-d4f8-4f3a-bccd-277621a97807",
+  "name": "Fm Che Junín de los Andes",
+  "url": "https://server.streamcasthd.com/8102/stream",
+  "url_resolved": "https://server.streamcasthd.com/8102/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b06cf7d9-d4f8-4f3a-bccd-277621a97807-f38ac683b5.png",
+  "tags": "comunitario,politica,variados",
+  "state": "Neuquén",
+  "bitrate": 128,
+  "region": "AR-Q"
+ }
+]

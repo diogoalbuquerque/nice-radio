@@ -1,0 +1,123 @@
+[
+ {
+  "stationuuid": "0a75ef13-0846-44e7-ac19-85f0d52d0d22",
+  "name": "Bella FM 96.9",
+  "url": "https://server6.globalhostla.com:9380/stream",
+  "url_resolved": "https://server6.globalhostla.com:9380/stream",
+  "favicon": "",
+  "tags": "entretenimiento,latino,pop,popular,reggaeton,urbano",
+  "state": "",
+  "bitrate": 48,
+  "region": "VE-B"
+ },
+ {
+  "stationuuid": "87b2e798-4d7e-4308-92eb-9185f905eaf8",
+  "name": "Oasis 104.3FM",
+  "url": "https://stream-178.zeno.fm/f4516imyfdztv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmNDUxNmlteWZkenR2IiwiaG9zdCI6InN0cmVhbS0xNzguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InZVaEJoMWY1UXNhOVNIdHVDVWE1bmciLCJpYXQiOjE3ODA4MDI4ODMsImV4cCI6MTc4MDgwMjk0M30.MsiKNH29UGXep0BRsgfAkYHfEz_bQHoKfSxkaknxE74",
+  "url_resolved": "https://stream-178.zeno.fm/f4516imyfdztv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmNDUxNmlteWZkenR2IiwiaG9zdCI6InN0cmVhbS0xNzguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InZVaEJoMWY1UXNhOVNIdHVDVWE1bmciLCJpYXQiOjE3ODA4MDI4ODMsImV4cCI6MTc4MDgwMjk0M30.MsiKNH29UGXep0BRsgfAkYHfEz_bQHoKfSxkaknxE74",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/87b2e798-4d7e-4308-92eb-9185f905eaf8-ec3e5ac329.png",
+  "tags": "anzoátegui,oasis,puerto píritu",
+  "state": "Anzoátegui",
+  "bitrate": 32,
+  "region": "VE-B"
+ },
+ {
+  "stationuuid": "92eb2b8b-5d30-4a81-b723-c22d5a11edc0",
+  "name": "ESPLENDIDA 91.9 FM",
+  "url": "https://stream.zeno.fm/jyrqyy8he4tvv",
+  "url_resolved": "https://stream.zeno.fm/jyrqyy8he4tvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/92eb2b8b-5d30-4a81-b723-c22d5a11edc0-e01c5ae021.png",
+  "tags": "entretenimiento,latino,local radio,popular,vallenato",
+  "state": "",
+  "bitrate": 64,
+  "region": "VE-B"
+ },
+ {
+  "stationuuid": "f0f0b9df-13b1-4b63-829f-a105a1bdeb03",
+  "name": "LA CIUDAD DE LOS CLÁSICOS RADIO",
+  "url": "https://stream.zeno.fm/ppyvnq28368uv",
+  "url_resolved": "https://stream.zeno.fm/ppyvnq28368uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f0f0b9df-13b1-4b63-829f-a105a1bdeb03-ef0b600b85.png",
+  "tags": "1970s,1980s,1990s,club dance,dance,dj,electronic,entretenimiento,eurodance,mix,música en español,música en inglés,música variada,pop,rock",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-B"
+ },
+ {
+  "stationuuid": "62714448-9209-4538-bdac-f14c23baa136",
+  "name": "JorgeRadio",
+  "url": "https://stream.zeno.fm/9rxx7bq9bshvv",
+  "url_resolved": "https://stream.zeno.fm/9rxx7bq9bshvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/62714448-9209-4538-bdac-f14c23baa136-cbc30c7c53.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-B"
+ },
+ {
+  "stationuuid": "1c850754-35c8-4825-b206-335d53e80c56",
+  "name": "Chronos iRadio",
+  "url": "https://stream.zeno.fm/1gy58o7wicquv",
+  "url_resolved": "https://stream.zeno.fm/1gy58o7wicquv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-B"
+ },
+ {
+  "stationuuid": "b4d6c4ae-0b79-4d95-8067-c3eee480abb8",
+  "name": "Eli.T. Stereo 104.3 Fm",
+  "url": "https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6&port=4772&type=s1",
+  "url_resolved": "https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6&port=4772&type=s1",
+  "favicon": "",
+  "tags": "",
+  "state": "Anzoátegui",
+  "bitrate": 0,
+  "region": "VE-B"
+ },
+ {
+  "stationuuid": "f3cc2c32-4bc4-4370-8c08-08d5c75941c9",
+  "name": "Km Studio",
+  "url": "https://stream.zeno.fm/ts5h6hecldmtv",
+  "url_resolved": "https://stream.zeno.fm/ts5h6hecldmtv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f3cc2c32-4bc4-4370-8c08-08d5c75941c9-e214d806ab.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "VE-B"
+ },
+ {
+  "stationuuid": "950bc382-8fcb-40f3-96db-b26b0f5f30e2",
+  "name": "Marabina en Mi Vieja Discoteca",
+  "url": "https://stream.zeno.fm/fttnk3qrxrhvv",
+  "url_resolved": "https://stream.zeno.fm/fttnk3qrxrhvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/950bc382-8fcb-40f3-96db-b26b0f5f30e2-3b7072f969.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-B"
+ },
+ {
+  "stationuuid": "814f6396-8d1d-4d07-b414-da951b2f38f9",
+  "name": "La Mega 100.9 FM",
+  "url": "http://acp4.lorini.net:10008/stream",
+  "url_resolved": "",
+  "favicon": "",
+  "tags": "",
+  "state": "Anzoátegui",
+  "bitrate": 96,
+  "region": "VE-B"
+ },
+ {
+  "stationuuid": "a66a55b6-d232-49c2-9e01-35486123e629",
+  "name": "Lasser 97.7 FM",
+  "url": "https://server6.globalhostla.com:8010/stream",
+  "url_resolved": "https://server6.globalhostla.com:8010/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a66a55b6-d232-49c2-9e01-35486123e629-3dc45d9630.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 48,
+  "region": "VE-B"
+ }
+]

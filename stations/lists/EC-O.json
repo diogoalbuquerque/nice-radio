@@ -1,0 +1,101 @@
+[
+ {
+  "stationuuid": "64c5eb0e-0b2b-4beb-a46e-ef4d111e9f32",
+  "name": "Radio Canela El Oro 100.7 FM",
+  "url": "https://canelaradio.makrodigital.com/stream/canelaradiomachala",
+  "url_resolved": "https://canelaradio.makrodigital.com/stream/canelaradiomachala",
+  "favicon": "",
+  "tags": "chicha,cumbia,cumbia ecuatoriana,entretenimiento,tropical",
+  "state": "El Oro",
+  "bitrate": 64,
+  "region": "EC-O"
+ },
+ {
+  "stationuuid": "78219ccf-7c1c-4721-a447-8dac5dd8bd07",
+  "name": "Brisa Azul FM",
+  "url": "https://streaming01.radiosenlinea.com.ar/8196/stream",
+  "url_resolved": "https://streaming01.radiosenlinea.com.ar/8196/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/78219ccf-7c1c-4721-a447-8dac5dd8bd07-4f6d0cb4a3.png",
+  "tags": "etc,variedad",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-O"
+ },
+ {
+  "stationuuid": "904e9890-fb58-4381-bc2d-7de38177e355",
+  "name": "Radio Super Sol - 96.3 FM",
+  "url": "https://streamingecuador.com:8002/radiosupersol",
+  "url_resolved": "https://streamingecuador.com:8002/radiosupersol",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/904e9890-fb58-4381-bc2d-7de38177e355-7d3d2d7ac0.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-O"
+ },
+ {
+  "stationuuid": "b960b3d6-63a9-11e9-a622-52543be04c81",
+  "name": "Radio Gaviota 105.1 FM",
+  "url": "https://streamingecuador.net:9000/radiogaviota.m3u",
+  "url_resolved": "https://streamingecuador.net:9000/radiogaviota",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b960b3d6-63a9-11e9-a622-52543be04c81-ccf46aef5a.png",
+  "tags": "news,noticias",
+  "state": "El Oro",
+  "bitrate": 128,
+  "region": "EC-O"
+ },
+ {
+  "stationuuid": "5c1f3120-a550-41be-affa-79c2d5135262",
+  "name": "Radio Costa Mar 96.7 FM",
+  "url": "https://accplus.tecnohost.ec/8056/stream",
+  "url_resolved": "https://accplus.tecnohost.ec/8056/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-O"
+ },
+ {
+  "stationuuid": "0380c447-63a7-11e9-a622-52543be04c81",
+  "name": "Radio Samantha 89.3 FM",
+  "url": "http://5.135.183.124:8153/stream.m3u",
+  "url_resolved": "http://5.135.183.124:8153/stream",
+  "favicon": "",
+  "tags": "news,noticias",
+  "state": "El Oro",
+  "bitrate": 128,
+  "region": "EC-O"
+ },
+ {
+  "stationuuid": "6a24be7c-15e0-4571-bfb1-6656e33cfdd6",
+  "name": "RCS. El Oro Stereo",
+  "url": "http://stream.zeno.fm/v4bvybbw438uv",
+  "url_resolved": "http://stream.zeno.fm/v4bvybbw438uv",
+  "favicon": "",
+  "tags": "salsa tecno 70 80 baladas varios",
+  "state": "",
+  "bitrate": 48,
+  "region": "EC-O"
+ },
+ {
+  "stationuuid": "e165a458-930f-4d7b-89c5-31a31630ebed",
+  "name": "Radio Machala",
+  "url": "https://sv2.globalhostlive.com/proxy/machala/live",
+  "url_resolved": "https://sv2.globalhostlive.com/proxy/machala/live",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "EC-O"
+ },
+ {
+  "stationuuid": "25ef4e72-ffee-48be-b4c8-225d73d90d37",
+  "name": "radio nahya",
+  "url": "https://stream2.mcvhost.com/radionaya/",
+  "url_resolved": "https://stream2.mcvhost.com/radionaya/",
+  "favicon": "",
+  "tags": "crossover,electro,electrónica,entretenimiento,latin,reggaeton,rock",
+  "state": "El Oro",
+  "bitrate": 128,
+  "region": "EC-O"
+ }
+]

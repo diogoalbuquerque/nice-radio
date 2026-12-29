@@ -1,5 +1,15 @@
 [
  {
+  "stationuuid": "22d59710-cbb3-4032-b511-f205d64fc146",
+  "name": "Piseiro FM",
+  "url": "https://stm23.xcast.com.br/hls/11472/live.m3u8",
+  "url_resolved": "https://stm23.xcast.com.br/hls/11472/live.m3u8",
+  "favicon": "",
+  "tags": "brazilian music,forro",
+  "state": "Alagoas",
+  "bitrate": 0
+ },
+ {
   "stationuuid": "0c598d60-f9f3-4813-86c6-92cbd81ac864",
   "name": "CBN 104,5 FM Maceió",
   "url": "http://v3.directradios.com:8229/stream",
@@ -18,16 +28,6 @@
   "tags": "eclética,popular",
   "state": "Alagoas",
   "bitrate": 128
- },
- {
-  "stationuuid": "22d59710-cbb3-4032-b511-f205d64fc146",
-  "name": "Piseiro FM",
-  "url": "https://stm23.xcast.com.br/hls/11472/live.m3u8",
-  "url_resolved": "https://stm23.xcast.com.br/hls/11472/live.m3u8",
-  "favicon": "",
-  "tags": "brazilian music,forro",
-  "state": "Alagoas",
-  "bitrate": 0
  },
  {
   "stationuuid": "39249d32-40e6-4b5f-81c0-b1d88d98ab41",
@@ -117,7 +117,7 @@
   "favicon": "",
   "tags": "eclética,musical",
   "state": "Alagoas",
-  "bitrate": 128
+  "bitrate": 96
  },
  {
   "stationuuid": "f47365a8-f55d-48ca-957c-6ec6d26a1617",

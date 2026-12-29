@@ -1,0 +1,24 @@
+[
+ {
+  "stationuuid": "30e059ae-3773-4098-a9d4-2f60e23ea9af",
+  "name": "Orinoco 92.9 Fm",
+  "url": "https://streamingned.com/7052/stream",
+  "url_resolved": "https://streamingned.com/7052/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 48,
+  "region": "VE-Y"
+ },
+ {
+  "stationuuid": "3ad48702-d313-43fe-9ba3-763efc7c9580",
+  "name": "RADIO DYLAN",
+  "url": "https://stream.laut.fm/radiodylan",
+  "url_resolved": "https://stream.laut.fm/radiodylan",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3ad48702-d313-43fe-9ba3-763efc7c9580-c631e7a519.png",
+  "tags": "",
+  "state": "Delta Amacuro",
+  "bitrate": 128,
+  "region": "VE-Y"
+ }
+]

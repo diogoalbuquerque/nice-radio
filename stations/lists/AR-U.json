@@ -1,0 +1,211 @@
+[
+ {
+  "stationuuid": "32b68e51-5a1d-444d-ab73-31be41f8a3c9",
+  "name": "FM del Bosque 104.1",
+  "url": "https://radio01.ferozo.com/proxy/ra01000983?mp=/stream",
+  "url_resolved": "https://radio01.ferozo.com/proxy/ra01000983?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/32b68e51-5a1d-444d-ab73-31be41f8a3c9-2791d77e21.png",
+  "tags": "cuarteto,cumbia,popular",
+  "state": "",
+  "bitrate": 48,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "4a6c057a-7a99-4cca-ab74-c4ab78010a82",
+  "name": "Radio Patagonia Puerto Madryn FM 105.5",
+  "url": "https://stream.servidorm24.net:7004/stream",
+  "url_resolved": "https://stream.servidorm24.net:7004/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/4a6c057a-7a99-4cca-ab74-c4ab78010a82-aa39a5e614.png",
+  "tags": "news talk music",
+  "state": "Chubut",
+  "bitrate": 64,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "06831c5a-aaf8-429f-b71b-28ad9158120f",
+  "name": "FM DEL VALLE 99.9",
+  "url": "https://01.solumedia.com.ar:8764/stream",
+  "url_resolved": "https://01.solumedia.com.ar:8764/stream",
+  "favicon": "",
+  "tags": "folclore,local radio,popular,variety",
+  "state": "",
+  "bitrate": 32,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "f1de62f1-9243-46ae-8635-d0edc6f4b096",
+  "name": "LRA 55 Radio Nacional Alto Rio Senguer",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad55",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad55",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f1de62f1-9243-46ae-8635-d0edc6f4b096-9dedd1272a.png",
+  "tags": "",
+  "state": "Chubut",
+  "bitrate": 160,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "2ee7e178-ba6d-49e6-ae76-9af5dcc0ddd8",
+  "name": "LRA 11 Radio Nacional Comodoro Rivadavia",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad11",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad11",
+  "favicon": "",
+  "tags": "",
+  "state": "Chubut",
+  "bitrate": 170,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "a8d51e03-9197-4e77-824b-0bf26e2ae566",
+  "name": "LRA 58 Radio Nacional Rio Mayo",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad58",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad58",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a8d51e03-9197-4e77-824b-0bf26e2ae566-2017ed3e44.png",
+  "tags": "",
+  "state": "Chubut",
+  "bitrate": 39,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "a067e985-f02b-4499-90af-1797a36bf7f7",
+  "name": "LRA 9 Radio Nacional Esquel",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad9",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad9",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a067e985-f02b-4499-90af-1797a36bf7f7-4dc438bd45.png",
+  "tags": "",
+  "state": "Chubut",
+  "bitrate": 39,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "1646624b-3efb-462c-94b7-799ec1245e43",
+  "name": "Lu 17 AM 540",
+  "url": "https://radios.lu17.com:8401/lu17",
+  "url_resolved": "https://radios.lu17.com:8401/lu17",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1646624b-3efb-462c-94b7-799ec1245e43-580ca847c4.png",
+  "tags": "",
+  "state": "Chubut",
+  "bitrate": 64,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "c7cb9cc9-2914-4578-aaa0-9a1621480329",
+  "name": "FM 100.3",
+  "url": "https://radios.lu17.com:8400/1003",
+  "url_resolved": "https://radios.lu17.com:8400/1003",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c7cb9cc9-2914-4578-aaa0-9a1621480329-a9a40f7a25.png",
+  "tags": "",
+  "state": "Chubut",
+  "bitrate": 64,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "b540933b-27e7-4a91-bbb0-69b208aded37",
+  "name": "Radio Trelew Noticias 96.9 FM",
+  "url": "https://radios.lu17.com:8400/rtn",
+  "url_resolved": "https://radios.lu17.com:8400/rtn",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/b540933b-27e7-4a91-bbb0-69b208aded37-38ffd9349a.png",
+  "tags": "",
+  "state": "Chubut",
+  "bitrate": 64,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "799d5f0c-2cf7-42dc-8062-6f6562e740af",
+  "name": "Estacion 21 103.9 FM",
+  "url": "https://streaming01.shockmedia.com.ar:10557/stream?icy=http",
+  "url_resolved": "https://streaming01.shockmedia.com.ar:10557/stream?icy=http",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/799d5f0c-2cf7-42dc-8062-6f6562e740af-3bc2fb123d.png",
+  "tags": "",
+  "state": "Chubut",
+  "bitrate": 72,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "ef39b54a-eee1-4903-8dad-7dded4954f0a",
+  "name": "Radio Cristal 107.1",
+  "url": "https://stream.zeno.fm/2cg12xpx2e0vv",
+  "url_resolved": "https://stream.zeno.fm/2cg12xpx2e0vv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ef39b54a-eee1-4903-8dad-7dded4954f0a-38145af744.png",
+  "tags": "",
+  "state": "Chubut",
+  "bitrate": 128,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "e60ba99d-0d2c-4c11-9f49-6eac40490016",
+  "name": "Radio 3 Andina AM 1200",
+  "url": "https://radio01.ferozo.com/proxy/ra01000982?mp=/stream",
+  "url_resolved": "https://radio01.ferozo.com/proxy/ra01000982?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e60ba99d-0d2c-4c11-9f49-6eac40490016-b2955c628c.png",
+  "tags": "deportes,entretenimiento,música y noticias,noticias,radio hablada",
+  "state": "Chubut",
+  "bitrate": 32,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "5edfff4a-a65b-4eaf-82f9-3695a123f027",
+  "name": "Emanuel Jireh",
+  "url": "https://stream.zeno.fm/x5stvr70338uv",
+  "url_resolved": "https://stream.zeno.fm/x5stvr70338uv",
+  "favicon": "",
+  "tags": "balada en español,baladas,classic rock,folklore,indie rock,pop rock,tropical lattina",
+  "state": "",
+  "bitrate": 96,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "6338de3e-f031-4f96-8871-6a758a5a383d",
+  "name": "Onda FM",
+  "url": "https://stm18.voxhd.com.br:9438/stream",
+  "url_resolved": "https://stm18.voxhd.com.br:9438/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6338de3e-f031-4f96-8871-6a758a5a383d-cde575f39c.png",
+  "tags": "",
+  "state": "Chubut",
+  "bitrate": 64,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "6982b91a-a5df-41ca-8576-ebe3dba635a7",
+  "name": "El Chubut 90.1 FM",
+  "url": "https://radios.streamingdha.com.ar:9382/",
+  "url_resolved": "https://radios.streamingdha.com.ar:9382/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6982b91a-a5df-41ca-8576-ebe3dba635a7-0d5f67cb42.png",
+  "tags": "",
+  "state": "Chubut",
+  "bitrate": 64,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "2e6cbb69-dc30-418e-a334-ed67b38b29ed",
+  "name": "Radio FM Sol 94.7",
+  "url": "https://radios.solumedia.com:6434/stream",
+  "url_resolved": "https://radios.solumedia.com:6434/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2e6cbb69-dc30-418e-a334-ed67b38b29ed-289a771617.png",
+  "tags": "",
+  "state": "Chubut",
+  "bitrate": 32,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "df410b09-d3ca-4fac-92d3-70f7b68e6840",
+  "name": "Cadena de los Andes Cholila 96.1 FM",
+  "url": "https://sonic.host-live.com:10860/;type=mp3",
+  "url_resolved": "https://sonic.host-live.com:10860/;type=mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/df410b09-d3ca-4fac-92d3-70f7b68e6840-998faa0a67.png",
+  "tags": "",
+  "state": "Chubut",
+  "bitrate": 96,
+  "region": "AR-U"
+ },
+ {
+  "stationuuid": "79a6b49f-99b4-4993-934a-1f68e161838e",
+  "name": "LU20 Radio Chubut",
+  "url": "https://streaming1.locucionar.com/proxy/radiochubut?mp=/stream",
+  "url_resolved": "https://streaming1.locucionar.com/proxy/radiochubut?mp=/stream",
+  "favicon": "",
+  "tags": "local talk",
+  "state": "Chubut",
+  "bitrate": 32,
+  "region": "AR-U"
+ }
+]

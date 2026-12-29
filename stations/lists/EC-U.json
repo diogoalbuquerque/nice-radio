@@ -1,0 +1,13 @@
+[
+ {
+  "stationuuid": "51eb040c-5d23-11e9-a622-52543be04c81",
+  "name": "Radio Sucumbíos 105.3 FM",
+  "url": "http://aler.org:8000/radiosucumbios.mp3",
+  "url_resolved": "http://aler.org:8000/radiosucumbios.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/51eb040c-5d23-11e9-a622-52543be04c81-9414c5ff3d.png",
+  "tags": "news,noticias",
+  "state": "Sucumbíos",
+  "bitrate": 128,
+  "region": "EC-U"
+ }
+]

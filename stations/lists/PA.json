@@ -1,15 +1,5 @@
 [
  {
-  "stationuuid": "44313e8b-8999-4e00-ac9d-3d59c62c3a50",
-  "name": "Liberal FM 97.5MHz",
-  "url": "http://177.105.192.70:9750/liberalfm.mp3",
-  "url_resolved": "http://177.105.192.70:9750/liberalfm.mp3",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/44313e8b-8999-4e00-ac9d-3d59c62c3a50-8113fb305d.png",
-  "tags": "local music",
-  "state": "Pará",
-  "bitrate": 32
- },
- {
   "stationuuid": "408e9159-a7ce-4711-9ece-a8dd4d5f66ad",
   "name": "Rádio Voz da Esperança Gospel",
   "url": "https://stm.painelmegahost.com.br:7002/",
@@ -18,6 +8,16 @@
   "tags": "gospel",
   "state": "Pará",
   "bitrate": 128
+ },
+ {
+  "stationuuid": "44313e8b-8999-4e00-ac9d-3d59c62c3a50",
+  "name": "Liberal FM 97.5MHz",
+  "url": "http://177.105.192.70:9750/liberalfm.mp3",
+  "url_resolved": "http://177.105.192.70:9750/liberalfm.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/44313e8b-8999-4e00-ac9d-3d59c62c3a50-8113fb305d.png",
+  "tags": "local music",
+  "state": "Pará",
+  "bitrate": 32
  },
  {
   "stationuuid": "066a87ef-8a32-4070-a713-182e5125113e",

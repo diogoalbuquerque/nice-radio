@@ -1,0 +1,211 @@
+[
+ {
+  "stationuuid": "9056c7e2-c61a-4134-a88b-40783b897e7d",
+  "name": "Radio Activa 96.5",
+  "url": "https://streaming01.shockmedia.com.ar:10870/stream?icy=http",
+  "url_resolved": "https://streaming01.shockmedia.com.ar:10870/stream?icy=http",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9056c7e2-c61a-4134-a88b-40783b897e7d-6b10b49dad.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "092418a9-c01d-472d-ad62-344d83f79afb",
+  "name": "Soy un Clasico",
+  "url": "https://streaming1.locucionar.com/proxy/soyunclasico?mp=/stream",
+  "url_resolved": "https://streaming1.locucionar.com/proxy/soyunclasico?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/092418a9-c01d-472d-ad62-344d83f79afb-26e4f4b6c4.png",
+  "tags": "80s soft rock,soft music,soft pop",
+  "state": "Corrientes",
+  "bitrate": 32,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "06c2d187-e485-4532-9027-1f834415a2c4",
+  "name": "LT 12 Radio Nacional Paso de los Libres",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad43",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad43",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/06c2d187-e485-4532-9027-1f834415a2c4-000ec2e4a7.png",
+  "tags": "",
+  "state": "Corrientes",
+  "bitrate": 39,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "9f624eee-ce9c-4749-9839-0e5be71f3155",
+  "name": "Fm Uno Corrientes",
+  "url": "https://srv10.streamingradio.ar/8062/stream",
+  "url_resolved": "https://srv10.streamingradio.ar/8062/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Corrientes",
+  "bitrate": 96,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "9ed2a123-58d1-42d5-96ac-aded9b2b0ab6",
+  "name": "Positiva FM 90.9",
+  "url": "https://stream.zeno.fm/3zrep0ya0tzuv",
+  "url_resolved": "https://stream.zeno.fm/3zrep0ya0tzuv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9ed2a123-58d1-42d5-96ac-aded9b2b0ab6-7c4bcd48a4.png",
+  "tags": "",
+  "state": "Corrientes",
+  "bitrate": 64,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "9a3ded21-0fb5-4f89-8304-2129477e046f",
+  "name": "Lider 93.7 Bella Vista ctes",
+  "url": "https://radiosar.com:8016/stream",
+  "url_resolved": "https://radiosar.com:8016/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9a3ded21-0fb5-4f89-8304-2129477e046f-35bc59c14a.png",
+  "tags": "lider 93.7 bella vista ctes",
+  "state": "Corrientes",
+  "bitrate": 96,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "f2216bb0-292f-418b-a7b8-709ea5aa884f",
+  "name": "FM Impacto 107.3 Bella Vista Ctes",
+  "url": "https://radio01.ferozo.com/proxy/ra01000904?mp=/stream",
+  "url_resolved": "https://radio01.ferozo.com/proxy/ra01000904?mp=/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "Corrientes",
+  "bitrate": 32,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "6bfa1937-90ea-4049-9a27-93009c7915d7",
+  "name": "Sol FM 106.7 Bella Vista Ctes",
+  "url": "https://radiosar.com:8126/stream",
+  "url_resolved": "https://radiosar.com:8126/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6bfa1937-90ea-4049-9a27-93009c7915d7-afabe1100a.png",
+  "tags": "",
+  "state": "Corrientes",
+  "bitrate": 56,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "be68c6fb-0ab0-477d-9d98-814b42ca77f0",
+  "name": "Radio Saladas",
+  "url": "https://stream.zeno.fm/emsaxdlcoayuv",
+  "url_resolved": "https://stream.zeno.fm/emsaxdlcoayuv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "05435fe0-f3dd-4ffe-9e30-50897d0fd214",
+  "name": "LT7 Radio Provincia de Corrientes",
+  "url": "http://turadioenvivo.com:11045/stream",
+  "url_resolved": "http://turadioenvivo.com:11045/stream",
+  "favicon": "",
+  "tags": "local news",
+  "state": "Corrientes",
+  "bitrate": 64,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "0af40098-7284-4f7f-a571-9e11ee910eca",
+  "name": "Digital FM 102.1",
+  "url": "https://turadioenvivo.com/proxy/fmdigital/stream",
+  "url_resolved": "https://turadioenvivo.com/proxy/fmdigital/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0af40098-7284-4f7f-a571-9e11ee910eca-edc5fbb424.png",
+  "tags": "adult contemporary,entretenimiento,oldies",
+  "state": "Corrientes",
+  "bitrate": 96,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "a4cc32a0-61c5-4ad0-ba9d-196dd82a0364",
+  "name": "Radio Diario El Litoral Corrientes",
+  "url": "https://radios.solumedia.com/6446/stream",
+  "url_resolved": "https://radios.solumedia.com/6446/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a4cc32a0-61c5-4ad0-ba9d-196dd82a0364-860eb294eb.png",
+  "tags": "",
+  "state": "Corrientes",
+  "bitrate": 192,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "053b82a8-6c6b-4c0c-8c6e-5b0e606e1b23",
+  "name": "Frecuencia Z",
+  "url": "https://radios.streamingdha.com.ar:8102/",
+  "url_resolved": "https://radios.streamingdha.com.ar:8102/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/053b82a8-6c6b-4c0c-8c6e-5b0e606e1b23-3896f5b69f.png",
+  "tags": "",
+  "state": "Corrientes",
+  "bitrate": 64,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "7862e621-9da2-11e9-a787-52543be04c81",
+  "name": "Radio Sudamericana 100.5 - Corrientes Capital",
+  "url": "http://turadioenvivo.com:8530/stream?1562165478826",
+  "url_resolved": "http://turadioenvivo.com:8530/stream?1562165478826",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7862e621-9da2-11e9-a787-52543be04c81-60c92813da.png",
+  "tags": "corrientes,litoral,news,noticias,sudamericana",
+  "state": "Corrientes",
+  "bitrate": 48,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "9beaac5a-2196-4952-b94d-7ebb6c37225b",
+  "name": "Radio Dos Corrientes FM 99.3. Ciudad de Corrientes",
+  "url": "https://radios.solumedia.com/6396/stream",
+  "url_resolved": "https://radios.solumedia.com/6396/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "8a341c5c-3f65-42b7-ba8f-4c16a61ed9c2",
+  "name": "Radio Infinito",
+  "url": "https://radiosar.com/8088/stream",
+  "url_resolved": "https://radiosar.com/8088/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8a341c5c-3f65-42b7-ba8f-4c16a61ed9c2-09c01afacb.png",
+  "tags": "",
+  "state": "Corrientes",
+  "bitrate": 52,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "2cd18acc-f930-4e71-b2a3-7ae6bbffdf2d",
+  "name": "Feeling FM 91.7",
+  "url": "https://node-28.zeno.fm/139hcxnnvtzuv.aac",
+  "url_resolved": "https://node-28.zeno.fm/139hcxnnvtzuv.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2cd18acc-f930-4e71-b2a3-7ae6bbffdf2d-c4211b9a25.png",
+  "tags": "",
+  "state": "Corrientes",
+  "bitrate": 128,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "2e26eb01-326f-4a67-ad8e-8abf20758e0d",
+  "name": "AsiCoE 105.9 Bella Viste Ctes",
+  "url": "https://radiosar.com:10893/stream",
+  "url_resolved": "https://radiosar.com:10893/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2e26eb01-326f-4a67-ad8e-8abf20758e0d-88b59c4f22.png",
+  "tags": "",
+  "state": "Corrientes",
+  "bitrate": 32,
+  "region": "AR-W"
+ },
+ {
+  "stationuuid": "31b9b8e7-9926-4b94-a724-21d0469a0860",
+  "name": "Aspen 93.7 Corrientes (AAC Stream)",
+  "url": "http://centova2.veemesoft.com.ar:8396/live",
+  "url_resolved": "http://centova2.veemesoft.com.ar:8396/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/31b9b8e7-9926-4b94-a724-21d0469a0860-e7da46e48a.png",
+  "tags": "classic hits,classic rock,etc,pop,pop español",
+  "state": "Corrientes",
+  "bitrate": 80,
+  "region": "AR-W"
+ }
+]

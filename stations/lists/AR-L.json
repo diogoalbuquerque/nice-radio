@@ -1,0 +1,145 @@
+[
+ {
+  "stationuuid": "d4460716-f67e-4282-902a-927988f0d12f",
+  "name": "La 100 Santa Rosa FM 105.3",
+  "url": "https://01.solumedia.com.ar:8566/stream",
+  "url_resolved": "https://01.solumedia.com.ar:8566/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d4460716-f67e-4282-902a-927988f0d12f-70bf00c021.png",
+  "tags": "",
+  "state": "La Pampa",
+  "bitrate": 32,
+  "region": "AR-L"
+ },
+ {
+  "stationuuid": "2022c552-1aca-44c5-b8bc-59875b86781e",
+  "name": "Radio Kermés Comunitaria",
+  "url": "http://server.laradio.online:8599/;",
+  "url_resolved": "http://server.laradio.online:8599/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2022c552-1aca-44c5-b8bc-59875b86781e-22b20fd963.png",
+  "tags": "community radio",
+  "state": "La Pampa",
+  "bitrate": 128,
+  "region": "AR-L"
+ },
+ {
+  "stationuuid": "e15e014b-f081-4659-a1f7-01fddbea96e7",
+  "name": "LU33 Emisora Pampeana AM 890 - Santa Rosa",
+  "url": "http://01.solumedia.com.ar:8324/stream",
+  "url_resolved": "http://01.solumedia.com.ar:8324/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e15e014b-f081-4659-a1f7-01fddbea96e7-440722640f.png",
+  "tags": "la pampa,radios pampeanas,santa rosa",
+  "state": "La Pampa",
+  "bitrate": 128,
+  "region": "AR-L"
+ },
+ {
+  "stationuuid": "0c9834ae-34a7-4ca0-88e1-8a8cfcf732ee",
+  "name": "Patagonia Dinámica 105.5 - General Pico",
+  "url": "https://chino.republicahosting.com:2311/live",
+  "url_resolved": "https://chino.republicahosting.com:2311/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0c9834ae-34a7-4ca0-88e1-8a8cfcf732ee-a48d9d8741.png",
+  "tags": "general pico,la pampa,radios pampeanas",
+  "state": "La Pampa",
+  "bitrate": 112,
+  "region": "AR-L"
+ },
+ {
+  "stationuuid": "c828eac8-ddfa-47ac-b953-ca12c4c04fc9",
+  "name": "LRA 3 Radio Nacional Santa Rosa",
+  "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad3",
+  "url_resolved": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad3",
+  "favicon": "",
+  "tags": "",
+  "state": "La Pampa",
+  "bitrate": 75,
+  "region": "AR-L"
+ },
+ {
+  "stationuuid": "a82a268b-bd3f-4ae0-b081-96b87d7fb6e8",
+  "name": "InfoPico Radio 99.9 - General Pico",
+  "url": "https://streaming3.locucionar.com/proxy/infopico999?mp=%2Fstream",
+  "url_resolved": "https://streaming3.locucionar.com/proxy/infopico999?mp=%2Fstream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a82a268b-bd3f-4ae0-b081-96b87d7fb6e8-39c7d86abd.png",
+  "tags": "general pico,la pampa,radios pampeanas",
+  "state": "La Pampa",
+  "bitrate": 64,
+  "region": "AR-L"
+ },
+ {
+  "stationuuid": "88b7efaa-528c-4f52-8ada-70afab00502c",
+  "name": "Radio Contacto 104.1 FM",
+  "url": "https://ohradio.cc:7010/stream",
+  "url_resolved": "https://ohradio.cc:7010/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/88b7efaa-528c-4f52-8ada-70afab00502c-0b37386372.png",
+  "tags": "",
+  "state": "La Pampa",
+  "bitrate": 32,
+  "region": "AR-L"
+ },
+ {
+  "stationuuid": "84b5c86c-0508-4801-9fa1-1daf900bb599",
+  "name": "Radio Popular La Pampa",
+  "url": "https://01.solumedia.com.ar:8418/stream",
+  "url_resolved": "https://01.solumedia.com.ar:8418/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/84b5c86c-0508-4801-9fa1-1daf900bb599-981697f73d.png",
+  "tags": "",
+  "state": "La Pampa",
+  "bitrate": 128,
+  "region": "AR-L"
+ },
+ {
+  "stationuuid": "20516637-4cdb-4c60-94b5-0eed09fa299d",
+  "name": "FM Santa Rosa 100.9",
+  "url": "https://radiosar.com:10982/stream",
+  "url_resolved": "https://radiosar.com:10982/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/20516637-4cdb-4c60-94b5-0eed09fa299d-b1f72a2c7b.png",
+  "tags": "",
+  "state": "La Pampa",
+  "bitrate": 64,
+  "region": "AR-L"
+ },
+ {
+  "stationuuid": "c3ae433f-265b-493b-93a6-bad73b8d839a",
+  "name": "Nuestra FM La Adela FM 107.5",
+  "url": "http://server1.veemesoft.com.ar:10147/;",
+  "url_resolved": "http://server1.veemesoft.com.ar:10147/;",
+  "favicon": "",
+  "tags": "news talk music",
+  "state": "La Pampa",
+  "bitrate": 64,
+  "region": "AR-L"
+ },
+ {
+  "stationuuid": "10841d53-7141-4740-8497-07e679579dc6",
+  "name": "Radio Más",
+  "url": "http://nvradios.com:9384/;",
+  "url_resolved": "http://nvradios.com:9384/;",
+  "favicon": "",
+  "tags": "information",
+  "state": "La Pampa",
+  "bitrate": 128,
+  "region": "AR-L"
+ },
+ {
+  "stationuuid": "141a8a10-9d03-4d20-997a-e3a0ae940e4d",
+  "name": "Radio Libre 93.5 General Pico",
+  "url": "https://streaming1.locucionar.com/proxy/libre935?mp=/stream",
+  "url_resolved": "https://streaming1.locucionar.com/proxy/libre935?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/141a8a10-9d03-4d20-997a-e3a0ae940e4d-7531cc129b.png",
+  "tags": "general pico,la pampa,radios pampeanas",
+  "state": "La Pampa",
+  "bitrate": 32,
+  "region": "AR-L"
+ },
+ {
+  "stationuuid": "689cd1ba-deb6-455e-866f-1948992519ed",
+  "name": "FM Latidos 95.1 - General Pico",
+  "url": "https://streamconex.com:8150/stream",
+  "url_resolved": "https://streamconex.com:8150/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/689cd1ba-deb6-455e-866f-1948992519ed-9deb29a4ca.png",
+  "tags": "general pico,la pampa,radios pampeanas",
+  "state": "",
+  "bitrate": 128,
+  "region": "AR-L"
+ }
+]

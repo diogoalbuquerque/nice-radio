@@ -1,0 +1,123 @@
+[
+ {
+  "stationuuid": "178efa8a-43bf-4a52-968e-2c8062fe97b8",
+  "name": "Exa FM Los Cabos - 103.9 FM - XHCCAC-FM - MVS Radio - Los Cabos, Baja California Sur",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHCCACAAC.aac",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHCCACAAC.aac",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/178efa8a-43bf-4a52-968e-2c8062fe97b8-eceb27c814.png",
+  "tags": "entretenimiento,español,exa,exa fm,juvenil,la estación exacta,la estación naranja,latin pop,los cabos,mvs,mvs radio,música en español e inglés,ponte exa,pop,pop en español e inglés,pop rock",
+  "state": "Baja California Sur",
+  "bitrate": 64,
+  "region": "MX-BCS"
+ },
+ {
+  "stationuuid": "bec693fb-404f-4d39-8fe2-98a2c5e0be40",
+  "name": "Super Stereo Miled 95.1 La Paz",
+  "url": "https://miledlapaz-cybertec.radioca.st/;",
+  "url_resolved": "https://miledlapaz-cybertec.radioca.st/;",
+  "favicon": "",
+  "tags": "baja california sur,baladas,grupo miled,la paz,música en español,música en español e inglés,noticias,pop,rock,super stereo miled",
+  "state": "Baja California Sur",
+  "bitrate": 320,
+  "region": "MX-BCS"
+ },
+ {
+  "stationuuid": "752fc965-0574-46dd-859d-c4d126e822dd",
+  "name": " LA HZ 105.5 (La Paz) - 105.5 FM - XHHZ-FM - Promomedios California - La Paz, Baja California",
+  "url": "https://stream.zeno.fm/y8uxwx3je0nvv",
+  "url_resolved": "https://stream.zeno.fm/y8uxwx3je0nvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/752fc965-0574-46dd-859d-c4d126e822dd-8cbcefda7b.png",
+  "tags": "baja california sur,banda,banda tradicional,entretenimiento,español,la hz,la paz,local,local information,local radio,música en español,norteña,norteño,promomedios california,radio hz,radio local",
+  "state": "Baja California Sur",
+  "bitrate": 64,
+  "region": "MX-BCS"
+ },
+ {
+  "stationuuid": "6768d627-e2e5-4ec0-9da4-11c77e8e5b91",
+  "name": "Estéreo Romance 100.7 (La Paz) - 100.7 FM - XHZPL-FM - Promomedios California - La Paz, Baja California",
+  "url": "https://stream.zeno.fm/rkh7xul6uf8vv",
+  "url_resolved": "https://stream.zeno.fm/rkh7xul6uf8vv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6768d627-e2e5-4ec0-9da4-11c77e8e5b91-597d58c627.png",
+  "tags": "balada,balada pop,balada romántica,baladas,entretenimiento,español,estéreo romance,música romántica,promomedios california,spanish adult contemporary",
+  "state": "Baja California Sur",
+  "bitrate": 96,
+  "region": "MX-BCS"
+ },
+ {
+  "stationuuid": "6005b2c0-e8d8-401b-a8d2-02e4bd45c6e7",
+  "name": "90.1 Alegría Mexicana (La Paz) - 90.1 FM - XHW-FM - Promomedios California - La Paz, Baja CAlifornia",
+  "url": "https://stream.zeno.fm/mkifybkafybtv",
+  "url_resolved": "https://stream.zeno.fm/mkifybkafybtv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6005b2c0-e8d8-401b-a8d2-02e4bd45c6e7-cdcdd1819f.png",
+  "tags": "alegría mexicana,baja california sur,banda,banda norteña,entretenimiento,español,grupera,grupero,la paz,mexican music,música mexicana,música popular mexicana,música regional,música tradicional mexicana,promomedios california,regional,regional mexican,regional music,traditional mexican music",
+  "state": "Baja California Sur",
+  "bitrate": 128,
+  "region": "MX-BCS"
+ },
+ {
+  "stationuuid": "1a1a87cc-20ff-424c-93b9-6462f2df1b2e",
+  "name": "93.1 Kvoz (San José del Cabo) - 93.1 FM - XHESJC-FM - San José del Cabo, Baja California Sur",
+  "url": "https://stream.zeno.fm/v37442hf9s8uv",
+  "url_resolved": "https://stream.zeno.fm/v37442hf9s8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1a1a87cc-20ff-424c-93b9-6462f2df1b2e-85df0a6309.png",
+  "tags": "am,baja california sur,banda,combo,entretenimiento,español,grupera,grupero,kvoz,local,local radio,los cabos,mexican music,música en español,música mexicana,música popular mexicana,música regional,radio local,regional,regional mexican,regional music,san josé del cabo",
+  "state": "Baja California Sur",
+  "bitrate": 128,
+  "region": "MX-BCS"
+ },
+ {
+  "stationuuid": "130f9c00-e974-4257-a109-cd406a0b3aa4",
+  "name": "Radiante - 91.1 FM [La Paz, Baja California Sur]",
+  "url": "https://streamingcwsradio30.com:7035/;",
+  "url_resolved": "https://streamingcwsradio30.com:7035/;",
+  "favicon": "",
+  "tags": "news,talk & speech",
+  "state": "Baja California Sur",
+  "bitrate": 320,
+  "region": "MX-BCS"
+ },
+ {
+  "stationuuid": "fc9661da-aa40-405e-b3aa-d7a10f8a584f",
+  "name": " RADIO FÓRMULA 97.5 (La Paz) - 97.5 FM - XHNT-FM - Grupo Fórmula - La Paz, Baja California Sur",
+  "url": "https://stream.radiojar.com/n9nz7y4n3p8uv",
+  "url_resolved": "https://stream.radiojar.com/n9nz7y4n3p8uv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fc9661da-aa40-405e-b3aa-d7a10f8a584f-a99d3a4cc1.png",
+  "tags": "am,baja california sur,combo,deportes,entretenimiento,entrevistas,español,espectáculos,finanzas,grupo fórmula,hablada,información,information,informativa,international news,la paz,lifestyle,local news,música y noticias,news,news talk,noticias,noticias en español,noticias locales,noticias nacionales e internacionales,noticias y comentarios,noticias y deportes,noticias y música,noticieros,radio fórmula,radio fórmula primera cadena,radio hablada,talk,talk & speech,talk radio",
+  "state": "Baja California Sur",
+  "bitrate": 0,
+  "region": "MX-BCS"
+ },
+ {
+  "stationuuid": "9e6c3b8e-8b50-497d-b789-21a59b82a65e",
+  "name": "95.9 Digimix 95 (La Paz) - 95.9 FM - XHPAL-FM - Promomedios California - La Paz, Baja California",
+  "url": "https://stream.zeno.fm/pgs4nreif6yvv",
+  "url_resolved": "https://stream.zeno.fm/pgs4nreif6yvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9e6c3b8e-8b50-497d-b789-21a59b82a65e-5275beb1c5.png",
+  "tags": "adult hits,baja california sur,baladas en inglés,classic hits,clásicos,clásicos en inglés,digimix 95,entretenimiento,español,la paz,música del recuerdo,música en inglés,oldies,pop clásico,programas en vivo,promomedios california,retro,retro hits",
+  "state": "Baja California Sur",
+  "bitrate": 64,
+  "region": "MX-BCS"
+ },
+ {
+  "stationuuid": "1a2f677f-2e60-4052-bdc4-cef6d06024e6",
+  "name": "88.9 Altavoz Radio (La Paz) - 88.9 FM - XHCPBV-FM - Sistema Público de Radiodifusión del Estado Mexicano (SPR) - La Paz, Baja California Sur",
+  "url": "https://securestreams7.autopo.st/?uri=https://s2.mexside.net/8088/lapaz",
+  "url_resolved": "https://securestreams7.autopo.st/?uri=https://s2.mexside.net/8088/lapaz",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1a2f677f-2e60-4052-bdc4-cef6d06024e6-a0642494cd.png",
+  "tags": "altavoz radio,arte,baja california sur,concesión pública,cultural,diversidad,diversity,educativa,entretenimiento,español,juvenil,la hora nacional,la paz,local,música alternativa,música en español,programas grabados,public,public radio,public service,pública,radio pública,spr,youth,youth programming,youth programs",
+  "state": "Baja California Sur",
+  "bitrate": 192,
+  "region": "MX-BCS"
+ },
+ {
+  "stationuuid": "de96827c-1f4b-4506-9e41-67d0dd35fbc7",
+  "name": "La Mejor Los Cabos  89.9/102.3 FM",
+  "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHCCAB.mp3",
+  "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHCCAB.mp3",
+  "favicon": "",
+  "tags": "baja california sur,banda,banda norteña,cabo san lucas,cumbias,grupera,grupero,la mejor,los cabos,mariachi,mvs radio,música mexicana,música popular mexicana,norteño,regional mexican,san josé del cabo,sierreño",
+  "state": "Baja California Sur",
+  "bitrate": 128,
+  "region": "MX-BCS"
+ }
+]

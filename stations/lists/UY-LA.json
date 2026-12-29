@@ -1,0 +1,57 @@
+[
+ {
+  "stationuuid": "903dd94b-5fa7-41b5-9d6a-21e144b98786",
+  "name": "Federal FM 99.1",
+  "url": "http://usa15.ciudaddigital.com.uy:8040/FederalFM",
+  "url_resolved": "http://usa15.ciudaddigital.com.uy:8040/FederalFM",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/903dd94b-5fa7-41b5-9d6a-21e144b98786-b97508489d.png",
+  "tags": "deportes,information,noticias,noticias y comentarios,radio hablada,variety",
+  "state": "",
+  "bitrate": 320,
+  "region": "UY-LA"
+ },
+ {
+  "stationuuid": "06e820d5-b635-4056-9001-79e00639865f",
+  "name": "96.5 FM Cerro de Nico Perez",
+  "url": "https://radiosar.com/9358/stream",
+  "url_resolved": "https://radiosar.com/9358/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/06e820d5-b635-4056-9001-79e00639865f-14780c36e7.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-LA"
+ },
+ {
+  "stationuuid": "48753f52-99bb-4ed6-809d-699a87a69171",
+  "name": "Radio Real 1370 AM Minas de Corrales",
+  "url": "https://radio-r-8.relay.goword.su/c/JS3qF14QREU6QP3JCrXgIA",
+  "url_resolved": "https://radio-r-8.relay.goword.su/c/JS3qF14QREU6QP3JCrXgIA",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 0,
+  "region": "UY-LA"
+ },
+ {
+  "stationuuid": "a726dad0-64d5-4530-a677-4988143d74bb",
+  "name": "CW54 Emisora Del Este",
+  "url": "http://usa15.ciudaddigital.com.uy:8076/EmisoraDelEste",
+  "url_resolved": "http://usa15.ciudaddigital.com.uy:8076/EmisoraDelEste",
+  "favicon": "",
+  "tags": "folk,latin,news,sports",
+  "state": "",
+  "bitrate": 320,
+  "region": "UY-LA"
+ },
+ {
+  "stationuuid": "5711fde5-3360-4a01-9141-7bb8d9c7259d",
+  "name": "FM Digital 100.1 Minas",
+  "url": "https://sh1.radioonlinehd.com:8001/stream",
+  "url_resolved": "https://sh1.radioonlinehd.com:8001/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-LA"
+ }
+]

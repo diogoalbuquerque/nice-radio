@@ -1,0 +1,35 @@
+[
+ {
+  "stationuuid": "e55f100e-5d28-11e9-a622-52543be04c81",
+  "name": "RVT Satelital 91.5 FM",
+  "url": "http://209.208.111.122:8000/rvtpeninsula",
+  "url_resolved": "http://209.208.111.122:8000/rvtpeninsula",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e55f100e-5d28-11e9-a622-52543be04c81-06a26ba58d.png",
+  "tags": "news,noticias",
+  "state": "Los Ríos",
+  "bitrate": 128,
+  "region": "EC-R"
+ },
+ {
+  "stationuuid": "6eb2013a-876a-4bdd-a826-892043e47ad6",
+  "name": "radio favorita 98.3 fm ",
+  "url": "https://streamingecuador.com/stream/radiofavorita/stream",
+  "url_resolved": "https://streamingecuador.com/stream/radiofavorita/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6eb2013a-876a-4bdd-a826-892043e47ad6-288236a9e7.png",
+  "tags": "crossover,noticias,romántica,tropical",
+  "state": "Los Ríos",
+  "bitrate": 64,
+  "region": "EC-R"
+ },
+ {
+  "stationuuid": "b308b589-f3fb-451b-ba98-3e0bfe1f3768",
+  "name": "PM RADIO Quevedo ",
+  "url": "https://as100.globalhost1.com/8010/stream",
+  "url_resolved": "https://as100.globalhost1.com/8010/stream",
+  "favicon": "",
+  "tags": "decades",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-R"
+ }
+]

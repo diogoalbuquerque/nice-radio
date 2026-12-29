@@ -1,0 +1,24 @@
+[
+ {
+  "stationuuid": "67edb494-bb08-4d73-82ba-f5b0c3949b56",
+  "name": "Radio Abba Padre",
+  "url": "https://stream.zeno.fm/svr46eu3trhvv",
+  "url_resolved": "https://stream.zeno.fm/svr46eu3trhvv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-P"
+ },
+ {
+  "stationuuid": "99fe6b21-dbfc-4a72-b2fa-92ea3f5c309f",
+  "name": "Guanareña 98.3 FM",
+  "url": "https://laradiossl.online:10175/;?_=1#.mp3",
+  "url_resolved": "https://laradiossl.online:10175/;?_=1#.mp3",
+  "favicon": "",
+  "tags": "latino,merengue,tropical,variety",
+  "state": "",
+  "bitrate": 32,
+  "region": "VE-P"
+ }
+]

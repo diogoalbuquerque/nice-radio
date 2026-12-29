@@ -1,0 +1,189 @@
+[
+ {
+  "stationuuid": "7f855c2a-7f10-4352-b058-da3fb315d622",
+  "name": "FM Gente 107.1 Maldonado",
+  "url": "https://cast1.asurahosting.com/proxy/btsasalv/stream",
+  "url_resolved": "https://cast1.asurahosting.com/proxy/btsasalv/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/7f855c2a-7f10-4352-b058-da3fb315d622-e15f388796.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "3aff2cfd-9728-427a-8aa4-596518c3c73b",
+  "name": "Fm Punta Cumbia",
+  "url": "https://server.laradio.online/proxy/eduardo_correa2?mp=%2Fstream",
+  "url_resolved": "https://server.laradio.online/proxy/eduardo_correa2?mp=%2Fstream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/3aff2cfd-9728-427a-8aa4-596518c3c73b-ca1f8baa2d.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "4632db98-adcb-4e3a-9e8c-a887cee1554c",
+  "name": "Azul Punta del Este 93.5",
+  "url": "https://icecasthd.net/proxy/azulp/live",
+  "url_resolved": "https://icecasthd.net/proxy/azulp/live",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "1facf1b9-7977-419d-8b95-202fa77eec62",
+  "name": "Radio San Carlos",
+  "url": "http://198.49.65.43:10396/;",
+  "url_resolved": "http://198.49.65.43:10396/;",
+  "favicon": "",
+  "tags": "variado",
+  "state": "Maldonado",
+  "bitrate": 36,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "29ef48bc-b2a7-452a-ae50-4989507497dd",
+  "name": "RBC Piriapolis 1210 AM",
+  "url": "http://usa15.ciudaddigital.com.uy:8058/RbcAM",
+  "url_resolved": "http://usa15.ciudaddigital.com.uy:8058/RbcAM",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 64,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "76678745-ac7a-4956-8c9d-8a4cbfda7b07",
+  "name": "Milenium 88.7 Punta del Este",
+  "url": "https://server-usa2.radioseninternet.net:7029/stream",
+  "url_resolved": "https://server-usa2.radioseninternet.net:7029/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "1b2cc65c-554f-4ed7-995e-0e8fae7f63ea",
+  "name": "FM Buenos Aires",
+  "url": "https://01.solumedia.com.ar:8352/stream",
+  "url_resolved": "https://01.solumedia.com.ar:8352/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "a5bf7da6-9fcb-49a2-b6ef-84e424033c65",
+  "name": "Concierto Punta 95.1",
+  "url": "https://s3.yesstreaming.net:7022/stream",
+  "url_resolved": "https://s3.yesstreaming.net:7022/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 256,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "a4e85073-ca97-4e00-8e16-9b7d2dc6b10b",
+  "name": "Metropolis Punta 95.9",
+  "url": "https://metropolis-punta-1.nty.uy//stream",
+  "url_resolved": "https://metropolis-punta-1.nty.uy//stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "092191e0-79d9-453f-95a4-83e313c80b1b",
+  "name": "Radiocero Punta 101.5",
+  "url": "https://icecast22.innovanexo.com:9000/radiocero_punta.mp3",
+  "url_resolved": "https://icecast22.innovanexo.com:9000/radiocero_punta.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/092191e0-79d9-453f-95a4-83e313c80b1b-15e7f7f06d.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "40ffa9fd-7987-4925-a532-71b0970e3000",
+  "name": "Aspen Punta 103.5",
+  "url": "https://streaming3.hostingmontevideo.com:7010/;",
+  "url_resolved": "https://streaming3.hostingmontevideo.com:7010/;",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 72,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "bda4a100-8427-4d13-b2b6-4a41be452417",
+  "name": "Cadena del Mar 106.5 FM Barra de Portezuelo",
+  "url": "https://radios.solumedia.com/6454/stream",
+  "url_resolved": "https://radios.solumedia.com/6454/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bda4a100-8427-4d13-b2b6-4a41be452417-d044496ff4.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "679c0350-3cc6-485b-94e2-4cccf49e00f3",
+  "name": "Radio Viva FM 96.7 Punta del Este",
+  "url": "https://radioviva-3.nty.uy/",
+  "url_resolved": "https://radioviva-3.nty.uy/",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/679c0350-3cc6-485b-94e2-4cccf49e00f3-32bf663360.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "bdb9ac65-d8b9-4900-ae9f-4bb9a726a664",
+  "name": "Laser FM",
+  "url": "https://server.laradio.online/proxy/eduardo_correa?mp=/stream",
+  "url_resolved": "https://server.laradio.online/proxy/eduardo_correa?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bdb9ac65-d8b9-4900-ae9f-4bb9a726a664-d40ce13260.png",
+  "tags": "entretenimiento,información",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "525a3982-b65b-4548-9d5b-4662c16eb042",
+  "name": "Conecta Radio San Carlos",
+  "url": "https://servidor21-3.brlogic.com:7144/live",
+  "url_resolved": "https://servidor21-3.brlogic.com:7144/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/525a3982-b65b-4548-9d5b-4662c16eb042-14dc14dcbb.png",
+  "tags": "folclore,tropical",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "89cb3da3-905d-459d-a34b-849b928eac0b",
+  "name": "La Isla Radio San Carlos",
+  "url": "https://lirodu.zapto.org:8443/laislaradio",
+  "url_resolved": "https://lirodu.zapto.org:8443/laislaradio",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-MA"
+ },
+ {
+  "stationuuid": "adb9c274-5eaf-4f1a-bc2d-32e46d65aca5",
+  "name": "La Clase ADEOM Maldonado",
+  "url": "https://stream.radiopro.uy:8040/vivo",
+  "url_resolved": "https://stream.radiopro.uy:8040/vivo",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/adb9c274-5eaf-4f1a-bc2d-32e46d65aca5-465c52129f.png",
+  "tags": "radio comunitaria",
+  "state": "",
+  "bitrate": 96,
+  "region": "UY-MA"
+ }
+]

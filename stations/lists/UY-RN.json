@@ -1,0 +1,68 @@
+[
+ {
+  "stationuuid": "c6687b02-dd3e-4d5d-b0b5-c0e702ed5ca3",
+  "name": "Al Rojo Vivo",
+  "url": "https://a11.asurahosting.com:9350/radio.mp3",
+  "url_resolved": "https://a11.asurahosting.com:9350/radio.mp3",
+  "favicon": "",
+  "tags": "musica tropical",
+  "state": "",
+  "bitrate": 128,
+  "region": "UY-RN"
+ },
+ {
+  "stationuuid": "eaf84eed-8464-4c8a-b2e8-873216f707e8",
+  "name": "Vision Young FM 94.5",
+  "url": "https://radio-r-7.relay.goword.su/c/NiLeeHnrOS02fWnLIQAbSQ",
+  "url_resolved": "https://radio-r-7.relay.goword.su/c/NiLeeHnrOS02fWnLIQAbSQ",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 0,
+  "region": "UY-RN"
+ },
+ {
+  "stationuuid": "b65915bf-7400-4c6e-9972-f18f7d6f71e5",
+  "name": "Multimedios Rincón FM 107.7 - Fray Bentos",
+  "url": "https://rincon2-zikoxweb.radioca.st/stream",
+  "url_resolved": "https://rincon2-zikoxweb.radioca.st/stream",
+  "favicon": "",
+  "tags": "general",
+  "state": "Río Negro",
+  "bitrate": 128,
+  "region": "UY-RN"
+ },
+ {
+  "stationuuid": "332b5af3-003a-48e6-8497-9b6ae1392adc",
+  "name": "FM Sueños 106.7",
+  "url": "https://radios.iwstreaming.uy/8012/stream",
+  "url_resolved": "https://radios.iwstreaming.uy/8012/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/332b5af3-003a-48e6-8497-9b6ae1392adc-ecdc3c6384.png",
+  "tags": "",
+  "state": "Río Negro",
+  "bitrate": 192,
+  "region": "UY-RN"
+ },
+ {
+  "stationuuid": "60d6612c-19c8-4a4b-a5b7-8e45d1b4d9f7",
+  "name": "Impacto FM - Fray Bentos",
+  "url": "https://a3.asurahosting.com:7740/radio.mp3",
+  "url_resolved": "https://a3.asurahosting.com:7740/radio.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "Río Negro",
+  "bitrate": 128,
+  "region": "UY-RN"
+ },
+ {
+  "stationuuid": "d2d0a641-a1d8-4ba9-9c37-4c52a14a0c1a",
+  "name": "Multimedios Rincón AM 1510 - Fray Bentos",
+  "url": "https://rinconam-zikoxweb.radioca.st/stream",
+  "url_resolved": "https://rinconam-zikoxweb.radioca.st/stream",
+  "favicon": "",
+  "tags": "general",
+  "state": "Río Negro",
+  "bitrate": 128,
+  "region": "UY-RN"
+ }
+]

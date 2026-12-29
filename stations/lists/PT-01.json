@@ -1,0 +1,167 @@
+[
+ {
+  "stationuuid": "62f4bf36-2896-43e6-b977-f05c15332cc8",
+  "name": "Top FM 95.9",
+  "url": "https://radios3.justweb.pt:8012/stream",
+  "url_resolved": "https://radios3.justweb.pt:8012/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/62f4bf36-2896-43e6-b977-f05c15332cc8-584e4f1c24.png",
+  "tags": "hits,local radio,pop",
+  "state": "Aveiro",
+  "bitrate": 128,
+  "region": "PT-01"
+ },
+ {
+  "stationuuid": "c442af33-d018-41b6-a755-3b16928f303f",
+  "name": "RCP - Rádio Clube da Pampilhosa",
+  "url": "https://sp0.redeaudio.com:10977/stream",
+  "url_resolved": "https://sp0.redeaudio.com:10977/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c442af33-d018-41b6-a755-3b16928f303f-ba1f7c4f10.png",
+  "tags": "local,mealhada,pampilhosa",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-01"
+ },
+ {
+  "stationuuid": "fb7cedc5-8b83-4d59-a818-74a82c66f2cd",
+  "name": "RDS Aveiro Coimbra 92.6",
+  "url": "https://s3.yesstreaming.net:7053/stream",
+  "url_resolved": "https://s3.yesstreaming.net:7053/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fb7cedc5-8b83-4d59-a818-74a82c66f2cd-b090ea02fd.png",
+  "tags": "aveiro,coimbra,local news,portuguese music",
+  "state": "",
+  "bitrate": 320,
+  "region": "PT-01"
+ },
+ {
+  "stationuuid": "b11bad37-7096-4a3c-ad76-9bf6538b2626",
+  "name": "Rádio regional de Arouca 103.2 FM",
+  "url": "http://centova.radio.com.pt:8485/;",
+  "url_resolved": "http://centova.radio.com.pt:8485/;",
+  "favicon": "",
+  "tags": "fado,folclore",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-01"
+ },
+ {
+  "stationuuid": "8f28e1e7-220c-4243-96de-1265b224b832",
+  "name": "Rádio Alta Tensao",
+  "url": "https://hts06.brascast.com:9600/live",
+  "url_resolved": "https://hts06.brascast.com:9600/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8f28e1e7-220c-4243-96de-1265b224b832-d0e9a6ca0a.png",
+  "tags": "eclética",
+  "state": "Aveiro",
+  "bitrate": 128,
+  "region": "PT-01"
+ },
+ {
+  "stationuuid": "6142c876-dc2e-4cb9-897d-183bd6019baa",
+  "name": "Paivense FM 99.5",
+  "url": "https://paivense.no-ip.info:8080/;stream/1",
+  "url_resolved": "https://paivense.no-ip.info:8080/;stream/1",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6142c876-dc2e-4cb9-897d-183bd6019baa-d2e485a3eb.png",
+  "tags": "castelo de paiva,local radio",
+  "state": "Aveiro",
+  "bitrate": 96,
+  "region": "PT-01"
+ },
+ {
+  "stationuuid": "58a33f04-3e90-45ec-bd35-6db152844be3",
+  "name": "Rádio Voz da Ria 90.2",
+  "url": "https://centova.radio.com.pt/proxy/541?mp=/stream",
+  "url_resolved": "https://centova.radio.com.pt/proxy/541?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/58a33f04-3e90-45ec-bd35-6db152844be3-a37e1fd307.png",
+  "tags": "estarreja,local radio,news",
+  "state": "Aveiro",
+  "bitrate": 128,
+  "region": "PT-01"
+ },
+ {
+  "stationuuid": "758827a5-cf82-481d-805f-3d6d751be53d",
+  "name": "Radio Regional De Arouca",
+  "url": "http://centova.radios.pt:8485/stream/",
+  "url_resolved": "http://centova.radios.pt:8485/stream/",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-01"
+ },
+ {
+  "stationuuid": "bc8ae32e-8503-498b-84cc-b44d036f6376",
+  "name": "Rádio Ovos Moles",
+  "url": "https://sp0.redeaudio.com/9330/;",
+  "url_resolved": "https://sp0.redeaudio.com/9330/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bc8ae32e-8503-498b-84cc-b44d036f6376-12694f1ef0.png",
+  "tags": "aveiro,portuguese music",
+  "state": "Aveiro",
+  "bitrate": 320,
+  "region": "PT-01"
+ },
+ {
+  "stationuuid": "c04d5da1-87a7-4942-b509-517e3be124c5",
+  "name": "Rádio Sintonia Feirense 92.0",
+  "url": "https://radios2.justweb.pt/8084/stream",
+  "url_resolved": "https://radios2.justweb.pt/8084/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/c04d5da1-87a7-4942-b509-517e3be124c5-bb90eb11e5.png",
+  "tags": "local radio,santa maria da feira",
+  "state": "Aveiro",
+  "bitrate": 128,
+  "region": "PT-01"
+ },
+ {
+  "stationuuid": "9e1e6fc8-d320-47e6-9618-fbb7eb66517c",
+  "name": "Bairrada FM 99.3",
+  "url": "https://sp0.redeaudio.com:8274/stream",
+  "url_resolved": "https://sp0.redeaudio.com:8274/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9e1e6fc8-d320-47e6-9618-fbb7eb66517c-17394db398.png",
+  "tags": "bairrada,local radio,águeda",
+  "state": "Aveiro",
+  "bitrate": 192,
+  "region": "PT-01"
+ },
+ {
+  "stationuuid": "0d8ef0dc-a720-47b0-8c9f-bb862cf70534",
+  "name": "Rádio Surpresa",
+  "url": "https://stream.zeno.fm/plbns1nfuhavv",
+  "url_resolved": "https://stream.zeno.fm/plbns1nfuhavv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0d8ef0dc-a720-47b0-8c9f-bb862cf70534-aca2e1be1f.png",
+  "tags": "adult contemporary,easy listening,jazz,oldies,portuguese",
+  "state": "Aveiro",
+  "bitrate": 96,
+  "region": "PT-01"
+ },
+ {
+  "stationuuid": "1fd97235-9988-4b2a-a5be-f7332a5e5c08",
+  "name": "76,8 OCEANO PACIFICO",
+  "url": "https://cp-1.owh.radio.br/listen/owh_s35225/radio-mp3",
+  "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35225/radio-mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/1fd97235-9988-4b2a-a5be-f7332a5e5c08-f75166048f.png",
+  "tags": "popular",
+  "state": "Aveiro",
+  "bitrate": 96,
+  "region": "PT-01"
+ },
+ {
+  "stationuuid": "96143c96-0601-11e8-ae97-52543be04c81",
+  "name": "Rádio Clube da Feira",
+  "url": "http://centova.radio.com.pt:9544/;",
+  "url_resolved": "http://centova.radio.com.pt:9544/;",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/96143c96-0601-11e8-ae97-52543be04c81-d93645733f.png",
+  "tags": "fado,local music",
+  "state": "Aveiro",
+  "bitrate": 128,
+  "region": "PT-01"
+ },
+ {
+  "stationuuid": "6914c3b5-8e88-47e1-b02d-4bb6b587fe49",
+  "name": "Terranova 105",
+  "url": "http://centova.radios.pt/proxy/404?mp=/stream",
+  "url_resolved": "http://centova.radios.pt/proxy/404?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/6914c3b5-8e88-47e1-b02d-4bb6b587fe49-d389a51106.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "PT-01"
+ }
+]

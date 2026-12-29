@@ -1,0 +1,79 @@
+[
+ {
+  "stationuuid": "df44f5c5-5f39-4261-80b3-a5ad904fe379",
+  "name": "TURBO FM - 93.3 FM TUNGURAHUA",
+  "url": "https://streamingecuador.com/stream/radioturboambato",
+  "url_resolved": "https://streamingecuador.com/stream/radioturboambato",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/df44f5c5-5f39-4261-80b3-a5ad904fe379-1f4b5dd23e.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-T"
+ },
+ {
+  "stationuuid": "0f757c29-f223-49c3-b1c1-c313f98153d4",
+  "name": "Retro 66",
+  "url": "https://stream.zeno.fm/h3rykdrqmrhvv",
+  "url_resolved": "https://stream.zeno.fm/h3rykdrqmrhvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/0f757c29-f223-49c3-b1c1-c313f98153d4-996d171161.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 80,
+  "region": "EC-T"
+ },
+ {
+  "stationuuid": "d9d3c633-6482-47e9-967d-15fe04052534",
+  "name": "Radio Canela 106.5 FM",
+  "url": "https://canelaradio.makrodigital.com/stream/canelaradiotungurahua",
+  "url_resolved": "https://canelaradio.makrodigital.com/stream/canelaradiotungurahua",
+  "favicon": "",
+  "tags": "chicha,cumbia,entretenimiento,tropical",
+  "state": "Tungurahua",
+  "bitrate": 64,
+  "region": "EC-T"
+ },
+ {
+  "stationuuid": "e477b356-c629-4106-ae1b-563dbf1d98bb",
+  "name": "Colosal",
+  "url": "https://streamingecuador.net:9062/stream",
+  "url_resolved": "https://streamingecuador.net:9062/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 96,
+  "region": "EC-T"
+ },
+ {
+  "stationuuid": "26c1d528-aaac-42dc-917f-9c02a385b065",
+  "name": "Radio Paz y Bien",
+  "url": "https://s7.myradiostream.com/59906/listen.mp3",
+  "url_resolved": "https://s7.myradiostream.com/59906/listen.mp3",
+  "favicon": "",
+  "tags": "variedad",
+  "state": "Tungurahua",
+  "bitrate": 128,
+  "region": "EC-T"
+ },
+ {
+  "stationuuid": "ce43be33-91e4-4576-b6c3-479efc2b22b6",
+  "name": "Radio Centro Ambato 91.7 FM",
+  "url": "https://dattavolt.com/8080/stream",
+  "url_resolved": "https://dattavolt.com/8080/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ce43be33-91e4-4576-b6c3-479efc2b22b6-0ed78ee20f.png",
+  "tags": "variedad",
+  "state": "Tungurahua",
+  "bitrate": 128,
+  "region": "EC-T"
+ },
+ {
+  "stationuuid": "318ac78c-5fe7-4ff8-add2-29ddf2801af8",
+  "name": "Radio Alegría 98.5FM",
+  "url": "https://dattavolt.com/8316/;/stream",
+  "url_resolved": "https://dattavolt.com/8316/;/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/318ac78c-5fe7-4ff8-add2-29ddf2801af8-9c5f29a48c.png",
+  "tags": "cumbia,merengue,salsa,tropical",
+  "state": "Tungurahua",
+  "bitrate": 128,
+  "region": "EC-T"
+ }
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "stationuuid": "e9eb8dcc-dc9e-4e7d-93f5-1f287e881240",
+  "name": "FM Plus",
+  "url": "https://conectapp.misradios.cl/radio/fmplus.mp3",
+  "url_resolved": "https://conectapp.misradios.cl/radio/fmplus.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e9eb8dcc-dc9e-4e7d-93f5-1f287e881240-08e398ac2b.png",
+  "tags": "1980s,1990s,2000s,dance,pop",
+  "state": "Antofagasta",
+  "bitrate": 64,
+  "region": "CL-AN"
+ },
+ {
+  "stationuuid": "2178e1da-e5e6-40af-ba8f-05a4162b0be7",
+  "name": "Desierto FM",
+  "url": "https://broadcast.radio247.net/listen/desierto_web/radio.mp3",
+  "url_resolved": "https://broadcast.radio247.net/listen/desierto_web/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2178e1da-e5e6-40af-ba8f-05a4162b0be7-2f7ae8d8f2.png",
+  "tags": "",
+  "state": "Antofagasta",
+  "bitrate": 128,
+  "region": "CL-AN"
+ },
+ {
+  "stationuuid": "d7eba684-09c3-4503-9824-0b16d0cc9feb",
+  "name": "Radio Sol FM 97.7",
+  "url": "http://us9.maindigitalstream.com:7389/stream/;",
+  "url_resolved": "http://us9.maindigitalstream.com:7389/stream/;",
+  "favicon": "",
+  "tags": "adult contemporary,soft adult contemporary",
+  "state": "Antofagasta",
+  "bitrate": 128,
+  "region": "CL-AN"
+ },
+ {
+  "stationuuid": "f5cd7ceb-a126-4e85-a4b8-74519c0aa42b",
+  "name": "RADIO 24-7 CHILE",
+  "url": "https://broadcast.radio247.net/radio/8000/;",
+  "url_resolved": "https://broadcast.radio247.net/radio/8000/;",
+  "favicon": "",
+  "tags": "1970s,1980s,1990s,2000s,2010s,2020s,hits,música en español e inglés",
+  "state": "",
+  "bitrate": 320,
+  "region": "CL-AN"
+ },
+ {
+  "stationuuid": "dac77bf5-027f-4dae-853d-4d62b0800870",
+  "name": "Radio Definitiva",
+  "url": "http://192.198.83.230:8772/;",
+  "url_resolved": "http://192.198.83.230:8772/;",
+  "favicon": "",
+  "tags": "1980s",
+  "state": "Antofagasta",
+  "bitrate": 128,
+  "region": "CL-AN"
+ },
+ {
+  "stationuuid": "d1a540ce-a4a4-44c5-9bec-db8d0a01e1ea",
+  "name": "Charanga Latina",
+  "url": "https://sonic.portalfoxmix.club/8046/stream",
+  "url_resolved": "https://sonic.portalfoxmix.club/8046/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d1a540ce-a4a4-44c5-9bec-db8d0a01e1ea-47cdb14310.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AN"
+ },
+ {
+  "stationuuid": "97d5e47a-fede-43fc-8324-13ce04b2e9e1",
+  "name": "CARNAVAL ANTOFAGASTA",
+  "url": "https://sonando-us.digitalproserver.com/carnaval_antofagasta.aac",
+  "url_resolved": "https://sonando-us.digitalproserver.com/carnaval_antofagasta.aac",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AN"
+ },
+ {
+  "stationuuid": "aed83900-30eb-49d8-b8d7-d3bed15c5416",
+  "name": "RADIO SOL",
+  "url": "https://us9.maindigitalstream.com/ssl/7389",
+  "url_resolved": "https://us9.maindigitalstream.com/ssl/7389",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AN"
+ },
+ {
+  "stationuuid": "f6aac32a-c146-45db-8823-19027537c34a",
+  "name": "RADIO EL LOA 101.1 FM",
+  "url": "http://us9.maindigitalstream.com:7258/stream",
+  "url_resolved": "http://us9.maindigitalstream.com:7258/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/f6aac32a-c146-45db-8823-19027537c34a-7ef6af790f.png",
+  "tags": "1950s,1960s,1970s,1980s,classic hits,entretenimiento,música en español e inglés,oldies,retro",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AN"
+ },
+ {
+  "stationuuid": "ef5a6b45-19a4-40bf-afa0-8111644c9d50",
+  "name": "Centro FM",
+  "url": "https://broadcast.radio247.net/listen/centro_fm_web/radio.mp3",
+  "url_resolved": "https://broadcast.radio247.net/listen/centro_fm_web/radio.mp3",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AN"
+ },
+ {
+  "stationuuid": "1b04b85f-5c9d-4799-b9fb-393c76c2d30b",
+  "name": "Radio Antofagasta Online Retro",
+  "url": "https://sonic.portalfoxmix.club:7157/;",
+  "url_resolved": "https://sonic.portalfoxmix.club:7157/;",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AN"
+ },
+ {
+  "stationuuid": "fc53b976-078f-4085-b9dc-049783c6bec9",
+  "name": "Digital 97.1 FM - ANTOFAGASTA",
+  "url": "https://radio.digitalfm.cl:8000/antofagasta1",
+  "url_resolved": "https://radio.digitalfm.cl:8000/antofagasta1",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/fc53b976-078f-4085-b9dc-049783c6bec9-bc15f41f0d.png",
+  "tags": "entretenimiento,hits,pop",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AN"
+ },
+ {
+  "stationuuid": "f3bb885b-6596-483d-aa8f-008cc6fa310a",
+  "name": "Radio Unión Tocopilla",
+  "url": "https://sonic.streamingchilenos.com/8034/stream",
+  "url_resolved": "https://sonic.streamingchilenos.com/8034/stream",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 192,
+  "region": "CL-AN"
+ },
+ {
+  "stationuuid": "da120427-8a2f-45fa-9419-de1219a91535",
+  "name": "Radio Universidad de Antofagasta",
+  "url": "https://sonicstream-puntual.grupozgh.cl/8040/radioua",
+  "url_resolved": "https://sonicstream-puntual.grupozgh.cl/8040/radioua",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "CL-AN"
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "stationuuid": "44518364-9ccd-493d-bcfd-7eb0d3a2ce38",
+  "name": "Isla Gaitera Radio",
+  "url": "https://stream.zeno.fm/wfawh7uz1ehvv",
+  "url_resolved": "https://stream.zeno.fm/wfawh7uz1ehvv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-O"
+ },
+ {
+  "stationuuid": "dccb4be2-5eb0-4df3-a645-32f57c4ada2c",
+  "name": "Ondas Retro",
+  "url": "https://azuracast01.sonicpanelradio.com:8180/radio.mp3",
+  "url_resolved": "https://azuracast01.sonicpanelradio.com:8180/radio.mp3",
+  "favicon": "",
+  "tags": "latin pop,r&b soul",
+  "state": "Nueva Esparta",
+  "bitrate": 128,
+  "region": "VE-O"
+ }
+]

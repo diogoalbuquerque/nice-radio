@@ -1,0 +1,90 @@
+[
+ {
+  "stationuuid": "921f2b9e-ce80-4d48-807b-32cf4069d77c",
+  "name": "Futuro 92.9 FM",
+  "url": "https://a11.asurahosting.com:7820/radio.mp3",
+  "url_resolved": "https://a11.asurahosting.com:7820/radio.mp3",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/921f2b9e-ce80-4d48-807b-32cf4069d77c-d754ec174a.png",
+  "tags": "apure,folk,llaneras,pop,reggaeton,san fernando",
+  "state": "Apure",
+  "bitrate": 0,
+  "region": "VE-C"
+ },
+ {
+  "stationuuid": "ce366c8b-1a21-45c2-bcbf-a503b7ac777e",
+  "name": "Vinotinto Radio Venezuela",
+  "url": "https://stream.zeno.fm/3qbwfmii6jbvv",
+  "url_resolved": "https://stream.zeno.fm/3qbwfmii6jbvv",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/ce366c8b-1a21-45c2-bcbf-a503b7ac777e-f77346af0c.png",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-C"
+ },
+ {
+  "stationuuid": "bd10ec86-4b9f-4bf9-bb83-2d6d328da14c",
+  "name": "Audaz FM 94.5",
+  "url": "https://servers58.com/proxy/audaz?mp=/stream",
+  "url_resolved": "https://servers58.com/proxy/audaz?mp=/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/bd10ec86-4b9f-4bf9-bb83-2d6d328da14c-84bb409e20.png",
+  "tags": "cristiana,evangélica,musica cristiana,religious",
+  "state": "",
+  "bitrate": 128,
+  "region": "VE-C"
+ },
+ {
+  "stationuuid": "06f9388c-d2bb-45a9-8edc-60909794509c",
+  "name": "La Veguera 104.5 FM Apure",
+  "url": "https://stream-179.surfernetwork.com/rm0tfnlrxmgvv",
+  "url_resolved": "https://stream-179.surfernetwork.com/rm0tfnlrxmgvv",
+  "favicon": "",
+  "tags": "llaneras",
+  "state": "Apure",
+  "bitrate": 128,
+  "region": "VE-C"
+ },
+ {
+  "stationuuid": "30640f14-a073-4ca8-9b43-b28e8c5d9856",
+  "name": "100.1 FM Folklore y Talanquera Apure",
+  "url": "https://stream-175.surfernetwork.com/snm3jxwivcjtv",
+  "url_resolved": "https://stream-175.surfernetwork.com/snm3jxwivcjtv",
+  "favicon": "",
+  "tags": "llaneras,pop",
+  "state": "Apure",
+  "bitrate": 128,
+  "region": "VE-C"
+ },
+ {
+  "stationuuid": "a0e162cb-5d36-4c86-a7f6-3d1a5502e0a6",
+  "name": "102.7 FM Antena 3 Alto Apure",
+  "url": "https://stream-178.surfernetwork.com/jnp6upfdvq7uv",
+  "url_resolved": "https://stream-178.surfernetwork.com/jnp6upfdvq7uv",
+  "favicon": "",
+  "tags": "bolero,latin pop,latin salsa,merengue,pop,ranchera,romantic,salsa,vallenato",
+  "state": "Apure",
+  "bitrate": 128,
+  "region": "VE-C"
+ },
+ {
+  "stationuuid": "1b76bf7c-c6ab-4f20-a00f-e67681cc9677",
+  "name": "Superior 92.9 FM EL NULA",
+  "url": "https://laradio.stream/proxy/superiorfm/stream",
+  "url_resolved": "https://laradio.stream/proxy/superiorfm/stream",
+  "favicon": "",
+  "tags": "latin pop,llaneras,pop",
+  "state": "Apure",
+  "bitrate": 96,
+  "region": "VE-C"
+ },
+ {
+  "stationuuid": "f86cca35-f676-46c1-a3e7-c05547edc78f",
+  "name": "100.1 FM Movida Estereo",
+  "url": "https://radios.mipanel.stream:6978/",
+  "url_resolved": "https://radios.mipanel.stream:6978/",
+  "favicon": "",
+  "tags": "bachata,latin pop,merengue,pop,reggaeton,salsa",
+  "state": "Apure",
+  "bitrate": 128,
+  "region": "VE-C"
+ }
+]

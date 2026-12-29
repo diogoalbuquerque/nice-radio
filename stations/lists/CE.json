@@ -30,16 +30,6 @@
   "bitrate": 0
  },
  {
-  "stationuuid": "91925735-aaf1-4b17-b093-2196883e8f66",
-  "name": "Jovem Pan FM Fortaleza",
-  "url": "https://streaming.livespanel.com:8060/stream",
-  "url_resolved": "https://streaming.livespanel.com:8060/stream",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/91925735-aaf1-4b17-b093-2196883e8f66-6aa2d88713.png",
-  "tags": "ceará,fortaleza,hits,pop,top 40",
-  "state": "Ceará",
-  "bitrate": 128
- },
- {
   "stationuuid": "fccab674-11ac-4669-8a9e-95c31407a8a5",
   "name": "ESPAÇO ÊXTASE",
   "url": "https://cp-1.owh.radio.br/listen/owh_s35409/radio-mp3",
@@ -48,6 +38,16 @@
   "tags": "popular",
   "state": "Ceará",
   "bitrate": 96
+ },
+ {
+  "stationuuid": "91925735-aaf1-4b17-b093-2196883e8f66",
+  "name": "Jovem Pan FM Fortaleza",
+  "url": "https://streaming.livespanel.com:8060/stream",
+  "url_resolved": "https://streaming.livespanel.com:8060/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/91925735-aaf1-4b17-b093-2196883e8f66-6aa2d88713.png",
+  "tags": "ceará,fortaleza,hits,pop,top 40",
+  "state": "Ceará",
+  "bitrate": 128
  },
  {
   "stationuuid": "3765672e-9137-448d-ad49-d7feb6cfc314",
@@ -150,6 +150,16 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "aa432865-bbca-4312-bd2f-7ed754a06aee",
+  "name": "Jangadeiro FM Iguatu 103,1",
+  "url": "https://stream.zeno.fm/tymbvjlf5atuv",
+  "url_resolved": "https://stream.zeno.fm/tymbvjlf5atuv",
+  "favicon": "",
+  "tags": "",
+  "state": "Ceará",
+  "bitrate": 128
+ },
+ {
   "stationuuid": "ff7c0d24-e366-4314-a70e-b7a5148750a1",
   "name": "Rede Somzoom Sat",
   "url": "http://str.7br.com.br:8060/stream",
@@ -178,6 +188,16 @@
   "tags": "",
   "state": "Ceará",
   "bitrate": 64
+ },
+ {
+  "stationuuid": "c98912d9-35c1-413b-9f42-10f189221b6e",
+  "name": "Rádio jangadeiro 88,9 FM",
+  "url": "https://stream.zeno.fm/xuh02vfzurhvv",
+  "url_resolved": "",
+  "favicon": "",
+  "tags": "eclética,popular",
+  "state": "Ceará",
+  "bitrate": 128
  },
  {
   "stationuuid": "a96f0e8e-7b9a-4504-9978-eb8f0fe0f72d",

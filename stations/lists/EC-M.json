@@ -1,0 +1,123 @@
+[
+ {
+  "stationuuid": "8d6d8f97-6253-11e9-a622-52543be04c81",
+  "name": "Radio Son De Manta 93.3 FM",
+  "url": "http://grupomundodigital.com:8649/live.m3u",
+  "url_resolved": "http://grupomundodigital.com:8649/live",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/8d6d8f97-6253-11e9-a622-52543be04c81-88181282ce.png",
+  "tags": "news,noticias",
+  "state": "Manabí",
+  "bitrate": 32,
+  "region": "EC-M"
+ },
+ {
+  "stationuuid": "d51d5562-620a-431d-b514-dd7a8451b1e4",
+  "name": "Modelo 97.7 FM",
+  "url": "https://usa3.lhdserver.es:8197/stream",
+  "url_resolved": "https://usa3.lhdserver.es:8197/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/d51d5562-620a-431d-b514-dd7a8451b1e4-a0ddd738ee.png",
+  "tags": "hits,merengue,news,talk",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-M"
+ },
+ {
+  "stationuuid": "ec1cc3a3-8e8f-4fe5-ac83-afbf61443605",
+  "name": "Radio Ultimito Mix",
+  "url": "https://usa4.fastcast4u.com/proxy/rwrw1?mp=/1",
+  "url_resolved": "https://usa4.fastcast4u.com/proxy/rwrw1?mp=/1",
+  "favicon": "",
+  "tags": "bachata,baladas,bolero,chicha ecuatoriana,cumbias,latin music,merengue,musica latina,paso doble,pop,rock latino,salsa,tecnocumbia,tecnomerengue",
+  "state": "Manabí",
+  "bitrate": 96,
+  "region": "EC-M"
+ },
+ {
+  "stationuuid": "aa1b793c-8936-4a12-9b02-62998f6ab84e",
+  "name": "Café Radio 91.7 FM",
+  "url": "https://usa3.lhdserver.es:8139/stream",
+  "url_resolved": "https://usa3.lhdserver.es:8139/stream",
+  "favicon": "",
+  "tags": "chicha,cumbia,entretenimiento,música variada,reggaeton,variety",
+  "state": "Manabí",
+  "bitrate": 128,
+  "region": "EC-M"
+ },
+ {
+  "stationuuid": "e201aa73-6253-11e9-a622-52543be04c81",
+  "name": "La Voz de los Caras 95.3 FM",
+  "url": "http://streaming.hdserver.biz:9368/listen.pls",
+  "url_resolved": "http://streaming.hdserver.biz:9368/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/e201aa73-6253-11e9-a622-52543be04c81-6cba1f57f2.png",
+  "tags": "news,noticias",
+  "state": "Manabí",
+  "bitrate": 64,
+  "region": "EC-M"
+ },
+ {
+  "stationuuid": "2b4f369d-3b4c-465e-8a9f-455e88b412bf",
+  "name": "Radio Ultimito Mix",
+  "url": "https://stream.zeno.fm/1g4mf0b3ziouv/stream",
+  "url_resolved": "https://stream.zeno.fm/1g4mf0b3ziouv/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/2b4f369d-3b4c-465e-8a9f-455e88b412bf-546b150916.png",
+  "tags": "latin,latin music,música latina",
+  "state": "Manabí",
+  "bitrate": 128,
+  "region": "EC-M"
+ },
+ {
+  "stationuuid": "c70b848c-91ba-4fa3-8ed2-90a79f552104",
+  "name": "Radio Cristo del consuelo",
+  "url": "https://stream.zeno.fm/qxhr822pq7zuv",
+  "url_resolved": "https://stream.zeno.fm/qxhr822pq7zuv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-M"
+ },
+ {
+  "stationuuid": "862ae8ba-cf41-403d-b1ff-97f0b1c9de46",
+  "name": "Radio Las Chacras Manabi",
+  "url": "https://stream.zeno.fm/8x0zsv5amzzuv",
+  "url_resolved": "https://stream.zeno.fm/8x0zsv5amzzuv",
+  "favicon": "",
+  "tags": "",
+  "state": "",
+  "bitrate": 128,
+  "region": "EC-M"
+ },
+ {
+  "stationuuid": "27c44b7d-8053-475c-bed0-067ecb2ed58b",
+  "name": "RCS.  Manabi Stereo",
+  "url": "http://stream.zeno.fm/esda9vaw438uv",
+  "url_resolved": "http://stream.zeno.fm/esda9vaw438uv",
+  "favicon": "",
+  "tags": "cumbia salsa tecno 70 80 baladas varios",
+  "state": "",
+  "bitrate": 48,
+  "region": "EC-M"
+ },
+ {
+  "stationuuid": "a6b341cc-7941-47d3-a4cc-70c70ce88156",
+  "name": "Radio Ultimito Mix",
+  "url": "https://streampanel.online/8788/stream",
+  "url_resolved": "https://streampanel.online/8788/stream",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/a6b341cc-7941-47d3-a4cc-70c70ce88156-4e51fe8de1.png",
+  "tags": "adult contemporary,balada,cumbia,latin,live,pop,tropical",
+  "state": "Manabí",
+  "bitrate": 320,
+  "region": "EC-M"
+ },
+ {
+  "stationuuid": "5ccc30fa-f63b-47d7-a9ab-4760d9999d9f",
+  "name": "Radio Canela Manabí 102.5 FM",
+  "url": "https://canelaradio.makrodigital.com/stream/canelaradiomanabi",
+  "url_resolved": "https://canelaradio.makrodigital.com/stream/canelaradiomanabi",
+  "favicon": "",
+  "tags": "chicha,cumbia,cumbia ecuatoriana,entretenimiento,tropical",
+  "state": "Manabí",
+  "bitrate": 64,
+  "region": "EC-M"
+ }
+]

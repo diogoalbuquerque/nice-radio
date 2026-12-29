@@ -20,10 +20,20 @@
   "bitrate": 128
  },
  {
+  "stationuuid": "9022c744-15fa-4e1f-a5a6-55a0b6850034",
+  "name": "Rádio 105 FM",
+  "url": "https://wz7.servidoresbrasil.com:8070/stream?1771865978025",
+  "url_resolved": "https://wz7.servidoresbrasil.com:8070/stream?1771865978025",
+  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9022c744-15fa-4e1f-a5a6-55a0b6850034-caa74c8deb.png",
+  "tags": "hits,popular,sertaneja",
+  "state": "Santa Catarina",
+  "bitrate": 48
+ },
+ {
   "stationuuid": "68d4f434-4473-4c89-a21e-adcca9c2afdc",
   "name": "CBN Floripa",
   "url": "https://26673.live.streamtheworld.com/CBN_FLOAAC.aac",
-  "url_resolved": "https://26673.live.streamtheworld.com/CBN_FLOAAC.aac",
+  "url_resolved": "",
   "favicon": "",
   "tags": "",
   "state": "Santa Catarina",
@@ -48,16 +58,6 @@
   "tags": "balneário camboriú,news,notícias",
   "state": "Santa Catarina",
   "bitrate": 0
- },
- {
-  "stationuuid": "9022c744-15fa-4e1f-a5a6-55a0b6850034",
-  "name": "Rádio 105 FM",
-  "url": "https://wz7.servidoresbrasil.com:8070/stream?1771865978025",
-  "url_resolved": "https://wz7.servidoresbrasil.com:8070/stream?1771865978025",
-  "favicon": "https://nice-radio-stations.pages.dev/v1/logos/9022c744-15fa-4e1f-a5a6-55a0b6850034-caa74c8deb.png",
-  "tags": "hits,popular,sertaneja",
-  "state": "Santa Catarina",
-  "bitrate": 48
  },
  {
   "stationuuid": "1445d0a2-372d-43cd-80b8-586557985b9b",
