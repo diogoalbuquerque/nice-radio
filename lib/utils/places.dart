@@ -40,9 +40,6 @@ class Country {
 
   /// The code of its country-wide list; Brazil has none, only states.
   String? get wholeCode => code == 'BR' ? null : code;
-
-  /// Whether people there call the regions "states".
-  bool get hasStates => const {'BR', 'US', 'MX', 'VE'}.contains(code);
 }
 
 class Places {

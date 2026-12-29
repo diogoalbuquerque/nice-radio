@@ -217,17 +217,11 @@ abstract class AppLocalizations {
   /// **'Em que país você está?'**
   String get whichCountry;
 
-  /// No description provided for @whichState.
+  /// No description provided for @whichLocation.
   ///
   /// In pt, this message translates to:
-  /// **'Qual é o seu estado?'**
-  String get whichState;
-
-  /// No description provided for @whichRegion.
-  ///
-  /// In pt, this message translates to:
-  /// **'Qual é a sua região?'**
-  String get whichRegion;
+  /// **'Qual é a sua localização?'**
+  String get whichLocation;
 
   /// No description provided for @wholeCountry.
   ///

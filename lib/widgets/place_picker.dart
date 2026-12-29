@@ -69,9 +69,7 @@ class _PlacePickerState extends ConsumerState<PlacePicker> {
                   child: Text(
                     _choosingCountry || country == null
                         ? context.l10n.whichCountry
-                        : country.hasStates
-                            ? context.l10n.whichState
-                            : context.l10n.whichRegion,
+                        : context.l10n.whichLocation,
                     style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
                   ),
                 ),

@@ -71,7 +71,7 @@ void main() {
 
     await tester.tap(find.byIcon(Icons.arrow_back));
     await tester.pumpAndSettle();
-    expect(find.text('Qual é o seu estado?'), findsOneWidget);
+    expect(find.text('Qual é a sua localização?'), findsOneWidget);
     expect(left, 0);
     await tester.tap(find.byIcon(Icons.arrow_back));
     expect(left, 1);

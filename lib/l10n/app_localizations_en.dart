@@ -73,10 +73,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get whichCountry => 'Which country are you in?';
 
   @override
-  String get whichState => 'Which state are you in?';
-
-  @override
-  String get whichRegion => 'Which region are you in?';
+  String get whichLocation => 'What is your location?';
 
   @override
   String get wholeCountry => 'Whole country';
