@@ -357,7 +357,7 @@ class _HomeContent extends ConsumerWidget {
               viewMode == StationViewMode.favorites
                   ? context.l10n.foundFavorites(list.length)
                   : (selectedState != null && selectedState.isNotEmpty)
-                      ? context.l10n.foundForState(list.length, Places.label(selectedState, context.l10n.localeName))
+                      ? context.l10n.foundForState(list.length, Places.label(selectedState))
                       : context.l10n.foundStations(list.length),
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 14, color: AppColors.textSecondary),

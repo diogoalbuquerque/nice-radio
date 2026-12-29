@@ -162,14 +162,14 @@ class RadioAudioHandler extends BaseAudioHandler {
   Future<List<MediaItem>> getChildren(String parentMediaId, [Map<String, dynamic>? options]) async {
     if (parentMediaId == AudioService.browsableRootId) {
       final l10n = deviceL10n();
-      final abroad = Places.countryOf(_homeState)?.wholeCode != null;
+      final abroad = Places.countryOf(_homeState)?.mayHaveEmptyRegions ?? false;
       return [
         for (final code in browseStateOrder(_homeState, available: abroad ? await fetchAvailableRegions?.call() : null))
           MediaItem(
             id: '$_stateFolderPrefix$code',
             title: code == _homeState
-                ? l10n.yourStateFolder(Places.label(code, l10n.localeName))
-                : Places.label(code, l10n.localeName),
+                ? l10n.yourStateFolder(Places.label(code))
+                : Places.label(code),
             playable: false,
           ),
       ];

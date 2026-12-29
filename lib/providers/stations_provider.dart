@@ -5,6 +5,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../models/radio_station.dart';
+import '../services/location_service.dart';
 import '../services/station_list_service.dart';
 import '../utils/station_lists.dart';
 import 'favorites_provider.dart';
@@ -41,6 +42,8 @@ final viewModeProvider = AsyncNotifierProvider<ViewModeNotifier, StationViewMode
 final viewModeProviderOrAll = Provider<StationViewMode>((ref) {
   return ref.watch(viewModeProvider).value ?? StationViewMode.all;
 });
+
+final locationServiceProvider = Provider<LocationService>((ref) => LocationService());
 
 final stationListServiceProvider = Provider<StationListService>((ref) {
   return StationListService();

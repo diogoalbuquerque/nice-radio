@@ -96,7 +96,7 @@ COUNTRIES = {
 }
 # Region names as Radio Browser labels them -> ISO 3166-2 code. Same codes as lib/utils/places.dart.
 # Outside the US and Mexico most stations carry no label, hence [region_of]'s other clues; the ones
-# with no clue at all are only in the country-wide list.
+# with no clue at all are only in the country-wide list, which the app never sees.
 REGIONS = {
     "US": {
         "Alabama": "AL", "Alaska": "AK", "Arizona": "AZ", "Arkansas": "AR", "California": "CA",
@@ -412,7 +412,7 @@ def split_country(code, stations, verified={}):
         lists[code].append(s)
         region = find(s)
         if region:
-            s["region"] = f"{code}-{region}"  # published: the app shows it in the country-wide list
+            s["region"] = f"{code}-{region}"  # kept in stations/lists/<country>.json: shows who still lacks one
             lists[s["region"]].append(s)
     return {k: dedupe_by_frequency(v, abroad=True)[:MAX_COUNTRY if k == code else MAX_REGION]
             for k, v in lists.items()}
@@ -736,7 +736,8 @@ def main():
             published.append(entry)
         text = json.dumps(published, ensure_ascii=False, indent=1) + "\n"
         (LISTS / f"{code}.json").write_text(text, encoding="utf-8")
-        if args.site:
+        # A country-wide list is only our worklist of stations still without a state: not published.
+        if args.site and code not in COUNTRIES:
             (args.site / "v1" / f"{code}.json").write_text(text, encoding="utf-8")
     # How many stations each region has, so the app only offers the ones with something to play.
     counts = {c: {code: len(lists[code]) for code in LIST_CODES.values() if code.startswith(f"{c}-") and lists[code]}

@@ -22,13 +22,13 @@ para ele.
 | Código | O que é |
 |---|---|
 | `SP` | estado do Brasil |
-| `UY` | país inteiro (até 150 rádios, as mais votadas) |
+| `UY` | país inteiro (até 150, as mais votadas): só controle interno, o app não mostra |
 | `UY-MO`, `US-CA` | estado de outro país (até 50 rádios) |
 
 Fora do Brasil, muita rádio não informa o estado. A pipeline descobre pelo
 rótulo, depois pela cidade no nome da rádio e, por último, pelas coordenadas
 (tabela `tool/cities.json`, dados do [GeoNames](https://www.geonames.org), CC BY
-4.0). As que ficam sem pista aparecem só na lista do país inteiro.
+4.0). As que ficam sem pista **não aparecem no app**: marque o estado em `verified.json`.
 
 ## Como achar o id de uma rádio
 
@@ -45,10 +45,10 @@ cadastro da Radio Browser:
 ```
 
 - **region**: o código da lista do estado (`UY-CA`). Sem prova, não coloque: a
-  rádio continua em "Todo o país".
+  rádio não aparece no app.
 - **logo**: `false` tira um logo errado; o app mostra as iniciais.
 - **name**, **city** e **source** são só para você saber de onde veio.
-- Redes nacionais (BBC, RFM, ADN) ficam sem estado de propósito.
+- Redes nacionais (BBC, RFM, ADN) ficam no estado da sede.
 
 ## `overrides.json`
 

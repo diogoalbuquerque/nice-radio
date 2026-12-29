@@ -22,7 +22,7 @@ final storageServiceProvider = Provider<StorageService>((ref) {
 });
 
 class AppSettings {
-  /// Code of the chosen place: a state, or a whole country (`utils/places.dart`).
+  /// Code of the chosen state (`utils/places.dart`).
   final String? selectedState;
   final int dataUsedBytes;
   final DateTime dataUsedSince;

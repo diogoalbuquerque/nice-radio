@@ -76,9 +76,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get whichLocation => 'What is your location?';
 
   @override
-  String get wholeCountry => 'Whole country';
-
-  @override
   String get changeCountry => 'Change country';
 
   @override

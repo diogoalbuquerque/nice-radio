@@ -102,7 +102,7 @@ class AnalyticsService {
     } catch (_) {}
   }
 
-  /// Fired every time a state (or whole country) is selected — called from
+  /// Fired every time a state is selected — called from
   /// `SettingsNotifier.selectState`, the single choke point both the
   /// automatic GPS-resolved guess on first launch and a manual pick in
   /// Configurações already go through.

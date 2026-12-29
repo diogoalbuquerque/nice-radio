@@ -5,9 +5,7 @@
 // Venezuela, Santa Cruz in Argentina and Bolivia). Codes match
 // `tool/build_stations.py` (checked by `tool/test_build_stations.py`):
 //   "SP"     a Brazilian state (bare: what older installed apps ask for);
-//   "UY-MO"  a state of another country;
-//   "UY"     a whole country other than Brazil. It also has the stations whose
-//            state nobody knows, so it must stay reachable.
+//   "UY-MO"  a state of another country.
 
 class Region {
   final String code;
@@ -38,8 +36,8 @@ class Country {
           ? nameEs
           : nameEn;
 
-  /// The code of its country-wide list; Brazil has none, only states.
-  String? get wholeCode => code == 'BR' ? null : code;
+  /// Brazil's states all have stations; elsewhere some have none.
+  bool get mayHaveEmptyRegions => code != 'BR';
 }
 
 class Places {
@@ -48,31 +46,28 @@ class Places {
   static Country? country(String? countryCode) => _countryByCode[countryCode?.toUpperCase()];
 
   /// The country a list code belongs to; null for an unknown code.
-  static Country? countryOf(String? code) => code == null ? null : _regionByCode[code]?.$1 ?? _wholeCountry(code);
+  static Country? countryOf(String? code) => _regionByCode[code]?.$1;
 
-  static Country? _wholeCountry(String code) => code == 'BR' ? null : _countryByCode[code];
+  /// What to show for [code]: the state's name.
+  static String label(String code) => _regionByCode[code]?.$2.name ?? code;
 
-  /// What to show for [code]: the state's name, or the country's.
-  static String label(String code, String localeName) =>
-      _regionByCode[code]?.$2.name ?? _wholeCountry(code)?.name(localeName) ?? code;
-
-  /// "São Paulo, Brasil"; just "Uruguai" for a whole country.
+  /// "São Paulo, Brasil".
   static String fullLabel(String code, String localeName) {
     final region = _regionByCode[code];
-    return region == null ? label(code, localeName) : '${region.$2.name}, ${region.$1.name(localeName)}';
+    return region == null ? label(code) : '${region.$2.name}, ${region.$1.name(localeName)}';
   }
 
   /// Short prefix people recognize ("RJ", "CA"); null where codes mean nothing
   /// to them (Lisbon is "11").
   static String? abbreviation(String? code) => switch (countryOf(code)?.code) {
         'BR' => code,
-        'US' when code!.length > 2 => code.substring(3),
+        'US' => code!.substring(3),
         _ => null,
       };
 
   /// Name for usage reports: Brazilian states by name, as always; the rest by
   /// code, because names repeat.
-  static String reportName(String code) => countryOf(code)?.code == 'BR' ? label(code, 'pt') : code;
+  static String reportName(String code) => countryOf(code)?.code == 'BR' ? label(code) : code;
 
   /// Up to version 1.1.1 the app saved the Brazilian state's *name*.
   static String? fromSaved(String? saved) {

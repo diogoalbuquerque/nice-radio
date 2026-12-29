@@ -223,12 +223,6 @@ abstract class AppLocalizations {
   /// **'Qual é a sua localização?'**
   String get whichLocation;
 
-  /// No description provided for @wholeCountry.
-  ///
-  /// In pt, this message translates to:
-  /// **'Todo o país'**
-  String get wholeCountry;
-
   /// No description provided for @changeCountry.
   ///
   /// In pt, this message translates to:

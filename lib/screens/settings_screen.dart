@@ -100,7 +100,7 @@ class _PlaceCard extends ConsumerWidget {
             ],
             Expanded(
               child: Text(
-                code == null ? context.l10n.noStateChosen : Places.label(code, context.l10n.localeName),
+                code == null ? context.l10n.noStateChosen : Places.label(code),
                 style: const TextStyle(fontSize: 19, fontWeight: FontWeight.bold),
               ),
             ),

@@ -201,19 +201,6 @@ void main() {
     });
   });
 
-  test('stationPlaceLabel names the state only in a whole-country list', () {
-    RadioStation at(String? region) => RadioStation.fromJson(
-        {'stationuuid': 'a', 'name': 'X', 'url': 'https://s.example/a', 'region': region})!;
-    String? label(String? region, String? selected) =>
-        stationPlaceLabel(at(region), selected: selected, localeName: 'pt');
-
-    expect(label('UY-CL', 'UY'), 'Cerro Largo');
-    expect(label('UY-CL', 'UY-CL'), isNull);
-    expect(label(null, 'UY'), isNull);
-    expect(label('ZZ-9', 'UY'), isNull);
-    expect(RadioStation.fromCache(at('UY-CL').toJson())!.regionCode, 'UY-CL'); // offline list too
-  });
-
   group('browseStateOrder', () {
     test('puts the home state first and keeps every state once', () {
       final order = browseStateOrder('SP');
@@ -227,9 +214,9 @@ void main() {
       expect(browseStateOrder('ZZ').length, 27);
     });
 
-    test('abroad: home, whole country, then only states with stations', () {
-      expect(browseStateOrder('UY-SA', available: {'UY-MO', 'UY-SA', 'AR-X'}), ['UY-SA', 'UY', 'UY-MO']);
-      expect(browseStateOrder('UY').length, 20); // unknown availability keeps all 19
+    test('abroad: home, then only states with stations', () {
+      expect(browseStateOrder('UY-SA', available: {'UY-MO', 'UY-SA', 'AR-X'}), ['UY-SA', 'UY-MO']);
+      expect(browseStateOrder('UY-SA').length, 19); // unknown availability keeps all 19
     });
   });
 }

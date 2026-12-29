@@ -157,22 +157,11 @@ List<RadioStation>? nextBrowsableList({
 /// with no stations; null means unknown, so all are kept.
 List<String> browseStateOrder(String? home, {Set<String>? available}) {
   final country = Places.countryOf(home) ?? Places.countries.first;
-  final whole = country.wholeCode;
   return {
     if (Places.countryOf(home) != null) home!,
-    ?whole,
     for (final region in country.regions)
-      if (whole == null || available == null || available.contains(region.code)) region.code,
+      if (!country.mayHaveEmptyRegions || available == null || available.contains(region.code)) region.code,
   }.toList();
-}
-
-/// The state to show beside [station] in the list of [selected]: only in a
-/// whole-country list, where the same frequency repeats in different cities.
-/// Null inside a single state, or when the station's state is unknown.
-String? stationPlaceLabel(RadioStation station, {required String? selected, required String localeName}) {
-  final region = station.regionCode;
-  if (region == null || selected == null || Places.countryOf(region)?.wholeCode != selected) return null;
-  return Places.label(region, localeName);
 }
 
 /// Which station to select when entering a Favoritas/Todas tab whose stations

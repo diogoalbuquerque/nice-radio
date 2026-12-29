@@ -9,8 +9,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../l10n/l10n.dart';
 import '../providers/settings_provider.dart';
+import '../providers/stations_provider.dart';
 import '../services/analytics_service.dart';
-import '../services/location_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/places.dart';
 import '../widgets/place_picker.dart';
@@ -44,7 +44,12 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
     ref.trackTap('onboarding_allow_location');
     setState(() => _isResolvingLocation = true);
 
-    final guess = await LocationService().resolvePlace();
+    var guess = await ref.read(locationServiceProvider).resolvePlace();
+    if (guess?.region != null && guess!.country.mayHaveEmptyRegions) {
+      // A state with no stations would open an empty home: ask for another one.
+      final available = await ref.read(stationListServiceProvider).fetchAvailableRegions();
+      if (available != null && !available.contains(guess.region)) guess = (country: guess.country, region: null);
+    }
     if (!mounted) return;
     final phoneCountry = _phoneCountry;
     setState(() {

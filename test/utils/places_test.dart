@@ -9,7 +9,7 @@ void main() {
     expect(Places.countries, hasLength(11));
     expect(brazil.regions, hasLength(27));
     final codes = [
-      for (final c in Places.countries) ...[?c.wholeCode, for (final r in c.regions) r.code],
+      for (final c in Places.countries) for (final r in c.regions) r.code,
     ];
     expect(codes.toSet(), hasLength(codes.length));
   });
@@ -46,7 +46,6 @@ void main() {
     expect(Places.fromSaved('São Paulo'), 'SP');
     expect(Places.fromSaved('Amazonas'), 'AM'); // not Venezuela's
     expect(Places.fromSaved('VE-Z'), 'VE-Z');
-    expect(Places.fromSaved('UY'), 'UY');
     expect(Places.fromSaved(null), isNull);
     expect(Places.fromSaved('Atlântida'), isNull);
   });
@@ -54,11 +53,10 @@ void main() {
   test('labels, abbreviations and report names', () {
     expect(Places.fullLabel('SP', 'pt'), 'São Paulo, Brasil');
     expect(Places.fullLabel('US-CA', 'pt'), 'California, Estados Unidos');
-    expect(Places.fullLabel('UY', 'en'), 'Uruguay');
     expect(Places.abbreviation('RJ'), 'RJ');
     expect(Places.abbreviation('US-CA'), 'CA');
     expect(Places.abbreviation('PT-11'), isNull);
-    expect(Places.abbreviation('US'), isNull);
+    expect(Places.countryOf('UY'), isNull); // a country alone is not a place to pick
     expect(Places.reportName('AM'), 'Amazonas');
     expect(Places.reportName('VE-Z'), 'VE-Z');
   });

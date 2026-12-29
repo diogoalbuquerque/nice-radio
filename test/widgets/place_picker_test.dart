@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:nice_radio/l10n/l10n.dart';
 import 'package:nice_radio/providers/stations_provider.dart';
 import 'package:nice_radio/screens/onboarding_screen.dart';
+import 'package:nice_radio/services/location_service.dart';
 import 'package:nice_radio/services/station_list_service.dart';
 import 'package:nice_radio/services/storage_service.dart';
 import 'package:nice_radio/utils/places.dart';
@@ -19,10 +20,22 @@ class _FakeService extends StationListService {
   Future<Set<String>?> fetchAvailableRegions() async => available;
 }
 
+class _FakeLocation extends LocationService {
+  final String region;
+  _FakeLocation(this.region);
+
+  @override
+  Future<({Country country, String? region})?> resolvePlace() async =>
+      (country: Places.countryOf(region)!, region: region);
+}
+
 void main() {
-  Future<void> pump(WidgetTester tester, Widget child, {Set<String>? available, double textScale = 1}) async {
+  Future<void> pump(WidgetTester tester, Widget child, {Set<String>? available, double textScale = 1, String? gps}) async {
     await tester.pumpWidget(ProviderScope(
-      overrides: [stationListServiceProvider.overrideWithValue(_FakeService(available))],
+      overrides: [
+        stationListServiceProvider.overrideWithValue(_FakeService(available)),
+        if (gps != null) locationServiceProvider.overrideWithValue(_FakeLocation(gps)),
+      ],
       child: MaterialApp(
         locale: const Locale('pt'),
         localizationsDelegates: AppLocalizations.localizationsDelegates,
@@ -46,20 +59,18 @@ void main() {
     await tester.tap(find.text('Uruguai'));
     await tester.pumpAndSettle();
 
-    expect(find.text('Todo o país'), findsOneWidget);
     expect(find.text('Salto'), findsOneWidget);
     expect(find.text('San José'), findsNothing);
     await tester.tap(find.text('Montevideo'));
     expect(picked, 'UY-MO');
   });
 
-  testWidgets('offline shows every state; Brazil has no "whole country"', (tester) async {
+  testWidgets('offline shows every state', (tester) async {
     await pump(tester, PlacePicker(initialCountry: Places.country('BO'), onPick: (_) {}, onBack: () {}));
     expect(find.text('Pando'), findsOneWidget);
 
     await pump(tester, PlacePicker(key: UniqueKey(), initialCountry: Places.country('BR'), onPick: (_) {}, onBack: () {}));
     expect(find.text('Acre'), findsOneWidget);
-    expect(find.text('Todo o país'), findsNothing);
   });
 
   testWidgets('back from the country list returns to the states, then leaves', (tester) async {
@@ -86,6 +97,16 @@ void main() {
     await tester.tap(find.text('Trocar país'));
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('onboarding asks for another state when the one found has no stations', (tester) async {
+    for (final (gps, shown) in [('EC-A', 'Azuay, Equador'), ('EC-E', 'Equador')]) {
+      await pump(tester, OnboardingScreen(key: UniqueKey()), available: {'EC-A'}, gps: gps);
+      await tester.tap(find.text('Permitir localização'));
+      await tester.pumpAndSettle();
+      expect(find.text(shown), findsOneWidget);
+      await tester.pumpWidget(const SizedBox());
+    }
   });
 
   group('onboarding without a location', () {

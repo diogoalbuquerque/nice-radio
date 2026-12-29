@@ -109,11 +109,9 @@ class _PlacePickerState extends ConsumerState<PlacePicker> {
   }
 
   Widget _regions(Country country) {
-    // Brazil's states all have stations; elsewhere some have none.
-    final available = country.wholeCode == null ? null : ref.watch(availableRegionsProvider);
+    final available = country.mayHaveEmptyRegions ? ref.watch(availableRegionsProvider) : null;
     if (available != null && available.isLoading) return const Center(child: CircularProgressIndicator());
     final codes = available?.value;
-    final whole = country.wholeCode;
 
     return ListView(
       padding: const EdgeInsets.fromLTRB(22, 4, 22, 28),
@@ -128,12 +126,6 @@ class _PlacePickerState extends ConsumerState<PlacePicker> {
           },
         ),
         const SizedBox(height: 12),
-        if (whole != null)
-          _PlaceRow(
-            label: context.l10n.wholeCountry,
-            selected: whole == widget.selected,
-            onTap: () => widget.onPick(whole),
-          ),
         for (final region in country.regions)
           if (codes == null || codes.contains(region.code))
             _PlaceRow(
